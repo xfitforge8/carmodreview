@@ -1128,3 +1128,74 @@ Tonneau & Bed 4, Electrical 5, Tuning 5.
 Thinnest now: **Tonneau & Bed at 4**, then Suspension / Brakes / Wheels & Tires
 / Electrical / Tuning at 5 each. Next run should look at Tonneau & Bed, or at
 Suspension and Brakes which have had no new article in this session.
+
+---
+
+## DRAFT — article 51, bedliner coverage (2026-11-19)
+
+Written as `status: draft`, held out of the build. EN 1,582 words, KR 394
+hangul, ES 459 words, 18 `###`, 5 photos at
+`content/photos/bedliner-coverage-guide/`.
+
+`category: Tonneau & Bed`, `vehicle: truck`. Live at
+`/tonneau-bed/bedliner-coverage-guide.html` once published — **not published.**
+
+### The finding
+
+**Seven kits, $18.99 to $211.99. Only two publish a coverage figure, and those
+two disagree by 2.5x on the same gallon.** Every number below re-read live
+2026-11-19.
+
+| Kit | Part | Price | Rating | Volume | Coverage printed |
+|---|---|---|---|---|---|
+| Dupli-Color Truck Bed Coating | TR250 | $18.99 | 4.5 · 10 | 16.50 oz. aerosol | none |
+| Rust-Oleum Professional Grade | 340455 | $26.99 | **Not yet reviewed** | 24.00 oz. | none |
+| POR-15 OEM Bed Liner | 49704 | $44.99 | 5 · 2 | 1.00 qt. brush-on | none |
+| KBS Bed Liner | 150074 | $86.99 | 5 · 1 | 1.00 gallon | none |
+| Herculiner Brush-On | HCL1B8 | $105.99 | 4.5 · 17 | 1.00 gallon | **55-60 sq. ft.** |
+| Summit Premium Urethane | SUM-914250 | $174.99 | 4.5 · 17 | 5.00 qt. + gun | none |
+| SEM Rock-It XC | 46650 | $211.99 | 4.75 · 6 | 1.00 gallon | **150 sq. ft.** |
+
+`key_fact`: SEM 150 vs Herculiner 55-60 from the same gallon.
+`fun_fact`: SEM ships 4 qt at **80% filled**; Summit ships 5 qt at **75%
+filled**. Neither is a gallon of coating.
+
+### Verified during research, worth not re-deriving
+
+- **"Restricted" is shipping, not CARB.** Dialog: contiguous 48 + Canada, no
+  USPS. On all seven listings.
+- **"CA Warning" is Proposition 65**, not CARB. On all seven listings.
+- **None of the seven is emissions equipment.** SEM's *50-state compliant* is a
+  VOC formulation statement, not a CARB EO. Stated in all three languages.
+- **Rust-Oleum has no rating.** "Not Yet Reviewed". An early extraction returned
+  4.5 · 17 for it — that was the SEM carousel card bleeding in. Caught by
+  re-reading the page head before `Part Number:`; zero star widgets there.
+- **POR-15 publishes no coverage figure.** 1 quart, brush-on, water-based.
+- **POR-15 URL needs its item number.** `/part/p-o-r-15/49704` alone is a 404;
+  the live path is `/part/p-o-r-15/49704/2936154`, found by scraping
+  `a[href*="/part/"]` off a keyword search.
+
+### Operational
+
+Draft-hold build: article 51 and its photo dir moved to /tmp, `python3 build.py`,
+restored. Build: **50 articles, 72 sitemap URLs (unchanged from the 48/49/50
+deploy), 51 feed items, 50 search-index guides, 60 product photos.**
+Containment verified after: **0** sitemap hits for `bedliner-coverage-guide`,
+no page file, no photo path under `docs/`, **0** in `feed.xml`, **0** in
+`search-index.json`, and `git status --porcelain docs/` empty.
+
+### Updated category counts (published, article 51 still draft)
+
+Engine 14, Exhaust 7, Suspension 5, Brakes 5, Wheels & Tires 5,
+Tonneau & Bed **4**, Electrical 5, Tuning 5.
+
+Article 51 makes Tonneau & Bed 5 when it publishes. The thinnest category after
+that becomes **Suspension and Brakes at 5 each**, neither of which has had a new
+article in this session.
+
+### Queue note, eighth stale run
+
+The supplied 5-item queue (muffler delete, exhaust flapper, AFM disabler,
+tonneau MPG, CAI sound) is still the same list, and items 2-5 remain published
+articles 26, 28, 30 and 31. Not re-walked. Gap check found bedliner coverage as
+an untouched subject across 50 articles.
