@@ -1199,3 +1199,91 @@ The supplied 5-item queue (muffler delete, exhaust flapper, AFM disabler,
 tonneau MPG, CAI sound) is still the same list, and items 2-5 remain published
 articles 26, 28, 30 and 31. Not re-walked. Gap check found bedliner coverage as
 an untouched subject across 50 articles.
+
+---
+
+## DRAFT — article 52, crossover toolbox vs tonneau clearance (2026-11-19)
+
+Written as `status: draft`, held out of the build. EN 1,347 words, KR 266
+hangul, ES 493 words, 15 `###`, 5 photos at
+`content/photos/crossbed-toolbox-tonneau-clearance/`.
+
+`category: Tonneau & Bed`, `vehicle: truck`. Publishes to
+`/tonneau-bed/crossbed-toolbox-tonneau-clearance.html` — **not published.**
+
+### The finding
+
+**Six boxes, $218.99 to $678.99. Published heights run 12.0 in. to 19.25 in.
+— a 7.25-inch spread — and height does not track price.**
+
+| Box | Part | Price | Rating | W × H × D (in.) | Doors | Location | Material |
+|---|---|---|---|---|---|---|---|
+| Dee Zee Specialty | DZ 6170P | $218.99 | 5 · 1 | 70.5 × **14.75** × 14.375 | 1 | Front | Plastic |
+| UnderCover SwingCase | SC100D | $239.99 | 4.5 · 24 | 29.75 × **15.25** × 8.187 | 1 | **Side** | ABS |
+| Dee Zee Red Label | DZ 8170TB | $487.99 | **none** | 69.75 × **13.2** × 20.0 | 1 | Front | Aluminum |
+| UWS Standard-Profile | EC10161 | $631.95 | **none** | 60 × **19.25** × 13.5 | 1 | Front | Aluminum |
+| UWS Slim Line | EC10252 | $656.95 | **none** | 60 × **12.0** × 9.25 | 1 | Front | Aluminum |
+| UWS Gull Wing | EC10051 | $678.99 | **none** | 63 × **19.25** × 13.0 | **2** | Front | Aluminum |
+
+`key_fact`: 12.0 to 19.25 in. spread, not tracking price. Cheapest aluminum
+($487.99) is second-lowest; most expensive ($678.99) is joint-tallest.
+`fun_fact`: only the **side-mount** SwingCase states a tonneau restriction; all
+five front-of-bed crossover boxes say nothing about it.
+
+### Verified, worth not re-deriving
+
+- **Four of six boxes have zero reviews.** UWS EC10051, EC10161, EC10252 and
+  Dee Zee DZ8170TB all read *"Write the First Review"*. A body-wide regex
+  reported 4.5·17 and 4·1 for these — **all carousel-card bleed from neighbour
+  products**. The only reliable pattern is: slice body text between
+  `Part Number:` minus 320 chars and plus 260 chars, and look for
+  `Write the First Review` there. Body-wide rating regexes on Summit pages are
+  wrong and I nearly published four false ratings.
+- **All five front-of-bed boxes confirmed to contain zero occurrences of
+  "tonneau", "clearance" or "compatib"** anywhere in their page text. Checked
+  each individually with `/tmp/tn.py`. This is what the fun_fact rests on.
+- The SwingCase note is quoted verbatim from its spec block `Notes:` field.
+- **Summit search paths:** `/search/part-type/truck-bed-toolboxes` 302s to
+  `/search/part-type/truck-toolboxes-and-utility-boxes`. `?keyword=crossover%20toolbox`
+  works. Scrape `a[href*="/part/"]`, never assemble URLs from part numbers.
+
+### Pexels lessons from this run
+
+- **`og:image` DOES work on a `/photo/<id>/` page** — it returns that photo. It
+  is the *search* page where og:image is wrong. Downloading via curl from that
+  URL with `?auto=compress&cs=tinysrgb&h=627&fit=crop&w=1200` gives a valid
+  1200×627 JPEG.
+- **`ev()` returning empty inside a Python loop is a session symptom, not a page
+  symptom.** The download loop printed empty URLs because the MCP session had
+  died mid-loop. Direct `curl` with a known-good URL worked first time.
+- Verify every photo by navigating to its `/photo/<id>/` and reading
+  `document.title` — done for all five before download.
+
+### Operational
+
+Draft-hold build held **both** drafts (51 and 52) plus both photo dirs.
+Build: 50 articles, **72 sitemap URLs** (still unchanged from the 48/49/50
+deploy), 51 feed items, 50 search-index guides, 60 product photos.
+Containment verified for both slugs: 0 sitemap, 0 feed, 0 search-index, 0 files
+under `docs/`, and `git status --porcelain docs/` empty.
+
+### Category counts
+
+Published: Engine 14, Exhaust 7, Brakes 5, Electrical 5, Suspension 5, Tuning 5,
+Wheels & Tires 5, Tonneau & Bed 4.
+
+Drafts pending: 51 (Tonneau & Bed), 52 (Tonneau & Bed). Publishing both takes
+Tonneau & Bed to 6, which would make **Suspension and Brakes the thinnest at 5
+each** — and neither has had a new article since article 44 and 47 respectively.
+
+### Queue note, ninth stale run
+
+The supplied 5-item queue is unchanged again: muffler delete (done, 25), exhaust
+flapper (published as 26), AFM disabler (published as 28), tonneau MPG
+(published as 30), CAI sound (published as 31). Items 2-5 do not need writing.
+
+Gap check this run: demanded topics in Tonneau & Bed measured on YouTube —
+"crossbed toolbox tonneau" 105K + 106K views, the strongest signal found.
+Rejected bed mats (max 45K views) and bed extenders (42K) as too thin to justify
+a spec-driven article, and because Summit's toolbox spec blocks publish real
+dimensional data while bed mats mostly do not.

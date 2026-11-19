@@ -1,0 +1,1 @@
+A toolbox being carried by hand. The published spec blocks for these boxes list width, height and depth in inches, and those three numbers describe the box before any feature list does. Photo: Pexels.

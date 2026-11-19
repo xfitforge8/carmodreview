@@ -1,0 +1,1 @@
+A metal toolbox, closed and latched. Whether a box locks, how many doors it has and what it is made of are separate fields from its dimensions, and none of them predict which cover will fit over it. Photo: Pexels.
