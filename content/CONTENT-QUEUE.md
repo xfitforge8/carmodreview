@@ -1287,3 +1287,104 @@ Gap check this run: demanded topics in Tonneau & Bed measured on YouTube —
 Rejected bed mats (max 45K views) and bed extenders (42K) as too thin to justify
 a spec-driven article, and because Summit's toolbox spec blocks publish real
 dimensional data while bed mats mostly do not.
+
+---
+
+## Article 53 — sway-bar-end-link-spec-guide
+
+**Status:** DRAFT ONLY. Never built into `docs/`. Contained by draft-hold.
+**File:** `content/articles/53-sway-bar-end-link-spec-guide.md`
+**Category:** Suspension · **vehicle:** truck · **vehicle_also:** [suv]
+**Photos:** `content/photos/sway-bar-end-link-spec-guide/` — 5 Pexels JPEGs (1200x627) + 5 one-line sidecars.
+
+### Why this topic
+
+Suspension was the thinnest category (5 published) against the largest measured
+YouTube demand of the candidates checked: sway bar end links returned 2.9M,
+2.2M and 1.4M view videos. Rejected in the same pass for thin demand: bed mats
+(45K), bed extenders (42K).
+
+### All figures read live from Summit product pages, 19 Nov 2026
+
+| Link | Price | Rating | Bushing | Frame bushings | Length published as | Sold as | URL |
+|---|---|---|---|---|---|---|---|
+| MOOG K700539 | $22.99 | 4.25 · 21 | Polyurethane | No | Length 8.500 in. AND Sleeve 4.560 in. | individually | /part/moog-chassis-parts/k700539/2609631 |
+| Energy 9.8120G | $28.99 | 5 · 7 | Polyurethane | No | Sleeve Length 1.625 in. | kit | /part/energy-suspension/9-8120g/43559 |
+| Energy 9.8117G | $29.99 | 4.75 · 17 | Polyurethane | No | Sleeve Length 2.625 in. | kit | /part/energy-suspension/9-8117g/43541 |
+| ACDelco 20822934 | $40.99 | 4.5 · 4 | **Rubber** | No | Length 5.200 in. | individually | /part/acdelco/20822934/6825167 |
+| MOOG K750136 | $44.99 | 4.75 · 19 | not published | No | neither field | individually | /part/moog-chassis-parts/k750136/2488872 |
+| SuspensionMAXX SMX-1300L | $169.99 | 4.75 · 56 | Polyurethane | No | none (lift 1-3 in.) | pair | /part/suspensionmaxx/smx-1300l/2457553 |
+| JKS JKS2034 | $176.99 | none yet | Polyurethane | No | none (lift 2.5-6.0 in.) | pair | /part/jks-manufacturing/jks2034/8533501 |
+| Hellwig 7962 | $184.99 | 4.75 · 17 | Polyurethane | **Yes** | "11 to 14 in. eyelet to eyelet" (Notes) | pair | /part/hellwig/7962/1067977 |
+
+### The finding the article rests on
+
+MOOG K700539 publishes **both** an overall `Length 8.500 in.` and a
+`Sleeve Length 4.560 in.` on the same listing — a 3.94 in. gap that proves the
+two conventions coexist. From there:
+
+- **Overall convention:** ACDelco (5.200 in.), MOOG K700539's Length field.
+- **Sleeve convention:** Energy 9.8120G (1.625 in.), Energy 9.8117G (2.625 in.),
+  MOOG K700539's Sleeve field.
+- **Prose eyelet-to-eyelet range:** Hellwig 7962 only, and it is in Notes, not a
+  numeric spec field.
+- **No length anywhere:** MOOG K750136, SuspensionMAXX SMX-1300L, JKS JKS2034.
+
+**Three of eight publish no length at all.** Two of those three substitute a lift
+range (SuspensionMAXX 1-3 in., JKS 2.5-6.0 in.); MOOG K750136 substitutes
+nothing and defers to a fitment chart.
+
+### Secondary findings
+
+- **Frame bushings included: 1 of 8** (Hellwig only). The other seven include
+  *end-link* bushings but exclude *frame* bushings. The exclusion is not a price
+  signal — $169.99 SuspensionMAXX and $176.99 JKS exclude them exactly as the
+  $22.99 MOOG does.
+- **Bushing material:** 6 of 8 polyurethane, ACDelco the sole **rubber**, MOOG
+  K750136 publishes none.
+- **Sold individually: 3 of 8** (MOOG K700539, MOOG K750136, ACDelco). Two
+  $22.99 MOOG singles = $45.98, more than the $40.99 ACDelco pair-equivalent.
+- **Only fitment exclusion on the shelf:** SuspensionMAXX "Will not fit Mega Cab
+  models."
+
+### Verification notes
+
+- Every price and rating re-read **head-only** with `/tmp/hc.py`, which slices
+  `body.innerText` to the region before `Part Number:` and confirms the product
+  name precedes the stars. Body-wide `N out of 5 stars` regexes were proven
+  unsafe across articles 51-53 — they pick up carousel cards for neighbouring
+  products and produced six fabricated ratings before the fix.
+- Duplicate values that looked suspicious (Hellwig 7962 and Energy 9.8117G both
+  4.75 · 17; Energy 9.8120G 5 · 7) were each re-dumped and confirmed genuine.
+- Spec tables read with `/tmp/spec.py` via `body.lastIndexOf('Brand:')`.
+- **Self-caught error:** the first draft was written for seven products after
+  eight had been verified — JKS JKS2034 was omitted from the table while the
+  lede said eight. Rewritten in full with all eight products, and every count
+  ("seven of eight exclude frame bushings", "three of eight are singles",
+  KR "7개 제외", ES "siete de una") reconciled to the eight-row table.
+- Product URLs were scraped from Summit search result hrefs, never assembled from
+  part numbers. Search entry points used: `/search/part-type/sway-bar-end-links`
+  and `/search?keyword=sway bar end link`.
+- **Not CARB-relevant.** Sway bar end links are suspension components — no
+  Executive Order exists and the article says so in all three languages.
+
+### Containment record (draft-hold build, 19 Nov 2026)
+
+Held out `51-*.md`, `52-*.md`, `53-*.md` and the three matching `content/photos/`
+directories to `/tmp/hold/`, ran `python3 build.py`, restored.
+
+Build output: `parsed 50 articles`, `sitemap: 72 urls`, `search: 50 guides
+indexed`, `feed: 51 items`.
+
+| Check | Result |
+|---|---|
+| sitemap.xml hits for the 3 slugs | 0 |
+| feed.xml hits | 0 |
+| search-index.json hits | 0 |
+| built page dirs under docs/ | 0 |
+| `git status --porcelain docs/` | empty |
+
+Photo-ID greps returned hits only in `docs/suspension/leveling-kit-guide.html`
+and `docs/suspension/suspension-upgrades-guide.html`, which reference their
+**own** copies of the same Pexels IDs (`../img/photos/leveling-kit-guide/02-34277924.webp`
+etc.). No path under `sway-bar-end-link-spec-guide` appears in `docs/`. Not a leak.
