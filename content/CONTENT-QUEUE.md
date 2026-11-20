@@ -1588,3 +1588,107 @@ indexed`, `feed: 51 items`.
 | refs to any draft slug under docs/ | 0 |
 | draft photo-ID leak into docs/ | 0 |
 | `git status --porcelain docs/` | empty |
+
+---
+
+## Article 56 — fuse-tap-add-a-circuit-guide
+
+**Status:** DRAFT ONLY. Never built into `docs/`. Contained by draft-hold.
+**File:** `content/articles/56-fuse-tap-add-a-circuit-guide.md`
+**Category:** Electrical · **vehicle:** truck · **vehicle_also:** [suv]
+**Photos:** `content/photos/fuse-tap-add-a-circuit-guide/` — 5 Pexels JPEGs (1200x627) + 5 one-line sidecars. IDs 4617591, 32282233, 4374843, 34054470, 32282232, all verified unused site-wide.
+
+### Why this topic
+
+The supplied queue is stale for the twelfth consecutive run — items 2-5 are all
+already published (`26-exhaust-flapper-valve-rattle.md`,
+`28-afm-dfm-disabler-carb-legal.md`, `30-tonneau-cover-mpg-test.md`,
+`31-cold-air-intake-sound.md`). Verified by filename before starting.
+
+Gap check, all measured live on YouTube:
+- "amp wire kit gauge chart" — top 580K, mostly under 30K. Too thin.
+- "LED headlight bulb upgrade vs halogen" — top 505K, 446K, 270K, 227K. Medium.
+- "E85 tune vs 93" — top 85K. Too thin.
+- "spark plug gap and heat range" — top 435K, 321K. Medium.
+- **"dash cam hardwire fuse tap" — top 2M, then 459K, 338K, 115K.** Strongest
+  Electrical signal measured, and Electrical was tied for thinnest category (5).
+
+Chose the fuse-tap angle because Summit carries a genuine spec surface for it
+(fuse style, wire connector included, connector style, accepted wire gauge).
+
+### All figures read live from Summit product pages, 19 Nov 2026
+
+| Part | Line | Fuse style | Price | Rating | Sold as | Wire connector | Gauge | Item # |
+|---|---|---|---|---|---|---|---|---|
+| Pico 1590PT | Fuse Taps | AGC | $4.99 | 4.5 · 2 | **set of 50** | No | — | 4417883 |
+| Pico 1590QT | GM Fuse Block Taps | SFE | $1.99 | 4.5 · 4 | set of 3 | No | — | 2097649 |
+| Pico 1590KT | GM Fuse Block Taps | SFE | $2.99 | 3.75 · 3 | set of 9 | No | — | 2097648 |
+| Pico 0951PT | GM Fuse Block Taps | GM fuse block | $2.99 | 5 · 4 | individually | No | 16 ga pigtail | 2692743 |
+| Pico 0952PT | GM Fuse Block Taps | GM fuse block | $2.99 | 4 · 4 | individually | No | 16 ga pigtail | 2692744 |
+| Pico 1592KT | Fuse Taps | ATO/ATC | $2.99 | none yet | set of 4 | No | — | 4417892 |
+| Pico 1593KT | Fuse Taps | ATM | $2.99 | none yet | set of 4 | No | — | 4417897 |
+| Standard HP3020 | Fuse Taps | AGC | $2.99 | 3 · 1 | set of 7 | No | — | 3320491 |
+| Allstar ALL76091 | Fuse Terminals | ATO/ATC | $2.99 | 4 · 1 | set of 5 | No | — | 2936694 |
+| Pico 0956PT | Add-A-Circuit | ATM | $3.99 | 5 · 8 | individually | **Yes** | 14-16 ga | 1266750 |
+| Pico 0954PT | Add-A-Circuit | Micro | $3.99 | 5 · 2 | individually | **Yes** | 14-16 ga | 3111857 |
+| Pico 0955PT | Add-A-Circuit | Low-profile mini | $4.99 | 5 · 1 | individually | **Yes** | 14-16 ga | 2211891 |
+| Pico 0957PT | Add-A-Circuit | ATO/ATC | $5.99 | 5 · 4 | individually | **Yes** | 14-16 ga | 1320043 |
+
+### The findings the article rests on
+
+1. **The `Wire Connector Included` field splits the shelf exactly in two:** all
+   nine plain taps read **No**; all four Add-A-Circuit holders read **Yes**, each
+   specifying a butt connector for **14-16 gauge**. Only $1.00 separates the
+   cheapest tap from the cheapest holder, but the holder is the cheaper purchase
+   once you price the wire and terminals you'd otherwise buy.
+2. **Fuse tab width is published only in the Notes field, never in a spec field,**
+   and written three different ways: "brass .250 in. male tab" (1590KT/1590QT),
+   "0.250 in. fuse tab" (1592KT), "1/4 in. blade" (1590PT/HP3020). **0.250 in.
+   and 1/4 in. are the same measurement.** Only 1593KT at **0.187 in.** differs.
+3. **Unit price spans $0.10 to $5.99 — 60x**, not the 3x the sticker prices imply.
+   Pico 1590PT ($4.99/50 = $0.10) beats Standard HP3020 ($2.99/7 = $0.43) by
+   4.3x per tap *despite the dearer sticker*.
+4. **Seven fuse styles across thirteen listings, no part covering two:** SFE, GM
+   fuse block, ATO/ATC, ATM, AGC, Micro, low-profile mini.
+5. Pico 0951PT vs 0952PT are differentiated only in Notes ("battery cavity" vs
+   "ignition cavity") at the same $2.99.
+
+### Verification notes
+
+- Every price and rating read **head-only** with `/tmp/fuse.py` (a purpose-built
+  variant that prints the 90 chars before `Part Number:` for name confirmation).
+  Body-wide regexes remain banned.
+- Notes text read with `/tmp/notes.py`, which returns the `Quantity:` and first
+  `Notes:` occurrences — necessary because the tab width exists nowhere else.
+- **Self-caught error, second occurrence of this pattern:** I verified **13**
+  products but wrote the first draft with **12** — Pico 1590PT (set of 50) was
+  omitted — and then set every count to "twelve"/"eight plain taps". Caught it by
+  re-counting against my own verification table before building. Fixed: added the
+  missing row to all three language tables, corrected twelve→thirteen, eight→nine
+  plain taps, and rewrote the unit-price conclusion in EN/KR/ES, because omitting
+  the set of 50 also made the cheapest-per-unit claim wrong. This is the same
+  failure mode as article 53 (verified 8, wrote 7).
+- A partial `str.replace` pass duplicated the new table rows; removed by a
+  consecutive-duplicate sweep. Verified `grep -c` = 3 (one per language) after.
+- Product URLs scraped from Summit search hrefs, never assembled. Entry point:
+  `/search?keyword=fuse tap`.
+- **Not CARB-relevant.** Fuse taps are electrical accessories; stated in all
+  three languages.
+
+### Containment record (draft-hold build, 19 Nov 2026)
+
+Held out `51-` through `56-` and the six matching `content/photos/` directories
+to `/tmp/hold/`, ran `python3 build.py`, restored.
+
+Build output: `parsed 50 articles`, `sitemap: 72 urls`, `search: 50 guides
+indexed`, `feed: 51 items`.
+
+| Check | Result |
+|---|---|
+| sitemap.xml hits for the 6 drafts | 0 |
+| feed.xml hits | 0 |
+| search-index.json hits | 0 |
+| built page dirs under docs/ | 0 |
+| refs to any draft slug under docs/ | 0 |
+| draft photo-ID leak into docs/ | 0 |
+| `git status --porcelain docs/` | empty |
