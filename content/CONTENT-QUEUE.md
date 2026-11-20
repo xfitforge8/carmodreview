@@ -1492,3 +1492,99 @@ guides indexed`, `feed: 51 items`.
 | refs to any draft dir under docs/ | 0 | 0 |
 | draft photo-ID leak into docs/ | 0 (published IDs only, see above) | 0 |
 | `git status --porcelain docs/` | empty | empty |
+
+---
+
+## Article 55 — tpms-sensor-activation-type-guide
+
+**Status:** DRAFT ONLY. Never built into `docs/`. Contained by draft-hold.
+**File:** `content/articles/55-tpms-sensor-activation-type-guide.md`
+**Category:** Wheels & Tires · **vehicle:** truck · **vehicle_also:** [suv]
+**Photos:** `content/photos/tpms-sensor-activation-type-guide/` — 5 Pexels JPEGs (1200x627) + 5 one-line sidecars. IDs 5640691, 3807695, 4870703, 38325916, 5120127, all verified unused site-wide.
+
+### Why this topic
+
+The supplied queue is stale for the eleventh consecutive run — items 2-5
+(exhaust flapper, AFM/DFM disabler, tonneau MPG, CAI sound) are all already
+published as `26-exhaust-flapper-valve-rattle.md`, `28-afm-dfm-disabler-carb-legal.md`,
+`30-tonneau-cover-mpg-test.md` and `31-cold-air-intake-sound.md`. Verified by
+filename before starting.
+
+Gap check on YouTube, measured live: "tpms light reset" returned **6M, 4.3M, 3.8M,
+1.4M, 457K, 206K** view videos — the strongest demand signal measured this
+session, well above the throttle-body/MAF cleaner cluster (2.6M, 690K, 388K,
+62K) that was the other candidate. Wheels & Tires was also tied for thinnest
+category (5 published).
+
+### All figures read live from Summit product pages, 19 Nov 2026
+
+| Sensor | Price | Rating | Activation type | Frequency | Valve stem | Sold as | Item # |
+|---|---|---|---|---|---|---|---|
+| Standard TPM2025VK | $9.99 | none yet | not published | not published | — | individually | 3764517 |
+| ACDelco 13542523 | $29.99 | 5 · 3 | not published | not published | — | individually | 6824959 |
+| Standard QS106M | $31.99 | 2 · 1 | Frequency | **314.9-434 MHz** | **Metal** | individually | 6949973 |
+| Standard QS106R | $32.99 | 2 · 6 | Frequency | **314.9-434 MHz** | **Rubber** | individually | 6832376 |
+| Dorman 974-009 | $33.99 | 4.5 · 20 | **Pressure drop** | 315 MHz | — | individually | 1634942 |
+| Summit SUM-RDE036 | $37.99 | 4 · 9 | Frequency | 433 MHz | — | individually | 4669229 |
+| Summit SUM-RDE063 | $37.99 | 5 · 2 | Frequency | 433 MHz | — | individually | 6176446 |
+| Mopar 68339096AB | $48.99 | 5 · 3 | not published | not published | — | individually | 7110319 |
+| Dorman 974-043 | $52.99 | 4.5 · 9 | Frequency | 433 MHz | — | individually | 2484671 |
+| ACDelco 13540604 | $56.99 | 5 · 5 | **Pressurization** | 314.9 MHz | — | individually | 6824882 |
+| Ford M-1180-B | $119.99 | 4.5 · 8 | not published | not published | — | **kit** | 3320283 |
+
+### The findings the article rests on
+
+1. **Four distinct values for TPMS Sensor Activation Type on one shelf:**
+   Frequency (5 of 11), Pressure drop (Dorman 974-009 only), Pressurization
+   (ACDelco 13540604 only), and not published (4 of 11). No listing publishes
+   exactly one of the activation/frequency pair — it is both or neither.
+2. **Two frequency conventions.** Five sensors give a single frequency; Standard's
+   QS106M and QS106R give a *range*, 314.9-434 MHz, because they are
+   multi-coverage programmable blanks. Standard's copy: *"ready to be programmed,
+   OE-relearned, or ID-cloned"* and *"94 percent coverage."*
+3. **Same-line contradiction at Dorman.** 974-009 (Pressure drop / 315 MHz /
+   $33.99) and 974-043 (Frequency / 433 MHz / $52.99) share a product line and
+   near-identical description text. Brand + price alone picks the wrong part half
+   the time.
+4. **$1 buys the stem.** QS106M (metal, $31.99) vs QS106R (rubber, $32.99) are
+   identical on activation and frequency; the Notes field is the only difference.
+5. **Only one kit.** Ford M-1180-B, $119.99, contains 4 sensors + an activation
+   tool Ford says *"can be used to retrain sensors after tire rotations."* Four
+   ACDelco 13542523 at $29.99 = $119.96, i.e. three cents less with no tool.
+
+### Verification notes
+
+- Every price and rating read **head-only** with `/tmp/hc2.py` (prints the 150
+  chars before `Part Number:` so the product name is confirmed against the star
+  rating). Body-wide regexes remain banned — they fabricated six ratings across
+  articles 51-53.
+- Spec blocks read with `/tmp/spec.py`.
+- **Rating caution exercised:** Standard QS106M (2 · 1) and QS106R (2 · 6) are
+  the lowest-rated items on the shelf and were re-read to confirm they were not
+  carousel bleed. Both confirmed against their own product names.
+- Product URLs scraped from Summit search hrefs, never assembled. Entry points:
+  `/search?keyword=tpms sensor`. `/search/part-type/tire-pressure-monitoring-sensors`
+  renders a landing page with no product cards and returned nothing.
+- **Not CARB-relevant.** TPMS sensors are not emissions equipment; stated in all
+  three languages.
+- Photo IDs checked against all of `content/photos/` with a substring grep, not
+  an exact-filename match (the mistake caught on article 54, where the site's
+  `01-`-prefixed filenames were missed).
+
+### Containment record (draft-hold build, 19 Nov 2026)
+
+Held out `51-` through `55-` and the five matching `content/photos/` directories
+to `/tmp/hold/`, ran `python3 build.py`, restored.
+
+Build output: `parsed 50 articles`, `sitemap: 72 urls`, `search: 50 guides
+indexed`, `feed: 51 items`.
+
+| Check | Result |
+|---|---|
+| sitemap.xml hits for the 5 drafts | 0 |
+| feed.xml hits | 0 |
+| search-index.json hits | 0 |
+| built page dirs under docs/ | 0 |
+| refs to any draft slug under docs/ | 0 |
+| draft photo-ID leak into docs/ | 0 |
+| `git status --porcelain docs/` | empty |
