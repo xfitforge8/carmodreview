@@ -1388,3 +1388,107 @@ Photo-ID greps returned hits only in `docs/suspension/leveling-kit-guide.html`
 and `docs/suspension/suspension-upgrades-guide.html`, which reference their
 **own** copies of the same Pexels IDs (`../img/photos/leveling-kit-guide/02-34277924.webp`
 etc.). No path under `sway-bar-end-link-spec-guide` appears in `docs/`. Not a leak.
+
+---
+
+## Article 54 — remanufactured-vs-new-brake-caliper
+
+**Status:** DRAFT ONLY. Never built into `docs/`. Contained by draft-hold.
+**File:** `content/articles/54-remanufactured-vs-new-brake-caliper.md`
+**Category:** Brakes · **vehicle:** truck · **vehicle_also:** [suv]
+**Photos:** `content/photos/remanufactured-vs-new-brake-caliper/` — 5 Pexels JPEGs (1200x627) + 5 one-line sidecars. IDs 13350018, 34277923, 18038888, 31148136, 3642618 — all verified unused anywhere else on the site.
+
+### Why this topic
+
+Gap check on YouTube (measured live, not from the stale queue): "brake caliper
+sticking" returned 1.8M, 1.6M, 974K and 186K view videos. Brakes was the
+second-thinnest published category.
+
+### All figures read live from Summit product pages, 19 Nov 2026
+
+| Caliper | Price | Rating | Pistons *per caliper* | Diameter | Material | Finish | Brackets | Pads | Reman | Sold as | Item # |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| PowerStop L4634 | $93.99 | none yet | Two | 1.890 in. | Cast iron | Natural | Yes | No | **Yes** | individually | 3700381 |
+| PowerStop L4653 | $95.99 | 5 · 1 | Two | 2.008 in. | Cast iron | Natural | Yes | No | **Yes** | individually | 3700394 |
+| PowerStop L4255 | $106.99 | none yet | One | 2.870 in. | Cast iron | Natural | No | No | **Yes** | individually | 4572653 |
+| PowerStop L4974 | $117.99 | none yet | Two | 2.126 in. | Cast iron | Natural | Yes | No | **Yes** | individually | 3700513 |
+| Wilwood 120-13843 | $189.99 | 5 · 2 | Four | 1.750 in. | **Aluminum** | Gray/Silver | No | No | **No** | individually | 6591543 |
+| PowerStop S4634 | $260.16 | 5 · 1 | Two | 2.008 in. | Cast iron | Red | Yes | No | **Yes** | pair | 2673785 |
+| PowerStop S4255 | $278.99 | 5 · 3 | One | 2.870 in. | Cast iron | Red | No | No | **Yes** | pair | 5258800 |
+| PowerStop S5236 | $305.66 | 4 · 5 | Two | 2.130 in. | Cast iron | Red | Yes | No | **Yes** | pair | 3393797 |
+| PowerStop S5404 | $310.44 | 5 · 1 | Two | 2.130 in. | Cast iron | Red | Yes | No | **Yes** | pair | 3278272 |
+| SSBC-USA A193-5R | $815.99 | none yet | Three | 1.614 in. | Aluminum | Red | Yes | **Yes** (carbon metallic) | **No** | pair | 6447212 |
+| SSBC-USA A414-20 | $1,555.00 | none yet | Eight | 1.575 in. | Aluminum | Clearcoat | No | **Yes** (ceramic) | **No** | pair | 6667039 |
+
+Only the Wilwood publishes a rotor thickness: **0.380 in.** The other ten do not.
+
+### The finding the article rests on — the disclosure inversion
+
+Every **PowerStop Performance Powdercoated** caliper (S4634, S4255, S5236,
+S5404) publishes **Remanufactured: Yes**, and the word *remanufactured* appears
+**nowhere in any of their descriptions**. Their copy says only that the calipers
+are "expertly assembled using new pistons, seals, slide pins (where applicable),
+dust boots, bleeder screws, and stainless-steel brake pad abutment clips."
+
+The cheaper **Autospecialty OE Replacement** line (L4634, L4653, L4255, L4974)
+publishes the same **Remanufactured: Yes** and states it in its first sentence:
+*"The calipers and the brackets are remanufactured…"*
+
+Same manufacturer, same field value, opposite disclosure. Verified by regex on
+each of the four S-line descriptions (`/reman/i` → no match on all four) and on
+the L-line (→ match).
+
+### Secondary findings
+
+- **Piston quantity is per caliper, not per pair.** Proven by SSBC-USA's own
+  A193-5R: field says *Three*, sold *as a pair*, description says *"Tri-Power
+  3-piston billet aluminum calipers."*
+- **Price per caliper spans $93.99 to $777.50 — 8.3x.** Six of eleven are sold
+  as pairs and must be halved first.
+- **Same-fitment finish premium:** on 1997-2001 F-150, L4634 is $93.99 each and
+  S4634 is $260.16/pair = $130.08 each. Identical spec otherwise (cast iron,
+  two-piston, brackets, remanufactured).
+- **Brackets included 7 of 11** (all four L4255/S4255/Wilwood/A414-20 excluded).
+- **Pads included 2 of 11**, both SSBC-USA.
+- **Piston diameter runs inverse to count:** largest 2.870 in. = single-piston
+  L4255/S4255; smallest 1.575 in. = eight-piston A414-20. Area ratio 2.69x.
+
+### Verification notes
+
+- Every price and rating read **head-only** with `/tmp/hc2.py` (a variant of
+  `/tmp/hc.py` that also prints the 150 chars before `Part Number:` so the
+  product name can be confirmed against the star rating). Body-wide regexes
+  remain banned — they produced six fabricated ratings across articles 51-53.
+- Spec blocks read with `/tmp/spec.py`.
+- **Duplicate-photo check initially botched.** The first scan matched exact
+  filenames (`833320.jpg`) and missed the published site's prefixed form
+  (`01-833320.jpg`). Three of the original five IDs — 833320, 34277926,
+  6870299 — were already on `big-brake-kits-wheel-diameter`. All five photos
+  were replaced with verified-unused IDs and the build re-run.
+- **Photo reuse is normal site-wide:** 30 Pexels IDs are shared across
+  published directories. Article 53's overlaps (37175105, 34277924, 33024451)
+  were checked against the same scan and are consistent with site practice, so
+  they were left alone.
+- Product URLs scraped from Summit search hrefs, never assembled. Entry points:
+  `/search/part-type/brake-calipers`, `/search?keyword=front brake caliper
+  f150`, `/search?keyword=powerstop L4255`.
+- **Not CARB-relevant.** Brake calipers are not emissions equipment; the article
+  says so in all three languages.
+
+### Containment record (draft-hold build, 19 Nov 2026, run twice)
+
+Held out `51-`, `52-`, `53-`, `54-` and the four matching `content/photos/`
+directories to `/tmp/hold/`, ran `python3 build.py`, restored.
+
+Build output both runs: `parsed 50 articles`, `sitemap: 72 urls`, `search: 50
+guides indexed`, `feed: 51 items`.
+
+| Check | Run 1 | Run 2 (after photo swap) |
+|---|---|---|
+| sitemap.xml hits for the 4 slugs | 0 | 0 |
+| feed.xml hits | 0 | 0 |
+| search-index.json hits | 0 | 0 |
+| built page dirs under docs/ | 0 | 0 |
+| refs to any draft dir under docs/ | 0 | 0 |
+| draft photo-ID leak into docs/ | 0 (published IDs only, see above) | 0 |
+| `git status --porcelain docs/` | empty | empty |

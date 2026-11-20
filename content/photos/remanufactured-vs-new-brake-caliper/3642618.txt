@@ -1,0 +1,1 @@
+A close view of an automotive brake component. Every caliper here publishes its piston quantity per caliper rather than per pair, which doubles the count on listings sold as a pair. Photo: Pexels.
