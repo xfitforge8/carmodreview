@@ -1,0 +1,1 @@
+Hands working on an engine. Impedance and seat-to-seat height decide whether an injector works with a factory ECU and rail, and both are published separately from flow rate. Photo: Pexels.

@@ -1692,3 +1692,161 @@ indexed`, `feed: 51 items`.
 | refs to any draft slug under docs/ | 0 |
 | draft photo-ID leak into docs/ | 0 |
 | `git status --porcelain docs/` | empty |
+
+---
+
+## Article 57 — fuel injector flow rate units (`57-fuel-injector-flow-rate-units-guide.md`)
+
+**Category:** Engine. **Vehicle:** truck, also suv.
+**Drafted:** 20 Nov 2026. **Status:** draft, not published.
+**Title:** *Thirteen Fuel Injectors, Four Ways of Stating Flow, and Three That State None*
+
+### Topic selection — the queue is stale for the 14th run
+
+Items 2–5 of the supplied queue are all already published (`26-`, `28-`, `30-`,
+`31-`). Replaced with measured demand, then filtered on whether Summit has a
+spec surface at all.
+
+Rejected on the spec-surface filter, not on demand:
+
+- **turbo vs supercharger** — 3.1M / 1.4M / 900K views, the strongest signal
+  measured. `/search/part-type/superchargers-and-turbochargers` returned the same
+  five unrelated carousel cards that the scan-tool search did (NGK R5671A-8,
+  Clevite CB-663HN, NGK TR6, SUM-900131, Dorman 926-893). No forced-induction
+  category exists. No spec surface.
+- **OBD2 scanners** — 1.7M / 379K / 284K / 129K. `/search?keyword=obd2 scan tool`
+  returned 0 product links.
+- **lug nut seat type** — 291K top. Moderate, kept as a fallback.
+
+Selected: **fuel injectors**. `/search/part-type/fuel-injectors` returned **25
+real product listings**, and the spec block carries flow rate in two units plus
+impedance, plug style, body style, two height measurements and two O-ring
+diameters. Demand is moderate (202K / 79K / 25K / 12K) but the spec surface is
+the richest on any shelf checked this session.
+
+### The finding
+
+**Summit publishes injector flow rate in two separate fields, and the shelf of
+thirteen splits four ways:** 5 publish both lb/hr and cc/min, 4 publish cc/min
+only, 1 publishes lb/hr only, 3 publish neither.
+
+The three that publish neither are both ACDelco GM Genuine listings and the
+Standard Motor Products FJ504 — all OEM-replacement parts sold by application.
+
+**Every listing that publishes both converts at 10.5 cc/min per lb/hr.**
+
+| Part | lb/hr | cc/min | Ratio |
+|---|---|---|---|
+| Holley 522-108X | 100 | 1,050.0 | 10.500 |
+| Trick Flow TFS-8914080 | 80 | 840.0 | 10.500 |
+| ACCEL 150824 | 24 | 252.0 | 10.500 |
+| DeatschWerks 16U-LS-1000-8 | 95 | 1,000.0 | 10.526 |
+| DeatschWerks 35U-01-0044-8 | 44 | 460.0 | 10.455 |
+
+The two DeatschWerks rows land either side of 10.5 because both underlying
+numbers are round. Measured density conversion for petrol is about 10.3
+cc/min per lb/hr; the shelf uses a slightly lower density.
+
+**Fun fact:** Injector Dynamics names its injectors below the flow rate it then
+publishes. ID1050x is advertised at 1,065.0cc/min, ID1300x at 1,335.0cc/min —
++15 and +35 on their own names, and neither publishes the lb/hr figure.
+
+### Verified table (13 rows, all read live 20 Nov 2026)
+
+| Part | Line | Price | Rating | Sold as | lb/hr | cc/min | Impedance | Plug |
+|---|---|---|---|---|---|---|---|---|
+| ACDelco 12742701 | GM Genuine | $77.99 | 5.0 (4) | indiv | — | — | — | — |
+| ACDelco 12576341 | Replacement | $70.99 | 4.75 (14) | indiv | — | 441.0 | — | USCAR |
+| ACDelco 19420334 | GM Genuine | $83.99 | 5.0 (2) | indiv | — | — | — | — |
+| Standard FJ504 | Standard | $402.99 | 4.25 (44) | indiv | — | — | — | — |
+| Holley 522-108X | Terminator X | $448.95 | 3.0 (7) | set of 8 | 100 | 1,050.0 | 12.2 Ω | USCAR |
+| Trick Flow TFS-8914080 | Flow Matched | $629.99 | none yet | set of 8 | 80 | 840.0 | 10.0 Ω | USCAR |
+| ACCEL 150824 | ACCEL | $583.95 | 4.75 (73) | set of 8 | 24 | 252.0 | 14.5 Ω | Jetronic/Minitimer |
+| Ford M-9593-LU24A | High-Flow | $237.99 | 4.75 (19) | set of 8 | 24 | — | 11-18 Ω | USCAR |
+| DeatschWerks 16U-00-0065-8 | DW | $519.99 | 4.75 (6) | set of 8 | — | 700.0 | 12.4 Ω | USCAR |
+| DeatschWerks 16U-LS-1000-8 | DW | $799.99 | none yet | set of 8 | 95 | 1,000.0 | — | — |
+| DeatschWerks 35U-01-0044-8 | DW | $449.99 | 4.5 (6) | set of 8 | 44 | 460.0 | 12.5 Ω | USCAR |
+| ID 1050.34.14.15.8 | ID1050x | $1,182.99 | 5.0 (4) | set of 8 | — | 1,065.0 | — | USCAR |
+| ID 1300.34.14.15.8 | ID1300x | $2,060.52 | none yet | set of 8 | — | 1,335.0 | — | USCAR |
+
+### Derived arithmetic (script-verified)
+
+Per-injector price, 9 of 13 being sets of 8:
+
+| Part | Set | Per injector |
+|---|---|---|
+| Ford M-9593-LU24A | $237.99 | $29.75 |
+| Holley 522-108X | $448.95 | $56.12 |
+| DeatschWerks 35U-01-0044-8 | $449.99 | $56.25 |
+| DeatschWerks 16U-00-0065-8 | $519.99 | $65.00 |
+| ACCEL 150824 | $583.95 | $72.99 |
+| Trick Flow TFS-8914080 | $629.99 | $78.75 |
+| DeatschWerks 16U-LS-1000-8 | $799.99 | $100.00 |
+| ID 1050.34.14.15.8 | $1,182.99 | $147.87 |
+| ID 1300.34.14.15.8 | $2,060.52 | $257.56 |
+
+- Per-injector spread: **$29.75 to $402.99 = 13.5×**.
+- **Two listings publish the same 24 lb/hr and differ by 2.45×** — Ford
+  M-9593-LU24A at $29.75/injector vs ACCEL 150824 at $72.99/injector. Separated
+  by body style (EV6/Pico vs EV1), connector (USCAR vs Jetronic/Minitimer) and
+  height (long length per Notes vs 2.85 in. overall). They do not plug into the
+  same rail.
+- Impedance published on 6 of 13, all high-impedance, 10.0–14.5 Ω. Ford is the
+  only listing that publishes a **range (11-18 Ω)** rather than a single figure.
+- **O-Rings Included: Yes** and **Wiring Harness Included: No** on all thirteen
+  that carry the fields. **Remanufactured: No** on all thirteen.
+- Height: four listings publish both Overall and Seat to Seat, and the two are
+  never equal (differences 0.339–0.460 in.).
+- DW 16U-LS-1000-8 Notes is the only listing that bundles harness parts:
+  *"Injectors include spacers, pig tails and o-rings."*
+
+### Emissions framing
+
+Fuel injectors are emissions-related parts under California law. **No listing
+carries a CARB EO number in its spec block.** A like-for-like OEM replacement
+(the ACDelco and Standard application-sold parts) does not change the
+calibration; an upgrade to a larger injector does, and without an EO covering the
+combination it is not legal for street use in California. Stated in all three
+languages. Summit's "Restricted" flag means shipping, and the Prop 65 warning is
+a chemical-exposure notice — neither is an emissions statement.
+
+### Verification notes
+
+- MCP session died repeatedly (`no session with given id`). Working pattern
+  throughout: **one `evaluate_in_page` per bash call, always the first call after
+  `init()`**, and a fresh tab when a tab group went stale. Two `navigate`s in one
+  call reliably killed the session.
+- Rating extraction used the head-only pattern around `Part Number:` — never a
+  body-wide `N out of 5 stars` regex, which picks up neighbouring carousel cards.
+- Pexels: `og:image` verified per photo by navigating to `/photo/<id>/` and
+  reading `document.title`. Duplicate check against `content/photos/` used a
+  **substring** scan, not `^`-anchored — the site stores published photos as
+  `01-<id>.jpg`, so an anchored match misses them. That caught 8651903, which
+  article 23 (`tundra-v35a-teardown`) already uses; replaced with 4538357.
+- No URL slug change, no AdSense/ads.txt edit, no affiliate link.
+
+### Containment record (draft-hold build, 20 Nov 2026)
+
+Held out `51-` through `57-` and the seven matching `content/photos/`
+directories to `/tmp/hold/`, ran `python3 build.py`, restored.
+
+Build output: `wrote 50 articles x 1 langs`, `sitemap: 72 urls`, `search: 50
+guides indexed`, `feed: 51 items`, `redirects: 11 stub(s) (7 retired language)`.
+
+| Check | Result |
+|---|---|
+| sitemap.xml hits for the 7 drafts | 0 |
+| feed.xml hits | 0 |
+| search-index.json hits | 0 |
+| built page dirs under docs/ | 0 |
+| refs to any draft slug under docs/ | 0 |
+| draft photo-ID leak into docs/ | 0 |
+| `git status --porcelain docs/` | empty |
+
+**Note on a failed first pass.** An earlier build in this run was killed
+mid-flight (`pkill`) after two concurrent builds were started by mistake. That
+left `docs/` half-written and produced 7 broken redirect stubs pointing at
+non-existent KR/ES targets. `git checkout -- docs/` restored the committed state
+and a single clean build reproduced the correct stubs
+(`url=../../suspension/leveling-kit-guide.html`) with `git status --porcelain
+docs/` empty. **Never run two builds at once, and never kill one mid-write.**
