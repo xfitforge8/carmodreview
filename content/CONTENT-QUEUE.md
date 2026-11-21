@@ -1850,3 +1850,112 @@ non-existent KR/ES targets. `git checkout -- docs/` restored the committed state
 and a single clean build reproduced the correct stubs
 (`url=../../suspension/leveling-kit-guide.html`) with `git status --porcelain
 docs/` empty. **Never run two builds at once, and never kill one mid-write.**
+
+---
+
+## Article 58 — spark plug heat range, seat and reach (`58-spark-plug-heat-range-seat-reach-guide.md`)
+
+**Category:** Engine. **Vehicle:** truck, also suv.
+**Drafted:** 20 Nov 2026. **Status:** draft, not published.
+**Title:** *Thirteen Spark Plugs, and the Heat Range Number Means Nothing Across Brands*
+
+### Topic selection — queue stale for the 15th run
+
+Items 2–5 are all published (`26-`, `28-`, `30-`, `31-`). Replaced with measured
+demand: "spark plug heat range explained" → **321K / 160K / 77K / 15K**.
+
+Spec surface confirmed before committing: `/search/part-type/spark-plugs`
+returned **26 real listings**, and the spec block carries heat range, seat style,
+reach in both inches and mm, resistor, tip material, core material, center
+electrode type, wrench diameter, shorty flag and thread size.
+
+### The finding
+
+**Three listings publish Manufacturer Heat Range: 7 and no two are
+interchangeable** — all three NGK:
+
+| Part | Heat | Seat | Resistor | Tip | Reach | Price |
+|---|---|---|---|---|---|---|
+| NGK R5671A-7 | 7 | Gasket | No | Nickel alloy | 0.750 in. | $6.99 |
+| NGK LFR7AIX | 7 | Gasket | Yes | Iridium | 1.043 in. | $9.99 |
+| NGK LTR7IX-11 | 7 | Tapered | Yes | Iridium | 0.984 in. | $12.99 |
+
+**Fun fact:** Ford M-12405-35T leaves Manufacturer Heat Range blank, then puts
+*"This plug is one heat range colder than stock park plugs"* in its Notes field —
+so the number the article is about sits in a free-text field nobody filters on,
+while the spec field above it is empty.
+
+### Verified table (13 rows, read live 20 Nov 2026)
+
+| Part | Price | Sold as | Heat | Seat | Resistor | Tip | Reach |
+|---|---|---|---|---|---|---|---|
+| NGK TR6 | $4.99 | indiv | 6 | Tapered | Yes | Nickel alloy | 0.708 in. |
+| NGK R5671A-7 | $6.99 | indiv | 7 | Gasket | No | Nickel alloy | 0.750 in. |
+| NGK R5671A-8 | $7.99 | indiv | 8 | Gasket | No | Nickel alloy | 0.750 in. |
+| NGK R5671A-9 | $7.99 | indiv | 9 | Gasket | No | Nickel alloy | 0.750 in. |
+| NGK R5671A-10 | $7.99 | indiv | 10 | Gasket | No | Nickel alloy | 0.750 in. |
+| NGK R5671A-11 | $6.99 | indiv | 11 | Gasket | No | Nickel alloy | 0.750 in. |
+| NGK LFR7AIX | $9.99 | indiv | 7 | Gasket | Yes | Iridium | 1.043 in. |
+| Brisk RR12S | $11.99 | indiv | 12 | Tapered | Yes | Silver | 0.984 in. |
+| ACDelco 19417055 | $11.99 | indiv | **—** | Tapered | Yes | Iridium | 0.689 in. |
+| NGK LTR7IX-11 | $12.99 | indiv | 7 | Tapered | Yes | Iridium | 0.984 in. |
+| ACDelco 19459511 | $12.99 | indiv | 14 | Tapered | Yes | Iridium | 0.984 in. |
+| ACCEL 0416S-4 | $44.96 | set of 4 | 6 | Gasket | Yes | Copper | 0.750 in. |
+| Ford M-12405-35T | $64.99 | set of 6 | **—** | Tapered | Yes | Iridium | 0.750 in. |
+
+### Derived arithmetic (script-verified)
+
+- Heat range published on **11 of 13**; missing on ACDelco 19417055 and Ford.
+- Seat style: **7 Gasket / 6 Tapered**. Both styles appear at both ends of the
+  price range.
+- Resistor: **8 Yes / 5 No**; the five No are all NGK R5671A variants.
+- Reach span **0.689 – 1.043 in., difference 0.354 in.** Every listing that
+  publishes reach publishes it in inches *and* mm and the two always agree.
+- Per-plug price **$4.99 – $12.99 = 2.60×**. Sets: Ford $64.99/6 = $10.83,
+  ACCEL $44.96/4 = $11.24 — the Ford set is **cheaper per plug** than the ACCEL
+  four-pack despite the higher sticker.
+- R5671A by heat range: 7→$6.99, 8→$7.99, 9→$7.99, 10→$7.99, 11→$6.99.
+  **Cheapest and dearest at the two ends of the range**, spread only 1.14×.
+
+### Emissions framing
+
+Spark plugs are emissions-related, and heat range is the one spec here that can
+change combustion. **No listing carries a CARB EO number in its spec block.** A
+plug matched to factory spec on thread/reach/seat/heat is a replacement part and
+does not alter calibration; the five non-resistor R5671A plugs are sold as racing
+plugs and their own product line says so. Stated in all three languages.
+
+### Verification notes
+
+- **`/tmp/nrun.py` and `/tmp/lib.py` were deleted mid-session** (only those two;
+  the per-topic extractors survived). Rebuilt both from scratch against the
+  BrowserOS Neo MCP handshake — SSE `data:` frames, `Mcp-Session-Id` header,
+  `initialize` + `notifications/initialized` before `tools/call`. Verified working
+  before continuing research. Tab 609/610 were lost with the old session.
+- Ratings and prices read with the head-only pattern around `Part Number:`, never
+  a body-wide stars regex.
+- Photo duplicate check ran against **all** `content/photos/` dirs including the
+  article-57 dir, using an unanchored substring scan. All five photos verified
+  free before download and each confirmed by navigating to `/photo/<id>/` and
+  reading `document.title`.
+- Photo pool for this topic is thin on Pexels — the only literal spark-plug photo
+  available is titled "Close-up of Old Rusty Spark Plugs", so it is used as a
+  supporting image rather than the hero, and the hero is an engine-bay shot.
+- No URL slug change, no AdSense/ads.txt edit, no affiliate link.
+
+### Containment record (draft-hold build, 20 Nov 2026)
+
+Held out `51-` through `58-` and the eight matching `content/photos/` directories
+to `/tmp/hold/`, ran `python3 build.py`, restored.
+
+Build output: `wrote 50 articles x 1 langs`, `sitemap: 72 urls`, `search: 50
+guides indexed`, `feed: 51 items`, `redirects: 11 stub(s) (7 retired language)`.
+
+| Check | Result |
+|---|---|
+| sitemap.xml hits for the 8 drafts | 0 |
+| feed.xml hits | 0 |
+| search-index.json hits | 0 |
+| built page dirs under docs/ | 0 |
+| draft photo-ID leak into docs/ (all 5) | 0 |
+| `git status --porcelain docs/` | empty |
