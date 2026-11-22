@@ -2923,3 +2923,163 @@ All draft slugs grep to **0**; no Fiesta image published.
 
 `/tmp/verify66.py` — 63 assertions, all pass. Rebuilds the population from
 `/tmp/fiesta_live.txt` (live pull). Must be run from `/tmp`.
+
+---
+
+## Article 67 — Exhaust cutouts: eight kits and a uniform 15% discount (DRAFT)
+
+**File:** `content/articles/67-exhaust-cutout-guide.md` · **Commit:** `8700225`
+**Slug:** `exhaust-cutout-guide` · **Category:** Exhaust · **Vehicle:** truck (+suv, sports-car)
+**Status:** draft · **Date:** 2026-11-22
+
+### Why this topic
+
+The supplied queue was stale — items 2–5 already exist as published articles 26, 28, 30 and
+31 — so this came from live demand instead. YouTube autocomplete returned a dense cluster
+(`exhaust cutout`, `exhaust cutout install`, `exhaust cutout valve`, `exhaust cutout 5.3
+silverado`, `electric exhaust cutout`, `exhaust cutout wiring`) and the Silverado search
+results carried 115K, 84K, 77K, 66K and 52K views. The site had only passing mentions, in
+article 26 at lines 125, 139, 148 and 247.
+
+### Source
+
+Live AmericanTrucks Silverado cutout catalog and individual product pages, all read
+**22 November 2026**. Catalog search `?q=cutout` returned **8** kits; the eight product
+URLs were harvested from the same page and each was opened individually.
+
+### The finding
+
+**Every one of the eight kits is discounted by exactly 15%.** Computed, not stated:
+
+| SKU | Price | List | Discount |
+|---|---|---|---|
+| S159140 | $153.00 | $180.00 | 15.0% |
+| 303530 | $171.47 | $201.73 | 15.0% |
+| S103674 | $172.12 | $202.50 | 15.0% |
+| S103673 | $172.12 | $202.50 | 15.0% |
+| S159141 | $172.12 | $202.50 | 15.0% |
+| S102267 | $181.56 | $213.60 | 15.0% |
+| 303522D | $317.27 | $373.26 | 15.0% |
+| 303525D | $317.27 | $373.26 | 15.0% |
+
+So the promotion ranks nothing, and the article says so rather than pretending one kit is
+the bargain. The ranking comes instead from the one genuinely odd thing in the catalog: at
+3-inch the XForce "Control Valve Cutout Kit" (VKV13, S159140) is **$153.00** while the
+XForce "Cutout Kit" (VK13, S103674) is **$172.12**.
+
+### Population
+
+Eight kits, four diameters: 2.25" ×1, 2.50" ×3, 3" ×3, 4" ×1.
+Price range $153.00–$317.27. Two brands (5 XForce, 3 Granatelli).
+
+### Verified per-kit data
+
+| Kit | Dia | Price | List | SKU | Notes |
+|---|---|---|---|---|---|
+| XForce Control Valve Cutout Kit | 3" | $153.00 | $180.00 | S159140 | VKV13 |
+| Granatelli Single System | 3" | $171.47 | $201.73 | 303530 | aluminized |
+| XForce Cutout Kit | 3" | $172.12 | $202.50 | S103674 | VK13 |
+| XForce Cutout Kit | 2.50" | $172.12 | $202.50 | S103673 | VK12 |
+| XForce Control Valve Cutout Kit | 4" | $172.12 | $202.50 | S159141 | VKV15 |
+| Granatelli Cutout System | 2.50" | $181.56 | $213.60 | S102267 | stainless |
+| Granatelli Dual System | 2.25" | $317.27 | $373.26 | 303522D | aluminized |
+| Granatelli Dual System | 2.50" | $317.27 | $373.26 | 303525D | aluminized |
+
+**Both spec blocks read verbatim**, and they differ — this is what killed the first draft's
+claim that they were the same part:
+
+- VKV13 ($153.00): *"Valve and Control Kit Included | Stainless Steel Construction |
+  Designed for Fabrication Use | Used for Bypass or Exhaust Dump Application | Universal
+  Fit; Some Adaptation May Be Required"*
+- VK13 ($172.12): *"Bypasses Your Stock Muffler to Produce a Thick, Throaty Sound | Open
+  and Close Cutout Functionality | Exhaust Residue Buildup Is Removed with a
+  Self-Cleaning Flange | For Fabrication Uses | Designed for All 1999-2026 Chevy
+  Silverado 1500s"*
+
+### Derived claims
+
+- `172.12 − 153.00 = 19.12` (the XForce 3-inch gap)
+- `317.27 − 181.56 = 135.71`; `317.27 / 181.56 = 1.750` (dual vs single, Granatelli 2.50")
+- Diameter counts and ranges, per the table above
+- 15% for all eight, per the table above
+
+### Corrections made during the build
+
+1. **"the catalog's spec blocks for the two read the same" — FALSE.** Wrote it from the
+   VKV13 block alone, without reading VK13. When VK13 was read it turned out to sell sound
+   and a self-cleaning flange instead of construction. The fun_fact, the section body, the
+   "which to buy" advice and both the KR and ES equivalents all had to be rewritten. This
+   was the single largest error in the article.
+2. "The $19.12 buys you…" framing assumed the dearer kit was worse value. Rewritten to
+   describe what each is sold on rather than which is the better buy, since the catalog
+   does not establish that.
+3. EN ran to 2,230 words on the first pass against a 1,200–1,800 target; trimmed to 1,799
+   across several passes with no factual loss.
+4. EN was missing the commission disclosure line entirely; added.
+5. Two Korean lines contained Chinese characters (`차底下`) where `차체 하부` was meant;
+   fixed.
+6. `temporary-emergency exceptions` was cited in Sources after being cut from the body;
+   collapsed to "repair exception" to match what the article actually says.
+7. The Sources note originally said spec language came from "the XForce 3-inch kit"
+   singular; corrected to both, and a line added explaining why review counts are omitted.
+
+### Review counts: deliberately not cited
+
+All four XForce SKUs display **21**; both Granatelli SKUs on the same search display **22**.
+A count that is identical across every product of a brand is a brand-level aggregate, not a
+per-item count, so citing "21 reviews" as if it described the VKV13 would be false. Recorded
+in Sources so a later editor does not re-add it.
+
+### Legal sources, read verbatim
+
+- **42 U.S.C. § 7522(a)(3)(A)** — removing or rendering inoperative any emission control
+  device installed in compliance.
+- **§ 7522(a)(3)(B)** — bars selling/offering/installing any part whose *"principal effect"*
+  is *"to bypass, defeat, or render inoperative"* a compliance device.
+- **40 CFR 1068.101(b)** — tampering. Manufacturer/dealer up to **$44,539** per engine or
+  piece of equipment; anyone else up to **$4,454** each. Repair exception confirmed.
+- **Cal. Veh. Code § 27151** — (a) no modification that amplifies noise beyond § 27150 or
+  Article 2.5; (b) **95 dbA** safe harbour under **6,000 lb** GVWR, non-motorcycle, tested
+  to the most current SAE standard, expressly including *"nonoriginal exhaust equipment."*
+  Amended by Stats. 2022, Ch. 295, Sec. 18 (AB 2956), effective **1 January 2023**.
+
+No measured dBA figure is stated for the product itself. The only dBA number in the article
+is the statutory 95, and the verifier asserts that.
+
+### Lengths
+
+EN 1,799 words (including tables) · KR 1,359 words / 2,848 hangul · ES 1,935 words.
+9 `###` headings, 2 tables. EN primary, KR/ES shorter on the derived discussion.
+
+### Photos
+
+Six, all from Pexels, all verified by title and description before download, all confirmed
+1200×627 after:
+
+| File | Pexels ID | Title |
+|---|---|---|
+| `01-8985514.jpg` | 8985514 | A vehicle elevated on a lift in an auto repair shop |
+| `02-34133277.jpg` | 34133277 | Assorted Car Exhaust Parts in Industrial Workshop |
+| `03-10551343.jpg` | 10551343 | Person Welding Car |
+| `04-8986143.jpg` | 8986143 | Gray Metal Pipe Parts (rusted exhaust under a vehicle) |
+| `05-31558500.jpg` | 31558500 | Close-up of Dual Chrome Exhaust Pipes |
+| `06-10827691.jpg` | 10827691 | Close Up Shot of a Car Muffler |
+
+Captions are in the sidecars and make no claim the photo cannot support; none of them
+purport to show a cutout installed, because none of the photos does.
+
+### Containment record
+
+All 17 drafts moved to `/tmp/held67`, one build, restored. Build signature:
+`wrote 50 articles x 1 langs` · `sitemap: 72 urls` · `feed: 51 items` ·
+`redirects: 11 stub(s) (7 retired language)`. `git status --porcelain docs/` = **0 lines**.
+`grep -c exhaust-cutout-guide docs/sitemap.xml` = 0, as do 64, 65 and 66. No draft photo
+directory under `docs/img/photos/`.
+
+### Verifier
+
+`/tmp/verify67.py`, 98 assertions, 0 failures. Covers: structure and the three commission
+lines; all eight SKU rows with price, list and diameter; the 15% arithmetic for each; the
+diameter-table counts; 19.12 / 135.71 / 1.75; every legal figure and citation; absence of
+any dBA figure other than 95; absence of both brand review counts; presence of both
+distinct spec blocks; word counts; and the six photos with their captions.
