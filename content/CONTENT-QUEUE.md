@@ -2742,3 +2742,95 @@ No Explorer image under `docs/img/photos/`.
 `/tmp/verify64.py` — 55 assertions, all pass. **Must be run from `/tmp`** (opens
 `ford.json` by relative path; running from the repo raises `FileNotFoundError` and
 exits 1 with an empty failure list).
+
+## Article 65 — Taurus 0-60 by trim (DRAFT)
+
+**File:** `content/articles/65-taurus-0-60-by-trim.md` — `status: draft`
+**Slug:** `taurus-0-60-by-trim` · **Commit:** `066efa3`
+**Source:** zeroto60times Ford index, re-read live 22 Nov 2026
+
+### Population
+
+| Step | Count |
+|---|---|
+| `FORD TAURUS` section rows | 26 |
+| `FORD TAURUS WAGON` section rows (separate section, easy to miss) | 5 |
+| Total parsed | 31 |
+| Tuner excluded (`1996 Vector Performance Taurus SHO`, 8.2) | 1 |
+| **Factory, used in article** | **30** |
+| Model years | **15** of 31 calendar years |
+| **Missing quarter miles** | **0** — the only fully complete set found so far |
+
+The index splits the Taurus into two sections. The JSON parser merges them; the
+article reports them separately, because the wagon list is where the best finding is.
+
+### Verified figures (all re-read live 22 Nov 2026)
+
+1986 LX Wagon **10.7/17.8** · 1988 LX **9.2/17.1** · 1989 SHO **6.7/15.1** ·
+1991 SHO **6.6/15.2** · 1992 LX **9.3/16.8**, SHO **6.8/15.2**, LX Wagon **10.5/17.7** ·
+1993 GL 3.0L **11.0/17.8**, SHO Boss V Wagon **7.3/15.6** · 1994 GL 3.8L **10.3/17.5**,
+LX **9.2/16.8**, SHO **7.6/15.6** · 1996 GL **9.9/17.3**, SHO **7.4/15.5**, LX Wagon **8.9/16.7** ·
+1997 LX **8.4/16.3** · 2000 SE **8.2/16.2**, SE Wagon **10.9/18.1** ·
+2008 Taurus **6.8/15.5**, X Limited **7.7/16.0** · 2009 AWD **7.1/15.6** ·
+2010 SHO **5.2/13.6**, Taurus **7.0/15.3**, AWD **7.4/15.6** ·
+2013 SHO **5.2/13.7**, Police Car **5.3/13.9**, V6 **6.6/15.1**, V6 AWD **6.9/15.2**,
+2.0 EcoBoost **7.4/15.7** · 2016 2.0 EcoBoost **7.4/15.6**
+
+### Derived claims (computed)
+
+- 1988 LX 9.2 → 1989 SHO 6.7 = **2.5** (the badge's debut)
+- 1989 6.7 → 1991 6.6 = **0.1 quicker**; 1991 6.6 → 1994 7.6 = **0.9 slower**
+- 1991 6.6 → 2010 5.2 = **1.4** over **19 model years**
+- SHO premium: 1992 **2.5**, 1994 **1.6**, 1996 **2.5**, 2010 **1.8**, 2013 **1.4**
+- 2008 Taurus 6.8 is **0.2 slower** than the 1991 SHO (17 model years)
+- 1993 SHO Boss V Wagon 7.3 beats 1994 SHO sedan 7.6 by **0.3** and 1996 SHO 7.4 by **0.1**
+- 1986 wagon 10.7 → 2000 wagon 10.9: **0.2 slower** across 14 model years
+- 1996 wagon 8.9 → 2000 wagon 10.9: **2.0 lost**
+- 1986 10.7 → 2010 5.2 = **5.5** over 24 model years
+- Record steps: 1988 −1.5, 1989 −2.5, 1991 −0.1, 2010 −1.4
+- 2013 lineup spread 7.4 − 5.2 = **2.2**
+- Slowest 0-60 = **1993 GL 3.0L, 11.0**; slowest quarter = **2000 SE Wagon, 18.1** (different cars)
+
+### Corrections made before publish
+
+1. **"the 2000 SE Wagon is the slowest Taurus in the record" — wrong.** It is the
+   slowest through the **quarter** (18.1). The slowest **0-60** is the 1993 GL 3.0L
+   at 11.0. Corrected in EN, KR and ES with the distinction stated explicitly.
+2. Verifier's own error: asserted 1989→1994 SHO as 1.0 slower; it is **0.9**.
+   The 1.0 belongs to 1991→1994. Fixed the assertion, not the article (the article
+   already said 1991→1994).
+3. Initial `find` on the JSON listed 31 factory rows because the wagon section was
+   merged into the sedan count. Re-derived from the two live sections separately.
+
+### Photos
+
+| File | Pexels ID | Verified title |
+|---|---|---|
+| `01-8152065.jpg` | 8152065 | A Ford Taurus Parked Near a Forest |
+| `02-14073068.jpg` | 14073068 | Ford Taurus Parked in Autumn |
+| `03-9633660.jpg` | 9633660 | White Sedan Parked on the Parking Area |
+| `04-37349031.jpg` | 37349031 | Black Sedan Parked on Urban Streetside |
+| `05-29458514.jpg` | 29458514 | White Sedan Parked Outdoors on Dirt Road |
+| `06-14073074.jpg` | 14073074 | A Car Covered with Autumn Leaves |
+
+Only **two** of the six titles name a Taurus; Pexels has very little Taurus
+coverage. The other four are captioned on the figures, not on the car's identity —
+no caption claims a model year for an image that does not show one. Searched
+`ford taurus`, `taurus sedan`, `ford taurus wagon`, `taurus sho`, `taurus`,
+`ford sedan`, `american sedan`; the taurus-SHO query returned cattle.
+
+### Lengths
+
+EN **1,288** words · 8 `###` · 4 tables · KR 924 hangul · ES **757** words
+
+### Containment
+
+Drafts 51–65 held to `/tmp/held65`, one build, drafts restored. Build:
+`parsed 50 articles`, `sitemap: 72 urls`, `feed: 51 items`,
+`retired languages: 7 url(s) stubbed`. `git status --porcelain docs/` → **0**.
+All draft slugs grep to **0** files under `docs/`. No Taurus image published.
+
+### Verification
+
+`/tmp/verify65.py` — 60 assertions, all pass. Rebuilds the population from
+`/tmp/taurus_live.txt` (the live pull), not from `ford.json`. Must be run from `/tmp`.
