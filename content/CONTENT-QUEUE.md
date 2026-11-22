@@ -2834,3 +2834,92 @@ All draft slugs grep to **0** files under `docs/`. No Taurus image published.
 
 `/tmp/verify65.py` — 60 assertions, all pass. Rebuilds the population from
 `/tmp/taurus_live.txt` (the live pull), not from `ford.json`. Must be run from `/tmp`.
+
+## Article 66 — Fiesta 0-60 by trim (DRAFT)
+
+**File:** `content/articles/66-fiesta-0-60-by-trim.md` — `status: draft`
+**Slug:** `fiesta-0-60-by-trim` · **Commit:** `fc36f88`
+**Source:** zeroto60times Ford index, re-read live 22 Nov 2026
+
+### Population
+
+| Step | Count |
+|---|---|
+| `FORD FIESTA` section rows | 28 |
+| Tuner / prototype / mixed-make | **0** |
+| **Factory, used in article** | **28** |
+| Model years | **15** of 34 calendar years (1989–2022) |
+| **With a quarter mile** | **10** (36%) |
+| **Without** | **18** (64%) |
+
+The first article in this series with nothing to exclude — every one of the 28 is
+a `YYYY Ford Fiesta`. Worth noting as the cleanest population so far.
+
+### Verified figures (re-read live 22 Nov 2026)
+
+1989 XR2 **9.9** · 2005 Diesel **10.8** · 2008 ST Mountune **6.7**, ST500 **7.6** ·
+2009 Diesel **14.4**, 1.25 **12.9**, Zetec-S Mountune Ed. **7.6**, 1.4i Style+ **13.4** ·
+2010 ECOnetic Diesel **11.9** · 2011 S 1600 **7.9**, SES **9.1/16.9**, SES Sedan **9.5/17.4** ·
+2012 SEL Sedan **9.2/16.8** · 2013 Titanium ECOnetic **12.5** · 2014 ST Mountune **6.2**,
+ST **6.6/15.0**, EcoBoost **9.7/17.1**, 1.0T **9.4/17.3**, SE Sedan **9.5/17.2** ·
+2015 1.0T Sedan **8.6/16.7** · 2016 SE **8.7/16.8** · 2017 ST **6.9/15.1**, ST200 **6.5** ·
+2018 Active **9.1** · 2020 ST **6.3**, 1.0T Trend MHEV **9.1** · 2022 ST **6.3**,
+1.0T ST-Line Vignale **8.6**
+
+### Derived claims (computed)
+
+- Spread **8.2** (6.2 ST Mountune 2014 → 14.4 Diesel 2009) — wider than the
+  Explorer's entire 34-year 5.7 gain
+- 2009 intra-year spread **6.8** (7.6 → 14.4) — **widest single-year split of any
+  Ford nameplate with ≥4 entries** (verified against the full index: C-Max 2013
+  is 7.9 but on 3 entries; Fiesta 2009 is next at 6.8 on 4). Claim scoped and verified.
+- 2005→2009 diesel **+3.6 slower**; 2009 diesel is **4.5** slower than the 1989 XR2
+- 2009→2010 recovers **2.5**; 2010→2013 slips **0.6**; best diesel still **1.1** behind 2005
+- ST: 2014 6.6 → 2017 6.9 (**+0.3**) → 2020 6.3 (−0.6); 2014→2022 net **0.3**
+- Mountune value: **0.9** on a 2008 ST, **0.4** on a 2014 ST, **0.0** on a 2009 Zetec-S
+- ST200 6.5 is **0.4** quicker than the 2017 ST, but **0.3 slower** than the 2014 ST Mountune
+- 2022 ST 6.3 is **0.1** off the 2014 ST Mountune's 6.2
+- Badge gap 2022: ST 6.3 vs ST-Line Vignale 8.6 = **2.3**; 2020: ST 6.3 vs MHEV 9.1 = **2.8**
+- 2011 sedan 9.5 vs hatchback 9.1 = **0.4**
+- Quarter-mile spread **2.4** (15.0 → 17.4), on 10 entries only
+
+### Corrections made before publish
+
+1. **"Three tenths quicker than the 2008 ST500 at 7.6" — wrong.** 7.6 − 6.7 = **0.9**.
+   Wrong in EN and KR; both fixed, and the ES summary line was extended to state
+   the 0.9 explicitly rather than omitting it.
+2. Initial claim framing ("widest single-year split of any Ford nameplate") would have
+   been false unqualified — the 1994 Mustang year spans 23.1s across makes but across
+   17 entries of *different nameplates*. Re-derived per (year, nameplate) and scoped the
+   claim to nameplates with ≥4 entries in that year, which is true.
+
+### Photos
+
+| File | Pexels ID | Verified title |
+|---|---|---|
+| `01-12310882.jpg` | 12310882 | A Parked Red Ford Fiesta |
+| `02-16511322.jpg` | 16511322 | View of a Ford Fiesta ST on a Street in City |
+| `03-10733048.jpg` | 10733048 | A Parked Red Car |
+| `04-9943259.jpg` | 9943259 | Gray Car Parked in Park |
+| `05-7384900.jpg` | 7384900 | A Car Parked on the Roadside |
+| `06-10514072.jpg` | 10514072 | Red Car Parked at a Parking Lot |
+
+Only two titles name a Fiesta. Pexels coverage of the Fiesta is thin; the
+`fiesta` query returns Mexican party decorations. The other four are captioned on
+figures, and no caption claims a model year for an image that does not show one.
+
+### Lengths
+
+EN **1,529** words · 9 `###` · 3 tables · KR 1,196 hangul · ES **973** words
+
+### Containment
+
+Drafts 51–66 held to `/tmp/held66`, one build, drafts restored. Build:
+`parsed 50 articles`, `sitemap: 72 urls`, `feed: 51 items`,
+`retired languages: 7 url(s) stubbed`. `git status --porcelain docs/` → **0**.
+All draft slugs grep to **0**; no Fiesta image published.
+
+### Verification
+
+`/tmp/verify66.py` — 63 assertions, all pass. Rebuilds the population from
+`/tmp/fiesta_live.txt` (live pull). Must be run from `/tmp`.
