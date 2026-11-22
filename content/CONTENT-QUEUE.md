@@ -3446,3 +3446,103 @@ in the table and in the prose; material counts 12/8/1 recomputed from the table;
 and Tuff Country note quotes; absence of stale "nineteen" counts, invented CARB IDs and
 unsourced performance figures; jpg/sidecar basename pairing, the five removed photo IDs, and a
 caption-length floor; and 5 photos with 5 sidecars.
+
+## Article 71 — Slalom is gone from both magazines that used to publish it (DRAFT)
+
+**File:** `content/articles/71-instrumented-test-metrics-guide.md`
+**Slug:** `instrumented-test-metrics-guide` · **Category:** Engine · **Vehicle:** truck (+suv, sports-car, sedan)
+**Status:** draft · **Date:** 2026-11-22
+
+### Why this topic
+
+Requested by the user as **"0-60, brake test, slalom"**. `grep -ril` found **zero**
+slalom, brake-test or braking-distance coverage across all 70 existing articles, so the
+metric cluster is a genuine gap even though nine articles already quote 0-60 figures.
+
+Autocomplete confirmed demand for the exact cluster, including the compound query
+`slalom and figure 8 test`:
+
+- `slalom test` → `slalom test car`, `slalom test drive`, `slalom test pick up`, `hilux slalom test`, `bmw slalom test`, `mercedes slalom test`
+- `figure 8 test` → `figure 8 tested`, `figure 8 driving test`, `figure 8 driving test car`, `slalom and figure 8 test`
+- `skidpad test` → `skidpad test`
+
+### Source
+
+Two **primary** sources — the outlets' own published testing methodology, read live
+**22 November 2026**:
+
+- Car and Driver, "Car and Driver's Comprehensive Car Testing Explained," Dave
+  VanderWerp, updated 20 Jan 2026, `/features/a32018270/how-we-test-cars/`
+- MotorTrend, "How MotorTrend Tests Cars," `/about-us/how-motortrend-tests-cars`
+
+Not used: the `zeroto60times.com` index that articles 60-66 draw their 0-60 figures
+from. It was checked and publishes **only** 0-60 and quarter mile — 760 mentions of
+"0-60" and 673 of "quarter" on the Ford page, and **zero** of braking or slalom. It
+cannot support a braking or handling claim, so it is not cited here.
+
+### The finding
+
+**Slalom appears nowhere in the published procedures of either outlet.** Searched, not
+assumed: `indexOf('slalom')` returns **-1** on both pages.
+
+| Outlet | Handling test it publishes | What it reports |
+|---|---|---|
+| Car and Driver | 300-foot skidpad | Average lateral g, both directions |
+| MotorTrend | Figure eight (two 200 ft circles, centres 500 ft apart) | Lateral g 0.60-1.20, lap 21-31 s, average g |
+
+Supporting findings, all read from those pages:
+
+- **C/D reports the second-best of six stops, not the best**, to avoid rewarding a
+  one-off; the sixth stop comes after ~1 mile of cooling to reveal brake fade.
+- **0-60 includes 1-foot rollout**, ~0.3 s, subtracted since a 2019 procedure change —
+  so every published time is about 0.3 s quicker than a true standing start.
+- **The two outlets use different standard days.** C/D corrects to 60 °F sea level;
+  MotorTrend corrects per SAE J1349 to 77 °F. Their figures are not interchangeable.
+- **Almost every car laps a skidpad faster counterclockwise**, because the driver sits
+  on the inside and less load shifts to the stressed outside tyres.
+
+### Two verifier false failures (not article defects)
+
+- The table cell reads `Average of **the best run…**`, so a lower-case search missed it.
+- `CARB EO` appears once, inside the Korean negation (시험 방법에 CARB EO가 걸리는 일은
+  없고). The check was narrowed to assert no EO *number* exists, which is the real risk.
+
+### What the article does not claim
+
+No acceleration, braking or cornering figure for any vehicle beyond the two examples
+the outlets themselves use (F-150 Raptor R, Mercedes-Benz G-Class from C/D). No claim
+that either procedure is better — differences are reported, not ranked. No slalom number
+for any car, because no source read publishes one. The headline is explicitly scoped to
+*these two pages as published on that date*, not to every publication. Emissions: a
+plain No, because a test method carries no CARB Executive Order.
+
+### Lengths
+
+EN **1,339** words · 6 `###` · 4 tables · KR 752 words / 1,939 hangul · ES **1,224** words
+
+### Photos
+
+Five real Pexels photographs, all 1200×627 `.jpeg`, in
+`content/photos/instrumented-test-metrics-guide/`. Each was opened and read before its
+caption was written — the check that failed on article 70. Frames: a race car on a
+circuit, chequered flags, a drilled front brake disc with a red caliper, a line of
+traffic cones, and a race car being worked on in a paddock. No photo shows a slalom
+being timed, and no caption claims one is.
+
+### Containment
+
+21 drafts held to `/tmp/hold` (selected by frontmatter `status != published`), one
+build, drafts restored. Build: `sitemap: 72 urls`, `feed: 51 items`,
+`redirects: 11 stub(s) (7 retired language)`. `git status --porcelain docs/` → **0**.
+`instrumented`, `slalom` and `skidpad` each grep to **0** in `docs/sitemap.xml`.
+
+### Verification
+
+`/tmp/verify71.py` — **102 assertions, 0 failures**. Covers: structure and section
+order; frontmatter with `status: draft`; H1 not vehicle-framed; the slalom-absence
+claim; every C/D and MotorTrend procedure detail quoted; the 140 ft / 200 ft braking
+examples; the skidpad and figure-eight dimensions; both source URLs and the read date;
+absence of unsourced performance figures and EO numbers; absence of the commission line
+(AdSense only); word-count floors per language and no hangul in ES; the two-outlet
+comparison table; the emissions answer in all three languages; and 5 photos with 5
+sidecars whose basenames pair up.
