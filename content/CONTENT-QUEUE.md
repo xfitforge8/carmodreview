@@ -3340,3 +3340,109 @@ one-price table; both ABS-reluctor note variants, the Yukon counter-note and the
 plain-vs-A-suffix flip; absence of invented CARB IDs and unsourced performance figures; a
 **closed-set price check** that fails on any `$x.xx` outside the verified values, with
 `$164.99` allowed **only** inside the correction paragraph; and the six photos with sidecars.
+
+## Article 70 — Twenty-one pinion angle shims, and the brand that charges $25 more for the same angle (DRAFT)
+
+**File:** `content/articles/70-pinion-angle-shim-guide.md`
+**Slug:** `pinion-angle-shim-guide` · **Category:** Drivetrain · **Vehicle:** truck (+suv)
+**Status:** draft · **Date:** 2026-11-22
+
+### Why this topic
+
+Chosen from live demand, not from the supplied queue — that queue was stale for the **fourth
+time** (its five items are published as articles 25, 26, 28, 30 and 31; see the note at the
+top of this file). `grep -ril` found **zero** `pinion-angle` coverage across all 69 existing
+articles, so this is a genuine gap and the natural sequel to article 69.
+
+Autocomplete returned the `pinion angle shim` cluster; YouTube carried 445K, 420K, 97K and
+63K-view videos. A lifted leaf-spring truck is exactly the audience that searches it.
+
+### Source
+
+Live Summit Racing, read **22 November 2026**. Population came from the
+[pinion angle shims part-type page](https://www.summitracing.com/search/part-type/pinion-angle-shims),
+which reported **201 results**; the first page of 25 was read in full and the 21 parts
+covering six brands were carried forward. Every price was read from **that part's own price
+element** on its own page — never from a search-results tile, and never from the first
+`$x.xx` pair in the page text, which returns cross-sell and shipping add-on prices.
+
+### The finding
+
+**Within five of the six brands, every angle costs exactly the same as every other angle.
+The sixth prices by part, and its spread does not follow the angle either.**
+
+| Brand | Parts | Price | Angles |
+|---|---|---|---|
+| Fishbone Offroad | 4 | $25.49 | 2.5°, 4°, 6°, 8° |
+| Calvert Racing | 2 | $30.99 | 2°, 4° |
+| Belltech | 6 | $35.99 | 1°, 2°, 3°, 4°, 5°, 6° |
+| Tuff Country | 1 | $35.99 | 2° |
+| Superlift | 2 | $39.99 | 3°, 6° |
+| SPC Performance | 2 | $59.99 | 1°, 1.5° |
+| Warrior Products | 4 | $59.99–$84.99 | 2°, 4°, 6°, 6° |
+
+Belltech spans the entire useful street range in six parts at one price. SPC charges $59.99
+for half a degree of difference (1° and 1.5°). Warrior runs a **$25.00 spread** across four
+parts, and its two 6° shims — 800052 at $68.99 and 800062 at $84.99 — are **$16.00 apart**
+while differing in the published fields only by width.
+
+Second finding: the *Width (in.)* field publishes one dimension of three. Superlift carries
+length, flat-vs-contoured face and axis convention in prose only (*"Shims measure 2 in. x
+4.750 in. Shims have 1 flat side and 1 contoured side."*), and Tuff Country carries centre-pin
+inclusion in prose only (*"Shims include 3/8 in. center pins."*). No listing here has a length
+field at all.
+
+### Two defects caught before commit
+
+- **A stale count.** The draft said "nineteen listings" twice and "sixteen of the twenty-one
+  read 2.500 in. or 3.000 in. or 2.000 in." The table has **21** rows and the width split is
+  **16 / 2 / 3**. Corrected; the verifier now fails on both.
+- **Three of five photo captions described photographs I had not opened.** Caption 02 claimed
+  "a person crouched at the side of a car"; the image is a **Toyota badge close-up**. Caption
+  04 claimed a technician at a service bay; the image is a **BMW on a lift in a white-tiled
+  garage**. Caption 05 claimed the rear exhaust and underbody; the image is a **garage door
+  with a car's tail light and a stack of tyres**. All five were replaced with photographs I
+  opened and read one by one, and every caption now describes only what is in frame.
+
+### What the article does not claim
+
+No installation labour cost, because none was read from a source. No claim about which angle
+a given lift needs — that depends on the measured driveline angle, and the article says so.
+No load rating, torque spec or service life, because none of the twenty-one listings publishes
+one. Emissions: a plain No, because a shim is a suspension part with no CARB Executive Order
+to check.
+
+### Lengths
+
+EN **1,465** words · 7 `###` · KR 399 words / 894 hangul · ES **607** words
+
+### Photos
+
+Five real Pexels photographs, all 1200×627 `.jpeg`, in `content/photos/pinion-angle-shim-guide/`,
+each with a sidecar caption describing only what is in frame. Photograph 04 shows an actual
+rear leaf spring pack and axle tube; no photograph shows a shim being fitted, and no caption
+claims it does.
+
+### Containment
+
+20 drafts held to `/tmp/hold`, one build, drafts restored. Build: `parsed 50 articles`,
+`wrote 50 articles x 1 langs`, `sitemap: 72 urls`, `feed: 51 items`,
+`redirects: 11 stub(s) (7 retired language)`. `git status --porcelain docs/` → **0**.
+`pinion` greps to **0** in `docs/sitemap.xml`.
+
+Note: the hold list is computed from frontmatter (`status != published`), not from a fixed
+filename range. Articles 19 and 24–50 are published now, so the older 19/24–50 hold list is
+obsolete; the live drafts are 51–70.
+
+### Verification
+
+`/tmp/verify70.py` — **103 assertions, 0 failures**. Run from the repo root. Covers: structure,
+section order and the three commission lines with the file ending on one; frontmatter
+completeness and `status: draft`; the spelled-out count in the H1 matching the 21 table rows;
+every row price in the verified set; a **closed-set price check** over the whole document;
+per-brand price uniformity for the five flat brands and four distinct Warrior prices; the
+$25.00 spread and the $16.00 two-6° gap recomputed from the table; the 16/2/3 width split both
+in the table and in the prose; material counts 12/8/1 recomputed from the table; the Superlift
+and Tuff Country note quotes; absence of stale "nineteen" counts, invented CARB IDs and
+unsourced performance figures; jpg/sidecar basename pairing, the five removed photo IDs, and a
+caption-length floor; and 5 photos with 5 sidecars.
