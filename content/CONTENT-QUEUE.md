@@ -3546,3 +3546,134 @@ absence of unsourced performance figures and EO numbers; absence of the commissi
 (AdSense only); word-count floors per language and no hangul in ES; the two-outlet
 comparison table; the emissions answer in all three languages; and 5 photos with 5
 sidecars whose basenames pair up.
+
+---
+
+## Article 72 — Seven U-joints, two axes, and a millimetre column that doesn't agree with its own inches (DRAFT)
+
+**File:** `content/articles/72-u-joint-spec-two-axis-guide.md`
+**Slug:** `u-joint-spec-two-axis-guide` · **Category:** Drivetrain · **Vehicle:** truck (+suv, sports-car)
+**Status:** draft · **Date:** 2026-11-22
+
+### Why this topic
+
+Chosen to fill a genuine blank slate. `grep -ril` for u-joint, universal joint and
+driveshaft across the existing 71 articles returned **0-2 incidental mentions** — no
+article treats driveline joints as its subject.
+
+Demand verified via YouTube autocomplete before writing, then view counts read live:
+
+| Query | Top videos' views |
+|---|---|
+| `u joint replacement` | 5.8M, 1.6M |
+| `bad u joint symptoms` | 1.5M, 725K |
+| `u joint vs cv joint` | 306K, 239K |
+
+### Source
+
+Seven parts, each read live off **its own** Summit Racing listing on **22 November
+2026** — the spec block and that part's own price element, not search-result text and
+not a category page. Population from a
+[keyword search for "u-joint"](https://www.summitracing.com/search?keyword=u-joint),
+which returned **25 product links**.
+
+| Part | Price | Style | Cap A/B (in.) | Length A/B (in.) | Greasable | Solid | Snap ring |
+|---|---|---|---|---|---|---|---|
+| MOOG 369 | $13.99 | Spicer 1310 | 1.063 / 1.063 | 3.220 / 3.220 | **Yes** | No | not published |
+| Spicer 5-153X | $18.99 | Spicer 1310 | 1.063 / 1.063 | 3.218 / 3.218 | **Yes** | No | External |
+| Spicer 5-1310X | $19.99 | Spicer 1310 | 1.062 / 1.062 | 3.219 / 3.219 | **No** | No | External |
+| Spicer 5-1350X | $26.99 | Spicer 1350 | 1.188 / 1.188 | 3.625 / 3.625 | No | No | External |
+| MOOG 348 | $28.99 | **1310→1350 combination** | **1.063 / 1.188** | **3.218 / 3.622** | Yes | No | not published |
+| Spicer 5-760X | $30.99 | Spicer 1310-WJ | 1.188 / 1.188 | **2.188 / 2.188** | No | **Yes** | **Internal** |
+| Sikky U-JOINT1350 | $35.99 | Spicer 1350 | 1.188 / 1.188 | 3.625 / 3.625 | No | No | External |
+
+### The finding
+
+**The cheapest 1310 is not the one with a grease fitting.** At the same published style
+code — `Spicer 1310` on both — the **Spicer 5-1310X at $19.99 reads
+`Greasable = No`** while the **Spicer 5-153X at $18.99 reads `Greasable = Yes`**.
+Dimensions differ only in the third decimal (1.062 vs 1.063 cap; 3.219 vs 3.218
+length). The 5-1310X is the **Life Series** line and the 5-153X the **Light Duty**
+line, and nothing in the spec block explains the consequence. `Greasable` is the field
+that does, and it is the field most easily skipped.
+
+Supporting findings, each verified:
+
+1. **The second axis is only for one part in seven.** Six joints publish identical
+   Axis 1 / Axis 2 pairs. **MOOG 348 does not** — 1.063/1.188 cap and 3.218/3.622
+   length — because it is a conversion joint, stated in its own listing as
+   `Spicer 1310 to Spicer 1350 combination`.
+2. **A style name is not a dimension.** Spicer 5-760X carries `Spicer 1310-WJ`, is
+   **1.031 in. shorter** than the other 1310 (2.188 vs 3.219 in.), has the 1350 cap
+   size at 1.188 in., reads `Solid = Yes`, and uses **internal** snap rings where
+   every other joint here is external.
+3. **MOOG publishes no `Snap Ring Type` field at all** on either of its two parts,
+   while all five Spicer/Sikky parts publish `External` or `Internal`. Reported as
+   "not published", not inferred.
+4. **The millimetre column is truncated, not rounded.** Of the **16** distinct
+   inch/mm pairs, **15** are inch × 25.4 truncated to two decimals
+   (`1.188 → 30.17`, not 30.18; `3.625 → 92.07`, not 92.08). The **16th does the
+   opposite**: MOOG 369's `3.220 in.` reads **81.79 mm**, where truncation gives 81.788
+   truncated = 81.78. So the conversion is not applied one way, and a dimension read in
+   mm can be up to 0.01 mm shorter than the same dimension read in inches.
+
+### What the article does not claim
+
+- **Not** that $22.00 is the spread of the catalog — that is the spread of these seven,
+  from the first page of 25 links.
+- **No** torque, load rating or service interval, because **none of the seven listings
+  publishes one**. All seven quoted fields are fields that exist on the page.
+- **No** inference of snap-ring type from cap type; "not published" means absent.
+- **No** claim about Summit's internal conversion code — only what the 16 published
+  pairs do.
+- **No** CARB claim beyond an absence: no listing carries a CARB or EO field, which is
+  an absence in the data, not a ruling about any vehicle.
+
+### Excluded, and why it matters
+
+Five further products from the same search were read and **excluded on their
+`Part Type` field**, because it reads `U-Joint Fasteners` or `Steering U-Joints,
+Couplers and Rag Joints` rather than `U-Joints`: Strange U1610HD ($94.99, a girdle),
+Lares 200/201/202 (rag joints) and Borgeson 990012 ($76.99, rag joint). A girdle and a
+rag joint are not universal joints.
+
+### Lengths
+
+EN **1,404** · KR **897** (1,626 hangul) · ES **1,306**. 22 `###` subheads, 8 tables.
+
+### Photos
+
+`content/photos/u-joint-spec-two-axis-guide/` — five frames, each **downloaded and
+opened** before captioning: `01-8986137` (vehicle on a two-post hoist, driveshaft and
+U-joint visible from below), `02-7568431` (greasy hand holding a bare metal component),
+`03-8651900` (front arch with wheel and liner removed), `04-37175105` (rear leaf spring
+pack and axle), `05-7019602` (mechanic under a car with a work lamp). Pexels has no
+U-joint product photography — searches for `universal joint`, `propeller shaft` and
+`yoke` returned pipe fittings, aircraft propellers and oxen — so no caption claims a
+U-joint is shown where one is not.
+
+### Containment
+
+Drafts selected by frontmatter `status != published` (**22** files, 51–72), one build,
+drafts restored. Build: `parsed 50 articles`, `wrote 50 articles x 1 langs`,
+`sitemap: 72 urls`, `feed: 51 items`, `redirects: 11 stub(s) (7 retired language)`.
+All 22 draft slugs grep to **0** in `docs/sitemap.xml` and **0** draft HTML pages exist
+in `docs/`.
+
+**Note for next time:** the hold selector must read the whole file, not a fixed
+`read(1200)` head — the first attempt truncated long frontmatter-matter blocks,
+misclassified 23 published articles as drafts and pulled live content out of the build,
+and had to be restored before building cleanly. Read the file in full and regex
+`^status:` across it.
+
+### Verification
+
+`/tmp/verify72.py` — **147 assertions, 0 failures**. It re-derives every figure from a
+`PARTS` table of the seven verified rows: min/max/spread, the $7.00 1310→1350 step, the
+$9.00 Sikky premium, the $1.00 greasable inversion, the 1.031 in. length gap, the
+16-pair millimetre count with truncation at 15 and half-up at 6, and the single
+non-truncating exception pinned to MOOG 369's 3.220/81.79. Also covers: structure and
+section order; `status: draft`; the two exclusion `Part Type` values and the three named
+excluded parts; exactly 7 Summit part links and the read date; absence of torque,
+load-rating and CARB-EO invention; absence of the commission line (AdSense only); no
+Silverado framing; 5 photos with 5 paired sidecars.
