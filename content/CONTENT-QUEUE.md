@@ -2532,3 +2532,128 @@ those stubs, so a half-written tree produces wrong stubs. The fix was
 
 `/tmp/verify62.py` — 68 assertions. Must run from `/tmp` (relative `ford.json`).
 It caught all three factual errors above. Re-run after any figure edit.
+
+---
+
+## Article 63 — Focus 0-60 by trim (2000–2024)
+
+**File:** `content/articles/63-focus-0-60-by-trim.md` (DRAFT, never built)
+**Category:** Engine · **Vehicle:** sports-car (`vehicle_also: [sedan, truck]`)
+**Title:** *A Focus ST-Line Is Four Seconds Slower Than a Focus ST. One Letter
+Difference.*
+**Published field:** 2026-11-21
+
+### Source
+
+Same index and parse as 59–62, read live **21 November 2026**.
+
+### Population math — the trickiest of the set
+
+**60 timed Focus entries. 6 excluded. 54 factory. 22 model years.**
+
+The exclusions are **not** just the five entries that begin with a tuner name.
+The sixth is `2004 Ford Focus Saleen N2O Hatchback` at **5.7** — a **Saleen**
+build recorded under a Ford-titled name. A naive `^\\d{4} Ford ` filter keeps it
+and reports 55 factory records. Full exclusion list:
+
+| Entry | 0-60 |
+|---|---|
+| 2002 Jackson Racing ZX3 Hatchback | 8.4 |
+| 2003 Supercharged SVT Hatchback | 6.4 |
+| 2004 Saleen N2O Hatchback | 5.7 |
+| 2004 Roush ZX3 Rally Hatchback | 7.0 |
+| 2008 BBR ST 350 | 4.8 |
+| 2013 COBB Tuning ST Hatchback | 5.5 |
+
+Note the `2008 Ford Focus ST Mountune` at **5.7** is **kept** — Mountune is a
+Ford-approved upgrade package sold through dealers, unlike the six above. If that
+judgement is revisited, the 2008 row in the by-year table changes.
+
+| Quantity | Value |
+|---|---|
+| Factory records | **54** |
+| Model years | **22** (2000–2024, missing 2006 and 2007) |
+| Factory records with no quarter-mile | **25** |
+| Records per model year | 1 to 5 |
+
+### Verified findings
+
+- **The badge trap.** 2021: `Focus ST (Auto)` **5.8** vs `Focus ST-Line Edition
+  (MHEV)` **9.7** → **3.9s**. 2023 `ST Track Pack` **5.5** vs 2024 `ST-Line X
+  Edition` **9.9** → **4.4s**.
+- **2016, 2017, 2018 Focus RS all ran 4.5**, and the 2018 posted **13.3** through
+  the quarter — the quickest quarter in the entire Focus record. **No Focus RS
+  after 2018.**
+- **The RS is 0.6s quicker than a 2004 F-150 SVT Lightning (5.1)** and **1.7s
+  behind the quickest Mustang in the index, a 2025 GTD at 2.8**.
+- **2024's quickest factory Focus is 9.9** — because the ST-Line X is the *only*
+  2024 entry. It is slower than the quickest 2003 Focus (7.2).
+- **Slowest factory Focus on record: 2014 1.0T EcoBoost 100 Titanium Estate Wagon
+  at 12.3.** That is **6.9s** behind the 2010 RS500 at 5.4.
+- Electric: 2013 Focus Electric **10.2**, 2016 **9.9** — both slower than a 2000
+  Focus SE at **8.9**.
+
+### Corrections made during writing (do not undo) — nine of them
+
+This is the worst error rate in the series so far. Verify figures before writing,
+not after.
+
+1. Population said **55 factory / 23 model years**. Truth: **54 / 22**. Caused by
+   keeping the Saleen N2O. Fixed in title, seo_title, seo_desc, EN lede, the
+   source paragraph, KR and ES.
+2. "Five carry a tuner name" → **six**. Fixed in all three languages.
+3. "Two of those excluded cars are quicker than the fastest factory Focus" —
+   **false and nonsensical as written.** The BBR at 4.8 is *slower* than the
+   RS's 4.5. Paragraph rewritten.
+4. "33 of the 55 factory records have no quarter" → **25 of 54**.
+5. "23 model years out of 25" → **22 model years, 2006 and 2007 missing.**
+6. "entries per year from one to seven" → **one to five**.
+7. **"Any of the pre-2011 Mustangs is slower than 4.5" — invented.** The index
+   has **four** pre-2011 Mustang entries under 4.5, including a **2007 FR500GT
+   at 3.9**. Replaced with the true version: the RS is faster than *most* of the
+   Mustang record, not all of it, and the claim now names the FR500GT.
+8. "12.3 seconds is **5.1** seconds slower than a 2010 Focus RS" — **6.9**.
+   The 2010 car with a published time is the **RS500 at 5.4**; there is no 4.5
+   in 2010. Wrong in EN, KR and ES; fixed in all three.
+9. Photo captions asserted which years the images showed (27138933, 27138926,
+   27138967). The images do not carry that information. Rewritten to describe
+   what is visible plus figures already verified.
+
+### Photos
+
+Six Pexels images, title-verified, all unused against 221 prior IDs:
+
+| Prefix | ID | Title as published by Pexels |
+|---|---|---|
+| 01 | 12745117 | Back of a Red Ford Focus RS with a Spoiler and Stickers |
+| 02 | 27561641 | Ford Focus |
+| 03 | 12399883 | A Pink Ford Focus Race Car |
+| 04 | 27138933 | Silver Ford Focus Car Parked on the Road |
+| 05 | 27138926 | A Silver Ford Focus Parked on the Side of a Street |
+| 06 | 27138967 | Back of Silver Ford Focus Car Parked in the Street |
+
+Rejected: **14101380** (a Ford Fiesta ST, not a Focus) and 31982175 /
+9521320-era interior-only shots.
+
+### Length
+
+EN 1,505 words / 8 `###`. KR 1,300 hangul. ES 790 words.
+
+### Containment record (21 Nov 2026)
+
+One build, `nohup ... &` as the **first** command with `$!` captured.
+
+| Check | Result |
+|---|---|
+| rebuild | 50 articles, 72 sitemap urls, 51 feed items, "retired languages: 7 url(s) stubbed" |
+| `focus-0-60` / `bronco-0-60` / `ranger-0-60` / `f150-0-60` in sitemap, feed, search | 0 / 0 / 0 / 0 |
+| `grep -rl` draft slugs in `docs/` | 0 files |
+| `docs/img/photos/focus-0-60-by-trim` | absent |
+| `git status --porcelain docs/` | **empty** |
+
+### Verification script
+
+`/tmp/verify63.py` — 90 assertions, must run from `/tmp`. Its first run failed
+five assertions and **four of the five were genuine article errors**, plus one
+was the script not knowing the Saleen exclusion. When a verifier fails, check the
+data first; do not assume the test is wrong.
