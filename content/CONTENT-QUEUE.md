@@ -3083,3 +3083,150 @@ lines; all eight SKU rows with price, list and diameter; the 15% arithmetic for 
 diameter-table counts; 19.12 / 135.71 / 1.75; every legal figure and citation; absence of
 any dBA figure other than 95; absence of both brand review counts; presence of both
 distinct spec blocks; word counts; and the six photos with their captions.
+
+---
+
+## Article 68 — Oil catch cans: fifteen kits, and price that does not follow capacity (DRAFT)
+
+**File:** `content/articles/68-oil-catch-can-guide.md` · **Commit:** `c328c93`
+**Slug:** `oil-catch-can-guide` · **Category:** Engine · **Vehicle:** truck (+suv)
+**Status:** draft · **Date:** 2026-11-22
+
+### Why this topic
+
+Chosen from live demand, not from the supplied queue (see the Article 67 note — that queue
+was stale for the second time). `grep -ril "catch can" content/articles/` returned **zero**
+matches across all 67 existing articles, so this is a genuine gap rather than a rewrite.
+
+Autocomplete returned a dense cluster: `oil catch can`, `oil catch can install`, `oil catch
+can explained`, `oil catch can benefits`, `oil catch can gdi`. View counts read live off
+`ytd-video-renderer` on 22 November 2026: 3.7M, 2.3M, 2.2M, 1M, 1M, 999K, 623K, 230K.
+
+### Source
+
+Live Summit Racing, read **22 November 2026**. The
+[Silverado 1500 oil catch can filter](https://www.summitracing.com/search/make/chevrolet/model/silverado-1500/part-type/oil-catch-cans)
+returned **15** products; each was opened individually for its spec block.
+
+**AmericanTrucks could not be used for this topic.** Both its search endpoints
+(`catalogsearch/result/?q=catch+can` and `search?keywords=`) return a 404 page for this
+query, so no AmericanTrucks price appears anywhere in the article. That is a coverage gap
+in that retailer, not a sourcing failure.
+
+### The finding
+
+**Capacity and price do not track each other.** The cleanest proof is a within-brand pair:
+
+| Part | Price | Capacity | Dia × H | Finish | Fittings |
+|---|---|---|---|---|---|
+| Moroso 85529 | $233.97 | 7.50 oz. | 3.00 × 4.00 in | natural | 3/8 in hose barb ×3 |
+| Moroso 85533 | $253.99 | 7.50 oz. | 3.00 × 4.00 in | black | 3/8 in hose barb ×3 |
+
+Every spec field is identical except finish. `253.99 − 233.97 = 20.02` — **$20.02 for the
+colour**, on a tank of identical capacity.
+
+Cross-brand the same holds: $137.99 K&N 81-0805 holds 6 oz, twice the 3 oz of the $158.39
+Mishimoto MMBCC-K2-14. The most expensive listing (PPE 114023000, $359.99) publishes no
+capacity figure at all.
+
+### Population — all fifteen, as read
+
+| Part | Price | Capacity | Fitting |
+|---|---|---|---|
+| J&L 3084D-B | $152.99 | 3 oz. | 3/8 in NPT; driver side |
+| J&L 3085D-B | $152.99 | 3 oz. | 3/8 in NPT |
+| J&L 3086D-B | $152.99 | 3 oz. | 3/8 in NPT |
+| J&L 3085D-C | $152.99 | 3 oz. | 3/8 in NPT; clearcoat |
+| J&L 3084D-C | $152.99 | 3 oz. | 3/8 in NPT; clearcoat |
+| K&N 81-0805 | $137.99 | 6 oz. | stock |
+| K&N 81-0804 | $146.99 | 6 oz. | stock |
+| Corsa CC0011 | $138.11 | 3 oz. | quick connect |
+| Mishimoto MMBCC-K2-14 | $158.39 | 3 oz. | female threads, size unpublished |
+| Mishimoto MMBCC-T1-19 | $179.99 (list $199.99) | 3 oz. | M16 × 1.5 |
+| Moroso 85481 | $226.62 | *not published* | 3/8 in hose barb; polished |
+| Moroso 85529 | $233.97 | 7.50 oz. | 3/8 in hose barb |
+| Moroso 85533 | $253.99 | 7.50 oz. | 3/8 in hose barb |
+| Radium 20-0233-FL | $199.99 | 7 oz. | -10 AN O-ring |
+| PPE 114023000 | $359.99 | *not published* | 1 in barbs; plastic |
+
+Four capacities in the published set: 3 oz ×8, 6 oz ×2, 7 oz ×1, 7.50 oz ×2, unpublished ×2.
+
+### Verbatim quotes that carry weight
+
+- Corsa: *"Although currently not CARB approved CORSA Performance catch cans may help reduce
+  emissions by capturing hydrocarbon emissions"* — the manufacturer stating its own part
+  lacks an EO.
+- PPE fitment note: *"Does not fit GMC Sierra 3.0L Duramax. Use 114023050 for Sierra 1500
+  applications."*
+- J&L 3084D-B notes: *"Fits on driver side of engine."*
+- Moroso: *"will help increase your engine's performance"* and *"better air equals better
+  performance"* — quoted as the manufacturer's airflow argument, **not** repeated as a
+  measured gain.
+- PPE description on the mechanism: contaminants *"mix with EGR gases, causing harmful
+  sticky carbon buildup in the plastic intake manifold, swirl valves, and intake valves."*
+
+### Videos, read 22 November 2026
+
+| Video | Views | Published |
+|---|---|---|
+| DONSLIFE, "Forced to Remove My Oil Catch Can After Just 5,000 Miles!…" | 230,394 | 21 Oct 2022 |
+| LONESTAR HAWAIIAN, "Silverado Oil Catch Can - Did NOT Go According to Plan…" | 218,149 | 6 Jun 2021 |
+| "Buyer BEWARE: 2019-2021 Silverado Oil Catch Can - LOUD Hissing" | 73,871 | 20 Jun 2021 |
+| "K&N Oil Catch Can 1,000 Mile Update on Silverado 5.3 L" | 34,125 | 2 Jun 2024 |
+
+The DONSLIFE description was expanded and read in full: the stated reason is *"extreme cold
+weather made me remove it"* and that emptying daily in freezing temps *"wasn't practical."*
+His chapter list runs "Removing the catch can" 1:34, "Inspecting collected oil" 2:35,
+"Why remove in winter" 4:23. The video reports the can had collected oil at 5,000 miles.
+
+### Corrections made during the build
+
+1. **Title said "the Two Ways They Disappoint" while the body argues neither owner
+   complaint is a failure.** Renamed to "Why Owners Take Them Off" and the matching EN/KR/ES
+   headings changed, so the title no longer contradicts the argument.
+2. **"no manufacturer in these listings claims [power]" — FALSE.** Moroso's copy says
+   "will help increase your engine's performance." Replaced in all three languages with a
+   statement that Moroso is the one listing making a performance claim and that it grounds
+   the claim in airflow, not a published figure.
+3. **Listed Mishimoto MMBCC-K2-14 as "female 3/8-inch NPT".** The listing gives "Female
+   threads" with no size. Corrected in EN, KR and ES.
+4. **ES table originally used `7.50` where the rest of the ES copy uses a comma decimal.**
+   Normalised the table to `7,50`; the verifier's oz-set check had to learn about it.
+
+### Lengths
+
+EN **1,616** words · 6 `###` · 1 table · KR 990 words / 2,214 hangul · ES **1,051** words
+
+### Photos
+
+Six real Pexels photographs, all 1200×627, in `content/photos/oil-catch-can-guide/`.
+
+| File | ID | Caption subject |
+|---|---|---|
+| `01-37177077.jpeg` | 37177077 | engine bay, intake plumbing exposed |
+| `02-9381003.jpeg` | 9381003 | air filter being lifted out |
+| `03-8651903.jpeg` | 8651903 | cylinder head, camshaft visible |
+| `04-37509621.jpeg` | 37509621 | engine bay with oil can |
+| `05-6870297.jpeg` | 6870297 | checking oil on a dipstick |
+| `06-1409999.jpeg` | 1409999 | exposed engine under maintenance |
+
+No photo shows a catch can, because Pexels does not have one. Captions describe only what is
+in frame and connect it to the text; none claims the part is fitted.
+
+### Containment
+
+18 drafts held to `/tmp/held68`, one build, drafts restored. Build: `parsed 50 articles`,
+`wrote 50 articles x 1 langs`, `sitemap: 72 urls`, `feed: 51 items`,
+`redirects: 11 stub(s) (7 retired language)`. `git status --porcelain docs/` → **0**.
+Every draft slug greps to **0** in `docs/sitemap.xml`.
+
+### Verification
+
+`/tmp/verify68.py` — **77 assertions, 0 failures**. Covers: structure and three commission
+lines; all thirteen table/source prices; the four J&L variants; the 7.50/7,50 decimal
+handling; `253.99 − 233.97 = 20.02`; all four view counts and dates; the Corsa CARB quote,
+PPE fitment note, J&L side note and Moroso performance quote; absence of dyno/SAE claims;
+a **closed-set price check** (any `$x.xx` outside the fifteen verified values fails); the oz
+value set; word counts by the house `.split()` rule; and the six photos with sidecars.
+
+Must be run from `/tmp`.
