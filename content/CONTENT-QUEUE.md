@@ -3230,3 +3230,113 @@ a **closed-set price check** (any `$x.xx` outside the fifteen verified values fa
 value set; word counts by the house `.split()` rule; and the six photos with sidecars.
 
 Must be run from `/tmp`.
+
+---
+
+## Article 69 — Six 3.73 gear sets, identical specs, and 18 parts none include (DRAFT)
+
+**File:** `content/articles/69-regear-cost-gear-ratio.md`
+**Slug:** `regear-cost-gear-ratio` · **Category:** Drivetrain · **Vehicle:** truck (+suv)
+**Status:** draft · **Date:** 2026-11-22
+
+### Why this topic
+
+Chosen from live demand, not from the supplied queue — that queue was stale for the **third
+time** (its five items are published as articles 25, 26, 28, 30 and 31; see the note at the
+top of this file). `grep -ril` found **zero** ring-and-pinion or gear-ratio coverage across
+all 68 existing articles, so this is a genuine gap.
+
+Autocomplete returned `4.10 vs 4.56 gears silverado`, `gear ratio for 35 inch tires` and
+`best gear ratio for 35 inch tires`. YouTube carried 580K, 523K, 199K and 88K-view videos
+on the cluster.
+
+### Source
+
+Live Summit Racing, read **22 November 2026**. Population came from the
+[Silverado 1500 ring and pinion filter](https://www.summitracing.com/search/part-type/ring-and-pinion-gears?keyword=silverado),
+which reported **20 items** for a 2023 Silverado 1500. Every price, ratio, tooth count,
+dimension, inclusion flag and note was read from the product's own spec block on its own
+page — never from a search-results tile.
+
+### The finding
+
+**Six 3.73:1 sets for the same GM 8.5/8.6 in. axle agree on every published spec field, and
+span $153.89 to $411.99.**
+
+| Set | Price | Ring teeth | Pinion teeth | Ring dia. | Pinion shaft | Splines |
+|---|---|---|---|---|---|---|
+| Motive GM10-373A | $153.89 | 41 | 11 | 8.500 in. | 1.626 in. | 30 |
+| Excel GM85373 | $163.33 | 41 | 11 | 8.500 in. | 1.626 in. | 30 |
+| Motive GM10-373 | $240.29 | 41 | 11 | 8.500 in. | 1.626 in. | 30 |
+| Richmond 49-0041-1 | $274.00 | 41 | 11 | 8.500 in. | 1.626 in. | 30 |
+| USA Standard ZG GM8.5-373 | $300.99 | 41 | 11 | 8.500 in. | 1.626 in. | 30 |
+| Yukon YG GM8.5-373 | $411.99 | 41 | 11 | 8.500 in. | 1.626 in. | 30 |
+
+`411.99 − 153.89 = 258.10`. The ratio does not explain that spread.
+
+Three supporting proofs, each independent:
+
+1. **The ratio is arithmetic.** 41 ÷ 11 = 3.727; 41 ÷ 10 = 4.100; 41 ÷ 9 = 4.556; 41 ÷ 12 =
+   3.417. Excel calls 41/10 **4.10:1**; Motive calls the same 41/10 **4.11:1**. Same gear,
+   two names.
+2. **Ratio does not set price within a brand.** Motive's A-suffix GM10-342A (3.42), GM10-456A
+   (4.56) and GM10-411A (4.11) are all **$152.99**. The plain line is $240.29 for both ratios.
+3. **All 18 inclusion fields are No on every bare set** — installation kit through crush
+   sleeve through differential oil. The one Yes is the $711.89 MGK-221 combo, which is
+   $558.00 more than the cheapest bare set. The difference is the rest of the parts list,
+   not the gears.
+
+**The sharpest finding, added late.** Motive's plain GM10-411 ($240.29) and A-suffix
+GM10-411A ($152.99) are the same brand, same 41/10 teeth, same published 4.11:1, same 8.500
+in. / 1.626 in. / 30 splines. The plain set's note says *"Will work with ABS ring."* The
+A-suffix set's note says *"Will not work with ABS ring."* **The one that costs $87.30 less is
+the one carrying the warning.** That is what the article is actually about: the Notes field
+does work the spec table cannot.
+
+### Corrections caught before commit
+
+Two, both worth recording because both would have shipped a wrong number:
+
+- **`$558.00`, not `$557.99`.** The first draft asserted `711.89 − 153.89 = 557.99`. That is
+  simply wrong arithmetic; the verifier caught it. Corrected in all three languages.
+- **A guessed part URL silently served a different product.** I navigated to
+  `/part/motive-gear/gm10-411/990534`; Summit redirected it to a Flaming River steering part,
+  and a stale read made it look like the GM10-373 page. The previous page's values were
+  returned and briefly looked like confirmation. Recovered by searching Summit for the MPN
+  and reading `/part/motive-gear/gm10-411/988575` directly. **Lesson: verify item identity
+  in-page, not by assuming the URL you typed resolved to what you asked for.**
+
+### What the article does not claim
+
+No installation labour cost, because none was read from a source. No horsepower, durability
+or fuel-economy change for any ratio, because no listing publishes one. No claim about which
+ratio suits a given tire size — that depends on transmission and use. Emissions: a plain No,
+because ring and pinion are drivetrain parts with no CARB Executive Order to check.
+
+### Lengths
+
+EN **1,521** words · 7 `###` · 3 tables · KR 744 words / 1,053 hangul · ES **817** words
+
+### Photos
+
+Six real Pexels photographs, all 1200×627 `.jpeg`, in
+`content/photos/regear-cost-gear-ratio/`, each with a sidecar caption describing only what is
+in frame. No photo shows a ring and pinion set being installed; captions do not claim it is.
+
+### Containment
+
+19 drafts held to `/tmp/drafthold`, one build, drafts restored. Build: `parsed 50 articles`,
+`wrote 50 articles x 1 langs`, `sitemap: 72 urls`, `feed: 51 items`,
+`redirects: 11 stub(s) (7 retired language)`. `git status --porcelain docs/` → **0**.
+`regear` greps to **0** in `docs/sitemap.xml`.
+
+### Verification
+
+`/tmp/verify69.py` — **96 assertions, 0 failures**. Run from the repo root. Covers: structure,
+section order and the three commission lines; frontmatter completeness and `status: draft`;
+all eighteen 3.73 table rows sharing one spec tuple; the six-price set; every ratio division;
+the 4.10/4.11 same-gear pair; the 18 inclusion Nos plus the MGK-221 Yes; the three-ratio
+one-price table; both ABS-reluctor note variants, the Yukon counter-note and the
+plain-vs-A-suffix flip; absence of invented CARB IDs and unsourced performance figures; a
+**closed-set price check** that fails on any `$x.xx` outside the verified values, with
+`$164.99` allowed **only** inside the correction paragraph; and the six photos with sidecars.
