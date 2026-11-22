@@ -1959,3 +1959,163 @@ guides indexed`, `feed: 51 items`, `redirects: 11 stub(s) (7 retired language)`.
 | built page dirs under docs/ | 0 |
 | draft photo-ID leak into docs/ (all 5) | 0 |
 | `git status --porcelain docs/` | empty |
+
+---
+
+## Article 59 — Mustang 0-60 across 61 years
+
+**File:** `content/articles/59-mustang-0-60-by-generation.md` (DRAFT, never built)
+**Category:** Tuning · **Vehicle:** sports-car (`vehicle_also: [truck, sedan]`)
+**Title:** *Zero to 60 Across 61 Years of Mustang: Where It Got Slower*
+**Published field:** 2026-11-21
+
+### Source
+
+Every figure read live from one published performance index on **21 November
+2026**: `zeroto60times.com/vehicle-make/ford-0-60-mph-times/`. That page carries
+the whole Ford range, not just the Mustang, in per-model sections of the form
+`YEAR Model Trim / 0-60 mph N / Quarter mile N`. Parsed by reading
+`document.body.innerText` — the page has **zero `<table>` elements** and zero
+`tr`s, so table-based scraping returns nothing. The BrowserOS saved-output file
+at `~/.browseros/tool-output/evaluate_in_page-*.txt` holds the full 59,009-byte
+body; `/tmp/ford_full.txt` is a copy.
+
+### Population math (verify before editing any count in the article)
+
+| Quantity | Value |
+|---|---|
+| Entries in `FORD MUSTANG` section | 127 |
+| Entries in `FORD MUSTANG CONVERTIBLE` section | 27 |
+| Total listed | 154 |
+| Announced but unpublished (`0-60 To Be Released`) | 2 (both 2026) |
+| Records publishing a 0-60 time | 152 |
+| Tuner / concept / one-off entries excluded | 40 |
+| **Factory records the article counts against** | **112** |
+| Of those, titled pre-2011 | 72 |
+| Distinct factory model years | 52 |
+
+Tuner exclusion list used: Roush, Steeda, Kenny Brown, Vortech, Livernois, MRT,
+BBK, Baer, Racecraft, Gurney, Beechmont, Sutton, CR Supercars, Kemp, SAAC,
+FR500, Experimental (the Boss 351 V10), Kenne-Bell, Rytek, Allen Engine, SVE
+Super Stallion, Power House, M81 McLaren, Concept.
+
+**Saleen is NOT in this index.** An earlier version of this note named it; a
+grep for `saleen` across all 152 records returns zero. Do not cite it.
+
+The 40 excluded, by exact index name, are in `/tmp/mustang_recs.json` filtered
+by the keyword list in the writing script. Re-derive rather than trusting the
+count if the index is ever re-read.
+
+### Verified findings
+
+- **Slowest factory Mustang: 1974 Mustang II, 15.5 / 19.2.** Fastest: 2025 GTD,
+  2.8 / 10.6. Ratio **5.54×**.
+- **1966 Mustang = 10.8.** The 1974 car is **4.7s slower** than a car eight model
+  years older, and **1.5s worse in the quarter** (19.2 vs 17.7).
+- **1971 Boss 351 (5.8) → 1974 Mustang II (15.5) = 9.7s lost in three model years.**
+- **First-gen peak:** Boss 429 **5.3 / 12.3**; only **0.2s** off the 2018 GT
+  Performance Pack's 12.1 quarter, half a century later.
+- **1985 GT (6.3) still behind 1969 Mach 1 (5.7)** — 16 years, 0.6s.
+- **2001 SVT Cobra Competition (4.4) held as the factory benchmark for a decade.**
+  2011 GT 5.0 matched it; 2012 Boss 302 beat it at 4.1; 2018 GT PP cleared it at
+  3.8.
+- **2024 Dark Horse appears three times:** Handling Pack **3.7/12.0**, base
+  **4.1/12.5**, Handling Pack Manual **4.2/12.6** — 0.5s spread, same model year.
+- **2025 F-150 XLT SuperCrew PowerBoost Hybrid 4X4 = 5.0 / 13.5.** Quicker than the
+  1970 Boss 429 (5.3); level with 2008 Bullitt (5.0), 2010 GT Premium (5.0) and
+  2005 GT Premium manual (5.0); 1.5s quicker than the 2007 V6 (6.5).
+- **Truck ceiling:** 2022 Lightning Lariat ER SuperCrew **3.8**, 2023 Raptor R
+  SuperCrew **3.6**, vs 2005 Ford GT **3.5**. Gap 0.1–0.3s.
+- **2024 EcoBoost Premium 4.7 beats the 1970 Boss 429's 5.3.**
+- **2024 Dark Horse (4.1) beats all 72 pre-2011 factory entries**; nearest is the
+  2001 SVT Cobra Competition at 4.4.
+- 1964 GT opens at 7.5; 2025 GTD closes at 2.8 → **2.68×** over the full run.
+
+### Corrections made during writing (do not undo)
+
+1. First draft said "127 entries, 22 tuner, 115 factory." **Wrong** — 127 is the
+   coupe section only; 154 is the true listing count and 37 the true tuner count.
+   Both numbers rewritten.
+2. First draft said the Dark Horse "is quicker than every pre-2011 Mustang except
+   the 2000 SVT Cobra R at 4.6 — actually quicker than that one too." Confusing
+   and mis-stated; replaced with the verified "all seventy-five of them" line.
+3. First draft said the Dark Horse at 4.1 "is slower than the 2018 GT PP at 3.8."
+   True but misleading — the Dark Horse has three listings and one of them is
+   3.7. Replaced with the three-row spread table, which is the better story.
+4. First draft said the 2013 GT 5.0 varies "a seventh of a second" between coupe
+   and manual. **Wrong** — it is 5.1 vs 4.4, a **full second**. Also removed the
+   word "coupe", since the index does not say what gearbox the 5.1 car had.
+5. Changed "2.7×" to "2.68×" for arithmetic accuracy.
+6. **The 37/115 population split was wrong.** 37 came from an incomplete
+   keyword list. The true exclusion is **40**, leaving **112 factory records**,
+   of which **72** are pre-2011 (not 75). Every sentence quoting a count —
+   seo_desc, the EN lede, the section intro, "all seventy-two of them", "across
+   a hundred and twelve entries", and the KR/ES ledes — was rewritten. Verified
+   by script against `/tmp/mustang_recs.json`; re-run before editing any count.
+7. The title said "Nine Generations." The index times **52 distinct factory
+   model years** and has no generation labels at all, so "nine" was invented.
+   Title changed to "Across 61 Years of Mustang" in all three languages.
+8. Claim "it took until 2018 for a regular production Mustang to beat 4.4" was
+   misleading — 2012 already beat it (Boss 302, 4.1). Rewritten to say 2011
+   matched, 2012 beat, 2018 cleared by three tenths.
+9. "Saleen" was named among excluded tuners but appears **zero times** in the
+   index. Removed from the article and from this note.
+10. Truck names shortened to the exact index strings: "2022 F-150 Lightning
+    Lariat Extended Range **SuperCrew**", "2023 **Raptor R SuperCrew**".
+
+### Photos
+
+Six Pexels images, all verified by navigating to `/photo/<id>/` and reading
+`document.title`, all confirmed unused against the existing 197 photo IDs:
+
+| ID | Title as published by Pexels |
+|---|---|
+| 2994380 | Red Ford Mustang |
+| 16063063 | Shelby Mustang Car |
+| 32434665 | Vintage Mustang at Arras Car Show |
+| 10390687 | A Vintage Car at a Parking Lot |
+| 16284856 | Black Ford Mustang on Street |
+| 19948562 | Back View of a Black Ford Mustang on a Street in City |
+
+Sidecars are one line each with a trailing newline (verified with `wc -l` and
+`xxd` on the last byte). Rejected: 22815218 (404 on the CDN).
+
+**Hero order:** `photos.py::find_photos` sorts filenames, so the lowest number is
+the hero. Files were renamed to `01-` through `06-` to put the on-topic red
+Mustang (2994380) first and the generic vintage car (10390687) third. Renaming
+touched only the prefix — the Pexels ID is preserved in the filename, which is
+what keeps duplicate detection working against the other 197 IDs in the repo.
+
+### Constraints honoured
+
+- No price, review count or spec invented. No product spec table — this article
+  cites no parts, only published performance figures.
+- No URL slug change, no AdSense/ads.txt edit, no affiliate link.
+- Commission disclosure present on EN, KR and ES.
+
+### Length
+
+EN 1,789 words / 10 `###`. KR 741 hangul. ES 377 words.
+
+### Containment record (draft-hold builds, 21 Nov 2026)
+
+Held out `19-`, `24-` through `59-` to `/tmp/hold/`, ran `python3 build.py`,
+restored, then re-ran with only `59-` held to `/tmp/hold3/`, and once more to
+`/tmp/hold5/` for the final clean build.
+
+| Check | Result |
+|---|---|
+| sitemap.xml hits for `mustang-0-60` | 0 |
+| feed.xml hits | 0 |
+| search-index.json hits | 0 |
+| built page dir under docs/sports-car/ | only `index.html` |
+| `docs/img/photos/mustang-0-60-by-generation` | absent |
+| `grep -rl mustang-0-60-by-generation docs/` | no matches |
+| clean rebuild without the draft | 58 articles, 94 html, 80 sitemap urls, 59 feed items |
+
+**Build-safety note:** `build.py` calls `shutil.rmtree(docs/)` first, so it is
+normal for `docs/` to show 1 HTML file mid-build — that is not a hang. Never
+start a second build while one is running, and never kill one mid-write: that is
+what corrupted `docs/` on 20 Nov. Wait on the PID (`kill -0 $PID`), not on
+`pgrep -f "python3 build.py"` — the latter matches the wait loop's own shell
+wrapper and never exits.
