@@ -2119,3 +2119,144 @@ start a second build while one is running, and never kill one mid-write: that is
 what corrupted `docs/` on 20 Nov. Wait on the PID (`kill -0 $PID`), not on
 `pgrep -f "python3 build.py"` — the latter matches the wait loop's own shell
 wrapper and never exits.
+
+---
+
+## Article 60 — F-150 0-60 across 34 years
+
+**File:** `content/articles/60-f150-0-60-by-generation.md` (DRAFT, never built)
+**Category:** Engine · **Vehicle:** truck (`vehicle_also: [sports-car, suv]`)
+**Title:** *The F-150 Hit 5.1 Seconds in 2004 and Then Stood Still for Eighteen Years*
+**Published field:** 2026-11-21
+
+### Source
+
+Same index and same parse as article 59, read live **21 November 2026**:
+`zeroto60times.com/vehicle-make/ford-0-60-mph-times/`. The F-150 sits in four
+sections — `F-150 REGULAR CAB` (16), `F-150 SUPERCAB` (23), `F-150 SUPERCREW`
+(42), `F-150 LIGHTNING` (5) — for **86 entries**. Body text is at
+`/tmp/ford_full.txt`; parsed records at `/tmp/f150_recs.json`.
+
+### Population math
+
+| Quantity | Value |
+|---|---|
+| Entries across the four F-150 sections | 86 |
+| Announced but unpublished (`0-60 To Be Released`) | 4 (all 2026) |
+| Records publishing a 0-60 time | 82 |
+| Tuner / specialist excluded | 5 |
+| **Factory records the article counts against** | **77** |
+
+Excluded by exact name: `1994 J&M Performance Ford F-150 SVT Lightning`,
+`1998 Roush Stage 2 F-150 Regular Cab`, `2004 Roush Stage 3 Ford F-150
+SuperCab`, `2020 Mil-Spec Ford F-150 Baja XLT SuperCrew`, `2023 Ford F-150 XLT
+FP700`.
+
+### Verified findings
+
+- **2004 SVT Lightning 5.1 / 13.6 is the pre-2022 floor.** Tied only by the 2017
+  Raptor SuperCab (5.1 / 13.8). Nothing beat it until the **2022 Lightning Lariat
+  Extended Range SuperCrew at 3.8 / 12.5** — 18 model years.
+- **Slowest entry overall: 1997 XLT SuperCab 4X4, 10.4 / 17.9.** 1997 is the only
+  model year where **no listing is quicker than 8.3** (all seven).
+- **Widest single-year spread: 2004, 4.7s** (9.8 XLT Regular Cab vs 5.1 Lightning)
+  — still the widest with the Roush removed.
+- **2010 Raptor: 5.4L 8.3 vs 6.2L 6.6 = 1.7s** inside one year and one trim name.
+- **2011: EcoBoost FX4 SuperCrew 6.0 beat SVT Raptor SuperCrew 6.6.**
+- **2018 diesel is not the slow one across the board.** Platinum SuperCrew Diesel
+  4X4 7.7 is 2.2s behind the XLT SuperCrew 4X4 at 5.5, but the XL SuperCab Diesel
+  (7.1) is *quicker* than the gas XL SuperCab (7.6). State both or neither.
+- **1997 drivetrain delta is 0.5s, not 1.1** (XLT SuperCab 9.9 vs 4X4 10.4). The
+  year's real gap is 2.1s, quickest (Lariat SuperCab 8.3) to slowest.
+- **2025 XLT SuperCrew PowerBoost Hybrid 4X4 = 5.0 / 13.5** beats every SVT
+  Lightning (7.1, 5.8, 5.6, 5.2, 5.1) and every Raptor except the two Raptor Rs
+  at 3.6.
+- **2021 has 8 listings, all SuperCrew**, five within 0.1s. It is the second-most
+  crowded year; **2018 has 9**.
+
+### Corrections made during writing (do not undo)
+
+1. Cut three invented specs about the 2004 Lightning — "supercharged",
+   "two-wheel drive", "regular cab with no back seat". The index states none of
+   them. Same cut in KR and ES.
+2. "Exactly as quick as a supercharged truck from the Bush administration" —
+   unsourced rhetorical flourish, replaced with "a truck from 2004".
+3. Claimed 1997 was "four years after the truck it replaced was quicker" — the
+   index has no 1996 F-150 at all. Rewritten to name the missing 1997 Lightning
+   and the skip from 1994 to 1999.
+4. Said the "choice between 2WD and 4WD was worth more than a second" — it is
+   **0.5s**. Rewritten, and the year's true 2.1s gap added.
+5. Said 2021 was "no single year as crowded" — **2018 has 9 listings to 2021's
+   8**. Rewritten.
+6. Said "a 5.0-litre V8 King Ranch and a 2.7 EcoBoost XLT are 0.1s apart" — the
+   index never names the King Ranch's engine, and the real delta is 0.1s between
+   *other* 2021 rows. Sentence removed; the true 0.1s cluster named instead.
+7. Said the 2018 diesel "was the slowest engine in the lineup" — the gas **XL
+   SuperCab at 7.6 is slower than the diesel XL at 7.1**. Rewritten with both.
+8. Said the 2021 King Ranch "is also the most expensive one" — no price data in
+   the index. Changed to "sits at the top of the range".
+9. 2017 Raptor SuperCab quarter is **13.8**, not 13.9. Table corrected.
+10. A frontmatter edit joined the `fun_fact` and `category` lines onto one row.
+    Caught by parsing the block with `yaml.safe_load` — always do this before
+    committing a new article.
+
+### Photos
+
+Six Pexels images, each identity verified by navigating to `/photo/<id>/` and
+reading `document.title`, all confirmed unused against the existing 203 IDs:
+
+| Prefix | ID | Title as published by Pexels |
+|---|---|---|
+| 01 | 38953358 | Vintage Red Ford Ranger F150 Truck Close-Up |
+| 02 | 39483481 | Vintage Truck Parked in Houston Downtown |
+| 03 | 31859157 | Vintage F150 Truck on a Rural Road at Sunset |
+| 04 | 8066253 | Person Driving a Black Ford F 150 on Dirt Road |
+| 05 | 34188797 | Classic Pickup Truck Racing on Drag Strip |
+| 06 | 33336584 | Ford F-150 Pickup Truck at Dealership Lot |
+
+Rejected: 29780802 (CDN returned "Source is unreachable"). Resolution is set by
+`photos.py:::configure` before the build, which rewrites the `<img>` width and
+height; captures were 1200×627 at `h=627&fit=crop`.
+
+Hero order runs oldest-to-newest: 38953358 (the F-150 heritage shot) leads, and
+the dealership photo of a current truck closes the set.
+
+### Constraints honoured
+
+- No price, review count or spec invented. No product table — this article cites
+  no parts, only published performance figures.
+- No URL slug change, no AdSense/ads.txt edit, no affiliate link.
+- Commission disclosure present on EN, KR and ES.
+- The disclosure conflict is still unresolved and still surfaced: 0 of 50
+  published articles carry it, the site runs AdSense, and an earlier instruction
+  said to remove it. Kept here per the standing rule.
+
+### Length
+
+EN 1,466 words / 8 `###` / 3 tables. KR 1,313 hangul. ES 833 words.
+
+### Containment record (draft-hold build, 21 Nov 2026)
+
+Held `51-` through `60-` to `/tmp/holdB/`, ran one `nohup python3 build.py`,
+restored.
+
+| Check | Result |
+|---|---|
+| sitemap.xml hits for `f150-0-60` | 0 |
+| feed.xml hits | 0 |
+| search-index.json hits | 0 |
+| `grep -rl "f150-0-60\|mustang-0-60" docs/` | 0 files |
+| clean rebuild without the drafts | 50 articles, 72 sitemap urls, 51 feed items |
+| `git status --porcelain docs/` after rebuild | empty (byte-identical to HEAD) |
+
+**Note on a pre-existing containment leak found and fixed this run:** the
+working tree's `docs/` had been built with drafts 51–58 *included* (80 sitemap
+urls against HEAD's 72). Every count and containment check above was taken
+after rebuilding clean. Check `git status --porcelain docs/` before committing —
+a non-empty result means a previous build published a draft.
+
+### Verification script
+
+`/tmp/verify60.py` holds all 40 numeric assertions with expected values and
+reports mismatches. It caught two errors above. Re-run it after any edit to a
+figure in this article.
