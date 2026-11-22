@@ -220,8 +220,6 @@ sold as racing plugs, and their own product line says so.
 elsewhere on Summit it is a chemical-exposure notice about the part's contents
 and says nothing about smog legality either way.
 
-*CarModReview may earn a commission from purchases made through links on this page, at no extra cost to you.*
-
 ## KR
 
 **스파크 플러그 13종, 개당 $4.99에서 $12.99. 사람들이 가장 많이 인용하는 숫자인
@@ -290,8 +288,6 @@ R5671A 5종은 7번 $6.99, 8·9·10번 $7.99, 11번 $6.99입니다. **가장 싼
 사양란에 적은 것은 없습니다.** 스레드·리치·시트·열방지를 순정 규격에 맞춘
 플러그는 교체 부품이며 캘리브레이션을 바꾸지 않습니다. 저항 없는 R5671A 5종은
 애초에 레이싱용으로 판매되는 부품입니다.
-
-*CarModReview may earn a commission from purchases made through links on this page, at no extra cost to you.*
 
 ## ES
 
@@ -370,5 +366,3 @@ bloque de especificaciones.** Una bujía ajustada a la especificación de fábri
 rosca, alcance, asiento y grado es una pieza de sustitución y no altera la
 calibración. Las cinco R5671A sin resistencia se venden como bujías de
 competición, y su propia línea de producto lo dice.
-
-*CarModReview may earn a commission from purchases made through links on this page, at no extra cost to you.*

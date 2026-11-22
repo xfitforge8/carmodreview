@@ -216,8 +216,6 @@ It requires cutting and welding exhaust pipe plus a switched power run. The cata
 every one of these kits "For Fabrication Use" with "Universal Fit; Some Adaptation May Be
 Required," which is the manufacturer saying the fitment work is yours.
 
-*CarModReview may earn a commission from purchases made through links on this page, at no extra cost to you.*
-
 ---
 
 ## Sources
@@ -427,8 +425,6 @@ $19.12 차이이고, 같은 것을 광고하는 제품이 아닙니다.
 **그리고 무엇을 살지보다 어디에 달지 먼저 정하십시오.** 촉매 뒤는 소음 문제이고
 촉매 앞은 연방법 문제입니다.
 
-*CarModReview may earn a commission from purchases made through links on this page, at no extra cost to you.*
-
 ---
 
 ## ES
@@ -625,5 +621,3 @@ nada.
 
 **Y decida dónde va antes de decidir qué compra,** porque aguas abajo del catalizador es
 una cuestión de ruido y aguas arriba es una cuestión federal.
-
-*CarModReview may earn a commission from purchases made through links on this page, at no extra cost to you.*

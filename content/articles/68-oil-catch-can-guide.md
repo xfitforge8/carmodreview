@@ -187,10 +187,6 @@ The honest summary of the fifteen listings: **decide on fitment and servicing fi
 capacity second, because the price is mostly telling you about brackets, fittings and
 finish rather than about how much the can holds.**
 
----
-
-*CarModReview may earn a commission from purchases made through links on this page, at no extra cost to you.*
-
 ## Sources
 
 Capacities, prices, tank dimensions, fitting types, part numbers and manufacturer
@@ -343,10 +339,6 @@ LONESTAR HAWAIIAN의 "Silverado Oil Catch Can - Did NOT Go According to Plan…"
 
 열다섯 개 목록의 정직한 요약은 이렇습니다. **피팅과 정비성을 먼저 정하고 용량을 그다음에 보십시오. 가격은 대부분 브래킷과 피팅에 대한 것이지 용량에 대한 것이 아닙니다.**
 
----
-
-*CarModReview may earn a commission from purchases made through links on this page, at no extra cost to you.*
-
 ## ES
 
 **Un catch can es un bote sellado que se intercala en la línea de ventilación del cárter, y su única función es condensar el vapor de aceite del gas antes de que ese gas llegue a la admisión.** Todo lo demás que se afirma —válvulas más limpias, menos detonación, más vida útil— es consecuencia de ese único acto físico, y que la consecuencia aparezca depende de cómo esté construido el motor.
@@ -410,7 +402,3 @@ Tampoco promete potencia por sí mismo. La única ficha de este conjunto que men
 Hace una cosa concreta: saca la fracción de aceite de una corriente de gas que su motor fue diseñado para quemar. En un motor de inyección directa eso vale algo.
 
 **Decida primero el montaje y el mantenimiento, y después la capacidad: el precio habla sobre todo de soportes y racores, no de cuánto aguanta el bote.**
-
----
-
-*CarModReview may earn a commission from purchases made through links on this page, at no extra cost to you.*

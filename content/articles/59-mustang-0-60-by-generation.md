@@ -226,8 +226,6 @@ Check the specific VIN's build, not the model year. And if the number matters to
 you, drive the car before you buy it — the published figure will not tell you
 whether you like it.
 
-*CarModReview may earn a commission from purchases made through links on this page, at no extra cost to you.*
-
 ## KR
 
 **공장 출고 기준 머스탱 0-60 가속 데이터 112개, 1964년부터 2025년까지. 그리고 그
@@ -291,8 +289,6 @@ whether you like it.
 - **재현 가능한 수치도 아닙니다.** 대부분 잡지 측정값입니다. 추운 날 차가운
   노면에서는 1.5초를 더하십시오.
 
-*CarModReview may earn a commission from purchases made through links on this page, at no extra cost to you.*
-
 ## ES
 
 **Ciento doce cifras de fábrica del Mustang, de 1964 a 2025, y el coche más
@@ -340,5 +336,3 @@ El 0 a 60 es una medición de un solo atributo, hecha una vez.
   más queridos y está a media tabla.
 - **No es reproducible.** Casi todas son cifras de revista. En una calle fría con
   neumáticos fríos, sume segundo y medio.
-
-*CarModReview may earn a commission from purchases made through links on this page, at no extra cost to you.*

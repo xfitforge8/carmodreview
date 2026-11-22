@@ -185,10 +185,6 @@ What it does affect is the driveline. Changing the pinion angle changes the oper
 angle at the U-joints, and that is a vibration and wear question rather than an
 emissions one.
 
----
-
-*CarModReview may earn a commission from purchases made through links on this page, at no extra cost to you.*
-
 ## Sources
 
 Every price, angle, material, width, quantity and note below was read from the live
@@ -303,10 +299,6 @@ Tuff Country 90013은 *"Shims include 3/8 in. center pins."*라고 적어 하드
 
 무관합니다. 피니언 앵글 심은 서스펜션·구동계 부품이고 CARB Executive Order와 관계가 없습니다. 다만 각도를 바꾸면 U조인트 작동 각도가 달라지고, 이는 진동과 마모의 문제입니다.
 
----
-
-*CarModReview may earn a commission from purchases made through links on this page, at no extra cost to you.*
-
 ## ES
 
 **Un calzo de ángulo de piñón es una cuña.** Va entre la ballesta y su asiento, y su única función es girar la nariz del piñón arriba o abajo un número fijo de grados. Hay veintiuno en el estante, de seis marcas, desde **$25.49 hasta $84.99**.
@@ -349,7 +341,3 @@ Tuff Country 90013 añade en prosa que *"Shims include 3/8 in. center pins."* Es
 ### ¿Toca la ley de emisiones?
 
 No. Es un componente de suspensión y transmisión: no hay Executive Order de CARB que comprobar. Lo que sí cambia es el ángulo de funcionamiento de las juntas cardán, que es una cuestión de vibración y desgaste.
-
----
-
-*CarModReview may earn a commission from purchases made through links on this page, at no extra cost to you.*

@@ -202,10 +202,6 @@ What it does affect is the speedometer. Changing the ratio changes the
 relationship between engine speed and road speed, and the truck's computer is
 calibrated to the ratio it was built with.
 
----
-
-*CarModReview may earn a commission from purchases made through links on this page, at no extra cost to you.*
-
 ## Sources
 
 Every price, ratio, tooth count, dimension, inclusion flag and note below was
@@ -350,10 +346,6 @@ Yukon은 자기 부품에 대해 반대로 적습니다: *"이 기어 세트의 
 
 무관합니다. 링 앤드 피니언은 구동계 부품이고 CARB Executive Order와 관계가 없습니다. 다만 비율을 바꾸면 속도계는 영향을 받습니다.
 
----
-
-*CarModReview may earn a commission from purchases made through links on this page, at no extra cost to you.*
-
 ## ES
 
 **Un juego de corona y piñón son dos engranajes, y comprarlo es la parte pequeña de cambiar la relación de un eje.** Las fichas lo dejan ver con inusual claridad: enumeran exactamente lo que **no** incluyen, en dieciocho campos separados, uno tras otro.
@@ -414,7 +406,3 @@ No es un argumento para pagar más. Es un argumento contra suponer que la pieza 
 ### ¿Toca la ley de emisiones?
 
 No. Son componentes de transmisión: no hay Executive Order de CARB que comprobar. Lo que sí cambia es el velocímetro.
-
----
-
-*CarModReview may earn a commission from purchases made through links on this page, at no extra cost to you.*

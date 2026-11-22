@@ -179,8 +179,6 @@ not tell you which side of it you are on. Check the engine, not the sticker.
 The Raptor became the quickest Ranger in the index in 2024. It was the slowest
 in 2021. A nameplate is not a promise.
 
-*CarModReview may earn a commission from purchases made through links on this page, at no extra cost to you.*
-
 ## KR
 
 **공장 출고 기준 레인저 0-60 데이터 24개, 1982년부터 2024년까지. 핵심은
@@ -283,8 +281,6 @@ in 2021. A nameplate is not a promise.
 랩터는 2024년에 인덱스에서 가장 빠른 레인저가 됐고, 2021년에는 가장 느렸습니다.
 이름은 약속이 아닙니다.
 
-*CarModReview may earn a commission from purchases made through links on this page, at no extra cost to you.*
-
 ## ES
 
 **Veinticuatro cifras de fábrica de la Ranger, de 1982 a 2024, leídas de un
@@ -379,5 +375,3 @@ busca ese año, revise el motor y no la insignia.
 
 La Raptor fue la Ranger más rápida del índice en 2024 y la más lenta en 2021. Un
 nombre no es una promesa.
-
-*CarModReview may earn a commission from purchases made through links on this page, at no extra cost to you.*

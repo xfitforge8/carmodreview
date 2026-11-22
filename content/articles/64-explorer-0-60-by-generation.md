@@ -179,8 +179,6 @@ paper is **1.0 second**. On a Focus it was **3.9**.
 Which is the real lesson from thirty numbers: a badge is a naming decision, not a
 specification.
 
-*CarModReview may earn a commission from purchases made through links on this page, at no extra cost to you.*
-
 ## KR
 
 **공장 출고 기준 익스플로러 0-60 데이터 30개, 1991년부터 2025년까지. 핵심은
@@ -270,8 +268,6 @@ specification.
 **둘째, 익스플로러에서 ST 배지의 값은 약 1초입니다.** 포커스에서는 3.9초
 였습니다. 배지는 명명 결정이지 제원이 아닙니다.
 
-*CarModReview may earn a commission from purchases made through links on this page, at no extra cost to you.*
-
 ## ES
 
 **Treinta cifras de fábrica del Explorer, de 1991 a 2025, leídas de un índice de
@@ -357,5 +353,3 @@ entender cuánto depende el Explorer del motor que lleve debajo del capó.
 **2016 abarca de 5.8 a 9.2 segundos** — es una cuestión de motor, no de año.
 Y **la insignia ST vale alrededor de un segundo en el Explorer**, no cuatro como
 en el Focus. Una insignia es una decisión de nombre, no una especificación.
-
-*CarModReview may earn a commission from purchases made through links on this page, at no extra cost to you.*

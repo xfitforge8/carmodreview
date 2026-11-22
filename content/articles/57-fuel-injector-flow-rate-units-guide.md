@@ -232,8 +232,6 @@ shipping, not emissions. The Prop 65 warning that appears on many Summit pages
 is a separate chemical-exposure notice and says nothing about smog legality
 either way.
 
-*CarModReview may earn a commission from purchases made through links on this page, at no extra cost to you.*
-
 ## KR
 
 **연료 인젝터 13종, 인젝터당 $29.75에서 $402.99. 이들을 비교하는 데 필요한
@@ -323,8 +321,6 @@ Executive Order 번호를 사양란에 적은 것은 없습니다. **유량을 �
 변경입니다.** ACDelco와 Standard처럼 적용 차종으로 파는 순정 교체품은
 캘리브레이션을 바꾸지 않습니다. 더 큰 인젝터로의 업그레이드는 바꾸며, 그
 조합을 커버하는 EO가 없다면 캘리포니아 도로 주행은 불법입니다.
-
-*CarModReview may earn a commission from purchases made through links on this page, at no extra cost to you.*
 
 ## ES
 
@@ -421,5 +417,3 @@ y en un vehículo registrado en California eso es el tipo de modificación que u
 el Standard, vendidos por aplicación — no altera la calibración. Subir a un
 inyector mayor sí, y salvo que una Executive Order cubra esa combinación, la
 pieza no es legal para calle en California.
-
-*CarModReview may earn a commission from purchases made through links on this page, at no extra cost to you.*

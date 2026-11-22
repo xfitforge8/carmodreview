@@ -188,8 +188,6 @@ The clearest thing this dataset says is that the F-150 stopped getting quicker
 around 2004 and did not start again until a battery showed up. Everything in
 between was a truck getting bigger, not faster.
 
-*CarModReview may earn a commission from purchases made through links on this page, at no extra cost to you.*
-
 ## KR
 
 **공장 출고 기준 F-150 0-60 데이터 77개, 1992년부터 2025년까지. 핵심은 현대
@@ -280,8 +278,6 @@ FX4가 6.0초, SVT 랩터가 6.6초입니다.
 
 이 데이터가 분명히 말하는 것은 하나입니다. F-150은 2004년에 빨라지기를 멈췄고,
 배터리가 등장할 때까지 다시 빨라지지 않았습니다.
-
-*CarModReview may earn a commission from purchases made through links on this page, at no extra cost to you.*
 
 ## ES
 
@@ -381,5 +377,3 @@ pesada y la XLT más rápida. Compre la configuración concreta, no la insignia.
 
 Lo que este conjunto dice con claridad es una cosa: la F-150 dejó de ser más
 rápida en 2004 y no volvió a serlo hasta que apareció una batería.
-
-*CarModReview may earn a commission from purchases made through links on this page, at no extra cost to you.*

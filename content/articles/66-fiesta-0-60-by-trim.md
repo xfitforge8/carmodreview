@@ -210,8 +210,6 @@ And if you are looking at a diesel, look at the year closely. **The 2009 car at
 14.4 is 2.5 seconds slower than the 2010 ECOnetic at 11.9**, which is the largest
 single-year diesel swing in the record.
 
-*CarModReview may earn a commission from purchases made through links on this page, at no extra cost to you.*
-
 ## KR
 
 **1989년부터 2022년까지 포드 피에스타의 공장 0-60 기록 28개를 2026년 11월 22일
@@ -328,8 +326,6 @@ single-year diesel swing in the record.
 
 디젤이라면 연식을 보십시오. **2009년 14.4초는 2010 ECOnetic 11.9초보다
 2.5초 느립니다.** 디젤에서 한 해 사이 가장 큰 변화입니다.
-
-*CarModReview may earn a commission from purchases made through links on this page, at no extra cost to you.*
 
 ## ES
 
@@ -458,5 +454,3 @@ Mountune de 2014 con 6.2**, por una décima.
 
 Y si busca un diésel, mire el año: **el de 2009 con 14.4 es 2.5 segundos más lento
 que el ECOnetic de 2010 con 11.9.**
-
-*CarModReview may earn a commission from purchases made through links on this page, at no extra cost to you.*

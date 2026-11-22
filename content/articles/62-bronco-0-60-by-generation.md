@@ -180,8 +180,6 @@ And if the sprint matters to you more than the trail, the answer is specific:
 **a 2022 Raptor at 5.8 seconds is the quickest Bronco ever recorded here, and
 nothing built since has matched it.**
 
-*CarModReview may earn a commission from purchases made through links on this page, at no extra cost to you.*
-
 ## KR
 
 **공장 출고 기준 브롱코 0-60 데이터 17개, 1978년부터 2024년까지. 핵심은 새
@@ -288,8 +286,6 @@ nothing built since has matched it.**
 세 가지 표기, 2초 차이.** 중고 브롱코에서 중요한 것은 데칼이 아니라 빌드
 시트 — 액슬 비율, 타이어 크기, 엔진입니다.
 
-*CarModReview may earn a commission from purchases made through links on this page, at no extra cost to you.*
-
 ## ES
 
 **Diecisiete cifras de fábrica del Bronco, de 1978 a 2024, leídas de un índice
@@ -388,5 +384,3 @@ Sasquatch 8.4.** Ambos más lentos que el Wildtrak de 2021.
 **Una versión, un año, listada de tres formas, dos segundos de diferencia.** Lo
 que importa en un Bronco de segunda mano es la ficha de construcción — relación
 de eje, tamaño de neumático, motor — no el adhesivo del panel.
-
-*CarModReview may earn a commission from purchases made through links on this page, at no extra cost to you.*

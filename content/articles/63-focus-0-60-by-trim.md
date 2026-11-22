@@ -169,8 +169,6 @@ And if outright pace is what you want, the answer is specific and getting older
 every year: **a 2016–2018 Focus RS at 4.5 seconds is the quickest Focus ever
 sold, and nothing Ford has built since has matched it.**
 
-*CarModReview may earn a commission from purchases made through links on this page, at no extra cost to you.*
-
 ## KR
 
 **공장 출고 기준 포커스 0-60 데이터 54개, 2000년부터 2024년까지. 핵심은
@@ -265,8 +263,6 @@ ST 트랙 팩 5.5초로, RS보다 1초 뒤입니다.
 가장 빠른 포커스를 원한다면 답은 **2016~2018년 포커스 RS 4.5초**이며, 그 뒤로
 포드가 만든 어떤 포커스도 여기에 미치지 못했습니다.
 
-*CarModReview may earn a commission from purchases made through links on this page, at no extra cost to you.*
-
 ## ES
 
 **Cincuenta y cinco cifras de fábrica del Focus, de 2000 a 2024, leídas de un
@@ -353,5 +349,3 @@ a 4.4. Si el anuncio dice ST-Line, es un Focus normal con kit estético.
 
 El más rápido de todos sigue siendo el **Focus RS de 2016–2018 con 4.5 segundos**,
 y nada posterior lo ha igualado.
-
-*CarModReview may earn a commission from purchases made through links on this page, at no extra cost to you.*

@@ -183,8 +183,6 @@ If you want the wagon, know that the later one is the slower one. **The 1996 LX
 wagon at 8.9 beats the 2000 SE wagon at 10.9 by two full seconds**, and the 2000
 wagon holds the slowest quarter mile in the whole record at 18.1.
 
-*CarModReview may earn a commission from purchases made through links on this page, at no extra cost to you.*
-
 ## KR
 
 **1986년부터 2016년까지 포드 타우러스의 공장 0-60 기록 30개를 2026년 11월 22일
@@ -292,8 +290,6 @@ LX 왜건이 8.9초였으니 그럴 필요는 없었습니다. 1996년에서 200
 왜건을 원한다면 늦은 연식이 느린 쪽입니다. **1996 LX 왜건 8.9초가 2000 SE 왜건
 10.9초보다 2초 빠릅니다.**
 
-*CarModReview may earn a commission from purchases made through links on this page, at no extra cost to you.*
-
 ## ES
 
 **Treinta cifras de fábrica del Taurus, de 1986 a 2016, leídas de un índice de
@@ -392,5 +388,3 @@ contraste con el modelo normal, busque **1992 o 1996**, cuando la insignia valí
 
 Y si quiere el familiar, sepa que el tardío es el lento: **el LX de 1996 con 8.9
 le saca dos segundos al SE de 2000 con 10.9.**
-
-*CarModReview may earn a commission from purchases made through links on this page, at no extra cost to you.*
