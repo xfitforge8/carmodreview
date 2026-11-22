@@ -2394,3 +2394,141 @@ its own assertions were initially wrong (dict identity comparison, a reversed
 ordering, and expecting 28 rows from a parser that drops the untimed entry) — a
 failing test is not automatically an article bug. Re-read the index before
 "fixing" the article to match it.
+
+---
+
+## Article 62 — Bronco 0-60 across 46 years (with a 25-year hole)
+
+**File:** `content/articles/62-bronco-0-60-by-generation.md` (DRAFT, never built)
+**Category:** Engine · **Vehicle:** truck (`vehicle_also: [suv, sports-car]`)
+**Title:** *The Bronco's Fastest Version Took 56 Years to Arrive, and One Package
+Moved It Two Seconds*
+**Published field:** 2026-11-21
+
+### Source
+
+Same index and parse as 59–61, read live **21 November 2026**. Two sections:
+`FORD BRONCO` (20 rows) and `FORD BRONCO SPORT` (3 rows).
+
+### Population math — the exclusions are the whole point
+
+| Quantity | Value |
+|---|---|
+| Rows across both sections | 23 |
+| Untimed (2026 Bronco + 2026 Bronco Sport) | 2 |
+| With a published time | 21 |
+| Bronco Sport (different vehicle) | 2 |
+| Body-on-frame timed | 19 |
+| Prototypes | 2 |
+| **Factory records** | **17** |
+| Distinct model years | 7 (1978, 1980, 1988, 1996, 2021, 2022, 2024) |
+
+**The Bronco Sport must be excluded.** It is a compact crossover sharing only
+the badge; its 2021 Badlands ran **6.2**, which would tie the quickest real
+Bronco of that year and mislead in both directions. Say the exclusion out loud in
+the article, because a reader who checks the index will find those rows.
+
+Excluded prototypes: `1966 Bronco (Prototype)` at **21.2** (slowest thing in the
+section, and the source of the 56-year span) and `1994 White Lightning
+(Prototype)` at **7.7**.
+
+### Verified findings
+
+- **The same 2021 trim, three listings:** First Edition **8.0**, First Edition
+  4-Door **8.3**, First Edition **w/ Sasquatch Package 6.3**. Package delta
+  **1.7s** vs the two-door and **2.0s** vs the four-door.
+- **2021 factory set: 6.2, 6.3, 6.5, 6.6, 7.0, 7.7, 8.0, 8.3 — spread 2.1s.**
+  The **First Edition (4-Door) at 8.3 is the slowest of the eight**, despite the
+  name.
+- **Old Bronco ran backwards twice:** 1978 **13.7** → 1980 **14.1** (newer truck
+  0.4s slower, same trim name), then 1988 **10.0** (**4.1s quicker than 1980**),
+  then 1996 **11.3** (**1.3s slower than 1988**).
+- **1996 XL is the only factory Bronco with no quarter-mile time.**
+- **2022 Raptor 4-Door = 5.8 / 14.6**, quickest factory Bronco ever, 0.4s ahead
+  of the 2021 Wildtrak and **15.4s** ahead of the 1966 prototype.
+- **2024 is two entries: Heritage 7.3, Badlands w/ Sasquatch 8.4 — both slower
+  than the 2021 Wildtrak.** The fastest Bronco year is 2022.
+- **8 of the 17 factory records are 2021** — nearly half the record from the year
+  the nameplate returned.
+- **No Bronco entries 1996→2021.** That is the nameplate not existing, not
+  missing data. Do not describe it as a gap in the source.
+
+### Corrections made during writing (do not undo)
+
+1. Said the 1988 XLT was "a 4.1-second improvement" — **13.7→10.0 is 3.7**. The
+   4.1 figure is **1980→1988** (14.1→10.0). Rewritten to name 1980.
+2. Said the 1996 XL "was slower than every Bronco after 2020 by more than three
+   seconds." **The nearest is 8.4 (2024 Sasquatch): 11.3−8.4 = 2.9.** Rewritten
+   to "at least 2.9 seconds."
+3. Headed a section "2021 is the busiest single year in the entire Ford index"
+   and wrote "no other Ford nameplate has that many." **False — the F-150 has
+   9 in 2018** (and 7 in 1997 and 2011; Mustang peaks at 7). The eight-Bronco
+   figure is correct only after excluding the two Bronco Sports; the raw count
+   is 10. Retitled "2021 holds almost half the entire Bronco record" and framed
+   against the F-150's nine.
+4. **An edit that removed the false claim also silently deleted the line
+   "Here is the whole year, quickest first."** Caught on re-read; restored. Check
+   for dropped transitions whenever an Edit removes a whole sentence.
+5. Six photo captions rewritten. The first draft claimed "the 4-door carried a
+   quarter-mile penalty in every 2021 listing" — **the 4-door First Edition at
+   16.5 was actually quicker through the quarter than the two-door at 16.6**.
+   Replaced with the two verified quarter figures. One image (36413628) was
+   replaced with 10680864 because its title did not confirm it was a Bronco.
+
+### Photos
+
+Six Pexels images, all title-verified and unused against 215 prior IDs:
+
+| Prefix | ID | Title as published by Pexels |
+|---|---|---|
+| 01 | 15784450 | Ford Bronco Parked in Yard |
+| 02 | 29088925 | Modern Ford Bronco SUV on a Sunny Day |
+| 03 | 33448378 | Front View of Red Bronco SUV Outdoors |
+| 04 | 13811113 | Back View of a Ford Bronco |
+| 05 | 31078543 | Ford Bronco at Omani Rocky Terrain |
+| 06 | 10680864 | Ford Bronco on the Parking Lot |
+
+Rejected: **31078529** ("Modern Ford Bronco **Sport** SUV") — the crossover this
+article explicitly excludes. Also rejected: 36413628 (unconfirmed Bronco),
+10695899 (a warning sign), 29753516 (interior only).
+
+### Length
+
+EN 1,510 words / 9 `###`. KR 1,340 hangul. ES 800 words.
+
+### Containment record (21 Nov 2026) — and a concurrency failure worth recording
+
+**The first attempt at this build was corrupted.** Two builds were started
+concurrently: a `nohup ... &` chain that never launched, followed by a second
+launch while a build from an earlier wait loop was still running. Both wrote to
+`docs/` at once, and `git status --porcelain docs/` came back with **7 modified
+files** — the `/kr/` and `/es/` redirect stubs had flipped from pointing at
+English twin pages to pointing at *live KR/ES pages*.
+
+That is `inventory_retired_langs()` (build.py:2149) working exactly as designed
+and being fed corruption: it reads the **previous** `docs/` tree to regenerate
+those stubs, so a half-written tree produces wrong stubs. The fix was
+`git checkout -- docs/`, confirm zero builds running, then exactly one build.
+
+| Check | Result |
+|---|---|
+| `ps aux \| grep [b]uild.py` before starting | 0 |
+| rebuild | 50 articles, 72 sitemap urls, 51 feed items, "retired languages: 7 url(s) stubbed" |
+| `bronco-0-60` / `ranger-0-60` / `f150-0-60` / `mustang-0-60` in sitemap, feed, search | 0 / 0 / 0 / 0 |
+| `grep -rl` those slugs in `docs/` | 0 files |
+| `docs/img/photos/bronco-0-60-by-generation` | absent |
+| `git status --porcelain docs/` | **empty** |
+
+**Two process traps confirmed again this run:**
+
+1. `pgrep -f "python3 build.py"` matches nothing — the process shows as
+   `Python build.py` (capital P, macOS framework build). Wait on the captured
+   `$!` or `kill -0`, never on a pattern.
+2. `cmd1 && cmd2 &` backgrounds the **entire chain**, so `nohup python3 build.py
+   > log 2>&1 &` placed after `&&` may never run at all — the log stays 0 bytes
+   and no process exists. Start the build as the first command of its own call.
+
+### Verification script
+
+`/tmp/verify62.py` — 68 assertions. Must run from `/tmp` (relative `ford.json`).
+It caught all three factual errors above. Re-run after any figure edit.
