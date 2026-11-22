@@ -2260,3 +2260,137 @@ a non-empty result means a previous build published a draft.
 `/tmp/verify60.py` holds all 40 numeric assertions with expected values and
 reports mismatches. It caught two errors above. Re-run it after any edit to a
 figure in this article.
+
+---
+
+## Article 61 — Ranger 0-60 across 42 years
+
+**File:** `content/articles/61-ranger-0-60-by-generation.md` (DRAFT, never built)
+**Category:** Engine · **Vehicle:** truck (`vehicle_also: [suv, sports-car]`)
+**Title:** *The 2021 Ranger Raptor Was Slower Than a Ranger From 1993*
+**Published field:** 2026-11-21
+
+### Source
+
+Same index and parse as articles 59 and 60, read live **21 November 2026**.
+Ranger appears in four sections — `FORD RANGER REGULAR CAB` (5), `FORD RANGER
+SUPERCAB` (9), `FORD RANGER SUPERCREW` (11), `FORD RANGER DOUBLE CAB` (3).
+
+**One external fact used and verified separately:** the T6 Ranger is
+`Production 2011–present, Model years 2019–present (North America)`, read from
+Wikipedia's *Ford Ranger (T6)* article the same day. That is what explains the
+2013/2016 diesel entries and the 2001→2013 gap. Do not assert the gap without
+this.
+
+### Population math
+
+| Quantity | Value |
+|---|---|
+| Ranger entries in the index | 28 |
+| Untimed (`0-60 To Be Released`, 2026) | 1 |
+| With a published time | 27 |
+| Non-factory excluded | 3 |
+| **Factory records** | **24** |
+| Distinct model years | 11 |
+| Model years with no entry (1982–2024) | 32 |
+
+**Note the parser drops the untimed 2026 entry**, so `/tmp/ford.json` holds 27
+Ranger rows, not 28. The article says 28 listed / 27 timed, which is correct
+against the page; a script reading only `ford.json` will see 27 and look wrong.
+
+Excluded by exact name: `1996 Ranger SVT V8 Regular Cab (Prototype)` 7.2,
+`2002 Ranger Thunderbolt SLP SuperCab` 6.5, `2021 Ranger MS-RT 2.0 EcoBlue 213
+SuperCrew 4X4` 8.7.
+
+### Verified findings
+
+- **2021 Raptor 2.0 EcoBlue SuperCrew 4X4 = 10.2.** A **1993 XLT Regular Cab =
+  8.3**, so the halo truck is **1.9s slower** than a truck 28 years older.
+- **2021 Raptor is 4.1s slower than the 2019 XL STX SuperCab at 6.1** — the
+  volume work truck of its own generation.
+- **2021 Lariat Tremor SuperCrew 4X4 = 7.0**, three-plus seconds quicker than the
+  Raptor in the same model year.
+- **2021 has the widest single-year spread in the dataset: 4.0s** (7.0 → 11.0).
+  Next: 2016 at 1.8, 1993 at 1.6. **Tightest is 2019 at 0.6.**
+- **All five diesel entries have no quarter-mile time — and they are the only
+  five such records in the whole set.** All five sit among the seven slowest.
+  This is a measurement difference, not a verdict; say so.
+- **2013 and 2016 entries are all diesel Double Cabs** (12.1, 10.1, 11.9) — the
+  global T6 truck, never sold in the US.
+- **2024 Raptor = 5.5 / 14.3**, the quickest factory Ranger in the index. That is
+  **4.7s quicker than the 2021 Raptor** and 2.8s quicker than the 1993 XLT.
+- **2024 spread is 1.1s** across four trims (5.5 / 5.9 / 6.2 / 6.6).
+- **Ten of the fourteen pre-2019 factory Rangers are quicker than the 2021
+  Raptor.**
+- **The two quickest pre-2019 entries are both excluded tuners** — SLP at 6.5 is
+  quicker than the SVT prototype at 7.2. Get that order right.
+
+### Corrections made during writing (do not undo)
+
+1. First draft said "every one of the six slowest is a diesel." **Two of the six
+   are the 1982 and 1983 trucks at 14.8.** Rewritten.
+2. First draft said "five of the six diesel entries" — **there are five diesel
+   entries total, and all five lack a quarter.** Rewritten in EN, KR and ES.
+3. First draft said "four of the six slowest are diesel." True, but it
+   undersells the finding and invites an argument about rank. Replaced with
+   "all five are among the seven slowest," which is exact.
+4. First draft said the 1993 comparison was "against the *slowest* part of the
+   Ranger's early record." **1982 and 1983 at 14.8 are slower than 1993's 8.3.**
+   Rewritten to the accurate and stronger claim: the excluded tuners are the
+   only pre-2019 entries beating 1993 by more than a second, so removing them
+   makes the comparison fair rather than generous.
+5. All six photo captions rewritten. The originals asserted model years and test
+   locations the images cannot support. Captions now describe only what is
+   visible plus figures already verified above.
+
+### Photos
+
+Six Pexels images, each title verified by `evaluate_in_page` with
+**`settle: true`** (without it the call returns only footer noise), all checked
+against the 209 previously-used IDs:
+
+| Prefix | ID | Title as published by Pexels |
+|---|---|---|
+| 01 | 16058145 | Ford Ranger Pick-up Truck |
+| 02 | 16058149 | Orange Ford Ranger in City |
+| 03 | 31124855 | Racing Ford Ranger Car |
+| 04 | 31905071 | Ford Raptor Offroad Adventure in Urban Setting |
+| 05 | 16058146 | Back View of Ford Ranger |
+| 06 | 31124853 | Off-road Ford Truck in Autumn Forest Setting |
+
+Rejected: **38970630** (a fire truck despite appearing in the Ranger search),
+**16539442** ("Red Classic Ford F-250 Ranger" — an F-250 *trim* called Ranger, a
+different vehicle), **14325401** (F-150), plus every generic non-Ford pickup in
+the results.
+
+### Constraints honoured
+
+- No price, review count or spec invented. No product table.
+- No URL slug change, no AdSense/ads.txt edit, no affiliate link.
+- Commission disclosure present on EN, KR and ES.
+
+### Length
+
+EN 1,447 words / 9 `###` / 4 tables. KR 1,290 hangul. ES 780 words.
+
+### Containment record (draft-hold build, 21 Nov 2026)
+
+Held `51-` through `61-` (11 drafts) to `/tmp/holdC/`, ran one
+`nohup python3 build.py`, restored.
+
+| Check | Result |
+|---|---|
+| clean rebuild | 50 articles, 72 sitemap urls, 51 feed items, 50 indexed |
+| `ranger-0-60` in sitemap / feed / search-index | 0 / 0 / 0 |
+| `grep -rl` all three draft slugs in `docs/` | 0 files |
+| `docs/img/photos/ranger-0-60-by-generation` | absent |
+| `git status --porcelain docs/` | empty (byte-identical to HEAD) |
+
+### Verification script
+
+`/tmp/verify61.py` — 60 assertions, **must be run from `/tmp`** (it opens
+`ford.json` by relative path). It caught the diesel-count errors above. Three of
+its own assertions were initially wrong (dict identity comparison, a reversed
+ordering, and expecting 28 rows from a parser that drops the untimed entry) — a
+failing test is not automatically an article bug. Re-read the index before
+"fixing" the article to match it.
