@@ -2657,3 +2657,88 @@ One build, `nohup ... &` as the **first** command with `$!` captured.
 five assertions and **four of the five were genuine article errors**, plus one
 was the script not knowing the Saleen exclusion. When a verifier fails, check the
 data first; do not assume the test is wrong.
+
+## Article 64 — Explorer 0-60 by generation (DRAFT)
+
+**File:** `content/articles/64-explorer-0-60-by-generation.md` — `status: draft`
+**Slug:** `explorer-0-60-by-generation` · **Commit:** `e816f5c`
+**Source:** zeroto60times Ford index, read live 21 Nov 2026
+
+### Population
+
+| Step | Count |
+|---|---|
+| Raw Explorer sections | `FORD EXPLORER` 29, `SPORT TRAC` 2, `ELECTRIC` 1 |
+| Untimed (2027 Explorer Electric, "To Be Released") | 1 |
+| Timed | 30 |
+| Tuner / prototype | 0 |
+| **Factory, used in article** | **30** |
+| Model years represented | **21** of 35 (1991–2025) |
+
+### Verified figures
+
+1991 Eddie Bauer 4X4 **10.8/17.9** · 1992 **10.5/17.8** · 1994 Limited **10.9/18.0** ·
+1995 Eddie Bauer **10.9/17.9**, XLT **11.6/18.2** · 1996 XLT V8 4X4 **8.8/16.8** ·
+1997 XLT **8.5/16.5** · 1999 XLT **8.3/16.4** · 2000 XLT 4X2 **8.3/16.2** ·
+2001 Sport **8.3/16.3**, Sport Trac **8.5/16.6** · 2002 4X4 **8.8/16.6** ·
+2006 V8 **7.9/16.2** · 2007 Sport Trac Limited **8.1/16.3** · 2011 XLT **7.6**, no quarter ·
+2012 Limited EcoBoost AWD **7.7/16.1** · 2013 Sport AWD **5.9/14.5** ·
+2016 Sport AWD **5.8** no quarter, 2.3T EcoBoost AWD **8.2/16.3**, 2.0T **9.2/16.9** ·
+2017 Platinum AWD **5.8/14.4** · 2020 ST **5.2/13.8**, XLT AWD **6.2/14.9**, XLT **6.8/15.3**,
+Hybrid Limited **7.7/15.7** · 2022 Timberline AWD **6.4/14.9** · 2023 ST-Line AWD **6.2/14.8** ·
+2025 ST **5.1/13.8**, Platinum AWD **5.9/14.5**, Active **6.1/14.7**
+
+### Derived claims (computed, not quoted)
+
+- 10.8 → 5.1 = **5.7 seconds** over **34 model years**
+- Running-best trajectory: 10.8 (1991), 10.5 (1992), 8.8 (1996), 8.5 (1997),
+  8.3 (1999), 7.9 (2006), 7.6 (2011), 5.9 (2013), 5.8 (2016), 5.2 (2020), 5.1 (2025)
+- **1996 step: −1.7** (10.5 → 8.8) · **2013 step: −1.7** (7.6 → 5.9) · 3.4 = **60%** of 5.7
+- 2016 spread 9.2 − 5.8 = **3.4** · 2020 spread 7.7 − 5.2 = **2.5** · 2025 spread 6.1 − 5.1 = **1.0**
+- Explorer ST vs ST-Line 6.2 − 5.2 = **1.0** (Focus ST vs ST-Line = **3.9**)
+- 2011 XLT 7.6 is quicker than 2020 Hybrid 7.7
+- 2002 4X4 8.8 equals 1996 V8 8.8 exactly
+
+### Corrections made before publish
+
+1. **"2.9 more arrived between 2011 and 2013" — wrong.** Running-best 7.6 → 5.9 is **1.7**.
+   The 2.9 was per-year 2012→2013 (7.7→5.9), not record-to-record. Rewrote EN/KR/ES to
+   present two symmetric 1.7 steps, which is the stronger and true framing.
+2. "1988 … 4.1-second improvement" (carried style from the Bronco piece) — not applicable
+   here; no such claim shipped.
+3. EN 1,088 words (under the 1,200 floor) and ES 422 (under 500) — expanded with the
+   2020 four-entry lineup table (all four with published quarter-miles) and the
+   2016/2020 quarter-mile contrast. No padding: both additions are index-derived.
+4. ES table for the 2016 spread was missing; added with the same three figures as EN/KR.
+
+### Photos
+
+| File | Pexels ID | Verified title |
+|---|---|---|
+| `01-18430075.jpg` | 18430075 | White Ford Explorer Car Parked on a Beach at Sunset |
+| `02-12173185.jpg` | 12173185 | Black Ford Suv on Road |
+| `03-9727536.jpg` | 9727536 | White Ford Car on Muddy Road |
+| `04-13543209.jpg` | 13543209 | Photo of SUV on Dirt Road |
+| `05-12173179.jpg` | 12173179 | Steering Wheel in a Ford Car |
+| `06-28957912.jpg` | 28957912 | Front View of Ford SUV in Erbil City Street |
+
+Every title read live via `document.title` after navigation. 04 is the only one whose
+title does not name Ford; its Pexels tag list does, and the caption does not claim a
+model year for it.
+
+### Lengths
+
+EN **1,228** words · 10 `###` · 5 tables · KR 456 words (hangul > 600) · ES **636** words
+
+### Containment
+
+Drafts 51–64 held to `/tmp/held64`, one build, drafts restored. Build reported
+`parsed 50 articles`, `sitemap: 72 urls`, `feed: 51 items`, `retired languages: 7 url(s) stubbed`.
+`git status --porcelain docs/` → **0**. All six draft slugs grep to **0** files under `docs/`.
+No Explorer image under `docs/img/photos/`.
+
+### Verification
+
+`/tmp/verify64.py` — 55 assertions, all pass. **Must be run from `/tmp`** (opens
+`ford.json` by relative path; running from the repo raises `FileNotFoundError` and
+exits 1 with an empty failure list).
