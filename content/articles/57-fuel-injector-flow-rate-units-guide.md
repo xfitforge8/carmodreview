@@ -15,7 +15,7 @@ fun_fact:
 category: Engine
 vehicle: truck
 vehicle_also: [suv]
-status: draft
+status: published
 published: 2026-11-20
 last_updated: 2026-11-20
 ---

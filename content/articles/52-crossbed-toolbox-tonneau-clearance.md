@@ -14,7 +14,7 @@ fun_fact:
   en: "**Only one listing here states its own tonneau restriction, and it is the one that does not sit at the front of the bed.** The UnderCover SwingCase note reads: *\"Some soft tonneau covers with low-hanging clamps or hard tonneaus with shock lifted assist may interfere with the SwingCase and are not compatible.\"* None of the five front-of-bed crossover boxes says anything about tonneau fitment at all."
 category: Tonneau & Bed
 vehicle: truck
-status: draft
+status: published
 published: 2026-11-19
 last_updated: 2026-11-19
 ---

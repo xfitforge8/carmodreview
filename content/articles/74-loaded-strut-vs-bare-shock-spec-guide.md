@@ -15,7 +15,7 @@ fun_fact:
 category: Suspension
 vehicle: truck
 vehicle_also: [suv, sedan, sports-car]
-status: draft
+status: published
 published: 2026-11-22
 last_updated: 2026-11-22
 ---

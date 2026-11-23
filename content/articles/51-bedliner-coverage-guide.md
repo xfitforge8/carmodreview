@@ -14,7 +14,7 @@ fun_fact:
   en: "The **$211.99** SEM kit ships as four quart bottles **80 percent filled**. The **$174.99** Summit kit ships as five quart bottles **75 percent filled**. Neither is a full gallon of coating, and both call it one gallon of product — the second component is what fills the rest."
 category: Tonneau & Bed
 vehicle: truck
-status: draft
+status: published
 published: 2026-11-19
 last_updated: 2026-11-19
 ---

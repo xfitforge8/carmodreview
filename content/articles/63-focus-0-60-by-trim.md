@@ -15,7 +15,7 @@ fun_fact:
 category: Engine
 vehicle: sports-car
 vehicle_also: [sedan, truck]
-status: draft
+status: published
 published: 2026-11-21
 last_updated: 2026-11-21
 ---
