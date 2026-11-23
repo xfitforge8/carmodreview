@@ -3905,3 +3905,94 @@ travel figures from the `P12` extended/collapsed pairs, the 4-of-4 / 3-of-8 / 0-
 ranges, the $38.00 and $27.00 gaps, exactly 12 Summit part links and 3 search links, the
 read date, absence of any torque/spring-rate/damping figure, absence of the commission
 line (AdSense only), no Silverado framing, and 5 paired photo sidecars.
+
+## Article 75 — sway bar diameter, hollow vs solid
+
+**File:** `content/articles/75-sway-bar-diameter-hollow-vs-solid.md` (status: draft)
+**Category:** Suspension | **Vehicles:** truck, suv, sports-car, sedan
+
+### Why this topic
+
+Requested as a **cornering comparison** in the format of a Korean Short ("독일 3사
+최고의 코너링은?", 1분CAR) — a head-to-head on handling. A lap-time or "which corners
+best" piece is not sourceable: nobody publishes instrumented cornering data for these
+parts, and inventing a ranking is exactly what the standing rules forbid. So the
+comparison was moved onto the hardware that decides the outcome and **does** publish
+numbers — bar diameter and construction.
+
+Keywords verified live before writing: `how to measure sway bar diameter`, `sway bar too
+stiff`, `sway bar or no sway bar`, `rear sway bar upgrade`, `hollow vs solid end links`.
+View counts: **2.6M** ("Are Aftermarket Sway Bars Worth It?"), **4.4M / 2.2M / 1.1M**
+(end-link replacement), **94K**, **88K** (Whiteline before/after), **55K**.
+
+Article 53 (`53-sway-bar-end-link-spec-guide.md`) covers end-link **length** — 8.500 in.
+Length vs 4.560 in. Sleeve Length. This piece is bar **diameter and construction**. No
+overlap.
+
+### Source
+
+Twelve `Sway Bars` listings, read **22 November 2026** from each product's own spec block
+and its own price element on the live Summit Racing site. Population from one keyword
+search (`sway bar`, **25 product links**), filtered to `Part Type = Sway Bars`. Five
+brands: QA1, Hellwig, Summit, UMI, Classic Performance. Twelve for twelve.
+
+### The finding
+
+**Two listings publish the same 1.125 in. bar as 28.58 mm and as 29.00 mm.** A second
+pair turns 1.313 in. into 33.33 mm (Summit) and 33.35 mm (Hellwig). An inch is 25.4 mm
+exactly, so 1.125 → 28.5750 and 1.313 → 33.3502. Summit's 29.00 is **+0.4250 mm** off;
+its 33.33 is −0.0202 mm off. Ten of the twelve convert within 0.01 mm; the two that do
+not are both Summit. **The millimetre figure is the one forums and autocomplete use**, so
+the unit people quote most is the one that disagrees most.
+
+Supporting findings:
+
+1. **QA1 52870 ($214.99) and QA1 52816 ($845.99) publish identical field sets** — same
+   1.250 in., hollow, 4130 chromoly, front, fixed, black. **$631.00 apart (3.94×).** The
+   published specs do not distinguish them; the difference lives in fitment data.
+2. **All four hollow bars publish no wall thickness** (0 of 4). Hollow stiffness depends
+   on outside diameter *and* wall thickness, so the catalog gives the outer number and
+   stops — even though the diameter it does publish invites the d⁴ calculation.
+3. **d⁴ stiffness ratios** computed from the published diameters: 1.000→1.375 in. is
+   **37.5% more diameter but 3.57× the stiffness**; 1.000→1.125 is 1.60×; 1.125→1.313 is
+   1.86×.
+4. Construction does not drive price: hollow spans $214.99–$845.99, solid $152.99–$717.99.
+
+### What it does not claim
+
+- No lap time, no "corners best", no handling verdict. The d⁴ ratios are labelled as
+  standard mechanics under equal material and arm length, **not** a prediction.
+- No bar rate, stiffness figure in lbs/in, wall thickness, arm length, bushing durometer
+  or torque figure — none of the twelve publishes one.
+- No CARB/EO field on any of the twelve; stated as an absence, not a ruling.
+- Twelve bars are a sample from one search page, not the category.
+
+### Lengths
+
+EN 1,418 / KR 1,066 (1,786 hangul) / ES 1,345 words. Five EN tables.
+
+### Photos
+
+`content/photos/sway-bar-diameter-hollow-vs-solid/` — 5 frames, all Pexels with sidecars:
+`01-32152042` (a sway bar bolted across the underside of a lifted truck — visually
+confirmed), `02-7019602` (mechanic under a car with a hand lamp), `03-36003974` (vernier
+caliper closed on a round bar — visually confirmed, the exact measuring action),
+`04-8985514` (car on a two-post lift), `05-40300577` (mechanic inspecting the underside).
+Captions describe only what is visible; none asserts a specific brand is shown.
+
+### Containment
+
+Frontmatter `status: draft` **25** held to `/tmp/hold75`, one build, drafts restored.
+Build: `wrote 50 articles x 1 langs`, `sitemap: 72 urls`, `feed: 51 items`,
+`redirects: 11 stub(s) (7 retired language)`. Article 75's slug greps to **0** in
+`docs/sitemap.xml` and `sway-bar-diameter` matches **0** files anywhere under `docs/`.
+
+### Verification
+
+`/tmp/verify75.py` — **153 assertions, 0 failures**. Re-derives all twelve published-mm
+deltas from the inch column (catching a prose slip on the first run: the solid-bar
+diameter list omitted CPP7423's 1.250 in., corrected in all three languages), the
+10-consistent / 2-inconsistent split, the hollow/solid price ranges, the $631.00 QA1 gap
+plus a check that the pair shares every field but price, all five d⁴ ratios, the 12 part
+links and 1 search link, the read date, the absences (rate, wall thickness, torque, EO),
+and 5 paired photo sidecars.
