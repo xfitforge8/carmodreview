@@ -3801,3 +3801,107 @@ ending in a period (`**3.8× more per nut.**`) defeated substring matches writte
 one, and `load rating` / `stud engagement` were banned as bare substrings while appearing
 legitimately in the sentence declaring them absent. Replaced with numeric-adjacency
 regexes, the same fix applied to article 71's CARB check.
+
+---
+
+## Article 74 — loaded strut vs bare shock spec guide
+
+**File:** `content/articles/74-loaded-strut-vs-bare-shock-spec-guide.md` (status: draft)
+**Category:** Suspension | **Vehicles:** truck, suv, sedan, sports-car
+
+### Why this topic
+
+Chosen from live demand after the standing queue's five items proved already published
+(25, 26, 28, 30, 31 — all `status: published`). YouTube view counts read live:
+**3.6M** ("Why Not to Buy a Cheap Quick Strut Assembly"), **331K** (Monroe Quick-Strut
+installation tips), **226K** (Monroe Quick-Strut complete assembly), **210K**
+("I REFUSE TO INSTALL THESE AS A PROFESSIONAL MECHANIC"), **181K** (Corolla strut
+replacement). Autocomplete cluster: `shocks and struts`, `shocks and struts vs coilovers`,
+`shocks and struts replacement`, `quick strut assembly`.
+
+This is a **spec-forensics** piece in the same family as 72 (U-joints) and 73 (lug nuts),
+and the first Suspension entry in it. Article 70 covers pinion-angle shims; nothing on
+the site covered dampers at all.
+
+### Source
+
+Twelve `Shocks and Struts` listings, read **22 November 2026** from each product's own
+spec block and its own price element on the live Summit Racing site. Population from
+three keyword searches: `quick strut assembly` (28 links), `kyb excel-g strut` (25),
+`bilstein 5100 shock` (25).
+
+| Part | Type | Price | Extended | Collapsed | Boot |
+|---|---|---|---|---|---|
+| KYB 343127 | bare | $37.99 | 13.58 | 8.66 | No |
+| KYB 236001 | bare | $69.99 | 19.65 | 12.87 | No |
+| SUM-SA11081 | loaded | $75.99 | — | — | Yes |
+| KYB 3350090 | bare | $96.99 | 19.36 | 13.19 | No |
+| SUM-SA15180 | loaded | $97.99 | — | — | Yes |
+| Monroe 171347L | loaded | $104.99 | 17.93 | 13.62 | Yes |
+| SUM-SA11071 | loaded | $109.99 | — | — | Yes |
+| Bilstein 24-185776 | bare | $123.99 | 24.37 | 14.88 | Yes |
+| Monroe 172248 | loaded | $128.99 | 24.98 | 19.83 | Yes |
+| Monroe 172292 | loaded | $131.99 | 21.19 | 15.20 | **No** |
+| Monroe 272729 | loaded | $132.99 | — | — | Yes |
+| Monroe 172949 | loaded | $155.99 | — | — | Yes |
+
+### The finding
+
+**The expensive part publishes less.** All 4 bare shocks publish extended *and*
+collapsed length; only 3 of 8 loaded assemblies publish either. Same for mounts: 3 of 4
+bare publish an upper mount, **0 of 8** loaded do.
+
+Monroe's own Quick-Strut line rules out "brand house style" — it splits 3 publish / 2 not,
+and the two silent ones are the $132.99 and the **$155.99**, the dearest part in the set.
+The $128.99 172248, $27.00 cheaper, publishes both numbers.
+
+Travel (extended − collapsed), computed from two published fields, runs 4.31 in. (Monroe
+171347L) to **9.49 in. (Bilstein 24-185776)** — a 5.18 in. spread, more than double. On
+five of eight loaded assemblies that comparison cannot be run at all.
+
+### Correction caught before commit
+
+My first draft claimed boot inclusion *did* split by type — "every one of the eight reads
+Boot Included: Yes. Every bare shock reads No." Both halves are false. The $131.99 Monroe
+172292 is loaded and reads `No`; the bare Bilstein reads `Yes`. Rewritten in all three
+languages to state the real rule: boot inclusion is the one field that does **not** follow
+part type, and 7/8 loaded vs 3/4 bare is the accurate count. `/tmp/verify74.py` now
+asserts both counts and bans the two wrong phrases.
+
+### What the article does not claim
+
+- No spring rate, damping force, gas pressure, installed height or torque figure is
+  quoted — none of the twelve listings publishes one.
+- No torque figure at all: torque belongs to the vehicle, not the damper.
+- No claim twelve parts represent the category; three search pages were read.
+- No CARB/EO field exists on any of the twelve; stated as an absence, not a ruling.
+
+### Lengths
+
+EN 1,322 / KR 955 (1,734 hangul) / ES 1,169 words. Three EN tables.
+
+### Photos
+
+`content/photos/loaded-strut-vs-bare-shock-spec-guide/` — 5 frames, all Pexels with
+sidecars: `01-34357291` (a shock and its coil spring separated on a bench — the exact
+step a quick strut removes), `02-8986137` (underside of a car on a two-post lift),
+`03-34277924` (custom suspension assembly on a workshop floor), `04-13393008` (bare coil
+spring on fabric), `05-9562265` (single coil spring). Captions describe only what is
+visible; none asserts a specific brand is shown.
+
+### Containment
+
+Frontmatter `status: draft` **24** held to `/tmp/hold`, one build, drafts restored.
+Build: `wrote 50 articles x 1 langs`, `sitemap: 72 urls`, `feed: 51 items`,
+`redirects: 11 stub(s) (7 retired language)`. Article 74's slug greps to **0** in
+`docs/sitemap.xml`; `docs/suspension/loaded-strut-vs-bare-shock-spec-guide.html` does
+**not** exist. 0 leaked fragments across all `docs/**/*.html`.
+
+### Verification
+
+`/tmp/verify74.py` — **149 assertions, 0 failures** on first run. Re-derives all seven
+travel figures from the `P12` extended/collapsed pairs, the 4-of-4 / 3-of-8 / 0-of-8 /
+3-of-4 / 2-of-4 field-presence rules, the 7-of-8 and 3-of-4 boot counts, both price
+ranges, the $38.00 and $27.00 gaps, exactly 12 Summit part links and 3 search links, the
+read date, absence of any torque/spring-rate/damping figure, absence of the commission
+line (AdSense only), no Silverado framing, and 5 paired photo sidecars.
