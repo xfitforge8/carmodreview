@@ -25,6 +25,10 @@ PHOTO_ROOT = os.path.join(SRC, 'photos')
 # listing's buy box, rather than a component illustration distributed through
 # the prose. See product_photos.py.
 PRODUCT_ROOT = os.path.join(SRC, 'products')
+# One JSON record per article that embeds a third-party video, plus the poster
+# still beside it. Separate from photos/ because a video is credited to a named
+# channel and carries a source URL that a photograph does not.
+VIDEO_ROOT = os.path.join(SRC, 'videos')
 DOMAIN = 'https://carmodreview.com'
 
 # What each generated static page is rendered FROM, so its sitemap <lastmod>
@@ -214,6 +218,7 @@ from photos import (inject_photos, find_photos, photo_html, category_photo,
                     CATEGORY_SOURCE)
 import product_photos
 import vehicles
+import videos
 
 # ───────────────────────────────────────────────────── analytics (Cloudflare)
 # Cloudflare Web Analytics: cookieless, collects no personal data, no consent
@@ -1700,6 +1705,10 @@ def build():
         shutil.copytree(social_pub, os.path.join(OUT, 'social'))
     # photo width/height must describe the resized file the browser fetches
     photos.configure(PHOTO_ROOT, os.path.join(OUT, 'img', 'photos'))
+    # Video posters are served whole rather than through the photo pipeline:
+    # photos.py caps height at 620px for portrait photography, which would
+    # letterbox a 16:9 still into a box it does not fit.
+    videos.configure(VIDEO_ROOT, os.path.join(OUT, 'video'))
 
     # keep the hand-written assets that aren't generated
     shutil.copy(os.path.join(SRC, '..', 'docs', 'CNAME'), os.path.join(OUT, 'CNAME')) \
@@ -1977,6 +1986,12 @@ def build():
             art_html = md2html(inner, rel)
             art_html = inject_photos(art_html, slug, code, rel,
                                      find_photos(PHOTO_ROOT, slug))
+            # After the photographs, so the video lands below them rather than
+            # pushing the hero further down the page.
+            vid = videos.find_video(slug)
+            if vid:
+                videos.publish_poster(slug, vid)
+                art_html = videos.inject_video(art_html, slug, code, rel, vid)
             # Product shots go into the buy boxes, after the body photographs.
             # Order matters only in that both split the same html; running the
             # product pass second means it sees the body html already settled.
@@ -1994,6 +2009,8 @@ def build():
             body_html.append(build_topics(code, rel, art_html, cat, catlabel, title))
             body_html.append(build_related(code, rel, sidebar_entries, slug, cat))
             body_html.append(build_share(code, altmap[code], title))
+            # Only pages that actually carry a video pay for the loader.
+            body_html.append(videos.loader_html(bool(vid)))
 
             canon = altmap[code]
             shots = find_photos(PHOTO_ROOT, slug)

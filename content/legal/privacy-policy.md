@@ -18,6 +18,9 @@ This policy explains what information CarModReview ("we", "us") collects, why, a
 - **Essential** — site functionality, security, remembering preferences.
 - **Advertising** — serving and measuring the ads that fund the site (Google AdSense).
 
+No cookie is set by an embedded video unless you press play on it; see
+[Embedded videos](#embedded-videos) below.
+
 We do not run a third-party analytics service such as Google Analytics. Traffic is
 counted by our hosting provider's own measurement, which uses a first-party request
 and sets no advertising cookie.
@@ -31,6 +34,20 @@ Google's use of advertising cookies enables it and its partners to serve ads to 
 Third parties that may set cookies through this site are Google (AdSense) and the
 advertising partners Google works with. We do not control these cookies and do not
 receive your personal data from them — we receive aggregate reports only.
+
+<h3 id="embedded-videos">Embedded videos</h3>
+
+Some guides include a video made by another publisher and credited to them. **No
+video loads until you click it.** Until you do, the page shows a still image served
+from this site, and nothing is requested from YouTube — no script, no cookie, no
+data about you.
+
+When you click, the video loads in a frame from `youtube-nocookie.com`, which does
+not set advertising cookies on playback. YouTube does receive your IP address, your
+browser details and the page you came from at that point, because it has to in order
+to send the video, and its own privacy policy governs what it does with them. If you
+never click, none of that happens. We do not embed video anywhere it cannot be
+declined in this way.
 
 ### How we use information
 
@@ -251,6 +268,9 @@ Esta política explica qué información recopila CarModReview ("nosotros"), por
 - **Esenciales** — funcionalidad del sitio, seguridad, recordar preferencias.
 - **Publicidad** — servir y medir los anuncios que financian el sitio (Google AdSense).
 
+Ningún vídeo incrustado instala cookies a menos que usted pulse reproducir; véase
+[Vídeos incrustados](#embedded-videos) más abajo.
+
 No utilizamos ningún servicio de analítica de terceros como Google Analytics. El tráfico
 se cuenta con la medición propia de nuestro proveedor de alojamiento, que emplea una
 petición de primer dominio y no instala cookies publicitarias.
@@ -262,6 +282,12 @@ Este sitio se sostiene con publicidad servida a través de Google AdSense. Googl
 El uso de cookies publicitarias por parte de Google permite que Google y sus socios le sirvan anuncios basados en su visita a este sitio y/o a otros sitios de internet. Puede desactivar la publicidad personalizada en la Configuración de anuncios de Google, y puede desactivar el uso de cookies de un proveedor externo para publicidad personalizada en aboutads.info.
 
 Los terceros que pueden establecer cookies a través de este sitio son Google (AdSense) y los socios publicitarios con los que trabaja Google. No controlamos estas cookies y no recibimos sus datos personales a través de ellas: solo recibimos informes agregados.
+
+<h3 id="embedded-videos">Vídeos incrustados</h3>
+
+Algunas guías incluyen un vídeo realizado por otro medio, con su autoría indicada. **Ningún vídeo se carga hasta que usted hace clic.** Hasta ese momento la página muestra una imagen fija servida desde este sitio y no se solicita nada a YouTube: ni script, ni cookie, ni dato alguno sobre usted.
+
+Al hacer clic, el vídeo se carga en un marco de `youtube-nocookie.com`, que no instala cookies publicitarias durante la reproducción. En ese momento YouTube sí recibe su dirección IP, los datos de su navegador y la página desde la que llegó, porque los necesita para enviar el vídeo, y su propia política de privacidad rige lo que hace con ellos. Si usted no hace clic, nada de eso ocurre. No incrustamos vídeos de ninguna otra forma que no pueda rechazarse así.
 
 ### Cómo utilizamos la información
 

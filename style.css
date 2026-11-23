@@ -990,6 +990,121 @@ footer p { margin: 0 0 10px; }
 /* a figure that sits directly under the dek, before the first section */
 .fig--lede { margin-top: 8px; }
 
+/* ---------- video (click-to-load) ---------- */
+
+/* Nothing here loads a third-party frame until the reader asks for one. The
+   frame is sized from the still's own 16:9 ratio with padding-top, so the box
+   is the right height before the poster decodes and does not shift when the
+   iframe replaces it. */
+.video-frame {
+  position: relative;
+  width: 100%;
+  padding-top: 56.25%;
+  background: #000;
+  border-radius: 3px;
+  overflow: hidden;
+}
+
+.video-load {
+  position: absolute;
+  inset: 0;
+  display: block;
+  width: 100%;
+  height: 100%;
+  padding: 0;
+  border: 0;
+  background: none;
+  cursor: pointer;
+  font: inherit;
+  color: #fff;
+}
+
+.video-load img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border: 0;
+  border-radius: 0;
+  max-height: none;
+}
+
+/* The scrim exists so the title bar stays legible over any still, including
+   the bright white backgrounds most car thumbnails use. */
+.video-load::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(to top, rgba(0, 0, 0, .62) 0%, rgba(0, 0, 0, 0) 42%);
+  pointer-events: none;
+}
+
+.video-load:hover img,
+.video-load:focus-visible img { opacity: .92; }
+
+.video-load:focus-visible { outline: 3px solid var(--rust); outline-offset: -3px; }
+
+.video-play {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  z-index: 1;
+  width: 68px;
+  height: 48px;
+  filter: drop-shadow(0 2px 10px rgba(0, 0, 0, .5));
+  transition: transform .15s ease;
+}
+
+.video-load:hover .video-play { transform: translate(-50%, -50%) scale(1.08); }
+
+.video-play svg { display: block; width: 100%; height: 100%; }
+
+.video-bar {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  z-index: 1;
+  display: block;
+  padding: 14px 16px 12px;
+  text-align: left;
+  font-family: var(--sans);
+}
+
+.video-title {
+  display: block;
+  font-size: 14px;
+  font-weight: 700;
+  line-height: 1.35;
+  text-shadow: 0 1px 3px rgba(0, 0, 0, .7);
+}
+
+.video-chan {
+  display: block;
+  margin-top: 2px;
+  font-size: 12px;
+  opacity: .85;
+  text-shadow: 0 1px 3px rgba(0, 0, 0, .7);
+}
+
+.video-iframe {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  border: 0;
+}
+
+.video-noscript { position: absolute; inset: auto 12px 12px; margin: 0; color: #fff; }
+
+.fig--video figcaption { padding: 9px 2px 0; }
+
+@media (max-width: 560px) {
+  .video-play { width: 54px; height: 38px; }
+  .video-title { font-size: 13px; }
+}
+
 @media (max-width: 560px) {
   .fig--diagram { padding: 8px 8px 0; }
   .fig figcaption { font-size: 12.5px; }
