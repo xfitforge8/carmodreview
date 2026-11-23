@@ -3677,3 +3677,127 @@ section order; `status: draft`; the two exclusion `Part Type` values and the thr
 excluded parts; exactly 7 Summit part links and the read date; absence of torque,
 load-rating and CARB-EO invention; absence of the commission line (AdSense only); no
 Silverado framing; 5 photos with 5 paired sidecars.
+
+---
+
+## Article 73 — Seat style decides which lug nut spec rows exist at all (DRAFT)
+
+**File:** `content/articles/73-lug-nut-seat-style-spec-guide.md`
+**Slug:** `lug-nut-seat-style-spec-guide` · **Category:** Wheels & Tires · **Vehicle:** truck (+suv, sports-car, sedan)
+**Status:** draft · **Date:** 2026-11-22
+
+### Why this topic
+
+**The standing queue was checked first and is entirely stale.** Items 1-5 map to
+articles that are all `status: published` — 25, 26, 28, 30, 31 — so there was nothing
+to write from it. Under the standing "continue making content" authorization this
+topic was generated from live demand instead.
+
+Chosen for a genuine blank slate: `grep -ril` across all 72 existing articles returned
+**0** for `thread pitch`, `conical seat` and `acorn`, and **1** for `lug nut` (a passing
+mention in `04-wheels-buying-guide`).
+
+Demand read live via YouTube autocomplete and result view counts:
+
+| Query | Evidence |
+|---|---|
+| `lug nut torque` | autocomplete: `lug nut torque specs`, `...torque wrench`, `...torque multiplier`, `...torque sticks`, `...torque specs chevy silverado 1500` |
+| `lug nut seat types` | 292K, 246K, 47K, 46K, 42K views on top results |
+| `conical vs ball seat lug nuts` | 49K, 9.3K, 9.2K views |
+
+### Source
+
+Nine parts, each read live off **its own** Summit Racing listing on **22 November
+2026** — the spec block and that part's own price element. Population from two keyword
+searches, `lug nut set` and `shank lug nut`, **26 product links each**.
+
+| Part | Price | Set | Thread | Seat | Conical type | OAL | Shank L/D | Washer | Wrench |
+|---|---|---|---|---|---|---|---|---|---|
+| MR 5350K5 | $20.99 | 20 | 1/2-20 | Conical 60° | Bulge | 0.87 | — | No | 3/4 in. / 19 mm |
+| MR 5358K5 | $20.99 | 20 | 9/16-18 | Conical 60° | Bulge | 0.87 | — | No | 3/4 in. / 19 mm |
+| MR 5450K5 | $27.99 | 20 | 1/2-20 | Conical 60° | Bulge | 1.42 | — | No | 3/4 in. / 19 mm |
+| Summit SUM-755564 | $36.99 | 20 | 1/2-20 | Conical 60° | Bulge | 1.38 | — | No | 3/4 or 13/16 in. |
+| McGard 64000 | $15.99 | 4 | 1/2-20 | Conical 60° | Standard | 1.50 | — | No | 13/16 in. |
+| McGard 64073 | $28.99 | 4 | M14×1.5 | Conical 60° | Bulge | 1.64 | — | No | 22 mm only |
+| Cragar A-27802-4 | $15.99 | 4 | 7/16-20 | **ET/Ultra conical 60° with shank** | **Standard with shank** | **—** | 0.30 / 0.62 | No | 3/4 in. |
+| Weld 601-1426 | $22.99 | 4 | 1/2-20 | **Shank** | **—** | **—** | 1.38 / 0.69 | **Yes** | 13/16 in. |
+| MR 5096PK8 | $95.99 | 32 | M14×2.0 | **Shank** | **—** | **—** | **—** | **Yes** | **—** |
+
+### The finding
+
+**The seat style field gates which other fields exist.** Across all nine, the split is
+not approximate:
+
+| Seat | Parts | Publishes conical type | Publishes OAL | Washer included |
+|---|---|---|---|---|
+| Conical 60° | 6 | **6 of 6** | **6 of 6** | **No on 6 of 6** |
+| Shank | 2 | **0 of 2** | **0 of 2** | **Yes on 2 of 2** |
+
+**No row publishes both an overall length and a shank dimension.** A conical nut seats
+on a 60-degree taper, so overall length is a real dimension; a shank nut seats on a
+straight bore with a captive washer, so shank length and diameter are the dimensions
+that matter and overall length is not the spec. The field set follows the geometry —
+so comparing the two families on overall length compares a number to a blank, and the
+blank is a different part, not a missing measurement.
+
+The Cragar is the hybrid that proves the rule: seat `ET/Ultra conical 60° with shank`,
+conical type `Standard with shank`, publishes shank 0.30/0.62, publishes **no** OAL.
+
+Second finding — **set price and unit price rank two parts almost opposite ways.** Both
+1/2-20, conical 60°, steel, chrome, 6-point: McGard 64000 at **$15.99 for 4 = $4.00 a
+nut**; MR 5350K5 at **$20.99 for 20 = $1.05 a nut**. The cheaper purchase at the till
+costs **3.8× more per nut** — 1.31× the price for 5× the count. Across all nine the
+per-nut spread is **$1.05 to $7.25 ($6.20, 6.9×)** while set prices run $15.99 to
+$95.99. The **$95.99 set of 32 is $3.00/nut, cheaper per nut than the $15.99 set of
+four at $4.00** — different thread and seat, so it will not fit the same vehicle.
+
+Third: two MR sets share thread, seat, conical type, material, colour, head and wrench
+size, differing in overall length (0.87 vs 1.42 in.) and price ($20.99 vs $27.99). The
+**$20.99 one is the open-end design** — $7.00 for a through-hole.
+
+### What the article does not claim
+
+- **Not** that nine parts represent the category — two pages of 26 links were read.
+- **No torque figure anywhere,** because torque belongs to the vehicle, not the nut, and
+  none of the nine listings publishes one. The verifier fails on any `ft-lb`/`Nm` match.
+- **"Not published" means the field is absent from the listing** — not zero, not inferred
+  from the seat style.
+- **No load rating, tensile or material grade,** because no listing publishes one.
+- **No CARB claim** beyond an absence: none of the nine carries a CARB or EO field.
+
+### Lengths
+
+EN **1,420** · KR **976** (1,651 hangul) · ES **1,227**. 15 `###` subheads, 7 tables.
+
+### Photos
+
+`content/photos/lug-nut-seat-style-spec-guide/` — five frames, each **downloaded and
+opened** before captioning: `01-4062370` (polished five-spoke wheel with five fasteners
+visible), `02-6503529` (steel wheel, lug holes with bare-metal counterbores), `03-28867253`
+(bins of loose hardware-store bolts), `04-35612803` (dark multi-spoke alloy, fasteners set
+deep between spokes), `05-5086485` (chrome wheel on a blue car). Pexels has no lug-nut
+product photography; no caption claims a specific nut is shown.
+
+### Containment
+
+Drafts selected by frontmatter `status != published` reading **the whole file** (**23**
+files, 51-73), one build, drafts restored. Build: `wrote 50 articles x 1 langs`,
+`sitemap: 72 urls`, `feed: 51 items`, `redirects: 11 stub(s) (7 retired language)`.
+All 23 draft slugs grep to **0** in `docs/sitemap.xml`, **0** draft HTML pages exist in
+`docs/`, and `git status --porcelain docs` → **0**.
+
+### Verification
+
+`/tmp/verify73.py` — **132 assertions, 0 failures**. It re-derives every per-nut figure
+and ratio from a `P9` table of the nine verified rows: the 3.81× unit ratio, the 1.31×
+price / 5× count relation, the $6.20 and 6.9× spread, the $3.00 vs $4.00 inversion, and
+the 6-of-6 / 0-of-2 field-presence rule. Also covers the no-row-has-both rule, exactly
+9 Summit part links, the read date, absence of any torque/load/tensile figure, absence
+of the commission line (AdSense only), no Silverado framing, and 5 paired photo
+sidecars.
+
+**Verifier bug fixed this run:** six false failures, all checker error — bold spans
+ending in a period (`**3.8× more per nut.**`) defeated substring matches written without
+one, and `load rating` / `stud engagement` were banned as bare substrings while appearing
+legitimately in the sentence declaring them absent. Replaced with numeric-adjacency
+regexes, the same fix applied to article 71's CARB check.
