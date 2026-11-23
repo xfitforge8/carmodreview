@@ -1,6 +1,6 @@
 # Privacy Policy / 개인정보 처리방침 / Política de Privacidad
 
-**Last updated: November 4, 2026**
+**Last updated: November 22, 2026**
 
 ---
 
@@ -14,10 +14,13 @@ This policy explains what information CarModReview ("we", "us") collects, why, a
 
 **Information collected automatically.** Like most websites, our hosting provider and analytics tools record standard technical data: IP address (often truncated or anonymized), browser type, device type, operating system, referring URL, pages visited, and time spent. This is aggregate data used to understand traffic and improve the site.
 
-**Cookies.** We use cookies and similar technologies for three purposes:
+**Cookies.** We use cookies and similar technologies for two purposes:
 - **Essential** — site functionality, security, remembering preferences.
-- **Analytics** — understanding which pages are useful (e.g., Google Analytics).
 - **Advertising** — serving and measuring the ads that fund the site (Google AdSense).
+
+We do not run a third-party analytics service such as Google Analytics. Traffic is
+counted by our hosting provider's own measurement, which uses a first-party request
+and sets no advertising cookie.
 
 ### Advertising and third-party cookies
 
@@ -25,7 +28,9 @@ This site is supported by advertising delivered through Google AdSense. Google a
 
 Google's use of advertising cookies enables it and its partners to serve ads to you based on your visit to this site and/or other sites on the internet. You can opt out of personalised advertising by visiting Google's Ads Settings, and you can opt out of a third-party vendor's use of cookies for personalised advertising at aboutads.info.
 
-Third parties that may set cookies through this site include Google (Analytics and AdSense) and the advertising partners Google works with. We do not control these cookies and do not receive your personal data from them — we receive aggregate reports only.
+Third parties that may set cookies through this site are Google (AdSense) and the
+advertising partners Google works with. We do not control these cookies and do not
+receive your personal data from them — we receive aggregate reports only.
 
 ### How we use information
 
@@ -49,7 +54,7 @@ Depending on where you live, you may have the right to:
 
 **California residents (CCPA/CPRA):** You have the right to know what personal information is collected, to request deletion, and to opt out of the sale or sharing of personal information. We do not sell personal information.
 
-**EU/UK residents (GDPR/UK GDPR):** Our lawful bases for processing are legitimate interest (site operation, analytics) and consent (non-essential cookies). You may withdraw consent at any time through the cookie banner or your browser settings.
+**EU/UK residents (GDPR/UK GDPR):** Our lawful bases for processing are legitimate interest (site operation and aggregate traffic measurement) and consent (advertising cookies). You may withdraw consent at any time through your browser settings or by blocking third-party cookies for this site.
 
 **South Korea (PIPA):** You may request access to, correction of, or deletion of your personal information at any time.
 
@@ -124,12 +129,15 @@ We may update this policy. Material changes will be noted with a revised "last u
 
 **귀하가 제공하는 정보.** 이메일로 문의하시거나 양식을 제출하시면, 귀하가 보낸 내용을 받습니다. 일반적으로 이름, 이메일 주소, 메시지 내용입니다.
 
-**자동으로 수집되는 정보.** 대부분의 웹사이트와 마찬가지로, 호스팅 제공업체와 분석 도구가 표준 기술 데이터를 기록합니다. IP 주소(대개 축약 또는 익명화), 브라우저 종류, 기기 종류, 운영체제, 유입 경로, 방문 페이지, 체류 시간입니다. 이는 트래픽을 파악하고 사이트를 개선하기 위한 집계 데이터입니다.
+**자동으로 수집되는 정보.** 대부분의 웹사이트와 마찬가지로, 호스팅 제공업체가 표준 기술 데이터를 기록합니다. IP 주소(대개 축약 또는 익명화), 브라우저 종류, 기기 종류, 운영체제, 유입 경로, 방문 페이지, 체류 시간입니다. 이는 트래픽을 파악하고 사이트를 개선하기 위한 집계 데이터입니다.
 
-**쿠키.** 당사는 세 가지 목적으로 쿠키 및 유사 기술을 사용합니다.
+**쿠키.** 당사는 두 가지 목적으로 쿠키 및 유사 기술을 사용합니다.
 - **필수** — 사이트 기능, 보안, 설정 기억
-- **분석** — 어떤 페이지가 유용한지 파악 (예: Google Analytics)
 - **광고** — 사이트를 운영하는 광고의 게재 및 측정 (Google AdSense)
+
+당사는 Google Analytics와 같은 제3자 분석 서비스를 운영하지 않습니다. 트래픽은 호스팅
+제공업체 자체 측정 방식으로 집계되며, 이는 자사 도메인 요청을 사용하고 광고 쿠키를
+설정하지 않습니다.
 
 ### 광고 및 제3자 쿠키
 
@@ -137,7 +145,7 @@ We may update this policy. Material changes will be noted with a revised "last u
 
 Google의 광고 쿠키 사용을 통해 Google과 파트너는 본 사이트 및/또는 인터넷의 다른 사이트 방문 기록을 기반으로 광고를 게재할 수 있습니다. Google 광고 설정에서 맞춤 광고를 거부할 수 있으며, aboutads.info에서 제3자 공급업체의 맞춤 광고 쿠키 사용을 거부할 수 있습니다.
 
-본 사이트를 통해 쿠키를 설정할 수 있는 제3자는 Google(Analytics 및 AdSense)과 Google이 협력하는 광고 파트너를 포함합니다. 당사는 이 쿠키를 통제하지 않으며, 이를 통해 귀하의 개인정보를 제공받지 않습니다. 당사가 받는 것은 집계 보고서뿐입니다.
+본 사이트를 통해 쿠키를 설정할 수 있는 제3자는 Google(AdSense)과 Google이 협력하는 광고 파트너입니다. 당사는 이 쿠키를 통제하지 않으며, 이를 통해 귀하의 개인정보를 제공받지 않습니다. 당사가 받는 것은 집계 보고서뿐입니다.
 
 ### 정보 이용 목적
 
@@ -161,7 +169,9 @@ Google의 광고 쿠키 사용을 통해 Google과 파트너는 본 사이트 �
 
 **캘리포니아 거주자(CCPA/CPRA):** 수집되는 개인정보의 내용을 알 권리, 삭제를 요청할 권리, 개인정보의 판매 또는 공유를 거부할 권리가 있습니다. 당사는 개인정보를 판매하지 않습니다.
 
-**EU/영국 거주자(GDPR/UK GDPR):** 처리의 적법 근거는 정당한 이익(사이트 운영, 분석)과 동의(비필수 쿠키)입니다. 쿠키 배너 또는 브라우저 설정을 통해 언제든지 동의를 철회할 수 있습니다.
+**EU/영국 거주자(GDPR/UK GDPR):** 처리의 적법 근거는 정당한 이익(사이트 운영 및
+집계 트래픽 측정)과 동의(광고 쿠키)입니다. 브라우저 설정에서 또는 본 사이트의 제3자
+쿠키를 차단하여 언제든지 동의를 철회할 수 있습니다.
 
 **대한민국 거주자(개인정보 보호법):** 언제든지 개인정보의 열람, 정정, 삭제를 요청할 수 있습니다.
 
@@ -180,7 +190,7 @@ Google의 광고 쿠키 사용을 통해 Google과 파트너는 본 사이트 �
 
 **남아 있는 정보.** 게시물이 올라갔다는 사실은 인스타그램 앱에서 게시한 경우와
 마찬가지로 Meta에 기록되며, 해당 기록은 본 방침이 아니라 Meta의 개인정보처리방침의
-적용을 받습니다. 이와 별개로 웹 호스트와 분석 도구에는 위에 설명한 통상적인 기술
+적용을 받습니다. 이와 별개로 웹 호스트에는 위에 설명한 통상적인 기술
 로그(IP 주소, 브라우저, 방문 페이지)가 남지만, 이는 페이스북·인스타그램 신원과
 연결되지 않습니다.
 
@@ -235,12 +245,15 @@ Esta política explica qué información recopila CarModReview ("nosotros"), por
 
 **Información que usted nos proporciona.** Si nos contacta por correo electrónico o envía un formulario, recibimos lo que usted envía: normalmente su nombre, dirección de correo y mensaje.
 
-**Información recopilada automáticamente.** Como la mayoría de los sitios web, nuestro proveedor de alojamiento y las herramientas de analítica registran datos técnicos estándar: dirección IP (a menudo truncada o anonimizada), tipo de navegador, tipo de dispositivo, sistema operativo, URL de referencia, páginas visitadas y tiempo de permanencia. Son datos agregados para entender el tráfico y mejorar el sitio.
+**Información recopilada automáticamente.** Como la mayoría de los sitios web, nuestro proveedor de alojamiento registra datos técnicos estándar: dirección IP (a menudo truncada o anonimizada), tipo de navegador, tipo de dispositivo, sistema operativo, URL de referencia, páginas visitadas y tiempo de permanencia. Son datos agregados para entender el tráfico y mejorar el sitio.
 
-**Cookies.** Utilizamos cookies y tecnologías similares con tres fines:
+**Cookies.** Utilizamos cookies y tecnologías similares con dos fines:
 - **Esenciales** — funcionalidad del sitio, seguridad, recordar preferencias.
-- **Analíticas** — entender qué páginas resultan útiles (p. ej., Google Analytics).
 - **Publicidad** — servir y medir los anuncios que financian el sitio (Google AdSense).
+
+No utilizamos ningún servicio de analítica de terceros como Google Analytics. El tráfico
+se cuenta con la medición propia de nuestro proveedor de alojamiento, que emplea una
+petición de primer dominio y no instala cookies publicitarias.
 
 ### Cookies publicitarias y de terceros
 
@@ -248,7 +261,7 @@ Este sitio se sostiene con publicidad servida a través de Google AdSense. Googl
 
 El uso de cookies publicitarias por parte de Google permite que Google y sus socios le sirvan anuncios basados en su visita a este sitio y/o a otros sitios de internet. Puede desactivar la publicidad personalizada en la Configuración de anuncios de Google, y puede desactivar el uso de cookies de un proveedor externo para publicidad personalizada en aboutads.info.
 
-Los terceros que pueden establecer cookies a través de este sitio incluyen Google (Analytics y AdSense) y los socios publicitarios con los que trabaja Google. No controlamos estas cookies y no recibimos sus datos personales a través de ellas: solo recibimos informes agregados.
+Los terceros que pueden establecer cookies a través de este sitio son Google (AdSense) y los socios publicitarios con los que trabaja Google. No controlamos estas cookies y no recibimos sus datos personales a través de ellas: solo recibimos informes agregados.
 
 ### Cómo utilizamos la información
 
@@ -272,7 +285,7 @@ Según su lugar de residencia, puede tener derecho a:
 
 **Residentes de California (CCPA/CPRA):** Tiene derecho a saber qué información personal se recopila, a solicitar su eliminación y a optar por no participar en la venta o el intercambio de información personal. No vendemos información personal.
 
-**Residentes de la UE/Reino Unido (RGPD/RGPD del Reino Unido):** Nuestras bases legales para el tratamiento son el interés legítimo (operación del sitio, analítica) y el consentimiento (cookies no esenciales). Puede retirar su consentimiento en cualquier momento mediante el banner de cookies o la configuración de su navegador.
+**Residentes de la UE/Reino Unido (RGPD/RGPD del Reino Unido):** Nuestras bases legales para el tratamiento son el interés legítimo (operación del sitio y medición agregada del tráfico) y el consentimiento (cookies publicitarias). Puede retirar su consentimiento en cualquier momento desde la configuración de su navegador o bloqueando las cookies de terceros para este sitio.
 
 **Corea del Sur (PIPA):** Puede solicitar el acceso, la corrección o la eliminación de su información personal en cualquier momento.
 
@@ -292,7 +305,7 @@ que eliminar, porque no se crea ninguno.
 **Qué información permanece.** Meta registra que se publicó una publicación, igual que
 si se hubiera publicado desde la app de Instagram, y ese registro se rige por la
 política de privacidad de Meta y no por esta. Por separado, nuestro proveedor de
-alojamiento y las herramientas de analítica conservan los registros técnicos habituales
+alojamiento conservan los registros técnicos habituales
 descritos más arriba —dirección IP, navegador, páginas visitadas—, que no están
 vinculados a ninguna identidad de Facebook o Instagram.
 

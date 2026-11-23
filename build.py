@@ -725,6 +725,12 @@ def resolve_links(html_text, rel=''):
 
 
 def md2html(text, rel=''):
+    # Python-Markdown accepts '#word' and '#1 word' at the start of a line as headings,
+    # where CommonMark requires the space and treats them as text. Prose that begins a
+    # line with a part number therefore renders as a stray <h1> -- article 23 had
+    # '#1 main bearing ...' come out as a second page heading. Escape the hash on any
+    # line-initial run that a real heading cannot use (i.e. not followed by a space).
+    text = re.sub(r'^(#{1,6})(?=[^\s#])', r'\\\1', text, flags=re.M)
     out = markdown.markdown(
         text,
         extensions=['extra', 'sane_lists', 'smarty'],

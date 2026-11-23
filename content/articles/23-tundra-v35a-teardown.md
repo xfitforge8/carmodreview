@@ -98,9 +98,9 @@ There are three NHTSA campaigns on this engine, each expanding the last:
 
 All three describe manufacturing debris contaminating a main bearing, causing an
 engine stall and loss of drive power. The remedies evolved: 24V381 replaced the
-engine assembly outright, while 25V767 and 26V320 moved to an inspection of the
-#1 main bearing using vehicle inspection software and drive data, replacing the
-engine only if that inspection says so.
+engine assembly outright, while 25V767 and 26V320 moved to an inspection of
+the #1 main bearing using vehicle inspection software and drive data, replacing
+the engine only if that inspection says so.
 
 **26V320 is still waiting on a final remedy.** Interim letters went out July 23,
 2026, with more to follow once one exists.

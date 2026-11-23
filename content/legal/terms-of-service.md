@@ -1,6 +1,6 @@
 # Terms of Service / 이용약관 / Términos del servicio
 
-**Last updated: November 5, 2026**
+**Last updated: November 22, 2026**
 
 ---
 
