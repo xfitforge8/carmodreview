@@ -389,7 +389,3 @@ Casi todos los estados de EE. UU. y la mayoría de los países regulan el ruido 
 Si el objetivo es el sonido y el presupuesto es ajustado: **axle-back, silencioso touring, y deje lo demás igual.** Si quiere un cambio real de carácter con una pequeña ganancia de potencia: **cat-back con resonador, acero inoxidable 304 de calidad.** Si persigue potencia en un turbo, invierta en **downpipe más electrónica** en lugar de en un cat-back más ruidoso, y entienda exactamente qué hace eso a su garantía y a su inspección antes de comprometerse.
 
 Compre por el comportamiento en crucero, no por el clip de sonido a pleno gas. Pasará el 99% del tiempo a gas parcial, y ese es el sonido con el que tiene que convivir.
-
----
-
-> **Editor's note (remove before publishing):** Deliberately no dyno figures or brand-specific claims. Add real measurements once you install and record your own system. Verify local noise ordinances for your jurisdiction before publishing the dB guidance.

@@ -353,7 +353,3 @@ Si remolca, el soporte de carga es la mejora que realmente mejora su conducción
 - **Nunca:** cortar muelles, ni montar muelles rebajados y saltarse el alineado.
 
 Compre lo que compre, presupueste el alineado como parte del precio. No es opcional ni un detalle.
-
----
-
-> **Editor's note (remove before publishing):** Educational guide, no measured figures by design. Add camera-verified measurements once you document your own install.

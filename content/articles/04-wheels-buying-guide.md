@@ -311,7 +311,3 @@ Una calculadora de ajuste hace esta aritmética por usted, pero la medición es 
 ### El orden correcto
 
 Compre primero por ajuste correcto. Una llanta que encaja bien y pesa 2 lb más que la ideal le dará un coche mejor que una llanta más ligera con el offset equivocado. Acierte con el offset, verifique la capacidad de carga, use anillos centradores y tornillería correcta, y luego elija la construcción según el presupuesto. Todo lo demás es estética, y la estética es una razón legítima: simplemente no deje que gane a los números.
-
----
-
-> **Editor's note (remove before publishing):** No product-specific claims or measured figures in this piece by design — it is an educational guide, which is what affiliate reviewers look for as "original content." Replace with hands-on measurements once you photograph your own wheel install.

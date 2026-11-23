@@ -368,7 +368,3 @@ Las pastillas nuevas deben asentarse para transferir una capa de material de fri
 - **Calle viva y track day ocasional:** pastillas de calle aptas para circuito, discos lisos o ranhurados, líquido de alta temperatura, latiguillos de acero y un juego dedicado de pastillas de circuito si va a menudo.
 - **Circuito:** pastillas de circuito dedicadas cambiadas en el evento, líquido de alta temperatura y conductos de refrigeración adecuados. Vuelva a montar las de calle antes de conducir a casa.
 - **Siempre:** primero neumáticos. Después frenos. Después potencia.
-
----
-
-> **Editor's note (remove before publishing):** Educational guide. Temperature figures are typical ranges, not claims about specific products — verify against the pad manufacturer's datasheet before publishing any specific compound recommendation.

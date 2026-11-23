@@ -379,7 +379,3 @@ Un filtro más fluido generalmente filtra menos fino. En un coche de calle que h
 ### En resumen
 
 Las admisiones son una de las modificaciones más sobrevendidas de la posventa. Pueden ser una buena compra: por sonido y como parte de un paquete con repro. Rara vez son buena compra como modificación de potencia aislada. Compre sabiendo cuál de las dos está haciendo, mantenga el filtro bien aceitado o use medio seco, y limpie el MAF.
-
----
-
-> **Editor's note (remove before publishing):** No product-specific power claims. If you later dyno-test intake before/after on your own vehicle, add the chart here — that single piece of original data is worth more to affiliate reviewers than the entire guide.

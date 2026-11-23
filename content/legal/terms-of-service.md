@@ -50,7 +50,7 @@ welcome to quote a passage with attribution and a link. Republishing whole guide
 including translating them, needs written permission first.
 
 Product names, brand names and trademarks mentioned on this site belong to their owners.
-Car Mod Review is not affiliated with, endorsed by or sponsored by any manufacturer unless
+Car Mod Review is not affiliated with, endorsed by or sponsored by any vehicle or parts manufacturer unless
 a page says so explicitly. Where we show a product photograph it is either our own or is
 credited to its source on the page.
 
@@ -112,8 +112,8 @@ Car Mod Review는 페이스북 페이지와 인스타그램 계정을 포함한 
 재게시하거나 번역하는 경우에는 사전에 서면 허가를 받으셔야 합니다.
 
 본 사이트에 언급된 제품명, 브랜드명, 상표는 각 권리자에게 귀속됩니다. 페이지에
-명시되지 않은 한 Car Mod Review는 어떤 제조사와도 제휴, 보증 또는 후원 관계가
-없습니다. 제품 사진을 게시하는 경우 당사가 촬영한 것이거나 페이지에 출처를
+명시되지 않은 한 Car Mod Review는 어떤 차량 또는 부품 제조사와도 제휴, 보증 또는
+후원 관계가 없습니다. 제품 사진을 게시하는 경우 당사가 촬영한 것이거나 페이지에 출처를
 표시합니다.
 
 ### 변경
@@ -177,7 +177,7 @@ incluidas traducciones, se necesita permiso previo por escrito.
 
 Los nombres de productos, marcas y marcas registradas mencionados pertenecen a sus
 titulares. Car Mod Review no está afiliada, avalada ni patrocinada por ningún fabricante
-salvo que una página lo indique expresamente. Cuando mostramos la fotografía de un
+de vehículos o de piezas salvo que una página lo indique expresamente. Cuando mostramos la fotografía de un
 producto, es propia o se atribuye a su fuente en la página.
 
 ### Cambios

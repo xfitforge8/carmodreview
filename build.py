@@ -667,8 +667,18 @@ def split_langs(body):
 
 
 def clean_md(text):
-    """Drop editor notes and normalise whitespace."""
-    text = re.sub(r'^> \*\*Editor.s note[^\n]*\n', '', text, flags=re.M)
+    """Drop editor notes and normalise whitespace.
+
+    An editor note is a blockquote and may wrap across several '> ' lines.
+    The previous pattern consumed only the first line, so a wrapped note left
+    its continuation behind as an orphan blockquote -- which then rendered
+    live. Swallow every '> ' continuation plus the blank line after it.
+    """
+    text = re.sub(r'^> \*\*Editor.s note[^\n]*(?:\n> [^\n]*)*\n?', '',
+                  text, flags=re.M)
+    # The note sat under a '---' rule; with the note gone the rule dangles at
+    # the end of the page and renders as a stray horizontal line.
+    text = re.sub(r'(?:\n\s*---\s*)+$', '', text.rstrip())
     return text.strip()
 
 

@@ -331,10 +331,3 @@ Para una camioneta mediana 4x4 que en su mayoría va al trabajo y remolca de vez
 **Llantas todoterreno con clasificación SL en la medida de fábrica, 3PMSF si tiene inviernos de verdad, rotadas según el calendario y con la presión ajustada por la prueba de la tiza.** Compre la llanta para la conducción que hace, no para la del folleto. Si más adelante se encuentra remolcando cerca de la capacidad con regularidad, páse a E en ese momento y presupueste el cambio de confort.
 
 La ganancia de rendimiento de una buena llanta sobre una barata es mayor que la de casi cualquier pieza de motor atornillada. Gaste aquí primero.
-
----
-
-> **Editor's note (remove before publishing):** The weight and towing bands above are
-> class ranges, not one vehicle's figures — they vary by cab, engine, axle ratio and
-> equipment. Confirm any specific number against the manufacturer's own trailering
-> guide and the specific tire's sidewall before publishing.

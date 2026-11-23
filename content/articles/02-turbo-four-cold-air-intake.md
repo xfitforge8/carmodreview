@@ -300,7 +300,3 @@ Si su objetivo es rendimiento real en este motor, la admisión está cerca del f
 Compre una admisión para esta camioneta por el ruido de admisión, y sepa que es eso lo que está comprando. Es una buena compra por esa razón.
 
 No la compre esperando una ganancia de potencia que vaya a sentir, y no compre un diseño de cono abierto que respire aire caliente del vano motor en el tráfico de julio. Caja sellada, toma de aire en el guardabarros de fábrica, filtro ligeramente aceitado, MAF limpio en cada servicio. Esa es la versión de esta modificación que no le cuesta un sensor y un sábado volviendo a diagnosticar un código de mezcla pobre.
-
----
-
-> **Editor's note (remove before publishing):** No dyno figures are given deliberately — no instrumented before/after test was run. If a dyno run is ever completed, insert the numbers here and remove this note. Verify the KBB spec citation is still current at publish time.

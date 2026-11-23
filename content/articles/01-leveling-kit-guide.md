@@ -310,7 +310,3 @@ Si quiere que la camioneta se vea derecha y la usa casi siempre en pavimento: un
 Si remolca o carga con regularidad: **deje el rake en paz.** Compre bolsas de aire traseras. Obtendrá más capacidad útil por un dinero similar.
 
 Si busca capacidad real fuera del asfalto: olvídese del kit de nivelación y compre una elevación de verdad con geometría corregida. Un kit de nivelación es una modificación de postura, y no tiene nada de malo admitir que es eso lo que quiere. Simplemente no deje que una página de marketing lo convenza de que es una mejora de rendimiento.
-
----
-
-> **Editor's note (remove before publishing):** The curb-weight and towing bands above are class ranges, not one vehicle's figures — they vary by cab, engine, axle ratio and equipment. Confirm any specific number against the manufacturer's own trailering guide before publishing. Price ranges are market estimates — replace with current prices you've confirmed.

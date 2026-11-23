@@ -412,7 +412,3 @@ Registre una acelerada en tercera o cuarta, en un lugar seguro y dentro de veloc
 - **Standalone** solo para un proyecto dedicado con alguien competente calibrándolo.
 
 Reprograme para el combustible que realmente puede comprar, respáldelo con el hardware que la calibración asume y regístrelo. La potencia es real. La garantía que arriesga también.
-
----
-
-> **Editor's note (remove before publishing):** No platform-specific power claims by design. Magnuson-Moss summary is general information, not legal advice — consider adding a one-line disclaimer. Verify your own jurisdiction's consumer law before publishing the international comparison.
