@@ -5,8 +5,168 @@
     <link>https://carmodreview.com/</link>
     <description>Car and truck parts guides built from published specifications, with every source named.</description>
     <language>en</language>
-    <lastBuildDate>Thu, 19 Nov 2026 00:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 22 Nov 2026 00:00:00 +0000</lastBuildDate>
     <atom:link href="https://carmodreview.com/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Seven U-Joints, Two Axes, and a Millimetre Column That Doesn't Agree With Its Own Inches</title>
+      <link>https://carmodreview.com/engine/u-joint-spec-two-axis-guide.html</link>
+      <guid isPermaLink="true">https://carmodreview.com/engine/u-joint-spec-two-axis-guide.html</guid>
+      <category>Drivetrain</category>
+      <pubDate>Sun, 22 Nov 2026 00:00:00 +0000</pubDate>
+      <description>Seven U-joints from $13.99 to $35.99. Every listing publishes a dimension for Axis 1 and Axis 2, and 13 of 14 millimetre values are truncated rather than rounded.</description>
+    </item>
+    <item>
+      <title>The Taurus SHO Got Slower for Nineteen Years, Then Won by a Second</title>
+      <link>https://carmodreview.com/engine/taurus-0-60-by-trim.html</link>
+      <guid isPermaLink="true">https://carmodreview.com/engine/taurus-0-60-by-trim.html</guid>
+      <category>Engine &amp; Intake</category>
+      <pubDate>Sun, 22 Nov 2026 00:00:00 +0000</pubDate>
+      <description>30 factory Taurus 0-60 figures from one index, every one with a quarter mile. The SHO badge was worth 2.5 seconds in 1992 and 1.4 in 2013 — and a 1993 wagon beat the 1994 sedan.</description>
+    </item>
+    <item>
+      <title>Same Sway Bar Diameter, Two Different Millimetre Figures</title>
+      <link>https://carmodreview.com/suspension/sway-bar-diameter-hollow-vs-solid.html</link>
+      <guid isPermaLink="true">https://carmodreview.com/suspension/sway-bar-diameter-hollow-vs-solid.html</guid>
+      <category>Suspension</category>
+      <pubDate>Sun, 22 Nov 2026 00:00:00 +0000</pubDate>
+      <description>Twelve sway bars from $152.99 to $845.99. Two listings publish the same 1.125 in. as 28.58 mm and 29.00 mm. Here is the diameter rule, the hollow vs solid split, and the field nobody publishes.</description>
+    </item>
+    <item>
+      <title>Six 3.73 Gear Sets for the Same Axle, and 18 Parts None of Them Include</title>
+      <link>https://carmodreview.com/engine/regear-cost-gear-ratio.html</link>
+      <guid isPermaLink="true">https://carmodreview.com/engine/regear-cost-gear-ratio.html</guid>
+      <category>Drivetrain</category>
+      <pubDate>Sun, 22 Nov 2026 00:00:00 +0000</pubDate>
+      <description>Six 3.73:1 gear sets for the GM 8.5/8.6 axle publish identical tooth counts, identical diameters and identical splines — and prices from $153.89 to $411.99. Every one lists 18 included parts as No.</description>
+    </item>
+    <item>
+      <title>Twenty-One Pinion Angle Shims, and the Brand That Charges $25 More for the Same Angle</title>
+      <link>https://carmodreview.com/engine/pinion-angle-shim-guide.html</link>
+      <guid isPermaLink="true">https://carmodreview.com/engine/pinion-angle-shim-guide.html</guid>
+      <category>Drivetrain</category>
+      <pubDate>Sun, 22 Nov 2026 00:00:00 +0000</pubDate>
+      <description>Twenty-one pinion angle shims from $25.49 to $84.99. Five brands sell every angle they offer at one price. One doesn't. And the width field leaves out the dimension that decides fitment.</description>
+    </item>
+    <item>
+      <title>Oil Catch Cans: What They Catch, and Why Owners Take Them Off</title>
+      <link>https://carmodreview.com/engine/oil-catch-can-guide.html</link>
+      <guid isPermaLink="true">https://carmodreview.com/engine/oil-catch-can-guide.html</guid>
+      <category>Engine &amp; Intake</category>
+      <pubDate>Sun, 22 Nov 2026 00:00:00 +0000</pubDate>
+      <description>Fifteen catch cans fit a Silverado 1500 and they hold between 3 and 7.5 ounces. Two of the most-watched owner videos are about removing one, and both reasons are worth knowing before you buy.</description>
+    </item>
+    <item>
+      <title>Seat Style Decides Which Lug Nut Spec Rows Exist At All</title>
+      <link>https://carmodreview.com/wheels-tires/lug-nut-seat-style-spec-guide.html</link>
+      <guid isPermaLink="true">https://carmodreview.com/wheels-tires/lug-nut-seat-style-spec-guide.html</guid>
+      <category>Wheels &amp; Tires</category>
+      <pubDate>Sun, 22 Nov 2026 00:00:00 +0000</pubDate>
+      <description>Nine lug nuts from $15.99 to $95.99. A conical seat publishes an overall length; a shank seat publishes shank diameter instead. Here is the pattern, and the $1.05 vs $4.00 per-nut gap.</description>
+    </item>
+    <item>
+      <title>The Loaded Strut Costs More And Tells You Less</title>
+      <link>https://carmodreview.com/suspension/loaded-strut-vs-bare-shock-spec-guide.html</link>
+      <guid isPermaLink="true">https://carmodreview.com/suspension/loaded-strut-vs-bare-shock-spec-guide.html</guid>
+      <category>Suspension</category>
+      <pubDate>Sun, 22 Nov 2026 00:00:00 +0000</pubDate>
+      <description>Twelve shocks and struts from $37.99 to $155.99. All four bare shocks publish extended and collapsed length; only three of eight loaded assemblies publish either. Here is the pattern.</description>
+    </item>
+    <item>
+      <title>Slalom Is Gone From Both Magazines That Used to Publish It</title>
+      <link>https://carmodreview.com/engine/instrumented-test-metrics-guide.html</link>
+      <guid isPermaLink="true">https://carmodreview.com/engine/instrumented-test-metrics-guide.html</guid>
+      <category>Engine &amp; Intake</category>
+      <pubDate>Sun, 22 Nov 2026 00:00:00 +0000</pubDate>
+      <description>How Car and Driver and MotorTrend test acceleration, braking and cornering, read from their own published procedures — and why slalom is no longer among them.</description>
+    </item>
+    <item>
+      <title>The Most Efficient Fiesta Ever Made Was Also the Slowest</title>
+      <link>https://carmodreview.com/engine/fiesta-0-60-by-trim.html</link>
+      <guid isPermaLink="true">https://carmodreview.com/engine/fiesta-0-60-by-trim.html</guid>
+      <category>Engine &amp; Intake</category>
+      <pubDate>Sun, 22 Nov 2026 00:00:00 +0000</pubDate>
+      <description>28 factory Fiesta 0-60 figures from one index. The 2009 diesel took 14.4 seconds and the 2014 ST Mountune took 6.2 — an 8.2-second spread inside one nameplate.</description>
+    </item>
+    <item>
+      <title>Every Exhaust Cutout Kit Is 15% Off, So Pick on Diameter</title>
+      <link>https://carmodreview.com/exhaust/exhaust-cutout-guide.html</link>
+      <guid isPermaLink="true">https://carmodreview.com/exhaust/exhaust-cutout-guide.html</guid>
+      <category>Exhaust</category>
+      <pubDate>Sun, 22 Nov 2026 00:00:00 +0000</pubDate>
+      <description>Eight electronic cutout kits, $153.00 to $317.27, every one exactly 15% off. What a cutout bypasses, how to size it, and which law actually applies.</description>
+    </item>
+    <item>
+      <title>Best Half-Ton Truck Engine: The Most Efficient One Ranks 18th on Fuel Cost</title>
+      <link>https://carmodreview.com/engine/best-half-ton-truck-engine-epa-comparison.html</link>
+      <guid isPermaLink="true">https://carmodreview.com/engine/best-half-ton-truck-engine-epa-comparison.html</guid>
+      <category>Engine &amp; Intake</category>
+      <pubDate>Sun, 22 Nov 2026 00:00:00 +0000</pubDate>
+      <description>Twelve half-ton engines across Silverado, F-150 and Ram, compared on EPA's own 2026 figures. The most efficient engine is not the cheapest to fuel, and two engines with identical MPG are $850 a year apart.</description>
+    </item>
+    <item>
+      <title>The 2021 Ranger Raptor Was Slower Than a Ranger From 1993</title>
+      <link>https://carmodreview.com/engine/ranger-0-60-by-generation.html</link>
+      <guid isPermaLink="true">https://carmodreview.com/engine/ranger-0-60-by-generation.html</guid>
+      <category>Engine &amp; Intake</category>
+      <pubDate>Sat, 21 Nov 2026 00:00:00 +0000</pubDate>
+      <description>24 factory Ranger 0-60 figures read from one list. The 2021 Raptor diesel ran 10.2s — 1.9s slower than a 1993 Ranger. The 2024 Raptor fixed it by 4.7s.</description>
+    </item>
+    <item>
+      <title>Zero to 60 Across 61 Years of Mustang: Where It Got Slower</title>
+      <link>https://carmodreview.com/tuning/mustang-0-60-by-generation.html</link>
+      <guid isPermaLink="true">https://carmodreview.com/tuning/mustang-0-60-by-generation.html</guid>
+      <category>Tuning</category>
+      <pubDate>Sat, 21 Nov 2026 00:00:00 +0000</pubDate>
+      <description>112 factory Mustang 0-60 figures from 1964 to 2025, read from one list. The 1974 Mustang II took 15.5s, 4.7s slower than the 1966 car. What actually moved and what did not.</description>
+    </item>
+    <item>
+      <title>A Focus ST-Line Is Four Seconds Slower Than a Focus ST. One Letter Difference.</title>
+      <link>https://carmodreview.com/engine/focus-0-60-by-trim.html</link>
+      <guid isPermaLink="true">https://carmodreview.com/engine/focus-0-60-by-trim.html</guid>
+      <category>Engine &amp; Intake</category>
+      <pubDate>Sat, 21 Nov 2026 00:00:00 +0000</pubDate>
+      <description>54 factory Focus 0-60 figures from one index. The 2021 ST ran 5.8s; the 2021 ST-Line ran 9.7s. Same year, same badge shape, 3.9 seconds apart. The RS stopped at 4.5.</description>
+    </item>
+    <item>
+      <title>The F-150 Hit 5.1 Seconds in 2004 and Then Stood Still for Eighteen Years</title>
+      <link>https://carmodreview.com/engine/f150-0-60-by-generation.html</link>
+      <guid isPermaLink="true">https://carmodreview.com/engine/f150-0-60-by-generation.html</guid>
+      <category>Engine &amp; Intake</category>
+      <pubDate>Sat, 21 Nov 2026 00:00:00 +0000</pubDate>
+      <description>77 factory F-150 0-60 figures read from one list. The 2004 SVT Lightning ran 5.1s and nothing beat it until 2022. The slowest F-150 ever is the 1997, at 10.4.</description>
+    </item>
+    <item>
+      <title>The Explorer Took 34 Years to Gain 5.7 Seconds, and the Last Three Were the Hardest</title>
+      <link>https://carmodreview.com/engine/explorer-0-60-by-generation.html</link>
+      <guid isPermaLink="true">https://carmodreview.com/engine/explorer-0-60-by-generation.html</guid>
+      <category>Engine &amp; Intake</category>
+      <pubDate>Sat, 21 Nov 2026 00:00:00 +0000</pubDate>
+      <description>30 factory Explorer 0-60 figures from one index. The 1991 Eddie Bauer took 10.8s; the 2025 ST runs 5.1s. Unlike the Focus, the Explorer's ST-Line is only 1.0s behind its ST.</description>
+    </item>
+    <item>
+      <title>The Bronco's Fastest Version Took 56 Years to Arrive, and One Package Moved It Two Seconds</title>
+      <link>https://carmodreview.com/engine/bronco-0-60-by-generation.html</link>
+      <guid isPermaLink="true">https://carmodreview.com/engine/bronco-0-60-by-generation.html</guid>
+      <category>Engine &amp; Intake</category>
+      <pubDate>Sat, 21 Nov 2026 00:00:00 +0000</pubDate>
+      <description>17 factory Bronco 0-60 figures from one index. The 2022 Raptor ran 5.8s; the 1980 Bronco took 14.1s. A 2021 First Edition ran 8.0 and the Sasquatch version of it ran 6.3.</description>
+    </item>
+    <item>
+      <title>Thirteen Spark Plugs, and the Heat Range Number Means Nothing Across Brands</title>
+      <link>https://carmodreview.com/engine/spark-plug-heat-range-seat-reach-guide.html</link>
+      <guid isPermaLink="true">https://carmodreview.com/engine/spark-plug-heat-range-seat-reach-guide.html</guid>
+      <category>Engine &amp; Intake</category>
+      <pubDate>Fri, 20 Nov 2026 00:00:00 +0000</pubDate>
+      <description>Thirteen spark plugs from $4.99 to $12.99 each. Heat range 7 means three different plugs; seat style splits 7 gasket to 6 tapered; reach spans 0.354 in. What to match first.</description>
+    </item>
+    <item>
+      <title>Thirteen Fuel Injectors, Four Ways of Stating Flow, and Three That State None</title>
+      <link>https://carmodreview.com/engine/fuel-injector-flow-rate-units-guide.html</link>
+      <guid isPermaLink="true">https://carmodreview.com/engine/fuel-injector-flow-rate-units-guide.html</guid>
+      <category>Engine &amp; Intake</category>
+      <pubDate>Fri, 20 Nov 2026 00:00:00 +0000</pubDate>
+      <description>Thirteen injectors from $29.75 to $402.99 each. Five publish both lb/hr and cc/min, four publish cc/min only, one publishes lb/hr only, three publish nothing. How to compare them.</description>
+    </item>
     <item>
       <title>Offset and Backspacing: One Number Describes the Other</title>
       <link>https://carmodreview.com/wheels-tires/wheel-offset-vs-backspacing.html</link>
@@ -32,12 +192,36 @@
       <description>Five handheld programmers from $268.95 to $448.95. One publishes CARB EO D-770 and D-802-19. Four publish no EO field at all. Also: the $448.95 'Pro' ships with no pre-loaded tunes.</description>
     </item>
     <item>
+      <title>Four Different Activation Types on One Shelf of TPMS Sensors</title>
+      <link>https://carmodreview.com/wheels-tires/tpms-sensor-activation-type-guide.html</link>
+      <guid isPermaLink="true">https://carmodreview.com/wheels-tires/tpms-sensor-activation-type-guide.html</guid>
+      <category>Wheels &amp; Tires</category>
+      <pubDate>Thu, 19 Nov 2026 00:00:00 +0000</pubDate>
+      <description>Eleven TPMS sensors from $9.99 to $119.99. Four activation types, two frequency conventions, and four listings that publish neither field. What each one means before you buy.</description>
+    </item>
+    <item>
       <title>Tonneau Cover Spec Rows: What "Full Bed Access: No" Really Means</title>
       <link>https://carmodreview.com/tonneau/tonneau-cover-spec-row-guide.html</link>
       <guid isPermaLink="true">https://carmodreview.com/tonneau/tonneau-cover-spec-row-guide.html</guid>
       <category>Tonneau &amp; Bed</category>
       <pubDate>Thu, 19 Nov 2026 00:00:00 +0000</pubDate>
       <description>Five tonneau covers from $189.99 to $1,999.95, field by field. What full bed access measures, how a removable canister changes it, and which field decides your toolbox.</description>
+    </item>
+    <item>
+      <title>Three Ways to State a Sway Bar End Link's Length, and Three Listings That State None</title>
+      <link>https://carmodreview.com/suspension/sway-bar-end-link-spec-guide.html</link>
+      <guid isPermaLink="true">https://carmodreview.com/suspension/sway-bar-end-link-spec-guide.html</guid>
+      <category>Suspension</category>
+      <pubDate>Thu, 19 Nov 2026 00:00:00 +0000</pubDate>
+      <description>Eight sway bar end links from $22.99 to $184.99. One lists both an 8.500 in. length and a 4.560 in. sleeve. Three publish no length at all. Which field measures what.</description>
+    </item>
+    <item>
+      <title>Every PowerStop Performance Caliper Is Remanufactured, and Its Description Never Says So</title>
+      <link>https://carmodreview.com/brakes/remanufactured-vs-new-brake-caliper.html</link>
+      <guid isPermaLink="true">https://carmodreview.com/brakes/remanufactured-vs-new-brake-caliper.html</guid>
+      <category>Brakes</category>
+      <pubDate>Thu, 19 Nov 2026 00:00:00 +0000</pubDate>
+      <description>Eleven brake calipers from $93.99 to $1,555. All four PowerStop Performance calipers are remanufactured but never say so in the copy. Piston counts are per caliper, not per pair.</description>
     </item>
     <item>
       <title>Load Range E Does Not Mean Ten Plies, and the Listings Prove It</title>
@@ -56,12 +240,36 @@
       <description>Three LED headlight products from $148.99 to $464.75. One says Street Legal: Yes and publishes no lumens and no DOT marking. A DOT-approved pair costs 3x and lists its certifications.</description>
     </item>
     <item>
+      <title>Nine Fuse Taps and Four Add-A-Circuit Holders, and Only Four Include a Wire</title>
+      <link>https://carmodreview.com/electrical/fuse-tap-add-a-circuit-guide.html</link>
+      <guid isPermaLink="true">https://carmodreview.com/electrical/fuse-tap-add-a-circuit-guide.html</guid>
+      <category>Electrical</category>
+      <pubDate>Thu, 19 Nov 2026 00:00:00 +0000</pubDate>
+      <description>Thirteen fuse taps from $1.99 to $5.99. Nine are bare metal taps with no wire; four are Add-A-Circuit holders with 14-16 gauge butts. Which fuse style and tab width you actually need.</description>
+    </item>
+    <item>
+      <title>A Crossover Toolbox and a Tonneau Cover Fit Together or They Don't, and Height Decides</title>
+      <link>https://carmodreview.com/tonneau/crossbed-toolbox-tonneau-clearance.html</link>
+      <guid isPermaLink="true">https://carmodreview.com/tonneau/crossbed-toolbox-tonneau-clearance.html</guid>
+      <category>Tonneau &amp; Bed</category>
+      <pubDate>Thu, 19 Nov 2026 00:00:00 +0000</pubDate>
+      <description>Six crossover and side-mount toolboxes from $218.99 to $678.99. Published heights run 12.0 to 19.25 inches, a 7.25-inch spread that does not track price. Plus the one listing that states its own tonneau restriction.</description>
+    </item>
+    <item>
       <title>Big Brake Kits: The Wheel Diameter Field Decides Before the Price</title>
       <link>https://carmodreview.com/brakes/big-brake-kits-wheel-diameter.html</link>
       <guid isPermaLink="true">https://carmodreview.com/brakes/big-brake-kits-wheel-diameter.html</guid>
       <category>Brakes</category>
       <pubDate>Thu, 19 Nov 2026 00:00:00 +0000</pubDate>
       <description>Four verified truck big brake kits from $1,010.99 to $3,268.50. The cheapest needs 17 in. wheels, the priciest needs 20 in. — and one $1,010 'big brake kit' has a single piston per caliper.</description>
+    </item>
+    <item>
+      <title>Only Two of Seven Bedliner Kits Publish a Coverage Number. They Disagree by 2.5x.</title>
+      <link>https://carmodreview.com/tonneau/bedliner-coverage-guide.html</link>
+      <guid isPermaLink="true">https://carmodreview.com/tonneau/bedliner-coverage-guide.html</guid>
+      <category>Tonneau &amp; Bed</category>
+      <pubDate>Thu, 19 Nov 2026 00:00:00 +0000</pubDate>
+      <description>Seven bedliner kits from $18.99 to $211.99, every spec block read live. Two publish a coverage figure and they differ by 2.5x on identical volume. Five publish none at all.</description>
     </item>
     <item>
       <title>Wheel Spacers: Thickness Does Not Predict Price, and Bore Decides Fit</title>

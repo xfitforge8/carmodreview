@@ -298,5 +298,161 @@
 "t": "One of Five Truck Programmers Publishes a CARB EO Number",
 "d": "Five handheld programmers from $268.95 to $448.95. One publishes CARB EO D-770 and D-802-19. Four publish no EO field at all. Also: the $448.95 'Pro' ships with no pre-loaded tunes.",
 "c": "Tuning"
+},
+{
+"u": "/tonneau/bedliner-coverage-guide.html",
+"t": "Only Two of Seven Bedliner Kits Publish a Coverage Number. They Disagree by 2.5x.",
+"d": "Seven bedliner kits from $18.99 to $211.99, every spec block read live. Two publish a coverage figure and they differ by 2.5x on identical volume. Five publish none at all.",
+"c": "Tonneau & Bed"
+},
+{
+"u": "/tonneau/crossbed-toolbox-tonneau-clearance.html",
+"t": "A Crossover Toolbox and a Tonneau Cover Fit Together or They Don't, and Height Decides",
+"d": "Six crossover and side-mount toolboxes from $218.99 to $678.99. Published heights run 12.0 to 19.25 inches, a 7.25-inch spread that does not track price. Plus the one listing that states its own tonneau restriction.",
+"c": "Tonneau & Bed"
+},
+{
+"u": "/suspension/sway-bar-end-link-spec-guide.html",
+"t": "Three Ways to State a Sway Bar End Link's Length, and Three Listings That State None",
+"d": "Eight sway bar end links from $22.99 to $184.99. One lists both an 8.500 in. length and a 4.560 in. sleeve. Three publish no length at all. Which field measures what.",
+"c": "Suspension"
+},
+{
+"u": "/brakes/remanufactured-vs-new-brake-caliper.html",
+"t": "Every PowerStop Performance Caliper Is Remanufactured, and Its Description Never Says So",
+"d": "Eleven brake calipers from $93.99 to $1,555. All four PowerStop Performance calipers are remanufactured but never say so in the copy. Piston counts are per caliper, not per pair.",
+"c": "Brakes"
+},
+{
+"u": "/wheels-tires/tpms-sensor-activation-type-guide.html",
+"t": "Four Different Activation Types on One Shelf of TPMS Sensors",
+"d": "Eleven TPMS sensors from $9.99 to $119.99. Four activation types, two frequency conventions, and four listings that publish neither field. What each one means before you buy.",
+"c": "Wheels & Tires"
+},
+{
+"u": "/electrical/fuse-tap-add-a-circuit-guide.html",
+"t": "Nine Fuse Taps and Four Add-A-Circuit Holders, and Only Four Include a Wire",
+"d": "Thirteen fuse taps from $1.99 to $5.99. Nine are bare metal taps with no wire; four are Add-A-Circuit holders with 14-16 gauge butts. Which fuse style and tab width you actually need.",
+"c": "Electrical"
+},
+{
+"u": "/engine/fuel-injector-flow-rate-units-guide.html",
+"t": "Thirteen Fuel Injectors, Four Ways of Stating Flow, and Three That State None",
+"d": "Thirteen injectors from $29.75 to $402.99 each. Five publish both lb/hr and cc/min, four publish cc/min only, one publishes lb/hr only, three publish nothing. How to compare them.",
+"c": "Engine & Intake"
+},
+{
+"u": "/engine/spark-plug-heat-range-seat-reach-guide.html",
+"t": "Thirteen Spark Plugs, and the Heat Range Number Means Nothing Across Brands",
+"d": "Thirteen spark plugs from $4.99 to $12.99 each. Heat range 7 means three different plugs; seat style splits 7 gasket to 6 tapered; reach spans 0.354 in. What to match first.",
+"c": "Engine & Intake"
+},
+{
+"u": "/tuning/mustang-0-60-by-generation.html",
+"t": "Zero to 60 Across 61 Years of Mustang: Where It Got Slower",
+"d": "112 factory Mustang 0-60 figures from 1964 to 2025, read from one list. The 1974 Mustang II took 15.5s, 4.7s slower than the 1966 car. What actually moved and what did not.",
+"c": "Tuning"
+},
+{
+"u": "/engine/f150-0-60-by-generation.html",
+"t": "The F-150 Hit 5.1 Seconds in 2004 and Then Stood Still for Eighteen Years",
+"d": "77 factory F-150 0-60 figures read from one list. The 2004 SVT Lightning ran 5.1s and nothing beat it until 2022. The slowest F-150 ever is the 1997, at 10.4.",
+"c": "Engine & Intake"
+},
+{
+"u": "/engine/ranger-0-60-by-generation.html",
+"t": "The 2021 Ranger Raptor Was Slower Than a Ranger From 1993",
+"d": "24 factory Ranger 0-60 figures read from one list. The 2021 Raptor diesel ran 10.2s — 1.9s slower than a 1993 Ranger. The 2024 Raptor fixed it by 4.7s.",
+"c": "Engine & Intake"
+},
+{
+"u": "/engine/bronco-0-60-by-generation.html",
+"t": "The Bronco's Fastest Version Took 56 Years to Arrive, and One Package Moved It Two Seconds",
+"d": "17 factory Bronco 0-60 figures from one index. The 2022 Raptor ran 5.8s; the 1980 Bronco took 14.1s. A 2021 First Edition ran 8.0 and the Sasquatch version of it ran 6.3.",
+"c": "Engine & Intake"
+},
+{
+"u": "/engine/focus-0-60-by-trim.html",
+"t": "A Focus ST-Line Is Four Seconds Slower Than a Focus ST. One Letter Difference.",
+"d": "54 factory Focus 0-60 figures from one index. The 2021 ST ran 5.8s; the 2021 ST-Line ran 9.7s. Same year, same badge shape, 3.9 seconds apart. The RS stopped at 4.5.",
+"c": "Engine & Intake"
+},
+{
+"u": "/engine/explorer-0-60-by-generation.html",
+"t": "The Explorer Took 34 Years to Gain 5.7 Seconds, and the Last Three Were the Hardest",
+"d": "30 factory Explorer 0-60 figures from one index. The 1991 Eddie Bauer took 10.8s; the 2025 ST runs 5.1s. Unlike the Focus, the Explorer's ST-Line is only 1.0s behind its ST.",
+"c": "Engine & Intake"
+},
+{
+"u": "/engine/taurus-0-60-by-trim.html",
+"t": "The Taurus SHO Got Slower for Nineteen Years, Then Won by a Second",
+"d": "30 factory Taurus 0-60 figures from one index, every one with a quarter mile. The SHO badge was worth 2.5 seconds in 1992 and 1.4 in 2013 — and a 1993 wagon beat the 1994 sedan.",
+"c": "Engine & Intake"
+},
+{
+"u": "/engine/fiesta-0-60-by-trim.html",
+"t": "The Most Efficient Fiesta Ever Made Was Also the Slowest",
+"d": "28 factory Fiesta 0-60 figures from one index. The 2009 diesel took 14.4 seconds and the 2014 ST Mountune took 6.2 — an 8.2-second spread inside one nameplate.",
+"c": "Engine & Intake"
+},
+{
+"u": "/exhaust/exhaust-cutout-guide.html",
+"t": "Every Exhaust Cutout Kit Is 15% Off, So Pick on Diameter",
+"d": "Eight electronic cutout kits, $153.00 to $317.27, every one exactly 15% off. What a cutout bypasses, how to size it, and which law actually applies.",
+"c": "Exhaust"
+},
+{
+"u": "/engine/oil-catch-can-guide.html",
+"t": "Oil Catch Cans: What They Catch, and Why Owners Take Them Off",
+"d": "Fifteen catch cans fit a Silverado 1500 and they hold between 3 and 7.5 ounces. Two of the most-watched owner videos are about removing one, and both reasons are worth knowing before you buy.",
+"c": "Engine & Intake"
+},
+{
+"u": "/engine/regear-cost-gear-ratio.html",
+"t": "Six 3.73 Gear Sets for the Same Axle, and 18 Parts None of Them Include",
+"d": "Six 3.73:1 gear sets for the GM 8.5/8.6 axle publish identical tooth counts, identical diameters and identical splines — and prices from $153.89 to $411.99. Every one lists 18 included parts as No.",
+"c": "Drivetrain"
+},
+{
+"u": "/engine/pinion-angle-shim-guide.html",
+"t": "Twenty-One Pinion Angle Shims, and the Brand That Charges $25 More for the Same Angle",
+"d": "Twenty-one pinion angle shims from $25.49 to $84.99. Five brands sell every angle they offer at one price. One doesn't. And the width field leaves out the dimension that decides fitment.",
+"c": "Drivetrain"
+},
+{
+"u": "/engine/instrumented-test-metrics-guide.html",
+"t": "Slalom Is Gone From Both Magazines That Used to Publish It",
+"d": "How Car and Driver and MotorTrend test acceleration, braking and cornering, read from their own published procedures — and why slalom is no longer among them.",
+"c": "Engine & Intake"
+},
+{
+"u": "/engine/u-joint-spec-two-axis-guide.html",
+"t": "Seven U-Joints, Two Axes, and a Millimetre Column That Doesn't Agree With Its Own Inches",
+"d": "Seven U-joints from $13.99 to $35.99. Every listing publishes a dimension for Axis 1 and Axis 2, and 13 of 14 millimetre values are truncated rather than rounded.",
+"c": "Drivetrain"
+},
+{
+"u": "/wheels-tires/lug-nut-seat-style-spec-guide.html",
+"t": "Seat Style Decides Which Lug Nut Spec Rows Exist At All",
+"d": "Nine lug nuts from $15.99 to $95.99. A conical seat publishes an overall length; a shank seat publishes shank diameter instead. Here is the pattern, and the $1.05 vs $4.00 per-nut gap.",
+"c": "Wheels & Tires"
+},
+{
+"u": "/suspension/loaded-strut-vs-bare-shock-spec-guide.html",
+"t": "The Loaded Strut Costs More And Tells You Less",
+"d": "Twelve shocks and struts from $37.99 to $155.99. All four bare shocks publish extended and collapsed length; only three of eight loaded assemblies publish either. Here is the pattern.",
+"c": "Suspension"
+},
+{
+"u": "/suspension/sway-bar-diameter-hollow-vs-solid.html",
+"t": "Same Sway Bar Diameter, Two Different Millimetre Figures",
+"d": "Twelve sway bars from $152.99 to $845.99. Two listings publish the same 1.125 in. as 28.58 mm and 29.00 mm. Here is the diameter rule, the hollow vs solid split, and the field nobody publishes.",
+"c": "Suspension"
+},
+{
+"u": "/engine/best-half-ton-truck-engine-epa-comparison.html",
+"t": "Best Half-Ton Truck Engine: The Most Efficient One Ranks 18th on Fuel Cost",
+"d": "Twelve half-ton engines across Silverado, F-150 and Ram, compared on EPA's own 2026 figures. The most efficient engine is not the cheapest to fuel, and two engines with identical MPG are $850 a year apart.",
+"c": "Engine & Intake"
 }
 ]
