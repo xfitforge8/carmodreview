@@ -3996,3 +3996,119 @@ diameter list omitted CPP7423's 1.250 in., corrected in all three languages), th
 plus a check that the pair shares every field but price, all five d⁴ ratios, the 12 part
 links and 1 search link, the read date, the absences (rate, wall thickness, torque, EO),
 and 5 paired photo sidecars.
+
+## Article 76 — best half-ton truck engine, EPA comparison
+
+**File:** `content/articles/76-best-half-ton-truck-engine-epa-comparison.md` (status: draft)
+**Category:** Engine | **Vehicles:** truck, suv
+
+### Why this topic
+
+Requested as *"article like this"* against Ben Hardy's **"Which Silverado Engine Is
+Best? Let's Find Out!"** (556K views, 3y ago) — a head-to-head of every engine option in
+one truck. That is a **format**, not a parts catalog, so the source had to be an
+authority that publishes every engine option with a number attached. The EPA's fuel
+economy dataset is exactly that: one record per configuration, primary source, no
+marketing copy.
+
+Demand verified live. Autocomplete: `which silverado engine is best`, `silverado engine
+comparison`, `silverado 5.3 vs 6.2`, `silverado 3.0 duramax vs 5.3`, `silverado 2.7 turbo
+vs 5.3`, `f150 3.5 ecoboost vs 5.0`, `which f150 engine is best`, `ram 1500 engine
+options`. View counts: **556K** (the source video), **462K** ("Every Half-Ton Truck
+Engine Ranked (Best to Worst)"), **108K** ("The ONLY 3 Chevy Silverado Engines That Last
+300,000 Miles"), **93K** ("Which Silverado or Sierra Engine Should You Buy?"), **76K**,
+**53K**, **32K**. The 462K result is the one that confirms the **cross-brand** version of
+the format, which is what this article builds.
+
+Deliberately **not** a "best engine" verdict piece. Power, torque, towing, payload and
+reliability are absent from this dataset, so the article ranks only on what EPA actually
+publishes and says so in its own section.
+
+### Source
+
+Twenty-four EPA records for **model year 2026**, read **22 November 2026** from
+`fueleconomy.gov`, plus twelve model-year-2023 records used only for the year-over-year
+section. 2026 is the newest year with complete half-ton listings for all three brands —
+2027 exists for Silverado and Ram but not for the F-150, verified live against the
+agency's own year index.
+
+Methodology verified against the agency's rendered page rather than assumed:
+`fuelCost08` is the **annual** figure (15,000 miles, 45% highway / 55% city, current fuel
+prices) and `youSaveSpend` is the **five-year** difference against *the average new
+vehicle*, stated as 28 MPG for 2026. Getting that backwards would have mislabelled every
+dollar figure in the piece.
+
+### The finding
+
+**The most efficient half-ton engine ranks 18th of 24 on annual fuel cost.** The
+Silverado's 3.0 L diesel returns 25 MPG combined — the best in the set — and EPA puts its
+annual fuel bill at $3,700. The 5.3 L V8 in the same 2WD truck returns 17 MPG and costs
+$3,550. Eight MPG better, $150 a year worse. In 4WD the inversion widens: 23 MPG vs 17,
+and $4,000 vs $3,550.
+
+Supporting findings:
+
+1. **Two engines with an identical published rating, $850 a year apart.** Silverado 4WD
+   5.3 and 4WD 6.2 both publish 17 MPG; in EPA's unrounded field the 6.2 is the more
+   efficient of the two (16.8199 vs 16.7074), and it costs $850 more a year because it is
+   rated on premium.
+2. **One displacement, three answers.** Ram's 3.0 L I6 turbo across standard 4WD / HO /
+   RHO: 20, 17 and 15 MPG; $3,000, $4,400 and $5,000 a year.
+3. **"Hybrid" is two technologies in one field.** Seven records carry it — two full
+   hybrids and five 48-volt mild hybrids — spanning 24 MPG down to 17.
+4. **The Ram 3.0 L is no longer a diesel.** 2023: `Diesel`, 24 MPG. 2026: same
+   displacement, cylinders and gearbox, `Regular Gasoline`, 20 MPG. Same label, different
+   engine.
+5. **Year over year, nothing improved.** Of eleven matched configurations, eight lost fuel
+   economy and three were flat. Ford's 3.3 L V6 is gone from the list entirely.
+
+### Corrections caught before commit
+
+The first draft carried three factual errors, all caught by `/tmp/verify76.py`
+recomputing from the saved TSV dumps:
+
+- **"Four records carry Hybrid"** — it is **seven**. Two more Ram records and a second
+  Ford hybrid were missing, and the quoted spread was six MPG when it is seven.
+- **"Both Silverado V8s" carry cylinder deactivation** — there are **three** Silverado V8
+  records, not two, and all three have it.
+- **"Ten matched configurations, six worse / four flat"** — it is **eleven** matched, and
+  **eight worse / three flat**, once the Ram 4WD 3.0 pair is counted.
+
+Separately, the main ranking table was rebuilt from the data after the verifier's new
+sort assertion showed row 17 ($3,850) sitting above row 18 ($3,700), and a placeholder
+blank row 24 was replaced by the real 24th record.
+
+### What it does not claim
+
+- No power, torque, towing, payload or reliability ranking — none of those fields exists
+  in the dataset, and the article says so.
+- **No engine price.** EPA publishes a per-vehicle MSRP *range* ($36,900–$63,000 for the
+  2WD diesel Silverado, a $26,100 span) that cannot isolate what any engine costs.
+- No fuel price per gallon is published on the record, so every dollar figure moves if
+  that assumption changes — stated in the article.
+- No handling or driving verdict, and no torque figure at all.
+- EPA certifications are reported as the standards an engine was certified against, not
+  as a ruling that any vehicle is legal to modify.
+
+### Lengths
+
+EN 1,445 prose words plus the 24-row data table / KR 1,169 / ES 1,526.
+
+### Containment
+
+Frontmatter `status: draft` **26** held to `/tmp/hold76`, one build, drafts restored.
+Build: `wrote 50 articles x 1 langs`, `sitemap: 72 urls`, `feed: 51 items`,
+`redirects: 11 stub(s) (7 retired language)`. The slug greps to **0** in
+`docs/sitemap.xml`, `best-half-ton-truck-engine` matches **0** files under `docs/`, and
+the distinctive strings `Every Half-Ton` and `16.8199` leak to **0** files.
+
+### Verification
+
+`/tmp/verify76.py` — **205 assertions, 0 failures**. Loads both TSV dumps and re-derives
+all 24 annual costs, the $2,500–$6,250 range, the $3,750 and $18,750 spreads, all fourteen
+distinct cost values, the diesel's **rank of exactly 18**, the $150 / $450 comparisons,
+the 6.2-vs-5.3 unrounded pair and its $850 / $4,250 gaps, the Ram 3.0 trio, the seven
+hybrid records and their MPGs, the eight deactivation records, all eleven year-over-year
+pairs with the 8/3/0 split, the two lineup changes, the 36 source links, and a table-sort
+assertion that the published ranking is monotonic in cost. Also bans any power, torque or
+engine-price figure from appearing.
