@@ -440,7 +440,22 @@ RETIRED_LANGS = [('kr', '/kr'), ('es', '/es')]
 
 # Categories with no hub page of their own; their nav entry points at the article
 # that covers them, so no page ever links to a URL that does not exist.
-HUBLESS = {'tuning': 'engine/ecu-tuning-explained.html'}
+#
+# Tuning used to sit here, and that was a bug rather than a design: 'tuning' is
+# also a key in CATEGORIES, so build_category_pages still wrote /tuning/ and the
+# sitemap still listed it, while every nav link pointed at the Engine article
+# instead. The result was a hub in the sitemap with zero inbound internal links
+# -- a page no crawler could reach except through the sitemap, which is the
+# classic way to end up "Discovered - currently not indexed".
+#
+# It also did quiet damage to the homepage. index_list_html re-files the HUBLESS
+# target under the hubless slug, overwriting by_cat['tuning'] with that one
+# Engine guide and dropping the six real Tuning articles off the index. Removing
+# the entry fixes the hub, the nav and the homepage in one go.
+#
+# Kept as a mapping because the pattern is still right for a category that has
+# guides but has not earned a hub yet: add it back the day that is true.
+HUBLESS = {}
 
 # Vehicle types that have earned a page this build, as {slug: guide count},
 # filled in by build() before any page is rendered. The sidebar and the homepage
@@ -496,6 +511,13 @@ HUB_INTRO = {
         'The small electrical behaviour nobody documents: why one window has '
         'auto-up and the others do not, what the reset procedure really does, '
         'and what it takes to add the function to the remaining doors.'),
+    'tuning': (
+        'Boost and timing live in the calibration, not in the parts bolted to '
+        'the engine, which is why two cars with the same bolt-ons can make '
+        'different power. These guides cover what a flash or piggyback tune '
+        'actually changes, the order to buy parts so the calibration matches '
+        'them, and which programmers publish a CARB EO number you can hand '
+        'to a smog inspector.'),
 }
 
 
@@ -555,6 +577,11 @@ HUB_META = {
         'Cold Air Intakes: Fitment, Sound and CARB Legality',
         'Cold air intake guides by engine and by state: fitment, what the intake '
         'actually changes, and whether a given part is CARB-legal in California.'),
+    'tuning': (
+        'ECU Tuning: Boost, Timing and the CARB Question',
+        'Tuning guides: what a flash or piggyback actually changes, which truck '
+        'programmers carry a CARB EO number, and the order to buy bolt-ons so '
+        'the calibration matches the parts.'),
 }
 
 
@@ -2857,10 +2884,11 @@ def index_list_html(index_entries, code, rel):
             continue
         by_cat.setdefault(e[3], []).append(e)
 
-    # Tuning has no hub, so its guide is filed under Engine. The rail still shows
-    # Tuning as its own line, so the index has to as well or the two lists disagree
-    # again. Move that one guide under its own heading and drop it from Engine, so it
-    # appears once and in the same place the rail puts it.
+    # HUBLESS is empty now that Tuning has its own hub, so this loop does
+    # nothing. It is kept because the case it handles is still real: a category
+    # with guides but no hub is filed under whatever article stands in for the
+    # hub, and without this the homepage index and the left rail would order the
+    # same guides two different ways. See the note on HUBLESS.
     for hslug, target in HUBLESS.items():
         tdir, _, tfile = target.rpartition('/')
         stem = tfile[:-5] if tfile.endswith('.html') else tfile
@@ -2895,17 +2923,19 @@ def index_list_html(index_entries, code, rel):
                        f'<div class="meta">{date}</div></li>\n')
         out.append('  </ul>\n')
 
+    # The legacy cold-air-intakes hub predates CATEGORIES and is not in it, so
+    # the loop above never lists it. It used to hang off a two-item "Also
+    # published" block at the bottom of the page, which made it the one
+    # indexable hub reachable by a single link -- thin pickings for a crawler
+    # deciding whether the page is worth indexing. Filed here, under the Engine
+    # heading it belongs to, so it sits beside the guides on the same subject
+    # and is found by any crawler that walks the guides index.
     if code == 'en' and os.path.exists(os.path.join(ROOT, '_prev_docs', 'cold-air-intakes', 'index.html')):
-        out.append('  <h2>Also published</h2>\n  <ul class="post-list">\n')
-        # Link the guide itself, not just its hub. The hub was the only route to
-        # this page from the homepage, and a crawler that reaches it needs an
-        # anchor whose text describes the article rather than a category.
+        out.append('    <li><a href="cold-air-intakes/index.html">All cold air intake guides</a>'
+                   '<div class="meta">Intake hub &middot; fitment, price and CARB status</div></li>\n')
         out.append('    <li><a href="cold-air-intakes/best-cold-air-intake-f150-50l.html">'
                    'Best cold air intake for a 5.0L F-150</a>'
                    '<div class="meta">F-150 5.0L buying guide</div></li>\n')
-        out.append('    <li><a href="cold-air-intakes/index.html">Cold air intakes</a>'
-                   '<div class="meta">All intake guides</div></li>\n')
-        out.append('  </ul>\n')
 
     # The second axis, on the page most readers land on. Every guide is filed
     # under a part category above; these are the same guides filed by what they
@@ -3097,7 +3127,7 @@ def build_vehicle_pages(arts, sidebar_entries=None):
         inner = (f'  <div class="kicker">Vehicle type</div>\n'
                  f'  <h1>{html.escape(label)}</h1>\n'
                  + fig
-                 + f'  <p class="dek">{html.escape(blurb)} '
+                 + f'  <p class="dek">{html.escape(vehicles.VEHICLE_INTRO.get(vslug, blurb))} '
                  f'{len(items)} {plural}.</p>\n'
                  + ''.join(sections) + more)
 

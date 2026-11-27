@@ -62,6 +62,56 @@ VEHICLES = {
     ),
 }
 
+# A longer standfirst per vehicle page. The one-line blurb above is a label --
+# it says what is in the bucket, which is the whole of what a 61-word Luxury
+# page had to offer a crawler deciding whether to index it. These say what the
+# guides actually answer, in the same voice as the category hubs' HUB_INTRO.
+VEHICLE_INTRO = {
+    'truck': (
+        'Pickup truck parts are where the aftermarket makes the most promises '
+        'and the specifications are hardest to check, because the same part '
+        'number often covers four model years and two bed lengths. These guides '
+        'work from the published fitment tables rather than the marketing copy: '
+        'what a leveling kit does to ball joint geometry, which gear sets fit '
+        'which axle, and which intake or tune is actually legal in California. '
+        'Prices are the ones we read on the listing, with the date we read '
+        'them.'),
+    'suv': (
+        'SUVs split into two groups that share almost nothing: the body-on-frame '
+        'trucks wearing a wagon body, and the crossovers built on a car '
+        'platform. A part that fits one is usually wrong for the other, and the '
+        'listing rarely makes the difference obvious. These guides keep the two '
+        'apart, then cover what each actually changes -- ride height and '
+        'geometry, tire load range, brake capacity, and the electrical '
+        'behaviour that differs between the two groups.'),
+    'sports-car': (
+        'Sports car parts are bought for a measurable change, which makes them '
+        'the easiest category to oversell: a number on a box is not a number at '
+        'the wheels. These guides cover the order to buy parts in so the '
+        'calibration matches the hardware, what a tune actually changes versus '
+        'what it claims, and which bolt-ons need supporting parts before they '
+        'are worth fitting. Where a figure came from a manufacturer or a '
+        'published test, it is named.'),
+    'sedan': (
+        'Sedans and the sport compacts built on the same platforms are where '
+        'most people start, and where the cheapest gains are the ones nobody '
+        'sells you. These guides cover the parts that are worth fitting on the '
+        'platform you already own, what each one changes, and the maintenance '
+        'items that behave like modifications because the car was never quite '
+        'right from the factory.'),
+    'luxury': (
+        'Luxury vehicles are the category where the interesting question is '
+        'rarely performance. The parts people search for are the ones that fix '
+        'something the manufacturer did on purpose -- a screen that replaced '
+        'physical buttons, a folded rear window, a service item priced to '
+        'discourage you from doing it yourself. These guides take those '
+        'questions on their own terms: what the part does, what it costs, and '
+        'what the car does differently once it is fitted.'),
+    'general': (
+        'Guides that apply whatever you drive: tooling, methods and the parts '
+        'that behave the same way on any platform.'),
+}
+
 # Order matters: it is the order the vehicle strip renders in, and the order
 # the sitemap lists the pages. Trucks first because that is the bulk of the
 # catalog and the reader most likely to be here.
