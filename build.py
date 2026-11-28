@@ -423,6 +423,17 @@ CATEGORIES = {
     # forced into Engine. A distinct hub is honest about what the guides cover.
     'Electrical':      ('electrical',       'Electrical',      '전장',          'Eléctrico'),
     'Tuning':          ('tuning',          'Tuning',          '튜닝',          'Reprogramación'),
+    # Pinion angle, regear ratios and U-joints are drivetrain parts, not engine
+    # parts, and labelling them "Engine & Intake" was simply wrong. They are
+    # deliberately filed under the 'engine' slug anyway: those three guides are
+    # already published at /engine/<slug>.html, and moving a live URL to give a
+    # three-article topic its own directory would cost three redirects to buy
+    # nothing a reader can see. So the LABEL is honest and the URL stays put.
+    # build_category_pages() and build_vehicle_pages() both merge by slug, so
+    # this shares the Engine hub rather than creating a second one that
+    # overwrites it -- which is exactly what happened while it was missing from
+    # this table entirely.
+    'Drivetrain':      ('engine',          'Drivetrain',      '구동계',        'Transmisión'),
 }
 
 # English only. The site published machine-translated Korean and Spanish
@@ -1545,10 +1556,22 @@ def default_sidebar(lang, rel, entries=None):
                       f'{"".join(rows)}      </ul>\n'
                       f'    </div>\n')
 
+    # One entry per slug, not one per category name. Two categories can share a
+    # slug (Engine and Drivetrain both write to /engine/), and listing both put
+    # two different names on the same link in the same sidebar -- a reader has no
+    # way to know they lead to the same page. First declaration wins, so the rail
+    # matches the hub's own <h1>. A Drivetrain guide still labels itself
+    # Drivetrain in its kicker and in its Related list; only the nav is shared.
+    _navcats, _navseen = [], set()
+    for c in CATEGORIES.values():
+        if c[0] in _navseen:
+            continue
+        _navseen.add(c[0])
+        _navcats.append(c)
     items = ''.join(
         f'        <li><a href="{lrel}{HUBLESS.get(slug, slug + "/")}">'
         f'{html.escape(label)}</a></li>\n'
-        for slug, label in ((c[0], c[labels[lang]]) for c in CATEGORIES.values())
+        for slug, label in ((c[0], c[labels[lang]]) for c in _navcats)
     )
     cats = (f'    <div class="side-block">\n'
             f'      <h2 class="side-title">{t[1]}</h2>\n'
@@ -2995,10 +3018,18 @@ def build_category_pages(arts, sidebar_entries=None):
         _slug = CATEGORIES.get(_cat, ('engine', _cat, _cat, _cat))[0]
         _merged.setdefault(_slug, []).extend(_items)
     _by_slug = {}
-    for _cat, _items in by_cat.items():
+    # Which category name a shared slug gets displayed under. Two categories in
+    # CATEGORIES can share one slug (Engine and Drivetrain both write to
+    # 'engine'), and the hub is one page, so it can only be called one thing.
+    # Pick by CATEGORIES declaration order rather than by whichever article
+    # happened to be parsed last -- the first pass used dict order of the
+    # articles and renamed /engine/ to "Drivetrain", which is a worse error than
+    # the one being fixed. Declaration order is stable and puts Engine first.
+    _order = {_c: _i for _i, _c in enumerate(CATEGORIES)}
+    for _cat in by_cat:
         _slug = CATEGORIES.get(_cat, ('engine', _cat, _cat, _cat))[0]
-        # Keep the canonical category's own name when it has one.
-        if _cat in CATEGORIES or _slug not in _by_slug:
+        _prev = _by_slug.get(_slug)
+        if _prev is None or _order.get(_cat, 10**6) < _order.get(_prev, 10**6):
             _by_slug[_slug] = _cat
     by_cat = {_by_slug[_s]: _items for _s, _items in _merged.items()}
     # Newest first, matching the homepage and the sidebar. Left unsorted, a hub
@@ -3105,10 +3136,24 @@ def build_vehicle_pages(arts, sidebar_entries=None):
             by_cat.setdefault(a['meta'].get('category', 'Engine'), []).append(a)
 
         sections = []
+        sections_html = []
+        seen_slug = {}
         for cat in CATEGORIES:
             lst = by_cat.get(cat)
             if not lst:
                 continue
+            cs, cl, _ck, _ce = CATEGORIES[cat]
+            # Two categories can share one slug (Drivetrain lives under the
+            # 'engine' slug), and this loop is per-category, so both would emit
+            # an <h2> pointing at the same hub. Fold the second one into the
+            # first: one heading per hub, with the guides merged under it.
+            if cs in seen_slug:
+                seen_slug[cs][1].extend(lst)
+                continue
+            entry = (cat, list(lst))
+            seen_slug[cs] = entry
+            sections.append(entry)
+        for cat, lst in sections:
             cs, cl, _ck, _ce = CATEGORIES[cat]
             rows = []
             for a in lst:
@@ -3120,7 +3165,7 @@ def build_vehicle_pages(arts, sidebar_entries=None):
                 rows.append(f'    <li><a href="{rel}{cs}/{slug}.html">'
                             f'{html.escape(t)}</a>'
                             f'<div class="meta">{d}</div></li>\n')
-            sections.append(
+            sections_html.append(
                 f'  <h2 class="veh-cat"><a href="{rel}{HUBLESS.get(cs, cs + "/")}">'
                 f'{html.escape(cl)}</a></h2>\n'
                 f'  <ul class="post-list">\n{"".join(rows)}  </ul>\n')
@@ -3134,7 +3179,7 @@ def build_vehicle_pages(arts, sidebar_entries=None):
                 f'{html.escape(re.sub(chr(94) + "#+ ", "", str((a["meta"].get("title") or {}).get("en") or a["meta"].get("slug"))))}'
                 f'</a><div class="meta">{a["meta"].get("last_updated", "")}</div></li>\n'
                 for a in lst)
-            sections.append(f'  <h2 class="veh-cat">{html.escape(cat)}</h2>\n'
+            sections_html.append(f'  <h2 class="veh-cat">{html.escape(cat)}</h2>\n'
                             f'  <ul class="post-list">\n{rows}  </ul>\n')
 
         # A figure, and this is the one place a vehicle page cannot copy what a
@@ -3173,7 +3218,7 @@ def build_vehicle_pages(arts, sidebar_entries=None):
                  + fig
                  + f'  <p class="dek">{html.escape(vehicles.VEHICLE_INTRO.get(vslug, blurb))} '
                  f'{len(items)} {plural}.</p>\n'
-                 + ''.join(sections) + more)
+                 + ''.join(sections_html) + more)
 
         url = f'{DOMAIN}/{vslug}/'
         title = f'{label} Guides and Fitment | Car Mod Review'
