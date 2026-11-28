@@ -456,6 +456,60 @@
 "c": "Engine & Intake"
 },
 {
+"u": "/engine/engine-mount-listing-field-guide.html",
+"t": "One Part Number, Two Brands, Seven Dollars Apart",
+"d": "Twenty-four engine mounts from $11.99 to $249.99. Two brands sell part number 2142 at prices $7.00 apart, and the field that changes what a price means is the one nobody reads.",
+"c": "Engine & Intake"
+},
+{
+"u": "/engine/transmission-cooler-listing-field-guide.html",
+"t": "Two Dollars Apart. Only One Says What It Can Tow.",
+"d": "Twenty-five transmission coolers compared on their own spec blocks. Five listings put the word 'Stock' in an inlet-size field, two publish a core wider than the cooler, and no listing publishes a cooling capacity at all.",
+"c": "Engine & Intake"
+},
+{
+"u": "/exhaust/exhaust-tip-listing-field-guide.html",
+"t": "Zero of Thirty-Five Exhaust Tips Publish a Decibel Figure",
+"d": "Thirty-five exhaust tips from $27.99 to $381.99. Not one publishes a decibel figure. Three finish-only pairs show what black costs, and one tip's own name contradicts its own specs.",
+"c": "Exhaust"
+},
+{
+"u": "/exhaust/exhaust-clamp-types-guide.html",
+"t": "A $3.99 Clamp and a $199.99 Clamp Do the Same Job, Sort Of",
+"d": "Thirty-five exhaust tips, ten brands, $27.99 to $381.99 — and not one of them publishes a decibel figure. No listing in this set carries a measured sound level, a before-and-after tone change, or any number at all that describes what the part does to noise. Thirty-three describe appearance. Two make",
+"c": "Exhaust"
+},
+{
+"u": "/exhaust/spintech-muffler-review.html",
+"t": "SpinTech Mufflers: The Catalog Says One Thing, the Website Says Another",
+"d": "One hundred fifty-nine exhaust clamps. Two brands. $2.99 to $199.99. That is a 66.9× spread across parts whose entire purpose is to stop two pieces of pipe moving relative to each other. A clamp is the least glamorous thing you can buy for a truck, which is probably why nobody has written this page",
+"c": "Exhaust"
+},
+{
+"u": "/brakes/brake-pad-listing-field-guide.html",
+"t": "Thirty-Six of Forty-Three Brake Pads Share Four Numbers",
+"d": "Forty-three 2023 Silverado 1500 brake pads from $28.99 to $299.99. One shape number, D2173, covers eleven parts across six brands and $41.99 to $130.99. Here is what the listings do and do not publish.",
+"c": "Brakes"
+},
+{
+"u": "/engine/intake-spec-block-fitment-guide.html",
+"t": "Twenty-Six Intakes, and Not One Spec Block Names an Engine",
+"d": "Twenty-six Silverado intakes from $212.99 to $789.99. Thirteen spec rows appear on every one, and none of them names an engine, a year or an airflow figure. Here is what the block does say.",
+"c": "Engine & Intake"
+},
+{
+"u": "/suspension/coilovers-vs-leveling-kit-silverado.html",
+"t": "Coilovers for a Silverado: Two Kits, Same Part Number, Different Spring",
+"d": "Sixteen Silverado coilover kits from $449.95 to $2,240.95. Aldan charges $9 more for a 100 lb spring step in one series and nothing at all in another. Here are the tables.",
+"c": "Suspension"
+},
+{
+"u": "/exhaust/silverado-headers-finish-price-guide.html",
+"t": "Silverado Headers: The Cheapest One Fits a Different Truck",
+"d": "Sixteen Silverado header listings from $412.95 to $4,250.20 spanning 2002-2026. The cheapest polished header is listed for different trucks than the two look-alike siblings beside it.",
+"c": "Exhaust"
+},
+{
 "u": "/tuning/manual-vs-auto-zero60-identical-cars.html",
 "t": "The Manual Was Faster for Fifty Years. Then It Wasn't.",
 "d": "Sixty-eight cars listed twice in one performance index, once with (Manual) beside the name and once without. The stick shift wins 45 of 68, but in the 2020s automatics win 3 of 4. Here are the tables.",
