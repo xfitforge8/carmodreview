@@ -1,0 +1,69 @@
+make	section	year	model	manual_060	auto_060	delta_manual_faster	manual_qm	auto_qm
+ford	FORD FOCUS HATCHBACK	2012	Ford Focus 2.0L Hatchback	7.3	7.8	0.5	15.9	16.2
+ford	FORD FUSION	2007	Ford Fusion 2.3L	8.1	9.3	1.2	16.4	17.1
+ford	FORD FUSION	2010	Ford Fusion 2.5L	8.0	8.8	0.8	16.1	16.6
+ford	FORD FUSION	2013	Ford Fusion 1.6L EcoBoost	8.0	8.2	0.2	16.1	16.2
+ford	FORD MUSTANG	1974	Ford Mustang II	13.1	15.5	2.4	18.4	19.2
+ford	FORD MUSTANG	1994	Ford Mustang	9.1	9.9	0.8	16.6	17.3
+ford	FORD MUSTANG	2005	Ford Mustang GT Premium	5.0	5.1	0.1	13.5	13.6
+ford	FORD MUSTANG	2011	Ford Mustang V6	5.3	6.1	0.8	13.8	14.4
+ford	FORD MUSTANG	2013	Ford Mustang GT 5.0	4.4	5.1	0.7	12.8	13.5
+ford	FORD MUSTANG	2015	Ford Mustang GT	4.4	4.5	0.1	12.9	13.0
+ford	FORD MUSTANG	2018	Ford Mustang GT (Performance Pack)	4.4	3.8	-0.6	12.5	12.1
+ford	FORD MUSTANG	2024	Ford Mustang Dark Horse (Handling Pack)	4.2	3.7	-0.5	12.6	12.0
+ford	FORD MUSTANG CONVERTIBLE	2013	Ford Mustang GT 5.0 Convertible	4.5	4.7	0.2	12.9	13.1
+ford	FORD MUSTANG CONVERTIBLE	2015	Ford Mustang GT Convertible	4.7	5.2	0.5	13.2	13.5
+honda	HONDA ACCORD SEDAN	2009	Honda Accord EX Sedan	7.7	8.7	1.0	16.0	16.6
+honda	HONDA ACCORD SEDAN	2013	Honda Accord Sport Sedan	6.7	7.5	0.8	15.2	15.8
+honda	HONDA CIVIC SEDAN	2006	Honda Civic EX Sedan	8.0	8.9	0.9	16.3	16.8
+honda	HONDA CR-V	1997	Honda CR-V 4WD	9.4	11.1	1.7	17.0	18.2
+honda	HONDA CR-V	2002	Honda CR-V EX 4WD	8.2	8.9	0.7	16.3	17.0
+honda	HONDA FIT	2007	Honda Fit Sport	8.8	10.7	1.9	16.7	17.9
+mazda	MAZDA 2	2011	Mazda 2 Touring	8.7	10.5	1.8	16.6	18.0
+mazda	MAZDA 3	2010	Mazda 3 s Grand Touring Hatchback	7.5	7.9	0.4	15.8	16.2
+mazda	MAZDA 3	2012	Mazda 3 i Touring	7.8	8.9	1.1	16.0	16.9
+mazda	MAZDA 3	2014	Mazda 3 s Grand Touring Hatchback	6.6	7.0	0.4	15.2	15.4
+mazda	MAZDA 6	2004	Mazda 6 s	6.6	8.1	1.5	15.2	16.3
+mazda	MAZDA 6	2009	Mazda 6 i	8.1	8.0	-0.1	16.2	16.3
+mazda	MAZDA 6	2014	Mazda 6 i	7.8	7.2	-0.6	15.9	15.6
+mazda	MAZDA 626	1993	Mazda 626 ES V6	7.6	8.3	0.7	15.8	16.4
+mazda	MAZDA 929	1988	Mazda 929	8.9	9.4	0.5	16.6	17.3
+subaru	SUBARU BRZ	2013	Subaru BRZ Limited	6.3	7.6	1.3	14.9	15.9
+subaru	SUBARU LEGACY SEDAN	1991	Subaru Legacy Sport	7.9	8.4	0.5	16.2	15.8
+subaru	SUBARU LEGACY SEDAN	2005	Subaru Legacy 2.5GT Limited	5.3	6.4	1.1	14.1	14.9
+subaru	SUBARU WRX SEDAN	2015	Subaru WRX Premium	4.9	5.6	0.7	13.7	14.4
+subaru	SUBARU XT	1988	Subaru XT6 4WD	9.0	9.8	0.8	16.7	17.0
+toyota	TOYOTA 86	2022	Toyota GR86 Premium	5.6	6.3	0.7	14.1	14.8
+toyota	TOYOTA COROLLA	2009	Toyota Corolla XRS	7.9	7.8	-0.1	15.9	16.1
+toyota	TOYOTA COROLLA	2019	Toyota Corolla SE Hatchback	7.4	8.3	0.9	15.8	16.4
+toyota	TOYOTA COROLLA	2019	Toyota Corolla XSE Hatchback	7.4	8.5	1.1	15.9	16.5
+toyota	TOYOTA TACOMA DOUBLE CAB	2016	Toyota Tacoma TRD Off-Road Double Cab 4X4	7.3	7.6	0.3	15.8	15.8
+toyota	TOYOTA YARIS	2007	Toyota Yaris S	8.9	9.9	1.0	17.0	17.6
+toyota	TOYOTA YARIS	2012	Toyota Yaris SE Hatchback	8.8	10.5	1.7	16.9	18.1
+toyota	TOYOTA YARIS	2015	Toyota Yaris SE Hatchback	8.9	10.2	1.3	17.0	17.9
+volkswagen	VOLKSWAGEN BEETLE	2003	Volkswagen Beetle GLS Convertible	11.0	12.4	1.4	18.0	18.9
+volkswagen	VOLKSWAGEN BEETLE	2012	Volkswagen Beetle Turbo	6.3	6.3	0.0	14.9	14.9
+volkswagen	VOLKSWAGEN BEETLE	2013	Volkswagen Beetle Turbo Convertible	6.7	6.3	-0.4	15.1	14.9
+volkswagen	VOLKSWAGEN CC	2013	Volkswagen CC Sport	6.5	6.4	-0.1	15.1	14.9
+volkswagen	VOLKSWAGEN EOS	2007	Volkswagen Eos 2.0T	7.3	6.7	-0.6	15.7	15.2
+volkswagen	VOLKSWAGEN GOLF	2010	Volkswagen Golf R	5.6	5.4	-0.2		
+volkswagen	VOLKSWAGEN GOLF	2017	Volkswagen Golf TSI Wolfsburg	6.6	7.3	0.7	15.3	15.6
+volkswagen	VOLKSWAGEN GOLF	2019	Volkswagen Golf SE	7.6	7.7	0.1	16.1	16.0
+volkswagen	VOLKSWAGEN GOLF	2022	Volkswagen Golf R	5.0	4.0	-1.0	13.4	12.6
+volkswagen	VOLKSWAGEN GTI	2004	Volkswagen GTI 1.8T	6.4	7.9	1.5	15.0	
+volkswagen	VOLKSWAGEN GTI	2006	Volkswagen GTI 3-Door	6.4	6.1	-0.3	14.9	14.7
+volkswagen	VOLKSWAGEN GTI	2010	Volkswagen GTI	6.4	6.0	-0.4	14.9	14.5
+volkswagen	VOLKSWAGEN GTI	2010	Volkswagen GTI 3-Door	6.5	6.0	-0.5	14.9	14.6
+volkswagen	VOLKSWAGEN GTI	2012	Volkswagen GTI 3-Door	6.4	6.1	-0.3	14.9	14.7
+volkswagen	VOLKSWAGEN GTI	2015	Volkswagen GTI S Performance Pack	5.8	5.9	0.1	14.3	14.5
+volkswagen	VOLKSWAGEN GTI	2018	Volkswagen GTI Autobahn	6.1	6.0	-0.1	14.6	14.5
+volkswagen	VOLKSWAGEN GTI	2019	Volkswagen GTI Rabbit Edition	6.6	5.8	-0.8	15.1	14.4
+volkswagen	VOLKSWAGEN GTI	2022	Volkswagen GTI Autobahn	5.9	5.7	-0.2	14.4	14.2
+volkswagen	VOLKSWAGEN JETTA	2011	Volkswagen Jetta TDI	8.8	7.9	-0.9	16.6	16.1
+volkswagen	VOLKSWAGEN JETTA	2011	Volkswagen Jetta 2.5L	8.2	8.3	0.1	16.5	16.3
+volkswagen	VOLKSWAGEN JETTA	2013	Volkswagen Jetta TDI	8.0	8.0	0.0	16.2	16.2
+volkswagen	VOLKSWAGEN JETTA	2014	Volkswagen Jetta SE	7.2	7.3	0.1	15.8	15.5
+volkswagen	VOLKSWAGEN JETTA	2019	Volkswagen Jetta GLI 35th Anniversary	5.9	5.8	-0.1	14.3	14.4
+volkswagen	VOLKSWAGEN PASSAT	2012	Volkswagen Passat TDI SE	9.1	8.6	-0.5	17.0	16.7
+volkswagen	VOLKSWAGEN PASSAT	2014	Volkswagen Passat 1.8T Sport	7.6	7.6	0.0	15.5	15.8
+volkswagen	VOLKSWAGEN RABBIT	2007	Volkswagen Rabbit	8.1	8.8	0.7	16.1	16.7

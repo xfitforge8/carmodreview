@@ -1245,8 +1245,32 @@ def build_related(lang, rel, entries, current_slug, current_cat):
     # inbound links from any article while four guides they outrank linked past
     # them. A reader on a brakes guide wants the other brakes guide, not four
     # essays about intakes.
+    # The comment above says "every same-category sibling goes in", but the
+    # slice used to cap the COMBINED list, so in Engine -- 29 guides against 6
+    # slots -- the same six siblings were linked from all 29 pages and the
+    # other 23 were linked to by no article at all. Those 23 were exactly the
+    # set Google reported as "Discovered - currently not indexed" with
+    # "No referring sitemaps detected".
+    #
+    # Emitting every sibling fixes the crawl path but turns the block into a
+    # 31-link wall, so the fix is a rotating window instead: each page shows
+    # six siblings, but the window starts at that page's own position in the
+    # list. Every sibling is therefore linked from six other same-category
+    # pages, and every page still shows only six pointers. The rotation key is
+    # the current slug's index, so it is stable across builds and does not
+    # reshuffle the block when an unrelated guide is added.
     other.sort(key=lambda r: r[0])
-    rows = (same + [row for _k, row in other])[:6]
+    filler = [row for _k, row in other][:6]
+    if same:
+        order = [slug for _d, slug, _c, *_r in entries if _c == current_cat]
+        try:
+            start = order.index(current_slug)
+        except ValueError:
+            start = 0
+        shift = start % len(same)
+        rows = (same[shift:] + same[:shift])[:6] + filler
+    else:
+        rows = filler
     if not rows:
         return ''
     return (f'\n  <div class="related">\n'
@@ -2957,6 +2981,26 @@ def build_category_pages(arts, sidebar_entries=None):
     by_cat = {}
     for a in arts:
         by_cat.setdefault(a['meta'].get('category', 'Engine'), []).append(a)
+    # A category that is not in CATEGORIES falls back to the ('engine', ...)
+    # slug below. That does not just misfile it -- it makes a SECOND group with
+    # the same slug, and the hub loop writes them in dict order, so the
+    # fallback group's page overwrote the real Engine hub. Engine has 29 guides;
+    # its hub was listing the three Drivetrain ones and nothing else, while
+    # every Engine guide kept a URL under /engine/ that the hub did not link.
+    # Merge any such category into the group whose slug it falls back to, so
+    # one slug gets one hub. Folded rather than given its own directory so no
+    # published URL moves.
+    _merged = {}
+    for _cat, _items in by_cat.items():
+        _slug = CATEGORIES.get(_cat, ('engine', _cat, _cat, _cat))[0]
+        _merged.setdefault(_slug, []).extend(_items)
+    _by_slug = {}
+    for _cat, _items in by_cat.items():
+        _slug = CATEGORIES.get(_cat, ('engine', _cat, _cat, _cat))[0]
+        # Keep the canonical category's own name when it has one.
+        if _cat in CATEGORIES or _slug not in _by_slug:
+            _by_slug[_slug] = _cat
+    by_cat = {_by_slug[_s]: _items for _s, _items in _merged.items()}
     # Newest first, matching the homepage and the sidebar. Left unsorted, a hub
     # listed its guides in article-filename order, so the one guide that had just
     # been published sat in the middle of the page.

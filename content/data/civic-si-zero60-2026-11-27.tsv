@@ -1,0 +1,30 @@
+kind	year	variant	zero60
+si	1986	Si Hatchback (3-Door)	10.6
+si	1989	Si Hatchback (3-Door)	9.1
+si	1990	Si Hatchback (3-Door)	8.5
+si	1992	Si Hatchback (3-Door)	7.5
+si	1999	Si Coupe	7.1
+si	2002	Si Hatchback (3-Door)	7.6
+si	2006	Si Coupe	6.4
+si	2007	Si Sedan	6.5
+si	2009	Si Sedan	6.6
+si	2012	Si Coupe	6.4
+si	2012	Si Sedan	6.1
+si	2014	Si Coupe	6.3
+si	2017	Si Coupe	6.3
+si	2017	Si Sedan	6.4
+si	2020	Si Sedan	6.6
+si	2022	Si HPT Sedan	6.6
+si	2025	Si Sedan	6.9
+type_r	2016	Type R	5.6
+type_r	2017	Type R	5.0
+type_r	2018	Type R	5.0
+type_r	2020	Type R	4.9
+type_r	2021	Type R	5.0
+type_r	2023	Type R	5.1
+civic_base	2025	Civic Sport Touring Hybrid Sedan	6.2
+civic_base	2025	Civic Sport Touring Hybrid Hatchback	6.3
+civic_base	2026	Civic Sport Sedan	9.2
+civic_base	2016	Civic Touring 1.5T Sedan	6.8
+civic_base	2019	Civic Touring 1.5T Sedan	6.9
+civic_base	2012	Civic EX Sedan	8.9
