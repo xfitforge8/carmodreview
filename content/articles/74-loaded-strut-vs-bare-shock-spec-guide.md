@@ -127,6 +127,49 @@ So a boot is not a marker of a loaded assembly. It is a per-part inclusion flag,
 listing states it either way. That is the point: `Yes` or `No` is unambiguous, where a
 missing length tells you nothing at all.
 
+### Which one to buy
+
+The choice here is a labour trade, and the only way to make it honestly is to know
+whether the part you are buying carries the numbers you need. Six decisions:
+
+- **Stock ride height, replacing a worn corner, and you want the fewest tools:
+  Monroe Quick-Strut 171347L at $104.99.** It is the cheapest loaded assembly in the
+  set that publishes both lengths — 17.93 in. extended, 13.62 in. collapsed, 4.31 in.
+  of travel — so you can confirm it matches what is coming off before you order. The
+  three Summit loaded assemblies at $75.99, $97.99 and $109.99 all publish neither
+  number, which makes them cheaper and less checkable at the same time.
+
+- **Lifted truck, or anything where you want real travel: Bilstein B8 5100
+  24-185776 at $123.99.** It is the only part here whose `Ride Height` reads `Lifted`,
+  the only monotube, and it carries **9.49 in. of stroke against 4.31 in. on the
+  cheapest Monroe** — more than double, and 5.18 in. of spread across the set. It is a
+  bare shock, so you supply the spring, the seats and the compression. On a lift that
+  is usually what you wanted anyway.
+
+- **Cheapest fully-specified part in the set: KYB Excel-G 343127 at $37.99.** Extended
+  13.58, collapsed 8.66, travel 4.92, twin-tube, bare damper. It is the lowest price
+  here and it is *more* documented than the $155.99 Monroe. If the corner you are
+  replacing takes a bare damper, this is the value pick in the article.
+
+- **Do not buy the Monroe 172949 at $155.99.** It is the dearest part of the twelve and
+  it publishes neither length, neither mount, and reads `Boot Included: No` — the one
+  loaded assembly that does not include a boot. There is no reading of that listing
+  where the extra $51.00 over the 171347L buys you something you can verify.
+
+- **Do not buy the Monroe 272729 at $132.99 either**, for the same reason at a lower
+  price. It is $1.00 more than the $131.99 172292, which does publish both lengths and
+  a boot. One dollar is the entire premium for a part that tells you less.
+
+- **The Summit SUM-SA11081 at $75.99 is the trap in the other direction.** It is the
+  cheapest loaded assembly and $38.00 more than the cheapest bare shock, and it
+  publishes no length at all. As a quick strut it still removes the spring compressor
+  from the job, which is the whole point of the category. Just go in knowing the
+  listing cannot confirm the ride height, and check the part number against your truck
+  with the seller.
+
+One rule that covers all six: **if the listing shows a dash where a length should be,
+that is a missing measurement, not a shorter part.** Two dashes is not data.
+
 ### What none of these twelve publishes
 
 No listing in this set carries a spring rate, a damping force, a gas pressure figure, a

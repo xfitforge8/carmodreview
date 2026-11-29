@@ -176,6 +176,60 @@ prose — what shape they are.
 4. **Then pick a brand.** On this shelf the price is a brand decision, not an angle
    decision.
 
+### Which shim to buy
+
+Twenty-one shims, six brands, $25.49 to $84.99 — and only one brand prices by
+anything other than its own name.
+
+- **You know your angle and it is between 2.5 and 8 degrees:** the **Fishbone
+  Offroad** parts are the cheapest here at **$25.49 each**, available in
+  **2.5°, 4°, 6° and 8°**, all steel, all **2.500 in.** wide. That is the value
+  shelf and it is the only brand here that goes past 6 degrees without jumping
+  brands.
+- **You know your angle and it is 1 to 6 degrees:** **Belltech at $35.99** for
+  every angle — **1°, 2°, 3°, 4°, 5° and 6° all at one price**. It is the only
+  brand that covers the whole common range from one seller, and it makes the
+  angle decision cost-neutral. Check the width on the 5° part (4978): it is
+  **3.000 in.** against **2.500 in.** on the rest of the Belltech line.
+- **You want steel rather than aluminium:** **Fishbone** at $25.49 or **Warrior
+  Products** from **$59.99**. Warrior is **$34.50 more** for the same steel and
+  the same 2.500 in. width at 4° (800061), so buy it only for a reason the
+  listing states.
+- **What to skip, and why:** **Superlift at $39.99** is the only brand at
+  **2.000 in.** width, which is narrower than every other shim on this shelf.
+  If your perch is 2.500 in., that is the one dimension mismatch here that is
+  visible from the table. **SPC at $59.99** sells only 1° and 1.5°, the
+  smallest angles here, at among the highest prices — buy it if you need a
+  sub-2-degree correction and nothing else offers one.
+- **Do not shop by price across brands.** On this shelf price tracks brand, not
+  angle: the same 6 degrees costs $25.49 at Fishbone, $35.99 at Belltech,
+  $39.99 at Superlift, $68.99 and $84.99 at two Warrior parts.
+
+### What we could not verify
+
+**No pinion angle was measured.** This page cannot tell you what angle your
+truck needs, and it does not attempt to. The measurement is yours, taken at ride
+height on the wheels.
+
+**Length and centre-pin dimensions are not in a spec field on any listing.**
+Where they appear at all, they appear in Notes prose, and this page has not
+reproduced a dimension it did not read.
+
+**Material is published on all twenty-one, but grade is not.** "Aluminum" and
+"Steel" are the only values; no alloy, no hardness and no coating specification
+appears, so a cast aluminium shim cannot be ranked against a billet one from
+these listings.
+
+**No installed height change or correction result is published** by any
+manufacturer here. The angle a shim produces is the angle it is sold as; the
+result on a specific driveline is not stated.
+
+**Nothing was fitted.** No shim in this article was installed, and no vibration
+outcome is recorded.
+
+Prices, angles, materials and widths were read on 22 November 2026 and were not
+re-read for this section.
+
 ### Does any of this touch emissions law?
 
 No. A pinion angle shim is a suspension and driveline component. There is no CARB

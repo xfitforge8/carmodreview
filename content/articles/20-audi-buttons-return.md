@@ -123,6 +123,38 @@ some trim of almost everything.
 The risk in waiting is that the promised returning buttons arrive on a future
 generation, at a future price, on a car you have not seen yet.
 
+### Which car to actually buy
+
+Nothing Audi said changes a purchase decision this year, and the article above is
+mostly about why. The usable advice fits in five lines.
+
+- **If you are buying a car in the next year, ignore this announcement and buy the
+  interior you can sit in.** No model, no model year and no retrofit is attached to
+  "Radical Next." Brabec's remarks describe a next-generation programme, not a
+  running change, and owners of current cars should expect nothing to change on
+  their dashboard.
+
+- **If buttons matter to you, screen the specific centre stack before you sign.**
+  Several current models across brands still ship with physical climate controls,
+  and a rotary volume knob has never stopped being available on some trim of almost
+  everything. That is a ten-second check on the car in front of you, and it beats
+  waiting for a generation you cannot buy.
+
+- **Treat steering-wheel rollers as the leading indicator, not the centre stack.**
+  Brabec named the rollers already on Audi wheels and said they are "maybe only the
+  beginning." If the plan is real, function migrates to the wheel before it returns
+  to the dash — so a car whose wheel already carries volume and track control is
+  closer to what he described than one that does not.
+
+- **Do not buy a current car expecting a retrofit.** Reversing a screen-first dash
+  is a tooling decision, not a software one: it needs a hole in a panel, a switch
+  with a part number, a wire in a harness and a place in the assembly sequence. A
+  panel designed without the hole does not get one for free.
+
+- **And do not wait for it.** The risk is that the promised buttons arrive on a
+  future generation, at a future price, on a car you have not seen yet — while the
+  car you could have bought with a real knob is on the lot today.
+
 ### What we could not verify
 
 Everything here rests on a single interview with one executive. Audi has not
@@ -142,3 +174,16 @@ not received them, the reasonable posture is to wait for a production interior.
 Buttons Are Coming Back," updated November 11, 2026, quoting Filip Brabec of Audi
 of America.*
 
+## Sources
+
+- **The Drive**, "Audi Says Touchscreens Have Gone as Far as They'll Go. Buttons Are
+  Coming Back," updated **11 November 2026**, quoting **Filip Brabec**, Senior Vice
+  President of Product Management at Audi of America.
+
+**This is one interview with one executive and nothing else.** Audi of America has
+published no policy document, no specification and no date. Every claim about what Audi
+will do next is Brabec's own description of internal planning as he gave it, and the
+article treats it that way throughout.
+
+**No Audi product was examined for this article**, and no current model was checked to
+confirm which controls it actually ships with.

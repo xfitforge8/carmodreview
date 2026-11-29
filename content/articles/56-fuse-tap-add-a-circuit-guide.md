@@ -182,11 +182,73 @@ of four, and both are the only two that publish a tab width other than
 5. **Unit price**, not shelf price — divide by the set count.
 6. **Rating**, last.
 
+### Which tap to buy
+
+Thirteen parts, and the answer is set by two facts about you, not by the price.
+
+- **You do not own 14-16 gauge wire, insulated female spades and a crimper:**
+  buy one of the four Add-A-Circuit holders, and choose it only by fuse style.
+  The **0956PT for ATM at $3.99** or the **0954PT for Micro at $3.99** if your
+  block is either of those; the **0955PT for low-profile mini at $4.99**; the
+  **0957PT for ATO/ATC at $5.99**, which is the most expensive part on this
+  whole shelf and still the right purchase once you price in the wire and
+  terminals you would otherwise buy to finish the job.
+- **You already have the wire and terminals and your block takes AGC:** the
+  **Pico 1590PT at $4.99 for 50**, which is **$0.10 per tap** — the cheapest
+  part here per unit by a wide margin, and 6.6 times cheaper per tap than the
+  $1.99 set of three that looks like the bargain.
+- **You are wiring one dash camera and want two spares:** the **1592KT for
+  ATO/ATC or 1593KT for ATM, $2.99 for four**. The 1593KT is the only 0.187 in.
+  blade in the group, so if that is your block it is the only part here that
+  fits at all — and both of these have no reviews yet.
+- **What to skip:** the **Standard HP3020 at $2.99 for seven** is the same AGC
+  style as the 1590PT at **$0.43 per tap against $0.10**, with a **3·1** rating
+  against **4.5·2**. And do not treat the two **GM fuse block** taps as a fuse
+  style: 0951PT is for the battery cavity, 0952PT for the ignition cavity, and
+  picking one for the other is the mistake their Notes exist to prevent.
+
+### What we could not verify
+
+**No amperage rating is published on any of the thirteen listings.** The
+"Rating" column above is customer star ratings out of five with the review count
+after it — it is not an electrical rating, and this page has no amp figure for
+any tap. Whether a tap survives a 20-amp accessory circuit is not something this
+page can tell you, and nothing here was load-tested.
+
+**Tab width is published on six of thirteen.** The seven without a blade-width
+sentence in any field read are 0951PT, 0952PT, Allstar ALL76091, and all four
+Add-A-Circuit holders. This page has left those blank rather than infer a
+blade width from the fuse style. If the width matters and the listing does not
+state it, ask the seller.
+
+**Gauge is stated only on the four holders.** The nine plain taps publish no
+gauge at all, which is why the 14-16 gauge ceiling is described above as the
+holders' figure and not as a shelf-wide one.
+
+**Nothing here was fitted.** Fitment is inferred from the published Notes and
+spec fields, not from installing any of these in a fuse block, and no listing
+supplied a measurement of the blade thickness.
+
+Prices and spec fields were read on 19 November 2026 and were not re-read for
+this section.
+
 ### Does any of this touch California emissions law?
 
 No. Fuse taps and add-a-circuit holders are electrical accessories. They are not
 emissions equipment, there is no CARB Executive Order to check, and they have no
 bearing on a smog inspection.
+
+## Sources
+
+Figures in this guide are sourced as follows. Where a number is ours rather than a source's, the block below says so.
+
+Prices, ratings, review counts and the spec fields quoted above were read from the 5 summitracing.com product listings linked in this guide, each on the date stamped beside it — most recently 19 November 2026. A listing can change price or stock without notice, so treat the figures here as a snapshot of that day rather than a standing offer.
+
+- Pico 1590QT, least expensive here — $1.99, read 19 November 2026: <https://www.summitracing.com/part/pico-wiring/1590qt/2097649>
+- Pico 0956PT, ATM with a wire lead — $3.99, read 19 November 2026: <https://www.summitracing.com/part/pico-wiring/0956pt/1266750>
+- Pico 0957PT, ATO/ATC with a wire lead — $5.99, read 19 November 2026: <https://www.summitracing.com/part/pico-wiring/0957pt/1320043>
+- Standard HP3020, AGC set of 7 — $2.99, read 19 November 2026: <https://www.summitracing.com/part/standard-motor-products/hp3020/3320491>
+- Allstar ALL76091, ATO/ATC set of 5 — $2.99, read 19 November 2026: <https://www.summitracing.com/part/allstar-performance/all76091/2936694>
 
 ## KR
 

@@ -209,7 +209,32 @@ Read that as evidence for the ordering argument: **plenty of owners end up with 
 downpipe and a cat-back that do not bolt to each other**, which only happens if
 you buy them without planning the whole path.
 
-### What this guide is not saying
+### What we could not verify
+
+**No EO number exists for the MAP downpipe, and this page does not imply one
+does.** The COBB packages carry **D-660-109** and **D-660-172**; the downpipe
+carries nothing. That absence is the article's whole argument, and it is a
+statement about what the listings state, not a legal ruling on the part.
+
+**No inspection outcome is recorded.** Nothing here reports a car that passed or
+failed a smog check with any of these fitted.
+
+**No horsepower figure.** Off-the-shelf maps for the listed parts ship on the
+Accessport at no extra cost, and this page has not quoted what they produce.
+
+**No dyno or drag result was produced here**, for a downpipe, an intake, an
+intercooler or a cat-back.
+
+**The cat-back's emissions status is genuinely unknown** — no listing read states
+it either way, and this page treats silence as silence rather than clearance.
+
+**No fitment was confirmed on a specific car.** Generations differ, and every
+figure is read from the listing.
+
+Prices and EO numbers were read on 17 November 2026 and were not re-read for this
+section.
+
+### What this guide is not saying### What this guide is not saying
 
 The downpipe is still the best power-per-dollar hard part on a turbo Subaru. This
 guide is not arguing otherwise, and the review counts show the market agrees with
@@ -219,6 +244,15 @@ What changed is that in 2026 you cannot treat "downpipe then cat-back" as a
 complete answer, because the emissions side of it is no longer a footnote. COBB
 adjusted its catalog and wrote the reason on its own product pages. That is worth
 more attention than any single dyno claim on a listing.
+
+## Sources
+
+Figures in this guide are sourced as follows. Where a number is ours rather than a source's, the block below says so.
+
+Prices, ratings, review counts and the spec fields quoted above were read from the 2 cobbtuning.com product listings linked in this guide, each on the date stamped beside it — most recently 17 November 2026. A listing can change price or stock without notice, so treat the figures here as a snapshot of that day rather than a standing offer.
+
+- COBB Accessport V3, 15–21 WRX — $654.50, read 17 November 2026: <https://www.cobbtuning.com/products/accessport/subaru-accessport-v3-ap3-sub-004>
+- MAP catted downpipe Rev 4, 15–21 WRX MT — $749.99, read 17 November 2026: <https://www.maperformance.com/products/map-wrx-catted-downpipe-2015-2017-subaru-wrx-wrx-4g-dpc-s>
 
 ## KR
 

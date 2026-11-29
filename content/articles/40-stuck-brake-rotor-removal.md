@@ -181,6 +181,61 @@ The expensive version of this job is not the parts. It is a destroyed hub
 bearing or a warped rotor from hitting the wrong surface, and both of those cost
 more than the entire parts list.
 
+### Which rotor and which pads to buy
+
+Four rotors and two pad sets, and the arithmetic points one way for a truck that
+is being driven rather than tracked.
+
+- **Front axle, stock size, driving it:** two **Bendix Global at $50.99 each**,
+  **$101.98** for the pair. It is the cheaper of the two front rotors by $40 a
+  side, and it carries **19 reviews** — more than the other three rotors
+  combined, which are at 7, 0 and 0. Read the fitment line first: 12.00 in.
+  diameter, 6 x 5.50 in. bolt pattern. The **Brembo at $90.99** is the other
+  front rotor and it is a Cadillac application at seven reviews, so the $40 is
+  buying a name on a part whose fitment you have to check first.
+- **Pads while the bracket is off:** the **PowerStop Z36 at $108.99** if the
+  truck tows or carries load, because it is a truck-and-tow compound with the
+  hardware in the box. The **Brembo Prime Ceramic at $75.99** is $33 cheaper but
+  it is a Cadillac application with **1 review** — check the fitment line before
+  assuming it crosses to a Chevrolet or GMC.
+- **The two rear pairs — Summit $169.98 and PowerStop $215.99 — are not value
+  picks, they are a different job.** Both are rear rotors sold in pairs, both
+  carry **zero reviews**, and neither is a substitute for a front rotor at
+  $50.99. Buy one only if the rear axle is what is stuck.
+- **Buy the bolt before you start.** Two **ACDelco retaining bolts at $9.99**,
+  **$19.98**, and that is the line item that decides whether the truck comes off
+  the stands once or twice.
+- **What to skip:** the **Dorman 13824 at $4.99 for eight**, which reads like the
+  same part for half the money and is a **6 mm x 1.0 Acura/Honda** thread. It
+  will not go into a GM hub.
+
+### What we could not verify
+
+**No torque figure for the retaining bolt is published anywhere on this page.**
+The ACDelco listing gives the size — Torx T30, M8 x 1.25, counter-sunk — and no
+tightening specification. This page has not supplied one from general practice,
+because the correct value is vehicle-specific and inventing a number here is how
+a bolt gets snapped in a hub.
+
+**Whether any of these four rotors has the jacking holes is not stated in the
+listings.** The removal-hole step above is the right thing to check for and it is
+generic guidance, not a per-part fact: none of the four product pages read for
+this article published a sentence about removal holes either way. Check your own
+rotor before buying bolts for it.
+
+**No rotor was measured, machined or run out.** Minimum thickness after
+machining, lateral runout and surface finish are the three numbers that decide
+whether a rotor is reusable, and this page has none of them for any of the four.
+The prices are purchases, not measurements.
+
+**The California friction-material question is open.** Both pad sets are sold
+nationally for road use and neither listing carries restriction language, but
+neither states copper content compliance either. That is the seller's answer to
+give, and this page has not assumed one.
+
+Prices and review counts were read on 18 November 2026 and were not re-read for
+this section.
+
 ### Is any of this legal in California?
 
 Rotors, pads and retaining bolts are replacement service parts, and none of them
@@ -193,6 +248,14 @@ sold by a national retailer for road use and neither listing carries any
 restriction language — but if you are buying for a California-registered vehicle
 and the listing does not state the friction material compliance, that is the
 question to ask the seller, not one this page can answer for you.
+
+## Sources
+
+Prices, ratings, review counts, part numbers and every specification field quoted in the tables above were read live from the **AmericanTrucks** catalog for brake rotor hardware listings on **18 November 2026**.
+
+- **AmericanTrucks**, `americantrucks.com/search/part-type/brake-rotors` — each figure is the listing's own field, recorded as it displayed on that date. Prices and stock move; specification fields change far less often.
+
+**No rotor was removed. Every figure is a listing price or a published dimension, and where a listing does not state a thread or a length, the article records the gap rather than filling it.**
 
 ## KR
 

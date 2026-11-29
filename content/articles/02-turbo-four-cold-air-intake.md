@@ -72,14 +72,14 @@ Don't buy it expecting a power gain you'll feel, and don't buy an open-cone desi
 ### The intakes that actually fit, and what they cost
 
 Five listings for a 2019&ndash;2026 2.7L turbo four. Prices and review counts as
-the listings showed them on 4 November 2026. Every one of them fits the
+the listings showed them on 27 November 2026. Every one of them fits the
 application it is listed for; they differ in filter material and whether the box
 is sealed, which is what this article has been about.
 
 <div class="pick">
   <div class="pick-label">Best all-round</div>
   <h3>aFe Momentum GT, Pro DRY S (19&ndash;26 2.7L Silverado 1500)</h3>
-  <div class="pick-price">$435.00 &middot; 436 reviews</div>
+  <div class="pick-price">$435.00 &middot; 451 reviews</div>
   <p>This is the pick because it does the two things the rest of this article says
   matter, and it does them together: a sealed housing rather than an open cone,
   and a dry filter rather than an oiled one. That combination removes the
@@ -88,7 +88,7 @@ is sealed, which is what this article has been about.
   <p>The Pro 5R oiled version of the same intake is $15 cheaper. Take the dry one
   anyway. Fifteen dollars is not worth reintroducing the one failure this article
   spends a section on.</p>
-  <p>Keep the 436 in proportion: those ratings are pooled across every truck this
+  <p>Keep the 451 in proportion: those ratings are pooled across every truck this
   housing is listed for, so they are evidence about the housing and the filter
   rather than about this engine specifically. The 2.7L Silverado fitment has
   twenty reviews of its own &mdash; nineteen five-star and one three-star &mdash;
@@ -105,9 +105,9 @@ is sealed, which is what this article has been about.
     <div><dt>Fitment</dt><dd>2019&ndash;2026, 2.7L TurboMax</dd></div>
     <div><dt>Filter</dt><dd>Pro DRY S &mdash; dry, no oiling</dd></div>
     <div><dt>Housing</dt><dd>Sealed box</dd></div>
-    <div><dt>Owner reviews</dt><dd>436</dd></div>
+    <div><dt>Owner reviews</dt><dd>451</dd></div>
   </dl>
-  <p class="buyrow"><a class="buy" href="https://www.americantrucks.com/afe-silverado1500-momentum-gt-cold-air-intake-pro-dry-s-filter-black-50-70042d.html" rel="nofollow noopener" target="_blank">See the aFe Momentum GT&nbsp;&rarr;</a> <span class="buy-note">list price checked 4 Nov 2026</span></p>
+  <p class="buyrow"><a class="buy" href="https://www.americantrucks.com/afe-silverado1500-momentum-gt-cold-air-intake-pro-dry-s-filter-black-50-70042d.html" rel="nofollow noopener" target="_blank">See the aFe Momentum GT&nbsp;&rarr;</a> <span class="buy-note">list $435.00, on sale at $391.50, checked 27 Nov 2026</span></p>
 </div>
 
 <div class="pick">
@@ -118,7 +118,7 @@ is sealed, which is what this article has been about.
   several pricier options on the point that actually causes trouble. AIRAID's
   SynthaMax media is a synthetic dry element &mdash; same no-oiling argument as the
   aFe, $67 less.</p>
-  <p>The catch is the review base: 36 against the aFe's 436. You are buying with
+  <p>The catch is the review base: 36 against the aFe's 451. You are buying with
   less evidence behind the fitment than the aFe has. On a part that is a
   Saturday-morning bolt-on rather than a safety item, that is a reasonable trade
   to make. Just make it knowingly.</p>
@@ -141,13 +141,13 @@ is sealed, which is what this article has been about.
     <div><dt>Filter</dt><dd>SynthaMax &mdash; dry, no oiling</dd></div>
     <div><dt>Owner reviews</dt><dd>36</dd></div>
   </dl>
-  <p class="buyrow"><a class="buy" href="https://www.americantrucks.com/airaid-silverado1500-performance-cold-air-intake-yellow-synthamax-dry-filter-205-394.html" rel="nofollow noopener" target="_blank">See the AIRAID intake&nbsp;&rarr;</a> <span class="buy-note">list price checked 4 Nov 2026</span></p>
+  <p class="buyrow"><a class="buy" href="https://www.americantrucks.com/airaid-silverado1500-performance-cold-air-intake-yellow-synthamax-dry-filter-205-394.html" rel="nofollow noopener" target="_blank">See the AIRAID intake&nbsp;&rarr;</a> <span class="buy-note">list $368.00, on sale at $318.00, checked 27 Nov 2026</span></p>
 </div>
 
 <div class="pick">
   <div class="pick-label">The one to buy if you only decide once</div>
   <h3>S&amp;B Cold Air Intake, Dry Extendable Filter (19&ndash;26 2.7L Silverado 1500)</h3>
-  <div class="pick-price">$399.00 &middot; 2,796 reviews</div>
+  <div class="pick-price">$399.00 &middot; 2,814 reviews</div>
   <p>S&amp;B has the largest review base of anything that fits this engine, and
   the filter is dry, so it clears both hurdles. It sits between the other two on
   price and is the option with the most other owners able to tell you whether it
@@ -155,7 +155,7 @@ is sealed, which is what this article has been about.
   <p>If you want to stop researching and buy, this is the defensible choice: dry
   media, mid price, deepest evidence. It is not obviously better than the aFe.
   It is harder to argue with.</p>
-  <p>One thing the number does not tell you: those 2,796 ratings are pooled
+  <p>One thing the number does not tell you: those 2,814 ratings are pooled
   across every vehicle S&amp;B lists this filter for &mdash; Duramax, Powerstroke,
   EcoBoost, RAM &mdash; and there is not a single review on this listing written
   against the 2.7L Silverado fitment. That is the honest limit of the evidence
@@ -171,10 +171,34 @@ is sealed, which is what this article has been about.
     <div><dt>Price</dt><dd>$399.00</dd></div>
     <div><dt>Fitment</dt><dd>2019&ndash;2026, 2.7L TurboMax</dd></div>
     <div><dt>Filter</dt><dd>Dry extendable &mdash; no oiling</dd></div>
-    <div><dt>Owner reviews</dt><dd>2,796</dd></div>
+    <div><dt>Owner reviews</dt><dd>2,814</dd></div>
   </dl>
-  <p class="buyrow"><a class="buy" href="https://www.americantrucks.com/sb-silverado1500-cold-air-intake-dry-extendable-filter-75-5138d.html" rel="nofollow noopener" target="_blank">See the S&amp;B intake&nbsp;&rarr;</a> <span class="buy-note">list price checked 4 Nov 2026</span></p>
-  <p class="buy-note"><strong>Out of stock at AmericanTrucks, checked 14 Nov 2026.</strong> The buy button is replaced by a notify-me box, and has been since at least 11 Nov 2026. The in-stock alternative on this page is the <a href="https://www.americantrucks.com/afe-silverado1500-momentum-gt-cold-air-intake-pro-dry-s-filter-black-50-70042d.html" rel="nofollow noopener" target="_blank">aFe Momentum GT at $435.00</a>, checked 12 Nov 2026.</p>
+  <p class="buyrow"><a class="buy" href="https://www.americantrucks.com/sb-silverado1500-cold-air-intake-dry-extendable-filter-75-5138d.html" rel="nofollow noopener" target="_blank">See the S&amp;B intake&nbsp;&rarr;</a> <span class="buy-note">list $399.00, out of stock, notify-me only, checked 27 Nov 2026</span></p>
+  <p class="buy-note"><strong>Out of stock at AmericanTrucks, checked 27 Nov 2026.</strong> The buy button is replaced by a notify-me box, still the case on 27 Nov 2026. The in-stock alternative on this page is the <a href="https://www.americantrucks.com/afe-silverado1500-momentum-gt-cold-air-intake-pro-dry-s-filter-black-50-70042d.html" rel="nofollow noopener" target="_blank">aFe Momentum GT at $435.00 list</a>, checked 27 Nov 2026.</p>
+</div>
+
+<div class="callout">
+  <div class="callout-title">Which of the three to buy</div>
+  <p><strong>If you want the least arguable purchase: the S&amp;B at $399.00.</strong>
+  It clears both hurdles this article sets — dry media, so no oil can migrate onto
+  the MAF wire, and a mid price between the other two. It is out of stock at
+  AmericanTrucks, so the practical version of this answer is the aFe below.</p>
+  <p><strong>If you want it in stock today: the aFe Momentum GT at $435.00 list,
+  $391.50 on sale.</strong> Sealed housing, Pro DRY S dry filter, and it is the only
+  listing here with reviews written against the 2.7L Silverado fitment specifically
+  — twenty of them, nineteen five-star and one three-star, which is the most
+  specific evidence in the set. The Pro 5R oiled version of the same intake is $15
+  cheaper; pay the $15 and do not reintroduce the failure this page has a section
+  about.</p>
+  <p><strong>If price decides it: the AIRAID at $368.00 list, $318.00 on sale.</strong>
+  It is a dry SynthaMax element, so it clears the oil hurdle too, and it is $67
+  less than the aFe. Accept the smaller evidence base and inspect the pipe before
+  you fit it — the one-star review on that listing describes pinholes in the intake
+  pipe on two separate units.</p>
+  <p><strong>What not to buy: an oiled open-cone intake.</strong> Not a brand
+  recommendation — a design one. On this engine the version that costs you a MAF
+  sensor and a Saturday chasing a P0171 is the combination of oiled media and a
+  filter drawing hot engine-bay air. All three of the parts above avoid both.</p>
 </div>
 
 <div class="callout">
@@ -187,6 +211,23 @@ is sealed, which is what this article has been about.
   number appears on this page. The star figures quoted above come from each
   listing's own rating summary; where a listing's count is pooled across other
   vehicles, the card says so.</p>
+  <p><strong>No before-and-after test was run and no intake was fitted for this
+  article.</strong> Everything said about spool, tip-in and induction noise is the
+  mechanism plus what owners report, not a measurement taken here. Two of the three
+  review counts are pooled across other trucks: the aFe's 451 and the S&amp;B's
+  2,814 are families, and the S&amp;B listing has no review at all written against
+  the 2.7L Silverado fitment. The aFe's twenty 2.7L-specific reviews are the only
+  per-fitment sample in the set, and twenty is enough to see a pattern, not to rank
+  three intakes against each other.</p>
+  <p><strong>The AIRAID pinhole complaint and the S&amp;B bolt-hole complaints are
+  other owners' words about other trucks</strong> — a Sierra 1500 for the former, a
+  Duramax Sierra 2500 and a Ram 1500 for the latter. Whether either applies to the
+  2.7L fitment is not established by the evidence on these pages, and this article
+  does not assert that it does.</p>
+  <p><strong>No price here is a permanent price.</strong> The aFe's $391.50 and the
+  AIRAID's $318.00 were sale figures read on 27 November 2026 against list prices of
+  $435.00 and $368.00. The S&amp;B was out of stock with a notify-me box on that
+  date, and stock status moves faster than anything else on this page.</p>
 </div>
 
 ---
@@ -208,6 +249,16 @@ Realistic expectations on a turbo four get their own section, because the effect
 **Should I buy an intake or spend the money elsewhere?**
 
 Where the money is better spent first is covered directly, and the guide is willing to say the intake is not the first purchase.
+
+## Sources
+
+Figures in this guide are sourced as follows. Where a number is ours rather than a source's, the block below says so.
+
+Prices, ratings, review counts and the spec fields quoted above were read from the 3 americantrucks.com product listings linked in this guide, each on the date stamped beside it — most recently 27 November 2026. A listing can change price or stock without notice, so treat the figures here as a snapshot of that day rather than a standing offer.
+
+- aFe Momentum GT — $435.00, read 27 November 2026: <https://www.americantrucks.com/afe-silverado1500-momentum-gt-cold-air-intake-pro-dry-s-filter-black-50-70042d.html>
+- AIRAID intake — $368.00, read 27 November 2026: <https://www.americantrucks.com/airaid-silverado1500-performance-cold-air-intake-yellow-synthamax-dry-filter-205-394.html>
+- S&B intake — $399.00, read 27 November 2026: <https://www.americantrucks.com/sb-silverado1500-cold-air-intake-dry-extendable-filter-75-5138d.html>
 
 ## KR
 

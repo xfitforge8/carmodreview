@@ -31,7 +31,7 @@ proportional to what you pay. This article walks the whole range in order of
 price, using current listings, and says what each one changes and what it does
 not.
 
-Every price and review count below was read off the live listing on 4 November
+Every price and review count below was read off the live listing on 27 November
 2026. No horsepower figure appears anywhere on this page, and the section at the
 bottom explains why.
 
@@ -73,7 +73,7 @@ Two current listings, both for the 2019–2026 truck:
 <div class="pick">
   <div class="pick-label">Cheapest that still works</div>
   <h3>K&amp;N Drop-In Replacement Air Filter (19–26 Silverado 1500)</h3>
-  <div class="pick-price">$55.20</div>
+  <div class="pick-price">$68.99</div>
   <p>Oiled cotton-gauze, reusable, drops into the stock airbox. This is the
   lowest-risk way to spend money on intake airflow: nothing about the factory
   intake tract changes, so there is nothing to get wrong.</p>
@@ -81,18 +81,18 @@ Two current listings, both for the 2019–2026 truck:
   dry fully before it goes back in, and clean the MAF sensor at every filter
   service. That advice is the same at $69 as at $476.</p>
   <dl class="spec">
-    <div><dt>Price</dt><dd>$69.00</dd></div>
+    <div><dt>Price</dt><dd>$68.99</dd></div>
     <div><dt>Fitment</dt><dd>2019–2026 Silverado 1500</dd></div>
     <div><dt>Filter</dt><dd>Oiled cotton-gauze, reusable</dd></div>
     <div><dt>Keeps factory airbox</dt><dd>Yes</dd></div>
   </dl>
-  <p class="buyrow"><a class="buy" href="https://www.americantrucks.com/kn-silverado1500-drop-in-replacement-air-filter-33-5083.html" rel="nofollow noopener" target="_blank">See the K&amp;N drop-in&nbsp;&rarr;</a> <span class="buy-note">list price checked 4 Nov 2026</span></p>
+  <p class="buyrow"><a class="buy" href="https://www.americantrucks.com/kn-silverado1500-drop-in-replacement-air-filter-33-5083.html" rel="nofollow noopener" target="_blank">See the K&amp;N drop-in&nbsp;&rarr;</a> <span class="buy-note">list $68.99, on sale at $55.20, checked 27 Nov 2026</span></p>
 </div>
 
 <div class="pick">
   <div class="pick-label">Same idea, dry media</div>
   <h3>aFe Magnum FLOW Pro DRY S Replacement Air Filter (19–26 Silverado 1500)</h3>
-  <div class="pick-price">$97.00 &middot; 126 reviews</div>
+  <div class="pick-price">$97.00 &middot; 490 reviews</div>
   <p>The dry version of the same purchase. No oil means the single most common
   way an intake damages a MAF sensor is removed rather than managed, which is
   worth the $28 over the oiled panel if you would rather not think about
@@ -103,9 +103,9 @@ Two current listings, both for the 2019–2026 truck:
     <div><dt>Price</dt><dd>$97.00</dd></div>
     <div><dt>Fitment</dt><dd>2019–2026 Silverado 1500</dd></div>
     <div><dt>Filter</dt><dd>Pro DRY S — dry, no oiling</dd></div>
-    <div><dt>Owner reviews</dt><dd>126</dd></div>
+    <div><dt>Owner reviews</dt><dd>490</dd></div>
   </dl>
-  <p class="buyrow"><a class="buy" href="https://www.americantrucks.com/afe-silverado1500-magnum-flow-pro-dry-s-replacement-air-filter-31-10292.html" rel="nofollow noopener" target="_blank">See the aFe Pro DRY S&nbsp;&rarr;</a> <span class="buy-note">list price checked 4 Nov 2026</span></p>
+  <p class="buyrow"><a class="buy" href="https://www.americantrucks.com/afe-silverado1500-magnum-flow-pro-dry-s-replacement-air-filter-31-10292.html" rel="nofollow noopener" target="_blank">See the aFe Pro DRY S&nbsp;&rarr;</a> <span class="buy-note">list $97.00, on sale at $87.30, checked 27 Nov 2026</span></p>
 </div>
 
 ### 2. The $190 budget full intake
@@ -163,7 +163,7 @@ forthright about it.
     <div><dt>Fitment</dt><dd>2019–2026, 5.3L and 6.2L V8</dd></div>
     <div><dt>Finish</dt><dd>Polished</dd></div>
   </dl>
-  <p class="buyrow"><a class="buy" href="https://www.americantrucks.com/redrock-4x4-silverado1500-cold-air-intake-polished-s126726.html" rel="nofollow noopener" target="_blank">See the RedRock intake&nbsp;&rarr;</a> <span class="buy-note">list price checked 4 Nov 2026</span></p>
+  <p class="buyrow"><a class="buy" href="https://www.americantrucks.com/redrock-4x4-silverado1500-cold-air-intake-polished-s126726.html" rel="nofollow noopener" target="_blank">See the RedRock intake&nbsp;&rarr;</a> <span class="buy-note">list $189.99, checked 27 Nov 2026</span></p>
 </div>
 
 ### 3. The $399–436 closed-box band, oiled or dry
@@ -206,13 +206,13 @@ costs about the same in this band and removes the failure mode outright.
     <div><dt>Filter</dt><dd>Dry extendable — no oiling</dd></div>
     <div><dt>Housing</dt><dd>Not stated on the listing</dd></div>
   </dl>
-  <p class="buyrow"><a class="buy" href="https://www.americantrucks.com/sb-silverado1500-cold-air-intake-with-dry-extendable-filter-75-5137d.html" rel="nofollow noopener" target="_blank">See the S&amp;B dry intake&nbsp;&rarr;</a> <span class="buy-note">list price checked 4 Nov 2026</span></p>
+  <p class="buyrow"><a class="buy" href="https://www.americantrucks.com/sb-silverado1500-cold-air-intake-with-dry-extendable-filter-75-5137d.html" rel="nofollow noopener" target="_blank">See the S&amp;B dry intake&nbsp;&rarr;</a> <span class="buy-note">list $399.00, checked 27 Nov 2026</span></p>
 </div>
 
 <div class="pick">
   <div class="pick-label">Most-reviewed in this band</div>
   <h3>aFe Momentum GT with Pro DRY S Filter, Black (19–26 2.7L Silverado 1500)</h3>
-  <div class="pick-price">$435.00 &middot; 436 reviews</div>
+  <div class="pick-price">$435.00 &middot; 451 reviews</div>
   <p>Sealed housing, dry filter, and by a wide margin the largest body of owner
   experience in this price band. 436 reviews is the number that matters here:
   at this price you are partly buying the ability to read what went wrong for
@@ -224,9 +224,9 @@ costs about the same in this band and removes the failure mode outright.
     <div><dt>Fitment</dt><dd>2019–2026, 2.7L turbo</dd></div>
     <div><dt>Filter</dt><dd>Pro DRY S — dry, no oiling</dd></div>
     <div><dt>Housing</dt><dd>Sealed box</dd></div>
-    <div><dt>Owner reviews</dt><dd>436</dd></div>
+    <div><dt>Owner reviews</dt><dd>451</dd></div>
   </dl>
-  <p class="buyrow"><a class="buy" href="https://www.americantrucks.com/afe-silverado1500-momentum-gt-cold-air-intake-pro-dry-s-filter-black-50-70042d.html" rel="nofollow noopener" target="_blank">See the aFe Momentum GT&nbsp;&rarr;</a> <span class="buy-note">list price checked 4 Nov 2026</span></p>
+  <p class="buyrow"><a class="buy" href="https://www.americantrucks.com/afe-silverado1500-momentum-gt-cold-air-intake-pro-dry-s-filter-black-50-70042d.html" rel="nofollow noopener" target="_blank">See the aFe Momentum GT&nbsp;&rarr;</a> <span class="buy-note">list $435.00, on sale at $391.50, checked 27 Nov 2026</span></p>
 </div>
 
 ### 4. The $476 top of the range
@@ -244,7 +244,7 @@ seeing dust.
 <div class="pick">
   <div class="pick-label">Most expensive, and why</div>
   <h3>Corsa Closed Box with Donaldson PowerCore Dry Filter (19–26 5.3L)</h3>
-  <div class="pick-price">$475.99 &middot; 160 reviews</div>
+  <div class="pick-price">$475.99 &middot; 230 reviews</div>
   <p>Sealed box, dry media, and a PowerCore element that is a genuinely
   different filtration design rather than a differently-coloured cotton gauze.
   If you drive on gravel or in agricultural dust, filtration quality is the spec
@@ -286,9 +286,9 @@ seeing dust.
     <div><dt>Fitment</dt><dd>2019–2026, 5.3L V8</dd></div>
     <div><dt>Filter</dt><dd>Donaldson PowerCore, dry</dd></div>
     <div><dt>Housing</dt><dd>Closed box</dd></div>
-    <div><dt>Owner reviews</dt><dd>160</dd></div>
+    <div><dt>Owner reviews</dt><dd>230</dd></div>
   </dl>
-  <p class="buyrow"><a class="buy" href="https://www.americantrucks.com/corsa-silverado1500-powercore-closed-box-cold-air-intake-459536.html" rel="nofollow noopener" target="_blank">See the Corsa PowerCore&nbsp;&rarr;</a> <span class="buy-note">list price checked 4 Nov 2026</span></p>
+  <p class="buyrow"><a class="buy" href="https://www.americantrucks.com/corsa-silverado1500-powercore-closed-box-cold-air-intake-459536.html" rel="nofollow noopener" target="_blank">See the Corsa PowerCore&nbsp;&rarr;</a> <span class="buy-note">list $475.99, checked 27 Nov 2026</span></p>
 </div>
 
 ### The DIY option, and what it actually is
@@ -352,7 +352,7 @@ at $475.99.
 render inconsistently across these pages. A high review count means more people
 can tell you whether it bolted up cleanly; it does not mean the part is better.
 
-**Prices are list prices read on 4 November 2026** and will move. Fitment notes
+**Prices are list prices read on 27 November 2026** and will move. Fitment notes
 are as the listings state them, and several of these listings are specific to one
 engine — check yours before ordering.
 
@@ -376,6 +376,19 @@ One thing decides whether you notice a difference, and the guide names it first,
 
 The DIY option has its own section, and the guide explains what it actually is rather than treating it as a shortcut.
 
+## Sources
+
+Figures in this guide are sourced as follows. Where a number is ours rather than a source's, the block below says so.
+
+Prices, ratings, review counts and the spec fields quoted above were read from the 6 americantrucks.com product listings linked in this guide, each on the date stamped beside it — most recently 27 November 2026. A listing can change price or stock without notice, so treat the figures here as a snapshot of that day rather than a standing offer.
+
+- K&N drop-in — $68.99, read 27 November 2026: <https://www.americantrucks.com/kn-silverado1500-drop-in-replacement-air-filter-33-5083.html>
+- aFe Pro DRY S — $97.00, read 27 November 2026: <https://www.americantrucks.com/afe-silverado1500-magnum-flow-pro-dry-s-replacement-air-filter-31-10292.html>
+- RedRock intake — $189.99, read 27 November 2026: <https://www.americantrucks.com/redrock-4x4-silverado1500-cold-air-intake-polished-s126726.html>
+- S&B dry intake — $399.00, read 27 November 2026: <https://www.americantrucks.com/sb-silverado1500-cold-air-intake-with-dry-extendable-filter-75-5137d.html>
+- aFe Momentum GT — $435.00, read 27 November 2026: <https://www.americantrucks.com/afe-silverado1500-momentum-gt-cold-air-intake-pro-dry-s-filter-black-50-70042d.html>
+- Corsa PowerCore — $475.99, read 27 November 2026: <https://www.americantrucks.com/corsa-silverado1500-powercore-closed-box-cold-air-intake-459536.html>
+
 ## KR
 
 인테이크는 하나의 제품군처럼 팔리지만, 실제로는 다섯 가지 다른 가격대의 다섯
@@ -383,7 +396,7 @@ The DIY option has its own section, and the guide explains what it actually is r
 글은 현재 리스팅을 가격 순으로 훑으면서, 각 선택지가
 무엇을 바꾸고 무엇을 바꾸지 않는지 정리합니다.
 
-아래의 모든 가격과 리뷰 수는 2026년 11월 4일 실제 리스팅에서 읽은 값입니다.
+아래의 모든 가격과 리뷰 수는 2026년 11월 27일 실제 리스팅에서 읽은 값입니다.
 이 페이지 어디에도 마력 수치는 없으며, 그 이유는 맨 아래에 적었습니다.
 
 ### 차이를 느끼는지를 결정하는 단 하나
@@ -423,7 +436,7 @@ The DIY option has its own section, and the guide explains what it actually is r
 <div class="pick">
   <div class="pick-label">가장 싼, 그래도 되는 것</div>
   <h3>K&amp;N 드롭인 교체 필터 (19–26 실버라도 1500)</h3>
-  <div class="pick-price">$55.20</div>
+  <div class="pick-price">$68.99</div>
   <p>오일식 코튼 거즈, 재사용 가능, 순정 에어박스에 그대로 장착. 흡기 기류에
   돈을 쓰는 가장 위험 없는 방법입니다. 공장 흡기관은 아무것도 바뀌지 않으니
   잘못될 것도 없습니다.</p>
@@ -431,18 +444,18 @@ The DIY option has its own section, and the guide explains what it actually is r
   완전히 건조, 필터 정비 때마다 MAF 센서 청소. 이 조언은 6만9천 원이든
   47만6천 원이든 같습니다.</p>
   <dl class="spec">
-    <div><dt>가격</dt><dd>$69.00</dd></div>
+    <div><dt>가격</dt><dd>$68.99</dd></div>
     <div><dt>장착</dt><dd>2019–2026 실버라도 1500</dd></div>
     <div><dt>필터</dt><dd>오일식 코튼 거즈, 재사용</dd></div>
     <div><dt>공장 에어박스 유지</dt><dd>예</dd></div>
   </dl>
-  <p class="buyrow"><a class="buy" href="https://www.americantrucks.com/kn-silverado1500-drop-in-replacement-air-filter-33-5083.html" rel="nofollow noopener" target="_blank">K&amp;N 드롭인 보기&nbsp;&rarr;</a> <span class="buy-note">2026년 11월 4일 확인 가격</span></p>
+  <p class="buyrow"><a class="buy" href="https://www.americantrucks.com/kn-silverado1500-drop-in-replacement-air-filter-33-5083.html" rel="nofollow noopener" target="_blank">K&amp;N 드롭인 보기&nbsp;&rarr;</a> <span class="buy-note">정가 $68.99, 할인가 $55.20, 확인 2026년 11월 27일 가격</span></p>
 </div>
 
 <div class="pick">
   <div class="pick-label">같은 발상, 드라이 미디어</div>
   <h3>aFe Magnum FLOW Pro DRY S 교체 필터 (19–26 실버라도 1500)</h3>
-  <div class="pick-price">$97.00 &middot; 리뷰 126</div>
+  <div class="pick-price">$97.00 &middot; 리뷰 490</div>
   <p>같은 구매의 드라이 버전입니다. 오일이 없으면 인테이크가 MAF 센서를
   망가뜨리는 가장 흔한 경로가 '관리할 것'이 아니라 '없는 것'이 됩니다.
   재오일링을 생각하고 싶지 않다면 오일식 패널보다 2만8천 원 더 낼 값이
@@ -453,9 +466,9 @@ The DIY option has its own section, and the guide explains what it actually is r
     <div><dt>가격</dt><dd>$97.00</dd></div>
     <div><dt>장착</dt><dd>2019–2026 실버라도 1500</dd></div>
     <div><dt>필터</dt><dd>Pro DRY S — 드라이, 오일링 없음</dd></div>
-    <div><dt>리뷰</dt><dd>126</dd></div>
+    <div><dt>리뷰</dt><dd>490</dd></div>
   </dl>
-  <p class="buyrow"><a class="buy" href="https://www.americantrucks.com/afe-silverado1500-magnum-flow-pro-dry-s-replacement-air-filter-31-10292.html" rel="nofollow noopener" target="_blank">aFe Pro DRY S 보기&nbsp;&rarr;</a> <span class="buy-note">2026년 11월 4일 확인 가격</span></p>
+  <p class="buyrow"><a class="buy" href="https://www.americantrucks.com/afe-silverado1500-magnum-flow-pro-dry-s-replacement-air-filter-31-10292.html" rel="nofollow noopener" target="_blank">aFe Pro DRY S 보기&nbsp;&rarr;</a> <span class="buy-note">정가 $97.00, 할인가 $87.30, 확인 2026년 11월 27일 가격</span></p>
 </div>
 
 ### 2. 19만 원대 보급형 풀 인테이크
@@ -490,7 +503,7 @@ The DIY option has its own section, and the guide explains what it actually is r
     <div><dt>장착</dt><dd>2019–2026, 5.3L·6.2L V8</dd></div>
     <div><dt>마감</dt><dd>폴리시드</dd></div>
   </dl>
-  <p class="buyrow"><a class="buy" href="https://www.americantrucks.com/redrock-4x4-silverado1500-cold-air-intake-polished-s126726.html" rel="nofollow noopener" target="_blank">RedRock 인테이크 보기&nbsp;&rarr;</a> <span class="buy-note">2026년 11월 4일 확인 가격</span></p>
+  <p class="buyrow"><a class="buy" href="https://www.americantrucks.com/redrock-4x4-silverado1500-cold-air-intake-polished-s126726.html" rel="nofollow noopener" target="_blank">RedRock 인테이크 보기&nbsp;&rarr;</a> <span class="buy-note">정가 $189.99, 확인 2026년 11월 27일 가격</span></p>
 </div>
 
 ### 3. 39만9천–43만6천 원대 closed box 구간, 오일식 또는 드라이
@@ -530,13 +543,13 @@ The DIY option has its own section, and the guide explains what it actually is r
     <div><dt>필터</dt><dd>드라이 익스텐더블 — 오일링 없음</dd></div>
     <div><dt>하우징</dt><dd>리스팅에 표기 없음</dd></div>
   </dl>
-  <p class="buyrow"><a class="buy" href="https://www.americantrucks.com/sb-silverado1500-cold-air-intake-with-dry-extendable-filter-75-5137d.html" rel="nofollow noopener" target="_blank">S&amp;B 드라이 인테이크 보기&nbsp;&rarr;</a> <span class="buy-note">2026년 11월 4일 확인 가격</span></p>
+  <p class="buyrow"><a class="buy" href="https://www.americantrucks.com/sb-silverado1500-cold-air-intake-with-dry-extendable-filter-75-5137d.html" rel="nofollow noopener" target="_blank">S&amp;B 드라이 인테이크 보기&nbsp;&rarr;</a> <span class="buy-note">정가 $399.00, 확인 2026년 11월 27일 가격</span></p>
 </div>
 
 <div class="pick">
   <div class="pick-label">이 구간 최다 리뷰</div>
   <h3>aFe Momentum GT, Pro DRY S 필터, 블랙 (19–26 2.7L 실버라도 1500)</h3>
-  <div class="pick-price">$435.00 &middot; 리뷰 436</div>
+  <div class="pick-price">$435.00 &middot; 리뷰 451</div>
   <p>밀폐 하우징, 드라이 필터, 그리고 이 가격대에서 압도적으로 많은 오너 경험.
   여기서 중요한 숫자는 436입니다. 이 가격이면 다른 사람들이 무엇이 잘못됐는지
   읽어볼 수 있는 능력을 일부 사는 것입니다.</p>
@@ -546,9 +559,9 @@ The DIY option has its own section, and the guide explains what it actually is r
     <div><dt>장착</dt><dd>2019–2026, 2.7L 터보</dd></div>
     <div><dt>필터</dt><dd>Pro DRY S — 드라이, 오일링 없음</dd></div>
     <div><dt>하우징</dt><dd>밀폐 박스</dd></div>
-    <div><dt>리뷰</dt><dd>436</dd></div>
+    <div><dt>리뷰</dt><dd>451</dd></div>
   </dl>
-  <p class="buyrow"><a class="buy" href="https://www.americantrucks.com/afe-silverado1500-momentum-gt-cold-air-intake-pro-dry-s-filter-black-50-70042d.html" rel="nofollow noopener" target="_blank">aFe Momentum GT 보기&nbsp;&rarr;</a> <span class="buy-note">2026년 11월 4일 확인 가격</span></p>
+  <p class="buyrow"><a class="buy" href="https://www.americantrucks.com/afe-silverado1500-momentum-gt-cold-air-intake-pro-dry-s-filter-black-50-70042d.html" rel="nofollow noopener" target="_blank">aFe Momentum GT 보기&nbsp;&rarr;</a> <span class="buy-note">정가 $435.00, 할인가 $391.50, 확인 2026년 11월 27일 가격</span></p>
 </div>
 
 ### 4. 47만6천 원, 범위의 최상단
@@ -564,7 +577,7 @@ Donaldson PowerCore 필터는 코튼 거즈와 다른 기술입니다. 같은 �
 <div class="pick">
   <div class="pick-label">가장 비싼, 그리고 그 이유</div>
   <h3>Corsa 클로즈드 박스 + Donaldson PowerCore 드라이 필터 (19–26 5.3L)</h3>
-  <div class="pick-price">$475.99 &middot; 리뷰 224</div>
+  <div class="pick-price">$475.99 &middot; 리뷰 230</div>
   <p>밀폐 박스, 드라이 미디어, 그리고 색만 다른 코튼 거즈가 아닌 진짜로 다른
   여과 설계인 PowerCore 엘리먼트. 자갈길이나 농업 먼지 속을 달린다면 여과
   품질이 엔진 수명을 결정하는 사양이고, 그것이 대부분의 인테이크 마케팅이
@@ -578,9 +591,9 @@ Donaldson PowerCore 필터는 코튼 거즈와 다른 기술입니다. 같은 �
     <div><dt>장착</dt><dd>2019–2026, 5.3L V8</dd></div>
     <div><dt>필터</dt><dd>Donaldson PowerCore, 드라이</dd></div>
     <div><dt>하우징</dt><dd>클로즈드 박스</dd></div>
-    <div><dt>리뷰</dt><dd>224</dd></div>
+    <div><dt>리뷰</dt><dd>230</dd></div>
   </dl>
-  <p class="buyrow"><a class="buy" href="https://www.americantrucks.com/corsa-silverado1500-powercore-closed-box-cold-air-intake-459536.html" rel="nofollow noopener" target="_blank">Corsa PowerCore 보기&nbsp;&rarr;</a> <span class="buy-note">2026년 11월 4일 확인 가격</span></p>
+  <p class="buyrow"><a class="buy" href="https://www.americantrucks.com/corsa-silverado1500-powercore-closed-box-cold-air-intake-459536.html" rel="nofollow noopener" target="_blank">Corsa PowerCore 보기&nbsp;&rarr;</a> <span class="buy-note">정가 $475.99, 확인 2026년 11월 27일 가격</span></p>
 </div>
 
 ### DIY, 그리고 그것이 실제로 무엇인지
@@ -637,7 +650,7 @@ Donaldson PowerCore 필터는 코튼 거즈와 다른 기술입니다. 같은 �
 않기 때문입니다. 리뷰가 많다는 것은 장착이 깔끔했는지 말해줄 사람이 많다는
 뜻이고, 부품이 더 좋다는 뜻은 아닙니다.
 
-**가격은 2026년 11월 4일에 읽은 표시 가격**이며 변동됩니다. 장착 정보는
+**가격은 2026년 11월 27일에 읽은 표시 가격**이며 변동됩니다. 장착 정보는
 리스팅이 적은 그대로이고, 이 중 몇 개는 특정 엔진 전용이므로 주문 전에 자기
 엔진을 확인하십시오.
 
@@ -652,7 +665,7 @@ por orden de precio, con listados actuales, y explica qué cambia cada uno y qu�
 no.
 
 Todos los precios y recuentos de reseñas de abajo se leyeron del listado en vivo
-el 4 de noviembre de 2026. En esta página no aparece ninguna cifra de potencia, y
+el 27 de noviembre de 2026. En esta página no aparece ninguna cifra de potencia, y
 la sección del final explica por qué.
 
 ### Lo único que decide si notas la diferencia
@@ -693,7 +706,7 @@ Dos listados actuales, ambos para el camión 2019–2026:
 <div class="pick">
   <div class="pick-label">Lo más barato que funciona</div>
   <h3>K&amp;N filtro de reemplazo drop-in (19–26 Silverado 1500)</h3>
-  <div class="pick-price">$55.20</div>
+  <div class="pick-price">$68.99</div>
   <p>Gasa de algodón aceitada, reutilizable, entra en la caja de fábrica. Es la
   forma de menor riesgo de gastar dinero en el flujo de admisión: nada del
   conducto de fábrica cambia, así que no hay nada que hacer mal.</p>
@@ -701,18 +714,18 @@ Dos listados actuales, ambos para el camión 2019–2026:
   secar del todo antes de reinstalar, y limpia el sensor MAF en cada servicio del
   filtro. Ese consejo es el mismo a $69 que a $476.</p>
   <dl class="spec">
-    <div><dt>Precio</dt><dd>$69.00</dd></div>
+    <div><dt>Precio</dt><dd>$68.99</dd></div>
     <div><dt>Ajuste</dt><dd>2019–2026 Silverado 1500</dd></div>
     <div><dt>Filtro</dt><dd>Gasa de algodón aceitada, reutilizable</dd></div>
     <div><dt>Conserva caja de fábrica</dt><dd>Sí</dd></div>
   </dl>
-  <p class="buyrow"><a class="buy" href="https://www.americantrucks.com/kn-silverado1500-drop-in-replacement-air-filter-33-5083.html" rel="nofollow noopener" target="_blank">Ver el K&amp;N drop-in&nbsp;&rarr;</a> <span class="buy-note">precio consultado el 4 nov 2026</span></p>
+  <p class="buyrow"><a class="buy" href="https://www.americantrucks.com/kn-silverado1500-drop-in-replacement-air-filter-33-5083.html" rel="nofollow noopener" target="_blank">Ver el K&amp;N drop-in&nbsp;&rarr;</a> <span class="buy-note">precio de lista $68.99, en oferta a $55.20, consultado el 27 nov 2026</span></p>
 </div>
 
 <div class="pick">
   <div class="pick-label">Misma idea, medio seco</div>
   <h3>aFe Magnum FLOW Pro DRY S filtro de reemplazo (19–26 Silverado 1500)</h3>
-  <div class="pick-price">$97.00 &middot; 126 reseñas</div>
+  <div class="pick-price">$97.00 &middot; 490 reseñas</div>
   <p>La versión seca de la misma compra. Sin aceite, la forma más común de que
   una admisión dañe un sensor MAF pasa de ser algo que gestionar a algo que no
   existe, lo que vale los $28 sobre el panel aceitado si prefieres no pensar en
@@ -723,9 +736,9 @@ Dos listados actuales, ambos para el camión 2019–2026:
     <div><dt>Precio</dt><dd>$97.00</dd></div>
     <div><dt>Ajuste</dt><dd>2019–2026 Silverado 1500</dd></div>
     <div><dt>Filtro</dt><dd>Pro DRY S — seco, sin aceite</dd></div>
-    <div><dt>Reseñas</dt><dd>126</dd></div>
+    <div><dt>Reseñas</dt><dd>490</dd></div>
   </dl>
-  <p class="buyrow"><a class="buy" href="https://www.americantrucks.com/afe-silverado1500-magnum-flow-pro-dry-s-replacement-air-filter-31-10292.html" rel="nofollow noopener" target="_blank">Ver el aFe Pro DRY S&nbsp;&rarr;</a> <span class="buy-note">precio consultado el 4 nov 2026</span></p>
+  <p class="buyrow"><a class="buy" href="https://www.americantrucks.com/afe-silverado1500-magnum-flow-pro-dry-s-replacement-air-filter-31-10292.html" rel="nofollow noopener" target="_blank">Ver el aFe Pro DRY S&nbsp;&rarr;</a> <span class="buy-note">precio de lista $97.00, en oferta a $87.30, consultado el 27 nov 2026</span></p>
 </div>
 
 ### 2. La admisión completa económica de $190
@@ -766,7 +779,7 @@ claridad.
     <div><dt>Ajuste</dt><dd>2019–2026, V8 5.3L y 6.2L</dd></div>
     <div><dt>Acabado</dt><dd>Pulido</dd></div>
   </dl>
-  <p class="buyrow"><a class="buy" href="https://www.americantrucks.com/redrock-4x4-silverado1500-cold-air-intake-polished-s126726.html" rel="nofollow noopener" target="_blank">Ver la RedRock&nbsp;&rarr;</a> <span class="buy-note">precio consultado el 4 nov 2026</span></p>
+  <p class="buyrow"><a class="buy" href="https://www.americantrucks.com/redrock-4x4-silverado1500-cold-air-intake-polished-s126726.html" rel="nofollow noopener" target="_blank">Ver la RedRock&nbsp;&rarr;</a> <span class="buy-note">precio de lista $189.99, consultado el 27 nov 2026</span></p>
 </div>
 
 ### 3. La banda de caja cerrada de $399–436, aceitada o seca
@@ -811,13 +824,13 @@ aproximadamente lo mismo en esta banda y elimina el modo de fallo directamente.
     <div><dt>Filtro</dt><dd>Seco extendible — sin aceite</dd></div>
     <div><dt>Carcasa</dt><dd>No indicada en el listado</dd></div>
   </dl>
-  <p class="buyrow"><a class="buy" href="https://www.americantrucks.com/sb-silverado1500-cold-air-intake-with-dry-extendable-filter-75-5137d.html" rel="nofollow noopener" target="_blank">Ver la S&amp;B seca&nbsp;&rarr;</a> <span class="buy-note">precio consultado el 4 nov 2026</span></p>
+  <p class="buyrow"><a class="buy" href="https://www.americantrucks.com/sb-silverado1500-cold-air-intake-with-dry-extendable-filter-75-5137d.html" rel="nofollow noopener" target="_blank">Ver la S&amp;B seca&nbsp;&rarr;</a> <span class="buy-note">precio de lista $399.00, consultado el 27 nov 2026</span></p>
 </div>
 
 <div class="pick">
   <div class="pick-label">La más reseñada de la banda</div>
   <h3>aFe Momentum GT con Pro DRY S, negro (19–26 2.7L Silverado 1500)</h3>
-  <div class="pick-price">$435.00 &middot; 436 reseñas</div>
+  <div class="pick-price">$435.00 &middot; 451 reseñas</div>
   <p>Carcasa sellada, filtro seco y, con diferencia, el mayor cuerpo de
   experiencia de propietarios en esta banda de precio. 436 reseñas es la cifra
   que importa: a este precio estás comprando en parte la capacidad de leer qué
@@ -829,9 +842,9 @@ aproximadamente lo mismo en esta banda y elimina el modo de fallo directamente.
     <div><dt>Ajuste</dt><dd>2019–2026, 2.7L turbo</dd></div>
     <div><dt>Filtro</dt><dd>Pro DRY S — seco, sin aceite</dd></div>
     <div><dt>Carcasa</dt><dd>Caja sellada</dd></div>
-    <div><dt>Reseñas</dt><dd>436</dd></div>
+    <div><dt>Reseñas</dt><dd>451</dd></div>
   </dl>
-  <p class="buyrow"><a class="buy" href="https://www.americantrucks.com/afe-silverado1500-momentum-gt-cold-air-intake-pro-dry-s-filter-black-50-70042d.html" rel="nofollow noopener" target="_blank">Ver la aFe Momentum GT&nbsp;&rarr;</a> <span class="buy-note">precio consultado el 4 nov 2026</span></p>
+  <p class="buyrow"><a class="buy" href="https://www.americantrucks.com/afe-silverado1500-momentum-gt-cold-air-intake-pro-dry-s-filter-black-50-70042d.html" rel="nofollow noopener" target="_blank">Ver la aFe Momentum GT&nbsp;&rarr;</a> <span class="buy-note">precio de lista $435.00, en oferta a $391.50, consultado el 27 nov 2026</span></p>
 </div>
 
 ### 4. Los $476 de la parte alta
@@ -848,7 +861,7 @@ un camión que ve polvo.
 <div class="pick">
   <div class="pick-label">La más cara, y por qué</div>
   <h3>Corsa caja cerrada con filtro seco Donaldson PowerCore (19–26 5.3L)</h3>
-  <div class="pick-price">$475.99 &middot; 224 reseñas</div>
+  <div class="pick-price">$475.99 &middot; 230 reseñas</div>
   <p>Caja sellada, medio seco y un elemento PowerCore que es un diseño de
   filtración genuinamente distinto y no una gasa de algodón de otro color. Si
   conduces por grava o en polvo agrícola, la calidad de filtración es la
@@ -865,9 +878,9 @@ un camión que ve polvo.
     <div><dt>Ajuste</dt><dd>2019–2026, V8 5.3L</dd></div>
     <div><dt>Filtro</dt><dd>Donaldson PowerCore, seco</dd></div>
     <div><dt>Carcasa</dt><dd>Caja cerrada</dd></div>
-    <div><dt>Reseñas</dt><dd>224</dd></div>
+    <div><dt>Reseñas</dt><dd>230</dd></div>
   </dl>
-  <p class="buyrow"><a class="buy" href="https://www.americantrucks.com/corsa-silverado1500-powercore-closed-box-cold-air-intake-459536.html" rel="nofollow noopener" target="_blank">Ver la Corsa PowerCore&nbsp;&rarr;</a> <span class="buy-note">precio consultado el 4 nov 2026</span></p>
+  <p class="buyrow"><a class="buy" href="https://www.americantrucks.com/corsa-silverado1500-powercore-closed-box-cold-air-intake-459536.html" rel="nofollow noopener" target="_blank">Ver la Corsa PowerCore&nbsp;&rarr;</a> <span class="buy-note">precio de lista $475.99, consultado el 27 nov 2026</span></p>
 </div>
 
 ### La opción DIY, y qué es realmente
@@ -931,6 +944,6 @@ porque las estrellas se renderizan de forma inconsistente en estas páginas. Un
 recuento alto significa que más gente puede decirte si encajó limpiamente; no
 significa que la pieza sea mejor.
 
-**Los precios son precios de lista leídos el 4 de noviembre de 2026** y
+**Los precios son precios de lista leídos el 27 de noviembre de 2026** y
 cambiarán. Las notas de ajuste son tal como las indican los listados, y varios de
 estos son específicos de un motor — comprueba el tuyo antes de pedir.

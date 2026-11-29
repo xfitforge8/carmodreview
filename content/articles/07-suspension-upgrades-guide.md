@@ -94,14 +94,14 @@ Whatever you buy, budget the alignment as part of the purchase price. It's not o
 
 ### Three ways to spend the money
 
-Prices and review counts as the listings showed them on 4 November 2026. These
+Prices and review counts as the listings showed them on 27 November 2026. These
 sit in ascending order of how much geometry correction you get for the money,
 which is the axis that separates a shortcut from a proper job.
 
 <div class="pick">
   <div class="pick-label">Least money, least correction</div>
   <h3>Mammoth 3-Inch Front / 2-Inch Rear Leveling Kit (07&ndash;18 Silverado 1500)</h3>
-  <div class="pick-price">$138.99 &middot; 136 reviews</div>
+  <div class="pick-price">$139.99 &middot; 136 reviews</div>
   <p>Spacers, front and rear, at a price that reflects what they are: blocks
   that add height without correcting anything. 136 reviews is a substantial
   evidence base for a part this simple, and it is the cheapest way to a lifted
@@ -133,25 +133,25 @@ which is the axis that separates a shortcut from a proper job.
   load or dirt that is a real omission rather than a missing convenience &mdash;
   the part itself runs about $30, so buy it separately.</p>
   <dl class="spec">
-    <div><dt>Price</dt><dd>$138.99</dd></div>
+    <div><dt>Price</dt><dd>$139.99</dd></div>
     <div><dt>Fitment</dt><dd>2007&ndash;2018, Silverado 1500</dd></div>
     <div><dt>Lift</dt><dd>3 in front / 2 in rear</dd></div>
     <div><dt>Geometry correction</dt><dd>None &mdash; spacers only</dd></div>
     <div><dt>Owner reviews</dt><dd>136</dd></div>
   </dl>
-  <p class="buyrow"><a class="buy" href="https://www.americantrucks.com/rlt-3-front-2-rear-leveling-kit-0718-silverado-1500-chevy.html" rel="nofollow noopener" target="_blank">See the Mammoth leveling kit&nbsp;&rarr;</a> <span class="buy-note">list price checked 11 Nov 2026</span></p>
+  <p class="buyrow"><a class="buy" href="https://www.americantrucks.com/rlt-3-front-2-rear-leveling-kit-0718-silverado-1500-chevy.html" rel="nofollow noopener" target="_blank">See the Mammoth leveling kit&nbsp;&rarr;</a> <span class="buy-note">list $139.99, on sale at $138.99, checked 27 Nov 2026</span></p>
 </div>
 
 <div class="pick">
   <div class="pick-label">Best all-round &mdash; the one that fixes the geometry</div>
   <h3>Rough Country 3.50-Inch Lift Kit with Forged Upper Control Arms, N3 Struts and Shocks (19&ndash;24 Silverado 1500)</h3>
-  <div class="pick-price">$939.95 &middot; 480 reviews</div>
+  <div class="pick-price">$939.95 &middot; 484 reviews</div>
   <p>This is the pick because the forged upper control arms are the point. A
   lift changes where the suspension sits in its travel, and the arms are what
   bring the alignment back into a range the truck can actually work with. It is
   also a complete kit &mdash; struts and rear shocks included &mdash; rather than
   spacers stacked onto worn dampers.</p>
-  <p>480 reviews is the deepest evidence base of anything in this article, which
+  <p>484 reviews is the deepest evidence base of anything in this article, which
   matters more on suspension than on almost any other part: the failure mode
   here is not a bad finish, it is a truck that drives badly. Note that the same
   480 sits on the M1 kit below and on other Rough Country kits, so it is the
@@ -162,15 +162,15 @@ which is the axis that separates a shortcut from a proper job.
     <div><dt>Fitment</dt><dd>2019&ndash;2024, 4.3L / 5.3L / 6.2L Silverado 1500</dd></div>
     <div><dt>Lift</dt><dd>3.50 in</dd></div>
     <div><dt>Includes</dt><dd>Forged UCAs, N3 struts, N3 shocks</dd></div>
-    <div><dt>Owner reviews</dt><dd>480</dd></div>
+    <div><dt>Owner reviews</dt><dd>484</dd></div>
   </dl>
-  <p class="buyrow"><a class="buy" href="https://www.americantrucks.com/rough-country-silverado1500-350-inch-uca-lift-kit-n3-struts-premium-n3-shocks-red-29532red.html" rel="nofollow noopener" target="_blank">See the Rough Country kit&nbsp;&rarr;</a> <span class="buy-note">$939.95, 480 reviews (Rough Country family), checked 11 Nov 2026</span></p>
+  <p class="buyrow"><a class="buy" href="https://www.americantrucks.com/rough-country-silverado1500-350-inch-uca-lift-kit-n3-struts-premium-n3-shocks-red-29532red.html" rel="nofollow noopener" target="_blank">See the Rough Country kit&nbsp;&rarr;</a> <span class="buy-note">list $939.95, on sale at $845.96, checked 27 Nov 2026</span></p>
 </div>
 
 <div class="pick">
   <div class="pick-label">Serious about the ride as well as the height</div>
   <h3>Rough Country 3.50-Inch Lift Kit with M1 Struts and M1 Monotube Shocks (19&ndash;24 Silverado 1500)</h3>
-  <div class="pick-price">$1,169.95 &middot; 480 reviews</div>
+  <div class="pick-price">$1,169.95 &middot; 484 reviews</div>
   <p>The same kit stepped up to monotube shocks. If the first card is "fix the
   geometry", this one is "fix the geometry and the damping". Monotube shocks
   hold their behaviour better under sustained work, which is the difference you
@@ -183,9 +183,9 @@ which is the axis that separates a shortcut from a proper job.
     <div><dt>Fitment</dt><dd>2019&ndash;2024, Silverado 1500 w/ multi-leaf springs</dd></div>
     <div><dt>Lift</dt><dd>3.50 in</dd></div>
     <div><dt>Includes</dt><dd>Forged UCAs, M1 struts, M1 monotube shocks</dd></div>
-    <div><dt>Owner reviews</dt><dd>480</dd></div>
+    <div><dt>Owner reviews</dt><dd>484</dd></div>
   </dl>
-  <p class="buyrow"><a class="buy" href="https://www.americantrucks.com/rough-country-silverado1500-350-inch-suspension-lift-kit-m1-struts-rear-m1-monotube-shocks-29540.html" rel="nofollow noopener" target="_blank">See the Rough Country M1 kit&nbsp;&rarr;</a> <span class="buy-note">$1,169.95, 480 reviews (Rough Country family), checked 11 Nov 2026</span></p>
+  <p class="buyrow"><a class="buy" href="https://www.americantrucks.com/rough-country-silverado1500-350-inch-suspension-lift-kit-m1-struts-rear-m1-monotube-shocks-29540.html" rel="nofollow noopener" target="_blank">See the Rough Country M1 kit&nbsp;&rarr;</a> <span class="buy-note">list $1,169.95, on sale at $1,052.96, checked 27 Nov 2026</span></p>
 </div>
 
 <div class="callout">
@@ -217,6 +217,16 @@ Geometry is the part people skip, and changing ride height changes it. The guide
 **How do I choose spring rates?**
 
 Match spring rate to use. A rate that suits a track car is wrong for a daily driver, and the guide explains how to pick for the driving you actually do.
+
+## Sources
+
+Figures in this guide are sourced as follows. Where a number is ours rather than a source's, the block below says so.
+
+Prices, ratings, review counts and the spec fields quoted above were read from the 3 americantrucks.com product listings linked in this guide, each on the date stamped beside it — most recently 27 November 2026. A listing can change price or stock without notice, so treat the figures here as a snapshot of that day rather than a standing offer.
+
+- Mammoth leveling kit — $139.99, read 27 November 2026: <https://www.americantrucks.com/rlt-3-front-2-rear-leveling-kit-0718-silverado-1500-chevy.html>
+- Rough Country kit — $939.95, read 27 November 2026: <https://www.americantrucks.com/rough-country-silverado1500-350-inch-uca-lift-kit-n3-struts-premium-n3-shocks-red-29532red.html>
+- Rough Country M1 kit — $1,169.95, read 27 November 2026: <https://www.americantrucks.com/rough-country-silverado1500-350-inch-suspension-lift-kit-m1-struts-rear-m1-monotube-shocks-29540.html>
 
 ## KR
 

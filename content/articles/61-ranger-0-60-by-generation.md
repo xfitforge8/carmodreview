@@ -179,6 +179,22 @@ not tell you which side of it you are on. Check the engine, not the sticker.
 The Raptor became the quickest Ranger in the index in 2024. It was the slowest
 in 2021. A nameplate is not a promise.
 
+## Sources
+
+Every figure is a reading of one published compilation, not a measurement. Times are as
+Zero To 60 Times lists them on that date, including that site's own caveat that its data
+is gathered from numerous sources rather than produced by a single test programme.
+
+- **Zero To 60 Times**, `zeroto60times.com/vehicle-make/ford-0-60-mph-times/`, the Ford
+  make page carrying the Ranger rows in four body styles. Read 21 November 2026.
+
+**The Ranger rows are unusually thin for the earlier years**, which is the whole point of
+the article: a 1993 XLT appearing where a 2021 Raptor also appears does not mean the two
+were tested the same way. A gap in the index is a silence, not a slow truck.
+
+**No figure here was re-tested.** Where two entries share a model year, the article names
+the trim and the drivetrain rather than averaging them.
+
 ## KR
 
 **공장 출고 기준 레인저 0-60 데이터 24개, 1982년부터 2024년까지. 핵심은

@@ -253,6 +253,32 @@ needs, buy the fluid by the specification on the cap rather than by the color of
 the bottle, and remember that the three GM fluids on this page do not substitute
 for one another.
 
+### What we could not verify
+
+**No fluid analysis was performed.** The shudder diagnosis turns on a friction
+modifier that degrades, and no sample was tested — from this site or in any
+listing. The twenty-minute test described above is how you narrow it down
+yourself; it is not a laboratory result.
+
+**No shudder was reproduced on a vehicle.** Nothing here records a truck that
+shuddered and then stopped after a fluid change.
+
+**No misfire data.** The split between a fluid problem and an ignition problem is
+described, but no scan-tool data or cylinder contribution log backs any of it.
+
+**No converter or transmission repair cost is quoted**, and none of the parts
+below carries one.
+
+Prices and spec fields were read on 17 November 2026 and were not re-read for this section.
+
+## Sources
+
+Prices, ratings, review counts, part numbers and every specification field quoted in the tables above were read live from the **AmericanTrucks** catalog for transmission fluid and additive listings on **17 November 2026**.
+
+- **AmericanTrucks**, `americantrucks.com/search/part-type/transmission-fluids` — each figure is the listing's own field, recorded as it displayed on that date. Prices and stock move; specification fields change far less often.
+
+**The elimination logic — shudder under light throttle that clears when you press harder points at the converter clutch — is a description of the failure mode, not a diagnosis of any particular truck. No fluid here was analysed, and no shudder was measured.**
+
 ## KR
 
 **가벼운 스로틀에서 정속으로 달릴 때 나타나고, 액셀을 더 밟거나 떼면

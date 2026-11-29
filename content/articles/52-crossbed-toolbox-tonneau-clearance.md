@@ -156,11 +156,41 @@ cover actually leaves — lid to bed rail at the front — and compare it to the
 height field. That is a five-minute check with a tape measure, and it is the only
 one of these numbers you can verify yourself.
 
+### Which box to buy
+
+**Measure your cover's clearance first, then buy.** That inverts the usual order, and it is the only way this decision comes out right:
+
+- **Measure the gap your tonneau leaves** — lid to bed rail at the front — with a tape. Compare it to the **height** field, not to the width the titles lead with. That five-minute check is the only number on these listings you can verify yourself.
+- **If clearance is tight:** the low-profile boxes are the answer, and note that two of these six publish heights within **1.25 inches** of each other while costing **$269 apart**. Price does not predict the number you need.
+- **If you have a cover that needs full bed length:** choose a **front-of-bed** box, or accept that the cover's canister or stack is what decides, not the box. Storage box **location** is the field that resolves this before any other.
+- **If you have no tonneau and never will:** buy on door count and material. Two doors on the Gull Wing is a real difference in use; aluminium versus plastic is a real difference in weight and in price.
+
+### What we could not verify
+
+**Not one listing states that its box fits under a specific tonneau.** Only one of the six says anything about tonneau fitment at all. There is no compatibility table here because no such table exists in the listings, and this page will not invent one.
+
+**No box was measured.** The dimensions are the listings' own published figures; the clearance guidance is reasoning from those fields plus how a cover stacks, not a fitted measurement.
+
+**Two of the six publish a height within 1.25 inches of each other at a $269 difference, and two publish identical heights at a $47 difference.** The dimensions are honest; what they do not tell you is whether your cover closes over them.
+
 ### Does any of this touch California emissions law?
 
 No. A toolbox and a tonneau cover are bed accessories. Neither is emissions
 equipment, there is no CARB Executive Order to check, and neither has any bearing
 on a smog inspection.
+
+## Sources
+
+Figures in this guide are sourced as follows. Where a number is ours rather than a source's, the block below says so.
+
+Prices, ratings, review counts and the spec fields quoted above were read from the 6 summitracing.com product listings linked in this guide, each on the date stamped beside it — most recently 19 November 2026. A listing can change price or stock without notice, so treat the figures here as a snapshot of that day rather than a standing offer.
+
+- UWS Slim Line EC10252, 12 in. height — $656.95, read 19 November 2026: <https://www.summitracing.com/part/uws-solutions/ec10252/4652904>
+- Dee Zee Red Label DZ8170TB, 13.2 in. height — $487.99, read 19 November 2026: <https://www.summitracing.com/part/dee-zee/dz-8170tb/5152981>
+- Dee Zee Specialty DZ6170P, plastic crossover — $218.99, read 19 November 2026: <https://www.summitracing.com/part/dee-zee/dz-6170p/5152945>
+- UWS Standard-Profile EC10161, 19.25 in. height — $631.95, read 19 November 2026: <https://www.summitracing.com/part/uws-solutions/ec10161/4652895>
+- UWS Gull Wing EC10051, two doors — $678.99, read 19 November 2026: <https://www.summitracing.com/part/uws-solutions/ec10051/4652884>
+- UnderCover SwingCase SC100D, side-mount — $239.99, read 19 November 2026: <https://www.summitracing.com/part/undercover/sc100d/1837115>
 
 ## KR
 

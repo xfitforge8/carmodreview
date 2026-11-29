@@ -1,0 +1,4 @@
+A red caliper behind a spoke wheel. The caliper is the part nobody upgrades and
+the one that decides whether a pad's friction rating matters at all: clamping
+force comes from here, not from the pad.
+Photo: Pexels.

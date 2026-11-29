@@ -182,11 +182,42 @@ tells you whether it will work, and the ten silent listings here will
 not answer the question from the product page. Wilwood stating it is the
 exception, not the industry norm.
 
+### Which caliper to buy
+
+**Price per corner, not per listing.** Six of these eleven are sold as a pair and five individually, so the sticker price is not comparable until you divide. Read that way the set runs **$93.99 to $777.50 per corner** — an 8.3x spread:
+
+- **You want a straight replacement on a stock truck:** the PowerStop L4634 at **$93.99 per caliper**, or the S4634 pair at **$130.08 per corner** if yours are both gone. Reconditioned cast iron, two-piston, and you reuse your existing bracket and pads. That is what this part is for.
+- **Your bracket is corroded or missing:** buy one of the seven that ship with brackets. Four here do not — L4255, S4255, the Wilwood and the A414-20 — and a bracket-less caliper leaves you hunting a part the listing will not sell you.
+- **You want pads in the box:** only the two SSBC-USA calipers include them (carbon metallic on the A193-5R, ceramic on the A414-20). Every PowerStop and the Wilwood ship bare, so the pad cost is a separate purchase — and none of the nine bare calipers publishes a pad price.
+- **You are buying for capacity:** do not read piston count or piston diameter as capacity. Piston count on these listings is per caliper, not per pair, and a bigger piston bore is not automatically more braking.
+
+### What we could not verify
+
+**No fitted or measured caliper.** Every figure here is transcribed from the listing's own published fields. We did not install, bleed or test any of these, and no stopping-distance or fade claim is made.
+
+**Pad cost for the nine bare calipers is unknown.** They do not publish a pad price, which means the cheapest option here is not necessarily the cheapest total.
+
+**Rotor thickness is published inconsistently.** Where the field is blank this page does not fill it in; check it against your rotor before pairing a caliper with it.
+
+**Prices are from the date recorded in the table and were not re-read for this section.**
+
 ### Does any of this touch California emissions law?
 
 No. Brake calipers are not emissions equipment. There is no CARB Executive
 Order to check, no EO number to look for, and a caliper swap has no bearing on a
 smog inspection.
+
+## Sources
+
+Figures in this guide are sourced as follows. Where a number is ours rather than a source's, the block below says so.
+
+Prices, ratings, review counts and the spec fields quoted above were read from the 5 summitracing.com product listings linked in this guide, each on the date stamped beside it — most recently 19 November 2026. A listing can change price or stock without notice, so treat the figures here as a snapshot of that day rather than a standing offer.
+
+- PowerStop L4634, cheapest per caliper — $93.99, read 19 November 2026: <https://www.summitracing.com/part/powerstop/l4634/3700381>
+- PowerStop L4974, Autospecialty OE — $117.99, read 19 November 2026: <https://www.summitracing.com/part/powerstop/l4974/3700513>
+- Wilwood 120-13843, cheapest new 4-piston — $189.99, read 19 November 2026: <https://www.summitracing.com/part/wilwood-disc-brakes/120-13843/6591543>
+- PowerStop S4255, red pair — $278.99, read 19 November 2026: <https://www.summitracing.com/part/powerstop/s4255/5258800>
+- SSBC-USA A193-5R, 3-piston aluminium pair — $815.99, read 19 November 2026: <https://www.summitracing.com/part/ssbc-usa/a193-5r/6447212>
 
 ## KR
 

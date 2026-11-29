@@ -1,0 +1,4 @@
+A pleated cone filter element held up against a dark background. The pleat count
+and the cone's surface area are the things that decide how much air it can pass,
+and neither number appears in any of the twenty-six spec blocks.
+Photo: Pexels.

@@ -211,6 +211,57 @@ it will physically work. And check the quantity — a set of eight at $448.95 an
 a single injector at $402.99 are not the same purchase, though the sticker
 prices are laid out as though they were.
 
+### Which set to buy
+
+Thirteen listings, and only nine of them publish enough to compare at all.
+
+- **An eight-injector set for a mild build, cheapest defensible:** the **Ford
+  M-9593-LU24A at $237.99 — $29.75 per injector** — at **24 lb/hr**, with an
+  **11-18 Ω** impedance published as a range and a USCAR plug. It is the lowest
+  per-injector price of the nine sets by nearly half.
+- **The best-documented set at a mid price:** the **ACCEL 150824 at $583.95 —
+  $72.99 each** — publishes **both units (24 lb/hr and 252.0 cc/min),
+  14.5 Ω impedance and a Jetronic/Minitimer plug**. It is also one of the most
+  reviewed parts here at **4.75 from 73 reviews**. If you want the part whose
+  listing answers the most questions, this is it.
+- **High flow with both units stated:** the **DeatschWerks 35U-01-0044-8 at
+  $449.99 — $56.25 each — at 44 lb/hr and 460.0 cc/min, 12.5 Ω, USCAR**. It is
+  the cheapest listing here that publishes flow in both conventions.
+- **Top of the range, if you need the flow:** the **ID 1300.34.14.15.8 at
+  $2,060.52 — $257.56 per injector** — at **1,335 cc/min**, with no impedance
+  field and no reviews. The **ID 1050x at $1,182.99 — $147.87 each** is the
+  cheaper of the two and carries **5.0 from 4 reviews**.
+- **What to skip:** the three listings that publish no flow figure at all — the
+  **ACDelco 12742701 at $77.99**, the **ACDelco 19420334 at $83.99** and the
+  **Standard FJ504 at $402.99**. A single injector at $402.99 with no lb/hr, no
+  cc/min and no impedance is not comparable to anything on this page, and the
+  sticker makes it look like it is.
+
+### What we could not verify
+
+**No flow rate was measured.** Every lb/hr and cc/min figure above is the
+listing's published value, and the 10.5 conversion ratio is the sellers' own
+arithmetic — not a bench test. Whether any of these injectors flows what its
+listing claims is not something this page established.
+
+**Impedance is missing on four listings**, including both ID sets and the
+DeatschWerks 16U-LS-1000-8. That is the field that decides whether a given ECU
+can drive the injector, so for those four the answer to "will this work on my
+car" is not on the page.
+
+**No dead time, latency or coil inductance** is published anywhere here, which
+are the numbers a proper injector characterisation needs.
+
+**No horsepower support figure.** No listing states what power level its flow
+rate supports, and this page has not converted cc/min into horsepower — the
+fuel pressure and duty cycle that conversion depends on are not given.
+
+**Seat-to-seat height is not published on nine of the thirteen**, so the height
+comparison in this article covers four parts, not the shelf.
+
+Prices and spec fields were read on 20 November 2026 and were not re-read for
+this section.
+
 ### Does any of this touch California emissions law?
 
 Fuel injectors are emissions-related parts under California law, and this shelf
@@ -231,6 +282,14 @@ California.
 shipping, not emissions. The Prop 65 warning that appears on many Summit pages
 is a separate chemical-exposure notice and says nothing about smog legality
 either way.
+
+## Sources
+
+Prices, ratings, review counts, part numbers and every specification field quoted in the tables above were read live from the **Summit Racing** catalog for fuel injector listings on **20 November 2026**.
+
+- **Summit Racing**, `summitracing.com/search/part-type/fuel-injectors` — each figure is the listing's own field, recorded as it displayed on that date. Prices and stock move; specification fields change far less often.
+
+**No injector was flowed or fitted. Every flow figure is the listing's own, in whichever unit that listing chose — which is the entire problem the article describes.**
 
 ## KR
 

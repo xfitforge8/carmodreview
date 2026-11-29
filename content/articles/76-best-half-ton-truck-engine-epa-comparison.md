@@ -214,6 +214,49 @@ as a flex-fuel engine rated 20 MPG combined in two-wheel drive, and it is not in
 list at all.
 
 
+### Which engine to buy
+
+There is no single winner in this set, because the table ranks by fuel cost and fuel
+cost is not the only thing a truck is for. There are four decisions, and each one has
+a different answer.
+
+- **Lowest fuel bill, and it is not close: the Ford 3.5 L V6 hybrid.** $2,500 a year
+  in two-wheel drive, the cheapest of the twenty-four. Its four-wheel-drive version is
+  **$2,600 — a hundred dollars a year for four driven wheels.** Nothing else in the set
+  offers four-wheel drive that cheaply, and the 4WD hybrid is still $150 a year cheaper
+  than the next-best 2WD truck in the table.
+
+- **Cheapest without a hybrid: the Ram 3.6 L V6 at $2,750 in 2WD.** It beats the Ford
+  2.7 L turbo's $2,850 by $100 a year, and the 4WD version at $2,850 matches the Ford
+  turbo's two-wheel-drive cost. If you want a V6 and do not want the complexity of a
+  hybrid system, this is the row.
+
+- **If you want a V8, buy the Ford 5.0 rather than either GM V8.** The F-150 5.0 is
+  $3,150 in both 2WD and 4WD. The Silverado 5.3 is $3,550 in both, and returns 17 MPG
+  to the Ford's 19 in two-wheel drive. Same eight cylinders, same cylinder
+  deactivation, **$400 a year and $2,000 over five years** for a truck that uses more
+  fuel. The 6.2 L Silverado is the worst of the V8s at $4,400, on premium, after the
+  unrounded field shows it as marginally *more* efficient than the 5.3 it costs $850 a
+  year more than.
+
+- **Buy the diesel for range or for towing, never for the fuel bill.** The 3.0 L
+  Silverado diesel has the highest MPG in the entire set at 25, and it is 18th of
+  twenty-four on annual cost. In 2WD it is **$150 a year worse** than the 5.3 V8 it
+  beats by eight MPG; in 4WD it is **$450 a year worse** than a truck six MPG behind it.
+  The efficiency is real and the saving is not, because diesel costs more per gallon.
+
+- **The four rows to skip on cost alone** are 21 through 24 — the 6.2 L Silverado, the
+  Ram HO, the Ram RHO and the supercharged Ram. Every one takes premium, and every one
+  sits at $4,400 a year or above against a $2,500 floor. The RHO returns 15 MPG and
+  costs $5,000 a year, which is $2,500 above the hybrid; the supercharged 6.2 returns 12
+  and costs $6,250, which is **$3,750 a year above it — $18,750 over five years**,
+  before insurance or tyres.
+
+One more thing this ranking does not price: **the Ram 3.0 L is two different engines
+across model years.** The 2023 record is a diesel at 24 MPG; the 2026 record is a
+regular-gasoline turbo at 20. A 2026 Ram 3.0 L is not a continuation of the 2023 one,
+and if you are cross-shopping used against new, that row is where the comparison breaks.
+
 ### What this dataset does not contain
 
 **No engine price.** Not for a single one of the twelve. EPA publishes an MSRP *range*

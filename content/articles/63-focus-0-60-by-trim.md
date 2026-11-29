@@ -169,6 +169,24 @@ And if outright pace is what you want, the answer is specific and getting older
 every year: **a 2016–2018 Focus RS at 4.5 seconds is the quickest Focus ever
 sold, and nothing Ford has built since has matched it.**
 
+## Sources
+
+Every figure is a reading of one published compilation, not a measurement. Times are as
+Zero To 60 Times lists them on that date, including that site's own caveat that its data
+is gathered from numerous sources rather than produced by a single test programme.
+
+- **Zero To 60 Times**, `zeroto60times.com/vehicle-make/ford-0-60-mph-times/`, the Ford
+  make page carrying the Focus rows. Read 21 November 2026.
+
+**Tuner builds were removed by hand before any number was used**: Jackson Racing,
+Mountune, Roush and Saleen entries are not dealer-orderable factory cars. The article
+notes where an excluded car is quicker than the fastest factory Focus, because that is a
+fact about the page and not a recommendation.
+
+**The ST and ST-Line distinction is the trim question, not the year.** The index records
+both badges and the article keeps them apart: an ST-Line is a standard car with an
+appearance package, and its row is quoted as its own entry.
+
 ## KR
 
 **공장 출고 기준 포커스 0-60 데이터 54개, 2000년부터 2024년까지. 핵심은

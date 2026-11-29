@@ -163,6 +163,58 @@ emissions by capturing hydrocarbon emissions." That is the manufacturer stating 
 part lacks a CARB Executive Order. Since the can alters the crankcase vent path, that
 sentence is the one to read before assuming it is fine in California.
 
+### Which can to buy
+
+Fifteen listings, four capacities, and capacity is the wrong thing to shop by.
+
+- **A universal can you plumb yourself, cheapest defensible:** the **K&N 81-0805
+  at $137.99**, which holds **6 oz.** — twice the capacity of the **$158.39
+  Mishimoto MMBCC-K2-14** at 3 oz. It is the cheapest can here and among the
+  largest of the round tanks, and it uses OEM-style quick connects, so confirm
+  those match your engine before ordering.
+- **A vehicle-specific kit with hoses and a bracket:** the **Radium 20-0233-FL at
+  $199.99**, which includes the mounting bracket, fittings and hoses. If you do
+  not want to source plumbing, the premium over the K&N is buying exactly that.
+- **A known-good servicing routine:** the **Moroso 85529 at $233.97** (natural)
+  or **85533 at $253.99** (black), both **7.50 oz.**, both 3.00 in. across and
+  4.00 in. tall, both with 3/8 in. barbs and 36 in. of hose plus a clamp. They
+  differ in one field — finish — for **$20.02**. Buy the natural unless the
+  engine bay dictates otherwise.
+- **Which Moroso body to pick:** if you would rather unscrew than drain, the
+  small two-piece bodies unscrew; the large bodies have a bottom drain with an
+  elbow. That choice matters more than the ounce count.
+- **What to skip:** the **PPE 114023000 at $359.99**, the most expensive listing
+  here, which publishes no capacity figure at all. And check PPE's own fitment
+  note before buying any PPE can — *"Does not fit GMC Sierra 3.0L Duramax. Use
+  114023050 for Sierra 1500 applications."*
+
+### What we could not verify
+
+**No measured oil capture.** Nothing on this page reports how much oil any of
+these cans collected over a given mileage. Capacity is the tank's volume,
+published; captured volume is not something any listing states and this article
+did not test.
+
+**No power gain.** The one performance claim in the set is Moroso's, grounded in
+airflow rather than a measurement. No listing here publishes a horsepower figure,
+and this page has not supplied one.
+
+**Corsa's own listing says it is not CARB approved**, and no other listing in
+the fifteen publishes an Executive Order number. That is a statement about what
+the listings say, not a conclusion that any specific part is legal or illegal
+for a given vehicle.
+
+**Capacity is unpublished on the PPE can**, and fitting type is unspecified on
+the Mishimoto MMBCC-K2-14, which reads "female threads" with no size. Where a
+field is blank this page has left it blank.
+
+**No drain interval is published by any manufacturer here.** How often a can
+needs emptying depends on the engine, and this page has not converted tank
+capacity into a service interval.
+
+Prices and capacities were read on 22 November 2026 and were not re-read for this
+section.
+
 ### What it will not do
 
 A catch can does not clean deposits that are already on your valves. It does not change

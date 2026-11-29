@@ -89,14 +89,14 @@ commit — not a rev in a parking lot.
 ### What the verified listings actually cost
 
 These are complete cat-back systems on the AmericanTrucks 2019–2026 Silverado
-1500 exhaust listing, read on 16 November 2026. The listing carries **2,143**
+1500 exhaust listing, read on 28 November 2026. The listing carries **2,143**
 exhaust items in total, and the site's own loudness filter breaks down as
 **Moderate 555, Aggressive 186, Mild 99** — a useful signal that most of this
 catalog is not, in fact, the loud end.
 
 | System | Fitment | Price | Reviews | Rated loudness |
 |---|---|---|---|---|
-| C&L Single, polished tip, side exit | 14–18 5.3L | **$389.99** | 269 | Moderate |
+| C&L Single, polished tip, side exit | 14–18 5.3L | **$389.99** | 270 | Moderate |
 | C&L Dual, polished tips, side exit | 14–18 5.3L | **$674.99** | 344 | Aggressive |
 | C&L Dual, polished tips, side exit | 07–13 5.3L | **$744.99** | 344 | Aggressive |
 | Dual exhaust, polished tips, rear exit | 14–18 5.3L | **$429.99** | 40 | Moderate |
@@ -110,7 +110,7 @@ the Flowmaster Outlaw at $1,149.95 and the AWE at $1,895.00 are both rated
 Aggressive, and both cost several times the C&L single. Loudness is sold as a
 premium, not a discount.
 
-<p class="buyrow"><a class="buy" href="https://www.americantrucks.com/proven-ground-53silverado1500-3-inch-single-exhaust-system-with-polished-tip-side-exit-s115448-53.html" rel="nofollow noopener" target="_blank">See the C&amp;L cat-back&nbsp;&rarr;</a> <span class="buy-note">$389.99, 269 reviews, checked 16 Nov 2026</span></p>
+<p class="buyrow"><a class="buy" href="https://www.americantrucks.com/proven-ground-53silverado1500-3-inch-single-exhaust-system-with-polished-tip-side-exit-s115448-53.html" rel="nofollow noopener" target="_blank">See the C&amp;L cat-back&nbsp;&rarr;</a> <span class="buy-note">$389.99, 270 reviews, In Stock, checked 28 Nov 2026</span></p>
 
 ### The part nobody tells you before the cut
 
@@ -192,7 +192,32 @@ tone rather than volume, and it is reversible. That is the third option almost
 nobody puts in the comparison, and for a daily-driven truck it is usually the
 right one.
 
-### Frequently asked questions
+### What we could not verify
+
+**No horsepower figure, for either mod.** The guide states plainly that removing
+a muffler reduces restriction and that this page has not seen a controlled test
+on this engine.
+
+**No dB measurement before or after.** The loudness ranking used throughout is
+AmericanTrucks' own **Moderate / Aggressive / Mild** filter on its listings —
+**555 Moderate, 186 Aggressive, 99 Mild** across 2,143 exhaust items — not a
+sound level measured by this site.
+
+**No shop quote.** The cut-and-weld labour cost is absent from every listing and
+from this article, which is why the muffler delete is described as cheap up front
+rather than given a total.
+
+**No legal determination.** Legality turns on measured sound level where you
+drive, and this page records the California limit as a reference rather than an
+answer for your truck.
+
+**Nothing was cut, fitted or driven.** The reversibility discussion describes how
+the two jobs differ, not an install this site performed.
+
+Prices, review counts and stock status were read on 28 November 2026 and were not
+re-read for this section.
+
+### Frequently asked questions### Frequently asked questions
 
 **Is a muffler delete the same as a straight pipe?**
 
@@ -229,7 +254,7 @@ which is why the reversible option is the one to pick if you are unsure.
 **What does a cat-back cost instead?**
 
 $389.99 for the C&amp;L single side-exit system for the 14–18 5.3L, verified on the
-live listing on 16 November 2026. That is a complete engineered system with a
+live listing on 28 November 2026. That is a complete engineered system with a
 resonator, and it is reversible.
 
 ---
@@ -238,13 +263,13 @@ resonator, and it is reversible.
 
 Prices, review counts, fitment and loudness ratings read from the live
 [AmericanTrucks 2019–2026 Silverado 1500 exhaust listing](https://www.americantrucks.com/silverado-exhaust-2019.html)
-on 16 November 2026. The catalog and facet counts (2,143 items; Moderate 555,
+on 28 November 2026. The catalog and facet counts (2,143 items; Moderate 555,
 Aggressive 186, Mild 99) come from the same page on the same date.
 
 Statutory text from
 [42 U.S.C. § 7522](https://www.law.cornell.edu/uscode/text/42/7522) and
 [Cal. Veh. Code § 27151](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=VEH&sectionNum=27151),
-both read directly on 16 November 2026.
+both read directly on 28 November 2026.
 
 ---
 

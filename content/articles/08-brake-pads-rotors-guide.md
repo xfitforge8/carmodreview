@@ -92,7 +92,7 @@ And in every case, the order is tires, then brakes, then power.
 
 ### What these actually cost
 
-Prices and review counts as the listings showed them on 4 November 2026. Note the
+Prices and review counts as the listings showed them on 27 November 2026. Note the
 year splits carefully &mdash; the 2019&ndash;2026 trucks and the 2007&ndash;2018
 trucks take different pads, and 6-lug and 8-lug rotor kits are not
 interchangeable.
@@ -100,7 +100,7 @@ interchangeable.
 <div class="pick">
   <div class="pick-label">Best daily-driver pad</div>
   <h3>PowerStop Z17 Evolution Ceramic Pads with Hardware, Rear Pair (19&ndash;26 Silverado 1500)</h3>
-  <div class="pick-price">$38.28 &middot; 17 reviews</div>
+  <div class="pick-price">$38.28 &middot; 16 reviews</div>
   <p>This is the daily-driver answer from the section above, at the price the
   section implies: a ceramic pad from a company that makes brake parts and not
   marketing, with the hardware kit included so you are not hunting for shims on
@@ -127,9 +127,9 @@ interchangeable.
     <div><dt>Fitment</dt><dd>2019&ndash;2026, Silverado 1500, rear</dd></div>
     <div><dt>Compound</dt><dd>Ceramic, low dust</dd></div>
     <div><dt>Includes</dt><dd>Hardware kit</dd></div>
-    <div><dt>Owner reviews</dt><dd>17</dd></div>
+    <div><dt>Owner reviews</dt><dd>16</dd></div>
   </dl>
-  <p class="buyrow"><a class="buy" href="https://www.americantrucks.com/powerstop-silverado1500-z17-evolution-plus-clean-ride-ceramic-brake-pads-rear-pair-17-2174.html" rel="nofollow noopener" target="_blank">See the PowerStop Z17 pads&nbsp;&rarr;</a> <span class="buy-note">list price checked 4 Nov 2026</span></p>
+  <p class="buyrow"><a class="buy" href="https://www.americantrucks.com/powerstop-silverado1500-z17-evolution-plus-clean-ride-ceramic-brake-pads-rear-pair-17-2174.html" rel="nofollow noopener" target="_blank">See the PowerStop Z17 pads&nbsp;&rarr;</a> <span class="buy-note">list $38.28, on sale at $34.45, checked 27 Nov 2026</span></p>
 </div>
 
 <div class="pick">
@@ -166,13 +166,13 @@ interchangeable.
     <div><dt>Includes</dt><dd>Front and rear rotors, pads, hardware</dd></div>
     <div><dt>Owner reviews</dt><dd>47</dd></div>
   </dl>
-  <p class="buyrow"><a class="buy" href="https://www.americantrucks.com/cl-silverado1500-super-sport-hd-6-lug-brake-rotor-pad-kit-front-rear-cl.html" rel="nofollow noopener" target="_blank">See the C&amp;L kit&nbsp;&rarr;</a> <span class="buy-note">list price checked 4 Nov 2026</span></p>
+  <p class="buyrow"><a class="buy" href="https://www.americantrucks.com/cl-silverado1500-super-sport-hd-6-lug-brake-rotor-pad-kit-front-rear-cl.html" rel="nofollow noopener" target="_blank">See the C&amp;L kit&nbsp;&rarr;</a> <span class="buy-note">list $390.95, checked 27 Nov 2026</span></p>
 </div>
 
 <div class="pick">
   <div class="pick-label">If you tow or haul near the limit</div>
   <h3>Hawk Performance LTS Brake Pads, Front Pair (07&ndash;18 Silverado 1500)</h3>
-  <div class="pick-price">$167.99 &middot; 6 reviews</div>
+  <div class="pick-price">$186.99 &middot; 6 reviews</div>
   <p>Hawk's LTS compound is the light-truck answer to heat: it is designed to
   keep bite as temperatures climb, which is exactly the scenario a ceramic pad
   gives up on. If you tow, this is where the money goes rather than into a
@@ -201,12 +201,12 @@ interchangeable.
   for the Hawk is heat, and it is a real case &mdash; it just is not a quiet
   one.</p>
   <dl class="spec">
-    <div><dt>Price</dt><dd>$150.99</dd></div>
+    <div><dt>Price</dt><dd>$186.99</dd></div>
     <div><dt>Fitment</dt><dd>2007&ndash;2018, Silverado 1500, front</dd></div>
     <div><dt>Compound</dt><dd>LTS &mdash; light truck, heat-resistant</dd></div>
     <div><dt>Owner reviews</dt><dd>6</dd></div>
   </dl>
-  <p class="buyrow"><a class="buy" href="https://www.americantrucks.com/hawk-performance-silverado1500-lts-brake-pads-hb912y710.html" rel="nofollow noopener" target="_blank">See the Hawk LTS pads&nbsp;&rarr;</a> <span class="buy-note">list price checked 11 Nov 2026</span></p>
+  <p class="buyrow"><a class="buy" href="https://www.americantrucks.com/hawk-performance-silverado1500-lts-brake-pads-hb912y710.html" rel="nofollow noopener" target="_blank">See the Hawk LTS pads&nbsp;&rarr;</a> <span class="buy-note">list $186.99, checked 27 Nov 2026</span></p>
 </div>
 
 <div class="callout">
@@ -240,6 +240,16 @@ Pad compound is the real decision, and it is a trade: some pads trade dust for b
 **Are stainless brake lines worth it?**
 
 Fluid and lines are called the cheap upgrade people forget, which is where the guide puts them in the order of spending.
+
+## Sources
+
+Figures in this guide are sourced as follows. Where a number is ours rather than a source's, the block below says so.
+
+Prices, ratings, review counts and the spec fields quoted above were read from the 3 americantrucks.com product listings linked in this guide, each on the date stamped beside it — most recently 27 November 2026. A listing can change price or stock without notice, so treat the figures here as a snapshot of that day rather than a standing offer.
+
+- PowerStop Z17 pads — $38.28, read 27 November 2026: <https://www.americantrucks.com/powerstop-silverado1500-z17-evolution-plus-clean-ride-ceramic-brake-pads-rear-pair-17-2174.html>
+- C&L kit — $390.95, read 27 November 2026: <https://www.americantrucks.com/cl-silverado1500-super-sport-hd-6-lug-brake-rotor-pad-kit-front-rear-cl.html>
+- Hawk LTS pads — $186.99, read 27 November 2026: <https://www.americantrucks.com/hawk-performance-silverado1500-lts-brake-pads-hb912y710.html>
 
 ## KR
 

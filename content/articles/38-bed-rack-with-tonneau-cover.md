@@ -228,6 +228,52 @@ open. And if the rack is going on a Tacoma, read the T-slot line before anything
 else, because that is the one truck in this sweep where the cover has to bring the
 mounting channel itself.
 
+### What we could not verify
+
+**No rack and no cover was fitted together on a truck for this article.** The whole
+argument here rests on what the manufacturers wrote in their own `Notes` fields —
+the Elevate's statement that it works with covers mounted inside the bed rails and
+clear of the stake pockets, the Rough Country 10406's `Drilling Required: Yes`, the
+Adarac's bed-length lines. Those are the sellers' claims, not an installation.
+
+**Whether your specific cover clears the specific rack is not answered by any of
+these listings.** A cover that mounts inside the rails and a rack that clamps to the
+stake pockets should coexist, and that is what the Elevate note describes. But the
+notes describe a class of cover, not your cover, and the measurement that settles it
+is the one you take with a tape on your own truck before ordering.
+
+**Bed length is the field most likely to be wrong at the point of sale.** The Adarac
+line separates a 6.00 ft bed at $598.99, an 8 ft bed at $881.99 and a Gladiator at
+$660.99 by one `Notes` line each. No application table was read in full for this
+article, so the fitment lines above are titles and spec rows as printed.
+
+**Nothing here was load-tested or driven.** There is no rating in this article for
+how much weight any of these carries, because the listings as read did not supply a
+comparable dynamic load figure — and a rack's real limit is a dynamic one, over
+bumps, with a load on it. Get that number from the manufacturer before you put a
+roof tent or a dirt bike on any of them.
+
+**Height was not measured.** The page notes that a rack changes the vehicle's
+dimensions and that this is a tape-measure question. No overall loaded height is
+quoted for any part in this set, and a parking structure is unforgiving about it.
+
+**Review counts are near-absent here.** The Elevate, both Rough Country racks, the
+Adarac Gladiator and 8 ft, and the Thule kit all carry no reviews. Where a count
+exists it is small. That is not a verdict on the parts — it is that this category
+does not generate review volume, and the article does not pretend otherwise.
+
+**Prices and stock were read on 17 November 2026** and this category turns over
+slowly enough that they are likely still close, but no figure here should be treated
+as current without checking.
+
+## Sources
+
+Prices, ratings, review counts, part numbers and every specification field quoted in the tables above were read live from the **AmericanTrucks** catalog for bed rack listings on **17 November 2026**.
+
+- **AmericanTrucks**, `americantrucks.com/search/part-type/bed-racks` — each figure is the listing's own field, recorded as it displayed on that date. Prices and stock move; specification fields change far less often.
+
+**No rack or cover was fitted together on a truck for this article. The stake-pocket clearance claims are read from the listings' own specification sheets, which is exactly the dispute the article is about.**
+
 ## KR
 
 **베드 랙과 토노 커버를 같은 적재함에 함께 장착할 수 있는지는 제품 사양서가 이미

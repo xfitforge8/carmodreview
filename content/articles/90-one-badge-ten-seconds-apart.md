@@ -195,6 +195,27 @@ time.** If a figure matters to you — for a build, a comparison, a purchase —
 not the unit. The trim is. The 2015 Golf ranges 4.5 to 10.8 and every one of those numbers
 is correct for a different car.
 
+## Sources
+
+Every figure is a reading of one published compilation, not a measurement. The spread
+statistics are computed from rows read on **27 November 2026**.
+
+- **Zero To 60 Times**, the make pages for Ford, Honda, Mazda, Subaru, Toyota and
+  Volkswagen — **2,738 rows** — grouped by model badge and model year, keeping only groups
+  with at least three rows so a single slow trim cannot masquerade as a spread. Read
+  27 November 2026.
+- **The raw page text was saved and the parse re-derived independently** of the analysis
+  code, with known raw values spot-checked against the article's claims, before any spread
+  was trusted.
+
+**A spread is a property of the source, not of the car.** Two rows for one badge and year
+may have been gathered by different outlets on different surfaces. The article's 2.4×
+spread is therefore a statement about how loosely this index groups, which is the point of
+the piece — it is not a claim that two physically identical cars differed by that much.
+
+**No car was tested by us.** Where a row names a body style or engine, the article quotes
+the name; where it does not, the article does not supply one.
+
 ## KR
 
 **"골프"라는 이름 하나에 2015년식 열일곱 개가 올라 있는데, 0-60이 4.5초부터 10.8초까지

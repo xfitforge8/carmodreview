@@ -180,6 +180,24 @@ And if the sprint matters to you more than the trail, the answer is specific:
 **a 2022 Raptor at 5.8 seconds is the quickest Bronco ever recorded here, and
 nothing built since has matched it.**
 
+## Sources
+
+Every figure is a reading of one published compilation, not a measurement. Times are as
+Zero To 60 Times lists them on that date, including that site's own caveat that its data
+is gathered from numerous sources rather than produced by a single test programme.
+
+- **Zero To 60 Times**, `zeroto60times.com/vehicle-make/ford-0-60-mph-times/`, the Ford
+  make page carrying the Bronco rows. Read 21 November 2026.
+
+**Two rows were excluded on purpose.** The Bronco Sport — a different, car-based
+crossover wearing the badge — was removed so that the figure describes the body-on-frame
+truck. The full-size Bronco and the Bronco II are both kept, because both are factory
+vehicles of the same line.
+
+**Two entries for the same 2021 trim appear on that page two seconds apart.** The article
+reports the pair rather than picking the better number, which is the only honest reading
+of a source that lists it twice.
+
 ## KR
 
 **공장 출고 기준 브롱코 0-60 데이터 17개, 1978년부터 2024년까지. 핵심은 새

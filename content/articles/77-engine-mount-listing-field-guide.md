@@ -185,7 +185,36 @@ rail — and not to the mount. None of the twenty-four listings publishes one, a
 manufacturer figure was consulted for this piece. Use the vehicle's own service
 information.
 
-### Does any of this affect emissions compliance?
+### Which mount to buy
+
+Twenty-four mounts, five object types and one repeated part number — the decision
+is make-or-break on two fields.
+
+- **Replacing a failed factory mount with the same thing:** the **Anchor
+  Industries 2142 at $11.99** over the **Classic Performance 2142 at $18.99**.
+  Same number, same application, **$7.00** apart, both complete rubber mounts
+  sold individually. That is the cheapest defensible purchase in the set.
+- **Wanting a polyurethane upgrade:** the **UMI Performance 2329 at $125.99
+  for a pair — $62.99 each** — against the **Anchor 2329 at $14.99 for one**,
+  a rubber mount. Per mount that is **4.2 times**, not 8.4; the rest of the
+  sticker gap is the UMI being sold as a pair. Both are block-versus-rubber
+  differences the shared number hides, and the price is the only warning you
+  get.
+- **Fitting an insert into a bracket you already own:** an `Insert`-style part.
+  Four of the five `Bracket Included: No` listings are inserts, which is the
+  consistent answer in the set.
+- **What to skip:** the two most expensive listings with no `Bushing Material`
+  at all — the **Summit SUM-7731103 at $249.99** and the **Classic Performance
+  6372MP-SM at $189.99**. Both read `Bracket Included: Yes` and neither says
+  what the vibrating element is made of, which is the one question a mount buyer
+  has. An absent field is not evidence of a cheap part, and at these prices it
+  is the reason to keep reading.
+- **Before you order two:** read `Quantity`. Twelve are sold each, eight as
+  pairs, four as kits. Halve the pairs before ranking them — the per-mount
+  table above runs **$34.49 to $125.00** for exactly that reason — and treat
+  the four kits as unrankable, because no quantity note converts them.
+
+### What we could not verify
 
 No. An engine mount is a bracket and a bushing. It holds the engine in the chassis; it has
 no part in exhaust routing, fuel metering or evaporative control. None of these twenty-four
@@ -259,8 +288,10 @@ Notes on method:
 - **Per-mount figures are the listed price divided by two,** applied only to rows whose
   `Quantity` reads `Sold as a pair.` No division is applied to a kit, because no kit states
   its contents.
-- **The 8.4× ratio is $125.99 divided by $14.99,** both taken the same day from the same
-  site on two listings sharing a manufacturer's part number.
+- **The 8.4× ratio is $125.99 divided by $14.99** — two sticker prices, both taken the
+  same day from the same site on listings sharing a manufacturer's part number. It is
+  not a per-mount ratio: the UMI is sold as a pair, the Anchor individually, so the
+  like-for-like figure is 4.2×.
 - **No claim that twenty-four parts represent the category.** One search page was read;
   this is a sample, and the spreads quoted are the spreads of this sample.
 - **No durometer, load rating, deflection or torque figure is published for any part

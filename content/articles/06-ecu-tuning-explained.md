@@ -91,7 +91,7 @@ Tune for the fuel you can actually buy, support it with the hardware the calibra
 
 ### What the three approaches cost
 
-Prices and review counts as the listings showed them on 4 November 2026. These
+Prices and review counts as the listings showed them on 27 November 2026. These
 are ordered by how reversible they are, which is the same axis as the warranty
 risk this article has been describing.
 
@@ -123,17 +123,17 @@ warranty section above exists.
 <div class="pick">
   <div class="pick-label">Least reversible risk &mdash; best value</div>
   <h3>Edge Pulsar LT Inline Control Module (19&ndash;21 V8 Silverado 1500)</h3>
-  <div class="pick-price">$649.95 &middot; 132 reviews</div>
+  <div class="pick-price">$649.95 &middot; 149 reviews</div>
   <p>This is the piggyback option from the section above: an inline module that
   sits between the truck and its sensors, adjusts throttle response and a few
   behaviours, and comes back out again. It does not reflash the ECU, which is
   precisely why it is the pick for anyone who cannot risk the warranty
   conversation.</p>
-  <p>132 reviews is the strongest evidence base of any tuner we looked at for
+  <p>149 reviews is the strongest evidence base of any tuner we looked at for
   this truck. Understand what it is not: it does not change boost targets the way
   a flash does, so it delivers throttle sharpness and drivability rather than the
   full result.</p>
-  <p>What the 132 reviews do say is worth reading closely, because the failure
+  <p>What the 149 reviews do say is worth reading closely, because the failure
   mode here is not a bad part, it is a wrong truck. The average is 4.76, but 2.3%
   of owners give it one star &mdash; and they share a cause. This listing is for
   2019&ndash;2021 and the 2022 LD, and the Silverado owners who bought outside
@@ -157,9 +157,9 @@ warranty section above exists.
     <div><dt>Fitment</dt><dd>2019&ndash;2021 V8 Silverado 1500 (2022 LD)</dd></div>
     <div><dt>Type</dt><dd>Inline piggyback module</dd></div>
     <div><dt>Reversible</dt><dd>Yes &mdash; unplug and remove</dd></div>
-    <div><dt>Owner reviews</dt><dd>132</dd></div>
+    <div><dt>Owner reviews</dt><dd>149</dd></div>
   </dl>
-  <p class="buyrow"><a class="buy" href="https://www.americantrucks.com/superchips-silverado1500-pulsar-lt-inline-control-module-22451.html" rel="nofollow noopener" target="_blank">See the Edge Pulsar LT&nbsp;&rarr;</a> <span class="buy-note">list price checked 4 Nov 2026</span></p>
+  <p class="buyrow"><a class="buy" href="https://www.americantrucks.com/superchips-silverado1500-pulsar-lt-inline-control-module-22451.html" rel="nofollow noopener" target="_blank">See the Edge Pulsar LT&nbsp;&rarr;</a> <span class="buy-note">list $649.95, checked 27 Nov 2026</span></p>
 </div>
 
 <div class="pick">
@@ -181,13 +181,13 @@ warranty section above exists.
     <div><dt>Type</dt><dd>ECU flash &mdash; hardware plus 8 credits</dd></div>
     <div><dt>Reversible</dt><dd>Yes, but the flash is logged</dd></div>
   </dl>
-  <p class="buyrow"><a class="buy" href="https://www.americantrucks.com/hp-tuners-silverado1500-mpvi4-tuner-8-universal-credits-m04-000-08.html" rel="nofollow noopener" target="_blank">See the HP Tuners MPVI4&nbsp;&rarr;</a> <span class="buy-note">$799.91, 37 reviews, checked 11 Nov 2026</span></p>
+  <p class="buyrow"><a class="buy" href="https://www.americantrucks.com/hp-tuners-silverado1500-mpvi4-tuner-8-universal-credits-m04-000-08.html" rel="nofollow noopener" target="_blank">See the HP Tuners MPVI4&nbsp;&rarr;</a> <span class="buy-note">list $799.91, checked 27 Nov 2026</span></p>
 </div>
 
 <div class="pick">
   <div class="pick-label">If you have the earlier truck</div>
   <h3>Livernois Motorsports MyCalibrator Touch Tuner (14&ndash;20 5.3L Silverado 1500)</h3>
-  <div class="pick-price">$599.99 &middot; 13 reviews</div>
+  <div class="pick-price">$599.99 &middot; 14 reviews</div>
   <p>A hand-held flash device with a calibration from a tuner with a long history
   on GM trucks, for the 2014&ndash;2020 5.3L. This is the closest thing here to
   the "one purchase, one known-good calibration" approach &mdash; you are buying
@@ -198,9 +198,9 @@ warranty section above exists.
     <div><dt>Price</dt><dd>$599.99</dd></div>
     <div><dt>Fitment</dt><dd>2014&ndash;2020, 5.3L Silverado 1500</dd></div>
     <div><dt>Type</dt><dd>Hand-held flash with supplied calibration</dd></div>
-    <div><dt>Owner reviews</dt><dd>13</dd></div>
+    <div><dt>Owner reviews</dt><dd>14</dd></div>
   </dl>
-  <p class="buyrow"><a class="buy" href="https://www.americantrucks.com/livernois-motorsports-53silverado1500-mycalibrator-touch-tuner-lpp611105.html" rel="nofollow noopener" target="_blank">See the MyCalibrator&nbsp;&rarr;</a> <span class="buy-note">list price checked 4 Nov 2026</span></p>
+  <p class="buyrow"><a class="buy" href="https://www.americantrucks.com/livernois-motorsports-53silverado1500-mycalibrator-touch-tuner-lpp611105.html" rel="nofollow noopener" target="_blank">See the MyCalibrator&nbsp;&rarr;</a> <span class="buy-note">list $599.99, checked 27 Nov 2026</span></p>
 </div>
 
 <div class="callout">
@@ -284,6 +284,16 @@ before the hardware means paying for the calibration twice.
 
 Yes. Without a log you do not know whether the tune is doing what it claims on
 your engine, or whether it is knocking. This is not optional.
+
+## Sources
+
+Figures in this guide are sourced as follows. Where a number is ours rather than a source's, the block below says so.
+
+Prices, ratings, review counts and the spec fields quoted above were read from the 3 americantrucks.com product listings linked in this guide, each on the date stamped beside it — most recently 27 November 2026. A listing can change price or stock without notice, so treat the figures here as a snapshot of that day rather than a standing offer.
+
+- Edge Pulsar LT — $649.95, read 27 November 2026: <https://www.americantrucks.com/superchips-silverado1500-pulsar-lt-inline-control-module-22451.html>
+- HP Tuners MPVI4 — $799.91, read 27 November 2026: <https://www.americantrucks.com/hp-tuners-silverado1500-mpvi4-tuner-8-universal-credits-m04-000-08.html>
+- MyCalibrator — $599.99, read 27 November 2026: <https://www.americantrucks.com/livernois-motorsports-53silverado1500-mycalibrator-touch-tuner-lpp611105.html>
 
 ## KR
 

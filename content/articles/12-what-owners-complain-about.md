@@ -53,7 +53,7 @@ either. Every review counts once, under one heading, and the tally is auditable
 in the repository regenerates the table below.
 
 The percentages are shares of those 91, not of all reviews. A low-rated review
-is a rare thing on these listings — the S&B intake alone carries 2,798 ratings
+is a rare thing on these listings — the S&B intake alone carries 2,814 ratings
 at an average of 4.82 — so we are looking at the tail, which is exactly where a
 buyer's risk lives.
 
@@ -227,7 +227,7 @@ hardware, and nearly all of them would have been caught by laying the parts out
 against the list in the first ten minutes.
 
 **Read the low reviews for your part type, not the rating.** The average tells
-you nothing; a 4.82 average across 2,798 ratings sits on top of a tail where
+you nothing; a 4.82 average across 2,814 ratings sits on top of a tail where
 people could not bolt the thing on.
 
 **Treat codes as a known, avoidable risk rather than a mystery.** If you are
@@ -236,16 +236,16 @@ skip the question entirely. A dry filter cannot over-oil a MAF, so the P0171 and
 P0174 pairing in the reviews above stops being a risk you manage and becomes one
 you never take.
 
-<p class="buyrow"><a class="buy" href="https://www.americantrucks.com/afe-silverado1500-magnum-flow-pro-dry-s-replacement-air-filter-31-10292.html" rel="nofollow noopener" target="_blank">aFe Magnum FLOW Pro DRY S filter&nbsp;&rarr;</a> <span class="buy-note">$97.00, 126 reviews, checked 6 Nov 2026</span></p>
+<p class="buyrow"><a class="buy" href="https://www.americantrucks.com/afe-silverado1500-magnum-flow-pro-dry-s-replacement-air-filter-31-10292.html" rel="nofollow noopener" target="_blank">aFe Magnum FLOW Pro DRY S filter&nbsp;&rarr;</a> <span class="buy-note">list $97.00, on sale at $87.30, 490 reviews, checked 27 Nov 2026</span></p>
 
-<p class="buyrow"><a class="buy" href="https://www.americantrucks.com/sb-silverado1500-cold-air-intake-dry-extendable-filter-75-5138d.html" rel="nofollow noopener" target="_blank">S&amp;B intake with dry filter&nbsp;&rarr;</a> <span class="buy-note">$399.00, checked 6 Nov 2026 &middot; <strong>out of stock</strong>, checked 14 Nov 2026 &mdash; notify-me only</span></p>
-<p class="buyrow"><a class="buy" href="https://www.americantrucks.com/afe-silverado1500-momentum-gt-cold-air-intake-pro-dry-s-filter-black-50-70042d.html" rel="nofollow noopener" target="_blank">aFe Momentum GT, in stock&nbsp;&rarr;</a> <span class="buy-note">$435.00, checked 12 Nov 2026</span></p>
+<p class="buyrow"><a class="buy" href="https://www.americantrucks.com/sb-silverado1500-cold-air-intake-dry-extendable-filter-75-5138d.html" rel="nofollow noopener" target="_blank">S&amp;B intake with dry filter&nbsp;&rarr;</a> <span class="buy-note">list $399.00, 2,814 reviews &middot; <strong>out of stock</strong>, notify-me only, checked 27 Nov 2026</span></p>
+<p class="buyrow"><a class="buy" href="https://www.americantrucks.com/afe-silverado1500-momentum-gt-cold-air-intake-pro-dry-s-filter-black-50-70042d.html" rel="nofollow noopener" target="_blank">aFe Momentum GT, in stock&nbsp;&rarr;</a> <span class="buy-note">list $435.00, on sale at $391.50, 451 reviews, checked 27 Nov 2026</span></p>
 
 ### What we could not verify
 
 The review counts are for the product line, not the individual part. The same
 intake listed for the Silverado, the Sierra and the F-150 pools its ratings
-across all three, so "2,798 reviews" describes the line rather than the exact
+across all three, so "2,814 reviews" describes the line rather than the exact
 SKU you would receive. This affects every count quoted here.
 
 The category shares depend on how each review was filed. A review that
@@ -289,4 +289,13 @@ that advertise a long year range carry the most risk at the edges of that range.
 Disappointment with performance — no gain, or worse fuel economy than stock —
 at 18%. Missing hardware is last but one at about 5.5%, which surprised us; it
 is the problem people talk about most but not the one they hit most.
+
+## Sources
+
+Figures in this guide are sourced as follows. Where a number is ours rather than a source's, the block below says so.
+
+Prices, ratings, review counts and the spec fields quoted above were read from the 2 americantrucks.com product listings linked in this guide, each on the date stamped beside it — most recently 27 November 2026. A listing can change price or stock without notice, so treat the figures here as a snapshot of that day rather than a standing offer.
+
+- aFe Magnum FLOW Pro DRY S filter — $97.00, read 27 November 2026: <https://www.americantrucks.com/afe-silverado1500-magnum-flow-pro-dry-s-replacement-air-filter-31-10292.html>
+- S&B intake with dry filter — $435.00, read 27 November 2026: <https://www.americantrucks.com/sb-silverado1500-cold-air-intake-dry-extendable-filter-75-5138d.html>
 

@@ -11,7 +11,7 @@ seo_desc:
   es: "Siete escapes cat-back para GTI desde $738 hasta $1,519, leídos en vivo: qué ahorra un axle-back y por qué el zumbido afecta distinto a un DSG."
 slug: golf-gti-cat-back-exhaust
 key_fact:
-  en: "**The MK8 is more expensive at every price point.** Its cheapest cat-back is **$945.00** against the MK7's **$738.00**, and the most-reviewed system in the whole survey is the Borla S-Type (140597) for the MK7 at **$1,014.99** with 10 reviews."
+  en: "**The MK8 is more expensive at every price point.** Its cheapest cat-back is **$820.24** against the MK7's **$738.00**, and the most-reviewed system in the whole survey is the Borla S-Type (140597) for the MK7 at **$1,014.99** with 10 reviews."
 fun_fact:
   en: "The most-reviewed exhaust in the survey is not the most expensive one — it is a mid-priced MK7 system, which tells you where the actual buying is happening on this platform."
 category: Exhaust
@@ -56,7 +56,7 @@ the bottleneck, and a 3-inch cat-back behind a factory downpipe does not fix tha
 
 ### The verified options, priced
 
-These are GTI cat-backs on the MAPerformance catalog, read on 16 November 2026.
+These are GTI cat-backs on the MAPerformance catalog, read on 28 November 2026.
 Fitment splits hard by generation, so this is five shopping lists, not one range.
 The catalog is deep — the "gti catback" search returns over a thousand indexed
 results — so what follows is a selection, not the whole catalog: every generation's
@@ -77,7 +77,7 @@ cheapest system, plus the well-reviewed options at each price step.
 | Cobb Tuning cat-back | **$743.75** (was $875.00) | 5 |
 | Borla cat-back | **$954.99** (was $1,068.99) | — |
 | XForce 3-inch stainless | **$990.00** (was $1,100.00) | — |
-| AWE Tuning performance exhaust | **$1,075.00** (was $1,131.58) | 3 |
+| AWE Tuning performance exhaust | **$961.84** (was $1,131.58) | 3 |
 | Magnaflow cat-back | **$1,114.00** | — |
 | APR stainless cat-back | **$1,303.95** (was $1,631.95) | — |
 
@@ -88,9 +88,9 @@ cheapest system, plus the well-reviewed options at each price step.
 | Ultimate Racing 3-inch dual exit | from **$738.00** | 8 |
 | MAPerformance cat-back | from **$799.99** | 8 |
 | Cobb cat-back | **$833.00** (was $980.00) | 5 |
-| AWE Track Edition | from **$945.00** | 7 |
+| AWE Track Edition | **$845.53** (was $994.74) | 7 |
 | Borla S-Type (140597) | **$1,014.99** (was $1,136.99) | **10** |
-| AWE Touring Edition | from **$1,095.00** | 1 |
+| AWE Touring Edition | **$979.74** (was $1,152.63) | 1 |
 | Magnaflow cat-back | **$1,098.00** | — |
 | Borla S-Type (140750) | from **$1,213.99** | 3 |
 | APR 3-inch (CBK0001) | **$1,303.95** (was $1,631.95) | 2 |
@@ -102,8 +102,8 @@ cheapest system, plus the well-reviewed options at each price step.
 | System | Price | Reviews |
 |---|---|---|
 | Cobb cat-back | **$833.00** (was $980.00) | 2 |
-| AWE Track | from **$945.00** | — |
-| AWE Touring | from **$1,095.00** | — |
+| AWE Track | **$845.53** (was $994.74) | — |
+| AWE Touring | **$979.74** (was $1,152.63) | — |
 | Borla S-Type (140751) | **$1,178.99** (was $1,319.99) | — |
 | APR Tuning (CBK0038) | **$1,303.95** (was $1,631.95) | — |
 | APR 3-inch (CBK0006) | **$1,348.95** (was $1,687.95) | — |
@@ -113,11 +113,13 @@ cheapest system, plus the well-reviewed options at each price step.
 
 | System | Price | Reviews |
 |---|---|---|
-| XForce cat-back | **$945.00** (was $1,050.00) | — |
-| MBRP stainless 3-inch, dual split exit | from **$964.99** (19% off) | — |
-| XForce cat-back with Varex mufflers | **$1,255.50** (was $1,395.00) | — |
+| MBRP stainless 3-inch, dual split exit | **$820.24** (was $964.99) | — |
+| Cobb stainless cat-back (5V4100) | **$837.25** (was $985.00) | — |
+| AWE Track Edition | **$979.74** (was $1,152.63) | — |
+| AWE Touring Edition | **$1,248.16** (was $1,468.42) | — |
 | Cobb titanium (5V4160) | **$1,394.00** (was $1,640.00) | — |
-| aFe Power Gemini XV 3-inch | from **$1,684.00** | — |
+| aFe Power Gemini XV 3-inch, polished | **$1,405.25** (was $1,606.00) | — |
+| Magnaflow Neo Series (19622) | **$1,727.00** | — |
 
 Three things fall out of reading all five tables together.
 
@@ -130,9 +132,11 @@ worth.
 or $1,528.95 for systems that both bolt to the same car. The $791 difference buys
 materials, valving, tip finish and a brand — not a different amount of pipe.
 
-**The MK8 is more expensive at every level.** Its floor is $945.00 against the MK7's
-$738.00, and its ceiling is $1,684.00. If you are shopping for a Mk8, budget higher
-than the numbers you will find in threads about Mk7s.
+**The MK8 is more expensive at every level.** Its floor is $820.24 against the MK7's
+$738.00, and its ceiling is $1,727.00. If you are shopping for a Mk8, budget higher
+than the numbers you will find in threads about Mk7s — and note that the MK8
+aftermarket is thinner: the catalog carries seven MK8 GTI systems against twenty-odd
+for the MK7.
 
 ### About that $386 system
 
@@ -146,7 +150,7 @@ For an MK7 the realistic floor is **$738.00** (Ultimate Racing) or **$799.99**
 quality at that price — which means the decision is about which one sounds like what
 you want.
 
-<p class="buyrow"><a class="buy" href="https://www.maperformance.com/collections/exhaust-systems" rel="nofollow noopener" target="_blank">See the GTI cat-back listings&nbsp;&rarr;</a> <span class="buy-note">prices and review counts checked 16 Nov 2026</span></p>
+<p class="buyrow"><a class="buy" href="https://www.maperformance.com/collections/exhaust-systems" rel="nofollow noopener" target="_blank">See the GTI cat-back listings&nbsp;&rarr;</a> <span class="buy-note">prices and review counts checked 28 Nov 2026</span></p>
 
 ### Axle-back: the option worth considering first
 
@@ -223,15 +227,42 @@ lowest verified price for that car and you can live with the character it produc
 The Borla S-Type at $1,014.99 is the one to look at if you want a system with the most
 owner feedback — it carries 10 reviews, the highest of any GTI cat-back here.
 
-**MK8: the XForce cat-back at $945.00** if you have a 2022 or newer car and want the
-cheapest verified system. Step up to the valved XForce at $1,255.50 if you want to be
-able to close the flap for early-morning starts or long highway runs — that is the
-feature the extra $310 buys, and on a DSG it is the feature that matters.
+**MK8: the MBRP at $820.24** if you have a 2022 or newer car and want the cheapest
+verified system; the Cobb stainless at $837.25 is $17 more. Step up to the AWE Touring
+at $1,248.16 or the Cobb titanium at $1,394.00 if you want the materials and the tip
+finish, and understand that you are paying for those rather than for a different sound
+level on a DSG car. Note that on this catalog the MK8 has no valved option at all —
+it is the one generation where you cannot buy the flap.
 
 **Nothing yet** if you have not driven the car with a cat-back fitted. The drone
 question is answered by a passenger seat at 70 mph, not by a sound clip.
 
-### Frequently asked questions
+### What we could not verify
+
+**No dB measurement and no dyno figure.** Nothing in this article is a sound
+level or a measured power gain. The drone discussion describes what DSG and
+manual owners report, not a test performed here.
+
+**No drone assessment from a drive.** The advice to drive the car with a system
+fitted before buying is the honest recommendation precisely because this page
+cannot answer the drone question for you — a sound clip is not a 70 mph cruise.
+
+**No CARB EO number for any cat-back here.** A cat-back sits behind the
+converter and does not usually raise the question, which is why the California
+section says what it does and no more. Whether a specific system has an EO was
+not checked for each part number in this article.
+
+**Two MK7 products are deliberately left on an older reading.** The APR CBK0001
+and the front-muffler rows are not in the catalog's collection feed, so their
+figures remain as first recorded rather than refreshed — this page would rather
+show a dated number than invent a current one.
+
+**No fitment was confirmed under a car.** Every price and spec here is read from
+the listing; nothing was test-fitted.
+
+Prices were read on 28 November 2026 and were not re-read for this section.
+
+### Frequently asked questions### Frequently asked questions
 
 **What does a GTI cat-back replace?**
 
@@ -243,7 +274,7 @@ question.
 
 It depends almost entirely on which generation you own. Verified on 16 November 2026:
 **MK5 from $386.40**, **MK6 from $743.75**, **MK7 from $738.00**, **MK7.5 from
-$833.00**, **MK8 from $945.00**. The dearest system on the catalog is $1,684.00.
+$833.00**, **MK8 from $820.24**. The dearest GTI system on the catalog is $1,727.00.
 
 **Is a cat-back louder than an axle-back?**
 
@@ -300,7 +331,7 @@ GTI 오너가 처음 사는 배기 부품입니다.
 
 ### 검증된 가격
 
-2026년 11월 16일 MAPerformance 카탈로그에서 직접 읽은 GTI 캣백입니다. 적용 세대별로
+2026년 11월 28일 MAPerformance 카탈로그에서 직접 읽은 GTI 캣백입니다. 적용 세대별로
 가격대가 크게 다르므로 하나의 범위가 아니라 세대별 목록으로 봐야 합니다.
 
 | 세대 | 최저가 | 최고가 |
@@ -309,7 +340,7 @@ GTI 오너가 처음 사는 배기 부품입니다.
 | MK6 (09~14) | **$743.75** (Cobb) | $1,303.95 (APR) |
 | MK7 (15~17) | **$738.00** (Ultimate Racing) | $1,528.95 (APR 프론트 머플러) |
 | MK7.5 (18~21) | **$833.00** (Cobb) | $1,394.00 (Cobb 티타늄) |
-| MK8 (22~) | **$945.00** (XForce) | $1,684.00 (aFe Gemini XV) |
+| MK8 (22~) | **$820.24** (MBRP) | $1,727.00 (Magnaflow Neo) |
 
 세 가지가 여기서 나옵니다.
 
@@ -320,7 +351,8 @@ MK5 부품을 MK5 값으로 매기는 것입니다.
 **같은 세대 안에서도 편차가 큽니다.** MK7은 $738.00부터 $1,528.95까지인데 둘 다 같은
 차에 볼트로 붙습니다. $791 차이는 재질, 밸브, 팁 마감, 브랜드이지 배관 양이 아닙니다.
 
-**MK8은 모든 구간에서 더 비쌉니다.** 최저가가 MK7의 $738.00 대신 $945.00입니다.
+**MK8은 모든 구간에서 더 비쌉니다.** 최저가가 MK7의 $738.00 대신 $820.24입니다. MK8
+애프터마켓은 얇습니다. 카탈로그에 MK8 GTI용 시스템이 일곱 개뿐입니다.
 
 리뷰가 가장 많은 GTI 캣백은 MK7용 Borla S-Type(140597)으로 **$1,014.99, 리뷰 10개**입니다.
 
@@ -362,7 +394,7 @@ carga de una forma que un manual no hace.
 
 ### Las opciones verificadas
 
-Precios leídos en el catálogo de MAPerformance el 16 de noviembre de 2026. El ajuste
+Precios leídos en el catálogo de MAPerformance el 28 de noviembre de 2026. El ajuste
 cambia por generación y el precio cambia con él, así que esto son cinco listas, no una
 franja.
 
@@ -372,7 +404,7 @@ franja.
 | MK6 (09–14) | **$743.75** (Cobb) | $1,303.95 (APR) |
 | MK7 (15–17) | **$738.00** (Ultimate Racing) | $1,528.95 (APR con silenciador delantero) |
 | MK7.5 (18–21) | **$833.00** (Cobb) | $1,394.00 (Cobb titanio) |
-| MK8 (22–) | **$945.00** (XForce) | $1,684.00 (aFe Gemini XV) |
+| MK8 (22–) | **$820.24** (MBRP) | $1,727.00 (Magnaflow Neo) |
 
 Tres conclusiones.
 
@@ -385,8 +417,9 @@ vale un MK5.
 $738.00 o $1,528.95 en sistemas que atornillan al mismo coche. Los $791 de diferencia
 compran materiales, válvulas, acabado de las salidas y marca, no más tubo.
 
-**El MK8 es más caro en todos los tramos.** Su mínimo es $945.00 frente a los $738.00
-del MK7.
+**El MK8 es más caro en todos los tramos.** Su mínimo es $820.24 frente a los $738.00
+del MK7. El mercado del MK8 además es más delgado: el catálogo sólo tiene siete
+sistemas para GTI MK8.
 
 El cat-back con más opiniones de todos es el Borla S-Type (140597) para MK7:
 **$1,014.99, 10 opiniones**.

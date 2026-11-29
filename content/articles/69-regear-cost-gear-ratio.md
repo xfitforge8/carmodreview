@@ -193,6 +193,24 @@ speedometer and ABS keep working after the swap.
 5. **The brand and the price,** last — because on this axle the spec fields do
    not distinguish the six sets at all.
 
+### Which gear set to buy
+
+**Read the axle and the Notes field before the brand or the price** — on this axle the spec fields do not distinguish the six sets at all.
+
+- **Confirm the differential size first.** The same model year can carry different axles, and nothing else on the listing matters if this is wrong.
+- **Read the ABS reluctor line, and read it twice.** The two Motive 4.11 sets differ by one suffix in the part number: GM10-411 at **$240.29** says *"Will work with ABS ring"* and GM10-411A at **$152.99** says *"Will not work with ABS ring."* Same brand, same 41/10 tooth counts, **$87.30 apart**, and one of them will not work on a truck with a factory ABS ring.
+- **Then the carrier ratio line.** Four listings use the Notes field to say something about ABS and they do not agree — including inside the same brand. Yukon states its pinion *"will accept the factory ABS reluctor"* where Motive and both Excel sets state the opposite for theirs.
+- **Then count the Nos.** Eighteen parts are not included, and that inclusion block is the rest of your parts list. Budget it before you buy the gears.
+- **Brand and price last.** That is the honest ranking on this axle, and it is why the cheapest set here is not automatically the cheapest regear.
+
+### What we could not verify
+
+**No gear set was installed, patterned or run.** No noise, strength or longevity claim is made; ratio arithmetic is computed from the published tooth counts.
+
+**The notes fields contradict each other and we did not resolve them.** Where Motive, Excel and Yukon disagree about the factory ABS reluctor, this page reports the disagreement rather than picking a winner — confirm against your own axle code and, if it matters, with the manufacturer.
+
+**Included-part counts are the listings' own.** No box was opened to confirm the eighteen Nos or the seven-part bill.
+
 ### Does any of this touch emissions law?
 
 No. Ring and pinion gears are drivetrain components. There is no CARB Executive

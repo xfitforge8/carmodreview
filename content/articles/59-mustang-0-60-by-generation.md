@@ -226,6 +226,25 @@ Check the specific VIN's build, not the model year. And if the number matters to
 you, drive the car before you buy it — the published figure will not tell you
 whether you like it.
 
+## Sources
+
+Every figure is a reading of one published compilation, not a measurement. Times are as
+Zero To 60 Times lists them on that date, including that site's own caveat that its data
+is gathered from numerous sources rather than produced by a single test programme.
+
+- **Zero To 60 Times**, `zeroto60times.com/vehicle-make/ford-0-60-mph-times/`, the Ford
+  make page carrying the Mustang rows — model year, trim or engine, 0-60 mph and quarter
+  mile exactly as printed. Read 21 November 2026.
+
+**What was excluded from that page.** Tuner and aftermarket builds were removed by hand
+before any number was used: Kenny Brown, Roush, Saleen, Steeda, Vortech and Livernois
+entries are not dealer-orderable factory cars. Model years with no row at all are a
+silence in the index, not a year the car did not exist.
+
+**No figure here was re-tested.** Where the article says a comma or a body style is
+named exactly as listed, that is because the same model year can appear several times
+on the page with different times.
+
 ## KR
 
 **공장 출고 기준 머스탱 0-60 가속 데이터 112개, 1964년부터 2025년까지. 그리고 그

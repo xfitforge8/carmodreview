@@ -176,19 +176,81 @@ Length is worse. Nine listings publish no length, and lengths that are published
 **7.50 inches** (Flowmaster 15391) to **18.00 inches** (MBRP T5130BLK and T5124BLK) — a 2.4×
 spread among parts all described as exhaust tips.
 
-### What to check before you buy
+### Which tip to buy
 
-- **Measure the tailpipe, not the tip.** Inlet diameter is the fitment number and five
-  different inlets sit behind a 4-inch outlet in this set.
-- **Read the feature bullets, not the title.** One Netami tip's title and its own bullet
-  disagree by half an inch on the inlet.
-- **Do not expect a sound change from the tip alone.** None of these thirty-five listings
-  publishes a decibel figure, and a clamp-on tip is not a muffler.
-- **Check whether the price is per tip or per pair.** Seven listings say `Sold individually`;
-  Corsa's two say `Two Tips in One Assembly`. The rest say nothing, so the price may be for
-  one or for both.
-- **Ignore a 337 on an MBRP listing as a per-part figure.** Nine listings cannot each have
-  independently earned it.
+The category has no quality hierarchy you can rank on, because nobody publishes a
+decibel figure and the review counts are pooled. What you can do is buy on the four
+things the listings actually state: geometry, fitment, finish price and sample size.
+
+- **Cheapest way into a well-documented tip: Mammoth 8-inch at $47.49.** Chrome and
+  black are the **same price** here, so the finish is free, and $47.49 is a real
+  figure rather than a sale.
+
+- **Best-evidenced tip in the set: Black Horse Off Road 4×10 at $80.99.** It carries
+  a **4.4 from 77 reviews** — the largest credible sample here — and, like Mammoth, it
+  charges **$0.00** for black over polished.
+
+- **If you want black and can live with the premium: MBRP T5113 pair at $72.24 against
+  $59.49 polished.** That is **$12.75, or 21.4%** — the smaller of MBRP's two black
+  premiums. Do not buy the T5157 in black at $93.49: that is **$34.00, or 57.2%**, for
+  the same brand's same kind of part. The gap between MBRP's own two numbers is what
+  tells you the premium is a pricing decision, not a material cost.
+
+- **If you specifically want twin tips in one assembly: Corsa 14031 at $341.99
+  polished, or 14031BLK at $381.99 in black PVD.** The **$40.00 / 11.7%** premium is
+  the smallest proportional finish charge of the matched pairs, and it buys the same
+  dual-wall 304 stainless assembly either way. It also carries **4.8 from 18 reviews**.
+
+- **Skip the Netami quad tips until you have measured your pipe.** NT-1648-2BK at
+  $368.99 publishes a 3.0-inch inlet that agrees with its title; NT-1682-2BK at $314.99
+  is titled the same way and its own bullet says **2.50-inch**. Neither publishes a
+  review count, so the **$54.00** difference has no quality signal attached at all.
+
+- **Buy on inlet, not outlet.** Eighteen of the thirty-five have a 4-inch outlet, so
+  the outlet is the default rather than a differentiator. Four distinct inlets —
+  **2.50, 2.75, 3.00 and 3.50 inches** — sit behind a 4-inch outlet in this set, and
+  two more 4-inch tips publish no inlet at all. If you buy by outlet you are buying by
+  the one number nearly every listing shares.
+
+Two cross-checks before you order. **Compare the published length**: figures run from
+**7.50 inches** on the Flowmaster 15391 to **18.00 inches** on the MBRP T5130BLK and
+T5124BLK, and nine listings publish none — an 18-inch tip on a cut bumper is a
+different product at similar money. **And check what the price buys.** Seven listings say `Sold individually`; Corsa's two say `Two Tips in One Assembly`. The rest say nothing.
+
+### What we could not verify
+
+**Not one of these thirty-five listings publishes a decibel figure.** That is the
+single largest gap on the page and it is why this article cannot rank tips on the
+thing most people buy them for. Two listings use a sound word in a bullet — "Powerful
+And Throaty Deep Sound" at $381.99 and "Enhances Exhaust Sound" at $45.59 — and
+neither carries a number, a reference point or a comparison to stock. Six more use a
+sound word in prose. That is the entire published sound vocabulary of the set.
+
+**No tip was fitted, listened to or measured.** Nothing here reports what any of these
+sounds like. Where the article says a clamp-on tip is not a muffler, that is a
+statement about what the part is, not a listening test.
+
+**The review counts are not per-part figures in most cases.** Nine MBRP listings share
+337, four Flowmaster listings share 2. The Black Horse 4.4/77 and the Corsa 4.8/18 are
+the only two samples in this set that read as real per-product data, and even those
+are a sample of people who bought a cosmetic part, not a durability test.
+
+**Wall construction is published on fourteen of thirty-five.** Twenty-one never say
+whether the part is single- or double-wall, which is the one construction difference
+that would matter for how a tip ages. Four say nothing about material at all.
+
+**The Netami contradiction was not resolved.** NT-1682-2BK's title says a 3-inch
+tailpipe and its own bullet says 2.50-inch. There is nothing else on the page to
+settle it, no review count, and this article will not guess. Measure the pipe.
+
+**Prices were not re-read**, and the finish premiums in this article are one brand's
+pricing decision per part number, recorded on the day the listings were read. The same
+brand charges 57.2% on one tip and 21.4% on another, so a premium quoted here is a
+snapshot rather than a rule that will hold next month.
+
+**Nine listings publish no length and four publish no inlet.** For those parts the
+article can tell you the outlet and the price and nothing else, and that is the honest
+limit of what the page contains.
 
 ### Does any of this affect emissions compliance?
 

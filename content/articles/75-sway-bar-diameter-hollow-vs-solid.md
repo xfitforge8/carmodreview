@@ -174,6 +174,40 @@ No. A sway bar is a suspension component. None of these twelve listings carries 
 Executive Order field, and nothing about bar diameter, material or type changes a
 vehicle's emissions status.
 
+### Which bar to buy
+
+The honest answer is that this page can rank these twelve by diameter and by price,
+and cannot rank them by stiffness — because not one listing publishes a rate. So buy
+in this order:
+
+- **Match the diameter to what you are changing.** Stiffness rises with the fourth
+  power of diameter, so one step up (1.125 to 1.250 in.) is a **1.52×** stiffness
+  change, not a 10% one. If you are correcting body roll, a one-step change is already
+  a large move; the full range here is a **3.57×** swing.
+- **Do not pay for hollow on the assumption that it is lighter and better.** Hollow
+  bars in this set cost more and publish less — not one states a wall thickness, so the
+  weight and the rate are both unknown. Solid is the only option here whose behaviour
+  you can reason about from the published fields.
+- **Treat the two QA1 bars as a warning about spec blocks, not a price guide.** The
+  $214.99 and $845.99 listings have identical published specifications and fit
+  different vehicles. Confirm fitment before price, every time.
+- **If you need a rate to decide:** you will not find it in this catalog. Get it from
+  the manufacturer directly, or change diameter and evaluate the result on the car.
+
+### What we could not verify
+
+**No bar rate, wall thickness, arm length, bushing durometer or torque specification
+is published on any of the twelve listings.** That is the central limit of this page
+and it is why the section above ranks by diameter rather than by stiffness.
+
+**No sway bar was fitted or measured for this article.** The fourth-power relationship
+is standard mechanics applied to the published diameters; it is not a measurement of
+these parts, and it assumes equal arm length, material and mounting geometry.
+
+**Fitment is not resolved.** The two QA1 listings that differ only in price fit
+different vehicles, and the application data sits outside the spec block. Treat any row
+here as a part number to check, not as a fitment you can rely on.
+
 ## Sources
 
 Every price and spec field was read from the product's own page on the live Summit Racing

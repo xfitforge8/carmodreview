@@ -92,9 +92,9 @@ Every figure below was read off a live MAPerformance product page on
 | DC Sports system | **$1,330.00** | — | down from $1,399.99, fits 1.5T and 2.0T |
 | Remark Sports Touring (RK-C4076H-06) | **$1,495.00** | — | fits 1.5T and 2.0T |
 
-<p class="buyrow"><a class="buy" href="https://www.maperformance.com/products/magnaflow-cat-back-performance-exhaust-system-2018-2022-honda-accord-2-0t-19393" rel="nofollow noopener" target="_blank">MagnaFlow cat-back, 2.0T (19393)&nbsp;&rarr;</a> <span class="buy-note">$1,231.00 &middot; checked 16 Nov 2026</span></p>
+<p class="buyrow"><a class="buy" href="https://www.maperformance.com/products/magnaflow-cat-back-performance-exhaust-system-2018-2022-honda-accord-2-0t-19393" rel="nofollow noopener" target="_blank">MagnaFlow cat-back, 2.0T (19393)&nbsp;&rarr;</a> <span class="buy-note">$1,231.00 &middot; checked 28 Nov 2026</span></p>
 
-<p class="buyrow"><a class="buy" href="https://www.maperformance.com/products/ktuner-flash-v2-touch-multiple-honda-acura-fitments-ktunerfleu-v2" rel="nofollow noopener" target="_blank">KTuner Flash V2 Touch&nbsp;&rarr;</a> <span class="buy-note">$749.00 &middot; 248 reviews &middot; checked 16 Nov 2026</span></p>
+<p class="buyrow"><a class="buy" href="https://www.maperformance.com/products/ktuner-flash-v2-touch-multiple-honda-acura-fitments-ktunerfleu-v2" rel="nofollow noopener" target="_blank">KTuner Flash V2 Touch&nbsp;&rarr;</a> <span class="buy-note">$749.00, on sale at $674.10 &middot; 249 reviews &middot; checked 28 Nov 2026</span></p>
 
 Two things about that table are worth saying out loud.
 **The spread is $475 for the same job.** Every one of these replaces the same
@@ -196,6 +196,36 @@ The car will be quicker on the day you flash it, and it will sound like a family
 sedan until you do not.
 
 ---
+
+### What we could not verify
+
+**No dyno figure for the tune or for any cat-back.** The tune is described here
+as the bigger number because of what the tuner publishes, not because this page
+measured it. KTuner's **$749.00 list, $674.10 on sale, 249 reviews** is the
+best-evidenced part on the page and it still carries no power figure from this
+site.
+
+**No CARB EO number was checked for each part number.** Whether a specific
+cat-back or tune is legal in California is a database lookup by part number, and
+this article records prices and the order to buy in rather than a compliance
+ruling.
+
+**No sound level, and no drone assessment.** The cat-backs below are compared on
+price and on what owners say, not on a measured interior noise at cruise.
+
+**Nothing was fitted or driven.** Every figure is read from a listing on the
+date shown.
+
+Prices were read on 18 November 2026 and were not re-read for this section.
+
+## Sources
+
+Figures in this guide are sourced as follows. Where a number is ours rather than a source's, the block below says so.
+
+Prices, ratings, review counts and the spec fields quoted above were read from the 2 maperformance.com product listings linked in this guide, each on the date stamped beside it — most recently 28 November 2026. A listing can change price or stock without notice, so treat the figures here as a snapshot of that day rather than a standing offer.
+
+- MagnaFlow cat-back, 2.0T (19393) — $1,231.00, read 28 November 2026: <https://www.maperformance.com/products/magnaflow-cat-back-performance-exhaust-system-2018-2022-honda-accord-2-0t-19393>
+- KTuner Flash V2 Touch — $749.00, read 28 November 2026: <https://www.maperformance.com/products/ktuner-flash-v2-touch-multiple-honda-acura-fitments-ktunerfleu-v2>
 
 ## KR
 

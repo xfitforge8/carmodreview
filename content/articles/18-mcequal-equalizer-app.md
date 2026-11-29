@@ -140,6 +140,57 @@ MCEqual is on Google Play:
 *Price, rating, download count and update date read live on 16 November 2026.
 Launch price per GM Authority, 1 June 2026.*
 
+### Which of the two to buy
+
+There is only one app in this article, so the decision is a yes-or-no with a
+condition attached rather than a choice between products.
+
+- **Buy it if** your vehicle has Google built-in, your head unit stops at bass,
+  mid and treble, and you listen through Spotify, Amazon Music, Apple Music,
+  Tidal, iHeartRadio, Bluetooth or internet-streamed SiriusXM. At **$3.99
+  one-time** with **no subscription**, against four figures for an installed
+  speaker upgrade, it is the cheapest tonal control available to you.
+- **Do not buy it if** the source you actually listen to is AM/FM. Broadcast
+  radio does not pass through the audio session the app attaches to, and no
+  update in the 2.0 release notes changes that.
+- **Do not buy it if Infiniti Sound is still installed.** Uninstall that first.
+  Two apps competing for the same audio processing is the one failure mode the
+  developer names outright rather than attributing to Google.
+- **Test it the day you buy it, not the week after.** Google's refund window is
+  what makes this a low-risk purchase, and it closes. The 2023 Silverado owner
+  who found the EQ had no effect over Android Auto bought before the October fix
+  existed; whether a given truck still behaves that way is exactly what the test
+  answers.
+
+### What we could not verify
+
+**No vehicle was tested and no audio was measured.** Nothing in this article is
+a frequency-response capture, an RTA sweep or a listening test performed by this
+site. The claim that the app restores band-level control comes from the
+developer's own release notes and from what reviewers describe, not from a
+measurement taken on a truck.
+
+**The "seven taps on About" unlock is a reviewer's report, not a documented
+feature.** It appears in one review on the listing and in no release note or
+store description that was read. It could be removed in any update, and this page
+has not confirmed that it works.
+
+**The Android Auto fix is the developer's statement, not a confirmed result.**
+The 5 October 2026 reply says Android 12 compatibility was addressed and the app
+should now work directly on the vehicle. No reviewer has published a follow-up
+confirming it on a 2023 Silverado, and this page has not run the test.
+
+**Download count is a Play Store band, not a figure.** "1,000+" is the bracket
+Google publishes; the real install count is somewhere above that and is not
+disclosed.
+
+**The June launch price is second-hand.** The roughly $3.25 figure comes from GM
+Authority's 1 June 2026 reporting, not from the store listing, which no longer
+shows a price history.
+
+Rating, review counts, price and update date were read on 16 November 2026 and
+were not re-read for this section. Store figures move.
+
 ### Frequently asked questions
 
 **Does MCEqual work on a Silverado with Google built-in?**

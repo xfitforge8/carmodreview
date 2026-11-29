@@ -203,6 +203,24 @@ plug it is cheaper than the ACCEL four-pack sitting just above it in the table.
 The heat range number is the last decision and the least portable. It is the one
 people lead with, and on a mixed shelf it is the one that means the least.
 
+### Which plug to buy
+
+**Match the body, then use heat range to fine-tune — in that order, and stop when a step does not match.**
+
+- **Start with the seat style.** Gasket or tapered is a hard match with no substitute, and it splits this shelf **7 to 6**. Getting this wrong is not a tuning question, it is the wrong part.
+- **Then reach, then thread size.** Reach spans **0.354 in.** across these thirteen and is published twice in different units. All thirteen are 14 mm here, but confirm it rather than assuming.
+- **Then resistor.** Yes for anything street-driven. Five of these thirteen are non-resistor and all from one family, so that answer is decided by the family, not by the price.
+- **Heat range last, and only against the same manufacturer's chart.** A "7" means three different plugs on this shelf. The number is not portable between brands, which is why it is the last decision rather than the first.
+- **On price:** it does not track heat range here, so a dearer plug is not a hotter or colder one — it is a different brand.
+
+### What we could not verify
+
+**No plug was fitted, gapped or run.** Every field is transcribed from the listing. No ignition, detonation, fouling or dyno claim is made, and there is no plug-gap recommendation here because none of these listings publishes one for your engine.
+
+**Two of the thirteen publish no heat range at all.** That is a blank in the source, not an omission on this page.
+
+**Heat-range equivalence between brands is not established.** This page says a number is not portable; it does not provide a cross-reference chart, because the manufacturers publish their own and they do not all agree.
+
 ### Does any of this touch California emissions law?
 
 Spark plugs are emissions-related parts, and heat range is the one specification
@@ -219,6 +237,14 @@ sold as racing plugs, and their own product line says so.
 "Restricted" does not appear on these listings. Where a Prop 65 warning appears
 elsewhere on Summit it is a chemical-exposure notice about the part's contents
 and says nothing about smog legality either way.
+
+## Sources
+
+Prices, ratings, review counts, part numbers and every specification field quoted in the tables above were read live from the **Summit Racing** catalog for spark plug listings on **20 November 2026**.
+
+- **Summit Racing**, `summitracing.com/search/part-type/spark-plugs` — each figure is the listing's own field, recorded as it displayed on that date. Prices and stock move; specification fields change far less often.
+
+**No plug was fitted, gapped or read after running. Heat range, seat style and reach are the listings' own fields; the article does not convert one manufacturer's heat range into another's, because that conversion is not published.**
 
 ## KR
 

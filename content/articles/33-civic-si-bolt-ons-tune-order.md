@@ -202,6 +202,62 @@ because a flashed ECU is not something you can quietly leave in place at test ti
 KTuner's own documentation says to flash back to stock — which is also the answer
 to "can I undo this," and it is yes.
 
+### What we could not verify
+
+**Every power figure on this page is KTuner's own claim, not a measurement.** The
++56 lb-ft and +34 whp for the 23 PSI basemap, the +65 whp on E35, the Stage 1 and
+Stage 2 numbers for the 22+ car — all of it came off KTuner's own site. No
+independent dyno was run for this article, no car was on a dyno, and this page
+cannot tell you whether a specific Si on a specific day makes those numbers. It
+can only tell you what the software's maker publishes, which is a different and
+weaker claim.
+
+**The midrange figures are the ones to treat most carefully.** "35–40 whp in the
+midrange" is a range, not a point, and a range that wide usually means the shape
+of the curve varies by fuel, by ambient temperature and by which revision of the
+calibration was on the car. If you are comparing this tune to another on midrange
+gain alone, you are comparing two ranges.
+
+**No CARB Executive Order number was found for any part on this page.** The
+downpipe, the front pipe, the cat-back and the KTuner software were each checked
+and none states an EO. That is an absence in the listings, not proof that no EO
+exists — KTuner's site carries its own off-road notice, and a manufacturer can
+obtain an EO after a listing was written. The only check that counts is the EO
+number against CARB's own records for the actual part number.
+
+**Nothing here was fitted.** No part in the table was installed on a car for this
+article, so there is no install time, no fitment confirmation and no first-hand
+report of a rattle, a CEL or a drone. The fitment column is what the listing
+claims.
+
+**The coupe-versus-sedan warning is documented, not tested.** The page reports
+that `HDAX-CBE-SN` and `HDAX-CBE-CPE` are different systems because the listings
+say so and because 209 reviews sit on one and 171 on the other. Whether a
+particular car is a coupe or a sedan for ordering purposes is worth confirming
+against the VIN with the seller, not against a photograph.
+
+**Your clutch condition is unknown and this page cannot see it.** The warning that
+a 23 PSI basemap will find a worn clutch is a general statement about adding
+torque to a wear item, not a prediction about your car. Nothing here measures
+clutch life remaining.
+
+**Prices and review counts are dated.** The parts table was read on 19 November
+2026 and the buy cards on 17 November 2026. Review counts only go up and sale
+prices move; treat the counts as a ranking, not a fact about today.
+
+**The oil dilution question is named and not answered.** It is listed above as
+something the tune does not fix, and this article did not investigate it, measure
+it, or take a position on how serious it is on a given car.
+
+## Sources
+
+Figures in this guide are sourced as follows. Where a number is ours rather than a source's, the block below says so.
+
+Prices, ratings, review counts and the spec fields quoted above were read from the 2 maperformance.com product listings linked in this guide, each on the date stamped beside it — most recently 17 November 2026. A listing can change price or stock without notice, so treat the figures here as a snapshot of that day rather than a standing offer.
+
+- KTuner Flash V2 Touch — $749.00, read 17 November 2026: <https://www.maperformance.com/products/ktuner-flash-v2-touch-multiple-honda-acura-fitments-ktunerfleu-v2>
+- MAP cat-back, 17–21 Si sedan — $999.99, read 17 November 2026: <https://www.maperformance.com/products/map-catback-exhaust-2017-honda-civic-si-sedan-hdax-cbe-sn>
+
 ## KR
 
 **시빅 Si의 1.5터보는 가장 싼 단일 구매가 모든 하드 파트를 합친 것보다 큰 이득을 주는

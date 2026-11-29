@@ -72,6 +72,17 @@ identify the lot has no defensible reason to leave the other 61,700 unchecked.
 
 ### What to do this week
 
+**If you own one of these trucks, do three things and skip the fourth.**
+
+- **Do:** confirm Toyota has your current address. The owner letter goes out by mid-January 2027, and if you bought the truck used without updating the registration, it goes to the previous owner instead.
+- **Do:** run your VIN through Toyota's recall lookup and check for the three main-bearing campaigns. If you are covered by **25V767** or **26V320**, that matters more than the camshaft notice — the consequence there is an engine that can stall, which is the same outcome this issue produces.
+- **Do:** check the oil level at your normal interval. Nothing in the memo requires anything more frequent, and this page will not invent a maintenance schedule for it.
+- **Do not book a camshaft inspection.** There is no campaign number for a dealer to process against, so the appointment cannot accomplish anything until Toyota files one.
+
+The rate is roughly **300 camshafts across about 62,000 trucks**, which is a low individual probability. It is not zero. If your truck is in the affected production window, the practical answer is to wait for the letter, not to start paying for diagnostics.
+
+
+
 Nothing urgent, and that is the honest answer. Here is the sequence.
 
 **Confirm Toyota can reach you.** Owner notification goes out by mid-January 2027.
@@ -149,3 +160,19 @@ authoritative source, and it will show the campaign once Toyota files it.
 queried November 17, 2026, for campaigns 24V381 and 25V767 and for the absence of
 a camshaft campaign.*
 
+## Sources
+
+- **NHTSA's public recall database**, `nhtsa.gov/recalls` — checked and re-checked, and as
+  of the date read it lists **no camshaft recall** for these trucks. The article says so
+  explicitly rather than implying the paperwork exists.
+- **A dealer memo** describing a 62,000-truck Tundra camshaft recall covering 2022–2023
+  and 2025–2026 models, as reported on **13 November 2026**.
+
+**The distinction the article turns on is inspection count versus failure count.** 62,000
+is how many trucks have to be *checked*; roughly 300 is how many actually contain a part
+from the bad lot. Both figures are as reported, and neither is a count of engines that
+failed.
+
+**A memo is not a recall campaign.** Until NHTSA opens one, the remedy described here is
+what a dealer has been told, not what a regulator has published — and this page does not
+upgrade one into the other.

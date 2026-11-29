@@ -113,14 +113,14 @@ Buy for cruise behavior, not for the full-throttle sound clip. You'll spend 99% 
 
 ### What these cost
 
-Prices and review counts as the listings showed them on 4 November 2026. Watch
+Prices and review counts as the listings showed them on 27 November 2026. Watch
 the year and engine splits &mdash; the 4.3L, 5.3L and 6.2L systems differ, and so
 do the cab and bed configurations.
 
 <div class="pick">
   <div class="pick-label">Best value</div>
   <h3>C&amp;L Single Exhaust System with Polished Tip, Side Exit (14&ndash;18 5.3L Silverado 1500)</h3>
-  <div class="pick-price">$389.99 &middot; 269 reviews</div>
+  <div class="pick-price">$389.99 &middot; 270 reviews</div>
   <p>This is the "character change without the drama" pick from the section
   above: a full cat-back with a single side exit, in the mid price band, with
   enough owners behind it that the fitment and drone questions are already
@@ -133,9 +133,9 @@ do the cab and bed configurations.
     <div><dt>Price</dt><dd>$389.99</dd></div>
     <div><dt>Fitment</dt><dd>2014&ndash;2018, 5.3L Silverado 1500</dd></div>
     <div><dt>Type</dt><dd>Cat-back, single side exit</dd></div>
-    <div><dt>Owner reviews</dt><dd>269</dd></div>
+    <div><dt>Owner reviews</dt><dd>270</dd></div>
   </dl>
-  <p class="buyrow"><a class="buy" href="https://www.americantrucks.com/proven-ground-53silverado1500-3-inch-single-exhaust-system-with-polished-tip-side-exit-s115448-53.html" rel="nofollow noopener" target="_blank">See the C&amp;L cat-back&nbsp;&rarr;</a> <span class="buy-note">$389.99, 269 reviews, checked 11 Nov 2026</span></p>
+  <p class="buyrow"><a class="buy" href="https://www.americantrucks.com/proven-ground-53silverado1500-3-inch-single-exhaust-system-with-polished-tip-side-exit-s115448-53.html" rel="nofollow noopener" target="_blank">See the C&amp;L cat-back&nbsp;&rarr;</a> <span class="buy-note">list $389.99, checked 27 Nov 2026</span></p>
 </div>
 
 <div class="pick">
@@ -149,30 +149,30 @@ do the cab and bed configurations.
   outlast a stainless system in a salt state.</p>
   <p>No published review count on this listing, which is the trade-off for the
   price. Treat it as the low-risk experiment: less money committed, less
-  evidence behind it. As of 11 Nov 2026 the listing also showed the muffler out
-  of stock, with an email-notification box in place of the buy button, so check
-  availability before planning an install around it.</p>
+  evidence behind it. It was out of stock through mid-November and
+  came back with a sale price on 27 Nov 2026, so check availability before
+  planning an install around it.</p>
   <dl class="spec">
     <div><dt>Price</dt><dd>$199.99</dd></div>
     <div><dt>Fitment</dt><dd>2014&ndash;2026, 4.3L and 5.3L Silverado 1500</dd></div>
     <div><dt>Type</dt><dd>Replacement muffler</dd></div>
     <div><dt>Material</dt><dd>Aluminised steel</dd></div>
-    <div><dt>Stock</dt><dd>Out of stock, 11 Nov 2026</dd></div>
+    <div><dt>Stock</dt><dd>In stock, 27 Nov 2026</dd></div>
   </dl>
-  <p class="buyrow"><a class="buy" href="https://www.americantrucks.com/mbrp-silverado1500-armor-plus-high-flow-replacement-muffler-s5011409.html" rel="nofollow noopener" target="_blank">See the MBRP muffler&nbsp;&rarr;</a> <span class="buy-note">$199.99, out of stock 11 Nov 2026</span></p>
+  <p class="buyrow"><a class="buy" href="https://www.americantrucks.com/mbrp-silverado1500-armor-plus-high-flow-replacement-muffler-s5011409.html" rel="nofollow noopener" target="_blank">See the MBRP muffler&nbsp;&rarr;</a> <span class="buy-note">list $199.99, on sale at $169.99, back in stock, checked 27 Nov 2026</span></p>
 </div>
 
 <div class="pick">
   <div class="pick-label">Budget side exit</div>
   <h3>Single Exhaust System with Polished Tip, Side Exit (07&ndash;13 5.3L Silverado 1500)</h3>
-  <div class="pick-price">$209.99 &middot; 70 reviews</div>
+  <div class="pick-price">$209.99 to $214.99 &middot; 73 reviews</div>
   <p>If you have the earlier truck, this is the cheapest complete cat-back in the
-  range we checked, and 70 owners have reviewed it. It costs roughly half the
+  range we checked, and 73 owners have reviewed it. It costs roughly half the
   C&amp;L system above and delivers the same category of change.</p>
   <p>The fitment is the entire caveat: this is the 2007&ndash;2013 body, and it
   will not fit the newer trucks no matter what the photo implies.</p>
   <p>The reviews are the other caveat, and this is the weakest listing in any
-  guide on this site: 70 ratings at 4.33, with 5.7% at one star and 12.9% at
+  guide on this site: 73 ratings at 4.33, with 5.7% at one star and 12.9% at
   three. Those figures are the listing's own summary and they pool every fitment
   it is sold in, so treat them as a description of the system rather than of your
   truck. The recurring complaint is not the pipes &mdash; owners like the pipes,
@@ -202,12 +202,12 @@ do the cab and bed configurations.
   expect to replace the muffler. If that is not a job you want, the C&amp;L
   above is where the extra money goes.</p>
   <dl class="spec">
-    <div><dt>Price</dt><dd>$209.99</dd></div>
+    <div><dt>Price</dt><dd>$209.99 to $214.99 by configuration</dd></div>
     <div><dt>Fitment</dt><dd>2007&ndash;2013, 5.3L Silverado 1500</dd></div>
     <div><dt>Type</dt><dd>Cat-back, single side exit</dd></div>
-    <div><dt>Owner reviews</dt><dd>70</dd></div>
+    <div><dt>Owner reviews</dt><dd>73</dd></div>
   </dl>
-  <p class="buyrow"><a class="buy" href="https://www.americantrucks.com/silverado1500-single-exhaust-system-with-polished-tip-side-exit-s115401-53.html" rel="nofollow noopener" target="_blank">See the side-exit system&nbsp;&rarr;</a> <span class="buy-note">list price checked 4 Nov 2026</span></p>
+  <p class="buyrow"><a class="buy" href="https://www.americantrucks.com/silverado1500-single-exhaust-system-with-polished-tip-side-exit-s115401-53.html" rel="nofollow noopener" target="_blank">See the side-exit system&nbsp;&rarr;</a> <span class="buy-note">$209.99 to $214.99 by configuration, checked 27 Nov 2026</span></p>
 </div>
 
 <div class="callout">
@@ -251,6 +251,16 @@ Some, and mostly at high rpm. This guide deliberately does not quote a figure it
 **Do I need a tune after fitting an exhaust?**
 
 For sound and drivability, no. For power, yes — adding flow without changing the ECU's fueling and boost targets leaves most of the benefit unrealized. That is also the point where warranty considerations get serious.
+
+## Sources
+
+Figures in this guide are sourced as follows. Where a number is ours rather than a source's, the block below says so.
+
+Prices, ratings, review counts and the spec fields quoted above were read from the 3 americantrucks.com product listings linked in this guide, each on the date stamped beside it — most recently 27 November 2026. A listing can change price or stock without notice, so treat the figures here as a snapshot of that day rather than a standing offer.
+
+- C&L cat-back — $389.99, read 27 November 2026: <https://www.americantrucks.com/proven-ground-53silverado1500-3-inch-single-exhaust-system-with-polished-tip-side-exit-s115448-53.html>
+- MBRP muffler — $199.99, read 27 November 2026: <https://www.americantrucks.com/mbrp-silverado1500-armor-plus-high-flow-replacement-muffler-s5011409.html>
+- side-exit system — $209.99, read 27 November 2026: <https://www.americantrucks.com/silverado1500-single-exhaust-system-with-polished-tip-side-exit-s115401-53.html>
 
 ## KR
 

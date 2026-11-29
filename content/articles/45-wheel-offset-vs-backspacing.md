@@ -181,6 +181,26 @@ No. Wheels are not emissions equipment, there is no CARB Executive Order to
 check, and wheel specification has no bearing on a smog inspection. This is a
 fitment and handling question.
 
+### Which number to shop by
+
+**Shop by backspacing, and use offset to get there.** That is the whole answer, and
+the rest of this section is why each part of it matters:
+
+- **Replacing a wheel at the same width:** match the backspace and you have matched
+  the fitment. Offset will be whatever the formula says it is; copying the old
+  offset across when the width has changed is the mistake this page exists to
+  prevent.
+- **Changing width:** decide the backspace you need first, then calculate the offset
+  that produces it. On these listings that band runs **5.33 in. to 5.79 in.**, so a
+  new wheel outside it is a decision about clearance, not a cosmetic choice.
+- **Choosing wheels and a lift together:** confirm the backspace against the **lift
+  manufacturer's** published clearance figure rather than against the wheel you are
+  removing, because the lift moves where the suspension sits through its travel and
+  a wheel that clears at ride height can contact an upper control arm at full droop.
+- **If you want a wheel to sit further out:** buy a wheel with less backspace, not a
+  spacer. A spacer moves the wheel and leaves you with a second fastener set; see
+  [the spacer thickness guide](cat:wheels-tires) for what that costs you.
+
 ### What I could not verify
 
 - **Fitment on any specific vehicle.** The applications tables on these listings

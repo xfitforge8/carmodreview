@@ -1,0 +1,4 @@
+A used panel filter beside a clean one. The colour change is the visible part of
+loading; the rows that describe it on the listing are Filter Color and Air Intake
+Filter Material, in that order.
+Photo: Pexels.

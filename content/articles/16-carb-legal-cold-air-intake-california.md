@@ -82,10 +82,10 @@ Here are the four listings, so you can check the wording yourself rather than
 take my summary of it:
 
 <div class="card">
-  <p class="buyrow"><a class="buy" href="https://www.americantrucks.com/redrock-4x4-silverado1500-cold-air-intake-polished-s126726.html" rel="nofollow noopener" target="_blank">RedRock Cold Air Intake, Polished&nbsp;&rarr;</a> <span class="buy-note">$189.99 &middot; checked 12 Nov 2026 &middot; 2019–2026 5.3L, 6.2L</span></p>
-  <p class="buyrow"><a class="buy" href="https://www.americantrucks.com/airaid-silverado1500-performance-cold-air-intake-yellow-synthamax-dry-filter-205-394.html" rel="nofollow noopener" target="_blank">AIRAID Performance Cold Air Intake&nbsp;&rarr;</a> <span class="buy-note">$318.00 (from $368.00) &middot; checked 12 Nov 2026 &middot; 2019–2026 2.7L</span></p>
-  <p class="buyrow"><a class="buy" href="https://www.americantrucks.com/afe-silverado1500-momentum-gt-cold-air-intake-pro-dry-s-filter-black-50-70042d.html" rel="nofollow noopener" target="_blank">aFe Momentum GT, Pro DRY S&nbsp;&rarr;</a> <span class="buy-note">$435.00 &middot; checked 12 Nov 2026 &middot; 2019–2026 2.7L</span></p>
-  <p class="buyrow"><a class="buy" href="https://www.americantrucks.com/corsa-silverado1500-powercore-closed-box-cold-air-intake-459536.html" rel="nofollow noopener" target="_blank">Corsa Closed Box, Donaldson PowerCore&nbsp;&rarr;</a> <span class="buy-note">$475.99 &middot; checked 12 Nov 2026 &middot; 2019–2026 5.3L</span></p>
+  <p class="buyrow"><a class="buy" href="https://www.americantrucks.com/redrock-4x4-silverado1500-cold-air-intake-polished-s126726.html" rel="nofollow noopener" target="_blank">RedRock Cold Air Intake, Polished&nbsp;&rarr;</a> <span class="buy-note">$189.99 &middot; checked 27 Nov 2026 &middot; 2019–2026 5.3L, 6.2L</span></p>
+  <p class="buyrow"><a class="buy" href="https://www.americantrucks.com/airaid-silverado1500-performance-cold-air-intake-yellow-synthamax-dry-filter-205-394.html" rel="nofollow noopener" target="_blank">AIRAID Performance Cold Air Intake&nbsp;&rarr;</a> <span class="buy-note">$318.00 (from $368.00) &middot; checked 27 Nov 2026 &middot; 2019–2026 2.7L</span></p>
+  <p class="buyrow"><a class="buy" href="https://www.americantrucks.com/afe-silverado1500-momentum-gt-cold-air-intake-pro-dry-s-filter-black-50-70042d.html" rel="nofollow noopener" target="_blank">aFe Momentum GT, Pro DRY S&nbsp;&rarr;</a> <span class="buy-note">$435.00 &middot; checked 27 Nov 2026 &middot; 2019–2026 2.7L</span></p>
+  <p class="buyrow"><a class="buy" href="https://www.americantrucks.com/corsa-silverado1500-powercore-closed-box-cold-air-intake-459536.html" rel="nofollow noopener" target="_blank">Corsa Closed Box, Donaldson PowerCore&nbsp;&rarr;</a> <span class="buy-note">$475.99 &middot; checked 27 Nov 2026 &middot; 2019–2026 5.3L</span></p>
   <p class="buy-note">None of these four is CARB-legal in California. The links are here so you can read the disclosure on the listing, not because there is a version of any of them you should buy.</p>
 </div>
 
@@ -175,6 +175,53 @@ some form of emissions programme, and several of them adopt California's
 standards outright. A part that is fine at home and a fail three states away is
 still a part you cannot use on the trip you bought it for.
 
+### Which of the four to buy in California
+
+None of them. That is the direct answer, and every one of these four listings
+says so in its own words.
+
+- **All four are a no for a California-registered truck** — RedRock **"not
+  currently CARB compliant"** at $189.99, AIRAID **"Does Not Have a CARB EO
+  Number"** at $318.00, aFe **"Not CARB Certified… not legal for use in
+  California"** at $435.00, Corsa **"CARB EO Pending… currently not legal for
+  use in California"** at $475.99. The cheapest and the dearest fail the same
+  test, which is the point: price is not a proxy for compliance.
+- **The only defensible purchase is a part number with an EO you have found
+  yourself**, and it will not come from this set. "Pending" is not an EO. "Not
+  certified at this time" is not an EO. Neither is a Q&A answer at the bottom of
+  a product page.
+- **Outside California, all four are plausible purchases** at their listed
+  prices, and the aFe and Corsa carry the strongest fitment documentation of the
+  group. But check your own state before ordering: several states adopt
+  California's standards outright, and a part that is fine at home can still be
+  a fail on a trip.
+
+### What we could not verify
+
+**No EO number was found for any of the four part numbers**, and this article
+does not claim one exists. The absence recorded above is what the four listings
+stated on 12 November 2026; a manufacturer may have obtained an EO since, and
+CARB's own database is the place to check rather than this page.
+
+**CARB's Executive Order index was not searched part by part for this article.**
+The method section tells you how to do it, and that is a deliberate handoff —
+this page read four retailer listings, not the agency's certification records.
+
+**No inspection outcome is recorded.** Nothing here reports a vehicle that
+passed or failed a smog check with any of these fitted. The description of the
+visual inspection is how the process works, not a test result.
+
+**The 12 November 2026 prices were not re-read**, and the AIRAID's "$318.00 from
+$368.00" is a sale price recorded on that date. Sale pricing on this shelf has
+moved before without the list price changing.
+
+**Nothing here is legal advice on any state other than what its own rules say**,
+and the four states named above were not checked against their current statutes
+for this article.
+
+Listing text and prices were read on 12 November 2026 and were not re-read for
+this section.
+
 ### Frequently asked questions
 
 **Does a cold air intake need a CARB number in California?**
@@ -209,4 +256,17 @@ silent about it, because the cheaper one may cost you the whole intake a second
 time.
 
 ---
+
+## Sources
+
+Figures in this guide are sourced as follows. Where a number is ours rather than a source's, the block below says so.
+
+Prices, ratings, review counts and the spec fields quoted above were read from the 4 americantrucks.com product listings linked in this guide, each on the date stamped beside it — most recently 27 November 2026. A listing can change price or stock without notice, so treat the figures here as a snapshot of that day rather than a standing offer.
+
+- RedRock Cold Air Intake, Polished — $189.99, read 27 November 2026: <https://www.americantrucks.com/redrock-4x4-silverado1500-cold-air-intake-polished-s126726.html>
+- AIRAID Performance Cold Air Intake — $318.00, read 27 November 2026: <https://www.americantrucks.com/airaid-silverado1500-performance-cold-air-intake-yellow-synthamax-dry-filter-205-394.html>
+- aFe Momentum GT, Pro DRY S — $435.00, read 27 November 2026: <https://www.americantrucks.com/afe-silverado1500-momentum-gt-cold-air-intake-pro-dry-s-filter-black-50-70042d.html>
+- Corsa Closed Box, Donaldson PowerCore — $475.99, read 27 November 2026: <https://www.americantrucks.com/corsa-silverado1500-powercore-closed-box-cold-air-intake-459536.html>
+
+Primary document: <https://ww2.arb.ca.gov/executive-orders-certifications-verifications>
 

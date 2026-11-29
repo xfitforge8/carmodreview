@@ -148,7 +148,7 @@ tune in the largest car market in the country, and the older generation is the
 one with a 337 hp street-legal calibration on file. If you live in California and
 intend to tune, that single fact outweighs half a second to 60.
 
-<p class="buyrow"><a class="buy" href="https://www.goapr.com/products/software/ecu_upgrade/" rel="nofollow noopener" target="_blank">Check APR's ECU upgrades by model year&nbsp;&rarr;</a> <span class="buy-note">CARB status read 16 Nov 2026</span></p>
+<p class="buyrow"><a class="buy" href="https://www.goapr.com/products/software/ecu_upgrade/" rel="nofollow noopener" target="_blank">Check APR's ECU upgrades by model year&nbsp;&rarr;</a> <span class="buy-note">MK7 tune $502.95 with a CARB EO, MK8 tune $592.95 not legal in CA &mdash; CARB status re-checked 28 Nov 2026</span></p>
 
 ### APR's own notice kills Stage 2 for everyone
 
@@ -202,7 +202,7 @@ the MK7 you have a tune with an EO on file. That asymmetry is the single most
 useful thing in this article for a California buyer, and it is invisible in every
 0–60 comparison on the internet.
 
-<p class="buyrow"><a class="buy" href="https://www.maperformance.com/search?q=gti+intake" rel="nofollow noopener" target="_blank">See GTI intakes with fitment and prices&nbsp;&rarr;</a> <span class="buy-note">prices checked 16 Nov 2026</span></p>
+<p class="buyrow"><a class="buy" href="https://www.maperformance.com/search?q=gti+intake" rel="nofollow noopener" target="_blank">See GTI intakes with fitment and prices&nbsp;&rarr;</a> <span class="buy-note">MK8 intake $358.95, list $399.95 &mdash; prices re-checked 28 Nov 2026</span></p>
 
 ### So which generation should you buy
 
@@ -227,6 +227,46 @@ The one thing that does not change across any of them is where the money goes
 first. On a turbo four, the downpipe and the calibration are the power. The
 cat-back is the sound. Buying them in the other order is the most common way GTI
 owners spend twice.
+
+### What we could not verify
+
+**Nothing on this page was measured by us.** Every 0–60, quarter-mile, braking,
+skidpad and lap figure is Car and Driver's instrumented test, read on 16 November
+2026. This article compares published results; it did not run a car, hire a track
+or strap on a data logger.
+
+**The MK7 row is not guaranteed to be measured to the same standard as the other
+two.** The 2022 and 2025 sheets both state their results *"omit 1-ft rollout of
+0.3 sec"*; the 2015 sheet carries no such note. The MK8-versus-MK8.5 comparison is
+like-for-like and the MK7 row is indicative, which is stated above and is the
+single biggest caveat on the table.
+
+**The 2015 car was a Performance package example — 220 hp, not the standard 210**,
+with the larger brakes and the limited-slip differential. The standard MK7 was
+slower than the figure in this article. So the MK7 column is the best-case MK7, and
+a shopper looking at a base 2015 should discount it.
+
+**No EO number is printed for any part.** The APR Gen 3 page states that a CARB
+Executive Order exists for the MK7 calibration **without listing its number**, and
+the Gen 4 page says CARB testing is pending and prints "NOT LEGAL FOR SALE OR USE
+IN THE STATE OF CALIFORNIA." That means the California advantage this article
+credits the MK7 with rests on a manufacturer's assertion that an EO exists, not on
+an EO number checked against CARB's own records. Verify it on the product
+documentation before relying on it, and note that the intake (CI100052) is also
+pending.
+
+**The tuning figures are APR's published claims**, not independent dyno results —
+290–337 hp and 320–375 lb-ft for the Gen 3 calibration, and up to 328–478 hp for
+the Gen 4. Ranges that wide usually reflect calibration options and fuel, and this
+article does not have a number for what any of them makes on a specific car.
+
+**The Stage 2 situation was read on one day.** APR's own notice is quoted verbatim
+above, and a manufacturer notice can change in either direction. If Stage 2
+matters to your purchase, re-read the page rather than this article.
+
+**No price here was compared against a dealer's.** The APR calibration and the MAP
+downpipe are listed prices from the manufacturers' and a retailer's own pages on
+16 November 2026; installation, labour and any dealer relationship are not in them.
 
 ## Sources
 

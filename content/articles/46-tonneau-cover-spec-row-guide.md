@@ -190,10 +190,71 @@ Read in that order, the range on this shelf becomes a set of clear trade-offs
 rather than a price ladder — and the top of the ladder stops being the automatic
 answer, which is exactly what a spec row is for.
 
+### Which cover to buy
+
+Five covers, $189.99 to $1,999.95, and the field that decides most of it is
+warranty rather than mechanism.
+
+- **The value pick:** the **TruXedo TruXport 297701 at $349.99**. It is the
+  same soft roll-up vinyl style as the **$189.99 Summit SUM-484800**, on the
+  same bed, mounted the same way — and the **$160** step buys **5-year cover and
+  frame against 1-year**. That is the strongest line in the table.
+- **If you need a hard cover with toolbox compatibility:** the **BAK BakFlip
+  MX4 448339 at $1,199.99** is the only cover here whose `Truck Bed Toolbox
+  Compatible` reads **Yes**. It is a hard filter, not a preference, and it
+  removes the other four.
+- **If warranty length is what you are shopping for:** the **Retrax One MX
+  60378 at $1,599.99** carries the only **limited lifetime** cover and frame
+  warranty on the shelf, and it is **$400 below** the most expensive cover. The
+  longest coverage is not on the dearest one.
+- **If you want the bed back regularly:** check `Full Bed Access` and then the
+  feature list. The **$1,999.95 Rough Country 51509550** reads **No**, and its
+  first listed feature is a *removable* canister — so the full bed is there when
+  you take it out. That is a different answer from a fixed canister, and the
+  field does not distinguish the two.
+- **What to confirm before checkout on the Rough Country:** its title says
+  **5'7"** bed, its spec row says **5 1/2 ft.**, and its title says *Powered*
+  while its description says *manually operated*. Also note its spec row lists a
+  5-year warranty while its feature list closes with *"3-Year Limited
+  Warranty."* Quote part number **51509550** and settle all three in one
+  message.
+
+### What we could not verify
+
+**No cover was fitted, sealed or weather-tested.** Nothing here was installed on
+a truck or evaluated for water intrusion, wind noise or security. Style, material
+and location are read from spec fields.
+
+**No weight capacity, no load rating and no security rating** appears in any of
+the five listings, so a hard folding cover cannot be ranked against a retractable
+one on those grounds from these pages.
+
+**Warranty terms are the listings' summaries, not the warranty documents.** The
+1-year, 5-year and limited-lifetime figures above are what each spec row states.
+The exclusions and the labour provisions are not on the listing and were not read.
+
+**The Rough Country contradictions are recorded, not resolved.** This page cannot
+tell you which bed length, which operation method or which warranty year is
+correct for part 51509550 — only that the listing states two of each.
+
+**No coverage figure applies to install time.** How long any of these takes to
+fit is not published on any listing read for this article.
+
+Prices, warranties and spec fields were read on 18 November 2026 and were not
+re-read for this section.
+
 ### Does any of this touch California emissions law?
 
 No. A tonneau cover is a bed accessory. It is not emissions equipment, there is
 no CARB Executive Order to check, and it has no bearing on a smog inspection.
+
+## Sources
+
+Prices, ratings, review counts, part numbers and every specification field quoted in the tables above were read live from the **AmericanTrucks** catalog for tonneau cover listings on **18 November 2026**.
+
+- **AmericanTrucks**, `americantrucks.com/search/part-type/tonneau-covers` — each figure is the listing's own field, recorded as it displayed on that date. Prices and stock move; specification fields change far less often.
+
+**No cover was fitted. Full bed access, rail type and price are the listings' own fields, and the one product that reads "Full Truck Bed Access: No" is quoted as it appears.**
 
 ## KR
 

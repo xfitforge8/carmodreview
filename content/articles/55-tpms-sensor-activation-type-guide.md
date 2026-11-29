@@ -168,6 +168,59 @@ under the Ford kit, with no tool. Whether that is good value depends entirely on
 whether you need the tool, which is the same question as whether you rotate your
 own tyres.
 
+### Which sensor to buy
+
+Eleven sensors, $9.99 to $119.99, and the first question is which one your
+vehicle's receiver will hear.
+
+- **You need 315 MHz, and you have a relearn tool or a shop that does:** the
+  **Dorman 974-009 at $33.99**, activation type **Pressure drop**, and it is the
+  best-reviewed part here at **4.5 from 20 reviews**. It is the only
+  pressure-drop sensor in the set.
+- **You need 433 MHz:** the **Summit SUM-RDE063 at $37.99** — **5·2** — over the
+  **SUM-RDE036 at the same $37.99 — 4·9** — or the **Dorman 974-043 at $52.99,
+  4.5·9**. The two Summits are the same price and the same frequency, so the
+  rating is the only thing separating them.
+- **You need 314.9 MHz with pressurization activation:** the **ACDelco 13540604
+  at $56.99, 5·5**. It is the only pressurization sensor here.
+- **You rotate your own tyres and want the tool in the box:** the **Ford
+  Performance M-1180-B at $119.99** — four snap-in sensors plus an activation
+  tool, the only kit on this shelf. Four ACDelco 13542523 sensors would be
+  **$119.96** with no tool, so the kit costs **three cents more** and includes
+  the relearn tool. If you do not rotate your own tyres, that premium buys
+  nothing you will use.
+- **What to skip:** the **Standard TPM2025VK at $9.99** and the **Mopar
+  68339096AB at $48.99**. The cheapest part here and the third-dearest both
+  publish neither an activation type nor a frequency, so neither can be matched
+  to a vehicle from its listing. The $9.99 sticker is not a bargain if the
+  field that decides compatibility is blank.
+
+### What we could not verify
+
+**No sensor was fitted, paired or read by a vehicle.** Nothing here was
+installed or tested, and no vehicle's receiver was checked against any of these
+frequencies. Whether a specific sensor wakes on a specific truck is not
+established by this page.
+
+**Four of eleven publish neither activation type nor frequency** — the Standard
+TPM2025VK, the ACDelco 13542523, the Mopar 68339096AB and the Ford M-1180-B
+kit. That is a blank in the field that decides fitment, and this page has left
+it blank rather than infer it from the part number.
+
+**The frequency range is not a frequency.** Standard's QWIK-Sensor listings read
+**314.9-434 MHz**, which is a band covering both common frequencies and implies a
+programming step. This page cannot tell you which frequency a given QS106M will
+end up on after programming.
+
+**Valve stem material is published on two of eleven**, both Standard. A blank
+there is not evidence of rubber.
+
+**No battery life, shelf life or service life** is published on any listing read
+for this article.
+
+Prices, ratings and spec fields were read on 19 November 2026 and were not
+re-read for this section.
+
 ### Reading a TPMS listing in order
 
 1. **Frequency.** Match it to your vehicle first. 315 MHz and 433 MHz are not
@@ -184,6 +237,14 @@ own tyres.
 No. TPMS sensors are a tyre-pressure warning component. They are not emissions
 equipment, there is no CARB Executive Order to check, and they have no bearing on
 a smog inspection.
+
+## Sources
+
+Prices, ratings, review counts, part numbers and every specification field quoted in the tables above were read live from the **AmericanTrucks** catalog for TPMS sensor listings on **19 November 2026**.
+
+- **AmericanTrucks**, `americantrucks.com/search/part-type/tpms-sensors` — each figure is the listing's own field, recorded as it displayed on that date. Prices and stock move; specification fields change far less often.
+
+**No sensor was woken, programmed or fitted. Activation type and frequency are the listings' own fields, and four of the eleven publish neither.**
 
 ## KR
 

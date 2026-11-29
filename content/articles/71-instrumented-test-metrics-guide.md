@@ -164,6 +164,52 @@ nearly all performance metrics, including cornering grip, braking and launch tra
 A number measured on a car's original rubber does not transfer to the same car on a
 different set.
 
+### How to compare two published numbers
+
+There is nothing to buy on this page, so the decision is about which figure to
+trust when two outlets disagree — and there is a right order.
+
+1. **Check whether both numbers include rollout.** C/D's 0-60 includes a
+   **1-foot rollout worth about 0.3 second**. If one outlet rolls out and the
+   other does not, the two figures differ by that much before the cars have done
+   anything. Use the one the outlet you trust publishes, consistently, and stop
+   comparing across the policy change.
+2. **Never compare a braking distance against a stopping-distance claim from a
+   different source.** C/D reports the **second-best of six stops** corrected to
+   **70.0–70.5 mph**, by construction not the car's best possible stop. Someone
+   else's "best stop" is a different measurement being sold as the same one.
+3. **Do not convert a skidpad g into a figure-eight time or the reverse.** One is
+   steady-state, one is a transition. There is no legitimate exchange rate, and
+   this page has not invented one.
+4. **Treat any slalom time as second-hand.** Neither C/D nor MotorTrend publishes
+   a slalom figure in its current procedure, so a slalom number you find
+   elsewhere came from a methodology you cannot check.
+5. **Match the tyre before you match the number.** Both outlets record the
+   exact tyre because it moves nearly every metric. A 0-60 measured on one set of
+   rubber does not transfer to a car on another.
+
+### What we could not verify
+
+**No figure was tested.** Nothing in this article was measured by this site — the
+procedures are read from the outlets' own published methodology, and every
+number here describes how *they* test, not a result produced here.
+
+**The correction formulas are described, not reproduced.** C/D's 60 °F sea-level
+correction and MotorTrend's SAE J1349 reference (**77 °F, 29.2348 inHg**) are
+quoted as published; this page has not recalculated any test result through
+either, and no correction factor table is included.
+
+**Neither outlet publishes a slalom procedure, and this page cannot say why.**
+The absence is documented; the reason is not established by anything read for
+this article, and the explanation offered above is inference rather than a quote.
+
+**No methodology page is a contract.** Both outlets publish how they test, and
+neither commits to testing every vehicle that way — outliers can exist within a
+single outlet, and this page has not audited every test result they publish.
+
+Methodology pages were read on 22 November 2026 and were not re-read for this
+section.
+
 ### Does any of this touch emissions law?
 
 No. These are measurement procedures for acceleration, braking and cornering. There

@@ -159,6 +159,24 @@ appears to compute from.
 - **Confirm the snap ring type.** Internal and external are not interchangeable, and
   two of these listings publish no snap-ring field at all.
 
+### Which joint to buy
+
+**Read both axes, then decide on the grease fitting — not on the price.**
+
+- **Confirm both cap diameters.** Six of these seven are symmetrical; the seventh is a **conversion joint**, and reading only Axis 1 would have you fitting a 1310 cap to a 1350 yoke. Check Axis 2 explicitly on a conversion part.
+- **Do not trust the style name for length.** 1310 spans **2.188 in. to 3.220 in.** here, so the class label tells you nothing about whether it fits.
+- **Choose greasable or sealed as a maintenance decision.** At this price the non-greasable joint is not reliably cheaper, so there is no cost saving to trade against the ability to grease it.
+- **Confirm the snap ring type.** Internal and external are not interchangeable, and two of these listings publish no snap-ring field at all — those are parts you check against the yoke rather than order from the spec block.
+- **The 1350 class costs $7.00 more** for an eighth of an inch of cap. That is a strength decision about your driveline, not a value one.
+
+### What we could not verify
+
+**No joint was pressed in or run.** No strength, service-life or torque-capacity claim is made; the fields are transcribed from the listings and the comparisons are arithmetic on those fields.
+
+**The millimetre column is truncated, not rounded.** Where the two unit columns appear to disagree, the inch figure is the one to trust — but neither was independently measured here.
+
+**Two of seven listings publish no snap-ring field.** A blank means the listing is silent, not that the part is universal.
+
 ### Does any of this touch emissions law?
 
 Nothing in these spec fields does. A U-joint is a drivetrain component transmitting

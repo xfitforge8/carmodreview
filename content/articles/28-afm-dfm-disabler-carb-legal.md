@@ -225,7 +225,7 @@ in means the technician cannot use it.
     <div><dt>CARB</dt><dd>EO D-115-35, 50-state</dd></div>
     <div><dt>Install</dt><dd>Plug-in, no tools</dd></div>
   </dl>
-  <p class="buyrow"><a class="buy" href="https://www.americantrucks.com/range-silverado1500-dfm-module-ra007.html" rel="nofollow noopener" target="_blank">See the Range DFM module&nbsp;&rarr;</a> <span class="buy-note">$264.95, checked 16 Nov 2026</span></p>
+  <p class="buyrow"><a class="buy" href="https://www.americantrucks.com/range-silverado1500-dfm-module-ra007.html" rel="nofollow noopener" target="_blank">See the Range DFM module&nbsp;&rarr;</a> <span class="buy-note">$264.95, checked 27 Nov 2026</span></p>
 </div>
 
 <div class="pick">
@@ -244,5 +244,15 @@ in means the technician cannot use it.
     <div><dt>CARB</dt><dd>None &mdash; not legal in California</dd></div>
     <div><dt>Install</dt><dd>Plugs into OBD-II port</dd></div>
   </dl>
-  <p class="buyrow"><a class="buy" href="https://www.americantrucks.com/range-silverado1500-activedynamic-fuel-management-disabler-blue-ra003b.html" rel="nofollow noopener" target="_blank">See the Range AFM/DFM disabler&nbsp;&rarr;</a> <span class="buy-note">$280.95, checked 16 Nov 2026</span></p>
+  <p class="buyrow"><a class="buy" href="https://www.americantrucks.com/range-silverado1500-activedynamic-fuel-management-disabler-blue-ra003b.html" rel="nofollow noopener" target="_blank">See the Range AFM/DFM disabler&nbsp;&rarr;</a> <span class="buy-note">$280.95, checked 27 Nov 2026</span></p>
 </div>
+
+## Sources
+
+Figures in this guide are sourced as follows. Where a number is ours rather than a source's, the block below says so.
+
+Prices, ratings, review counts and the spec fields quoted above were read from the 2 americantrucks.com product listings linked in this guide, each on the date stamped beside it — most recently 27 November 2026. A listing can change price or stock without notice, so treat the figures here as a snapshot of that day rather than a standing offer.
+
+- Range DFM module — $264.95, read 27 November 2026: <https://www.americantrucks.com/range-silverado1500-dfm-module-ra007.html>
+- Range AFM/DFM disabler — $280.95, read 27 November 2026: <https://www.americantrucks.com/range-silverado1500-activedynamic-fuel-management-disabler-blue-ra003b.html>
+

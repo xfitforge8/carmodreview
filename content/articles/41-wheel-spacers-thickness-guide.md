@@ -189,6 +189,43 @@ spec table.
 
 **5. Recheck torque after the first drive**, both fastener sets on a bolt-on.
 
+### Which thickness to buy
+
+The table has nine spacers and only three defensible answers, because thickness is
+not a preference — it is set by how much stud you have and what the wheel needs.
+
+- **A quarter inch or less, and you have long factory studs:** the billet Baer at
+  **$70.01**, not the $13.99 Summit. Both are slip-on, both are the same thickness,
+  and the difference is whether the part deforms under clamp load. On a part this
+  thin — a stamped disc with a 46-review billet counterpart — the $56 is buying
+  torque retention, and this page's own failure list names deformation first among
+  the causes it can explain.
+- **Half an inch to an inch and a half:** a **bolt-on that carries its own studs**,
+  and verify the center bore against your hub before you order. The Spidertrax at
+  **$159.99** publishes **106.17 mm** and the Trail-Gear at **$159.99** publishes
+  **72.00 mm**; that spec, not the thickness, is what separates them.
+- **Two inches:** the Rough Country 1101 at **$89.99**. It is bolt-on and it is a
+  pair, and at that thickness there is no slip-on answer to compare it against.
+- **If your goal is stance rather than clearance:** buy nothing here and change the
+  wheel offset instead. A spacer is the mechanical way to move a wheel outward; if
+  that is the whole goal, [offset](cat:wheels-tires) is the part doing the job, and
+  you avoid the second fastener set entirely.
+
+### What we could not verify
+
+**No pull test, no torque spec from a manufacturer, and no failure-rate data.** The
+failure modes described above are mechanical reasoning from how the parts are built,
+not a record of measured failures. We did not test any of these to destruction, and
+no listing reviewed for this page published a torque rating for the spacer itself.
+
+**Center bore is blank on six of the nine.** Where the column is empty this page has
+not filled it in from a guess; a blank means the listing did not state a figure. If
+your wheel centres on the hub, that blank is the spec you most need to confirm
+before ordering.
+
+**Prices are from 18 November 2026 and were not re-read for this section.** One of
+these spacers could be out of stock today.
+
 ### Is any of this legal in California?
 
 Wheel spacers are not emissions equipment. There is no CARB Executive Order
@@ -199,6 +236,14 @@ be covered by the fenders, and moving wheels outboard can put the tread outside
 the fender line. That is a fix-it ticket rather than an emissions one, and it is
 worth checking the coverage after fitting rather than assuming a small change
 stays invisible.
+
+## Sources
+
+Prices, ratings, review counts, part numbers and every specification field quoted in the tables above were read live from the **AmericanTrucks** catalog for wheel spacer listings on **18 November 2026**.
+
+- **AmericanTrucks**, `americantrucks.com/search/part-type/wheel-spacers` — each figure is the listing's own field, recorded as it displayed on that date. Prices and stock move; specification fields change far less often.
+
+**No spacer was fitted or measured for runout. Thickness, bolt pattern, bore and price are the listings' own fields; the arithmetic that connects them is ours and is shown line by line.**
 
 ## KR
 

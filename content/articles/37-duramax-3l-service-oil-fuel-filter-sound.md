@@ -229,7 +229,32 @@ Underneath it all is
 no emissions-control device may be removed, altered or defeated. A part with an EO
 number has answered that. A part without one leaves it to you.
 
-### What to buy first
+### What we could not verify
+
+**No oil was analysed and no engine was serviced here.** Every licence number,
+part number and price is read from GM's dexos page or a Summit listing on
+17 November 2026. Whether a given bottle carries the marking is a check on the
+bottle in your hand.
+
+**Whether an oil is licensed is GM's list, not this page's opinion.** Schaeffer's
+and Liqui Moly are absent from that list as read on 17 November 2026, and this
+article reports the absence rather than judging the oils — both may be perfectly
+good products and neither carries the eleven-digit number.
+
+**The oil pan drain thread is not published by any listing read.** That is
+exactly why the drain valve section says to measure before buying, and this page
+has not guessed a size for the 3.0L.
+
+**No dB measurement** for any of the resonator deletes or exhaust systems, and no
+power figure for the aFe system.
+
+**No fitment was confirmed under a truck.** Engine family is the filter, and the
+application rows quoted above are the listings' own.
+
+Prices, review counts and licence details were read on 17 November 2026 and were
+not re-read for this section.
+
+### What to buy first### What to buy first
 
 Read the oil filler cap, check that weight against GM's dexos D list, then buy the
 bottle whose back label carries the eleven-digit licence number. For the fuel
@@ -239,6 +264,14 @@ at **$12.99** over the WIX at **$9.99** buys a fitment page that names the engin
 family and specs listing both a bypass valve and an anti-drainback valve. And if
 the goal is the noise rather than the service, the resonator delete at **$116.99**
 is a bolt-on with no cutting and no tuning.
+
+## Sources
+
+Prices, ratings, review counts, part numbers and every specification field quoted in the tables above were read live from the **AmericanTrucks** catalog for 3.0L Duramax oil and filter listings on **17 November 2026**.
+
+- **AmericanTrucks**, `americantrucks.com/search/part-type/oil-filters` — each figure is the listing's own field, recorded as it displayed on that date. Prices and stock move; specification fields change far less often.
+
+**Nothing here was drained, filled or sampled. The oil list is GM's own published licensing list, transcribed; the filter and sound advice describes what the parts are for, not a service performed here.**
 
 ## KR
 

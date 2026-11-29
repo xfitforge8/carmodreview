@@ -5,7 +5,7 @@ title:
   es: "Silenciadores SpinTech: el catálogo dice una cosa y la web dice otra"
 seo_title:
   en: "SpinTech Mufflers Reviewed: 54 Listings, 132 Reviews, One Real Conflict"
-  seo_desc:
+seo_desc:
   en: "All 54 SpinTech listings are aluminized steel at $101.99 to $379.99, with a pricing rule so rigid you can predict the next price. Here is where the catalog and the manufacturer disagree."
 slug: spintech-muffler-review
 key_fact:
@@ -168,27 +168,62 @@ reliable than it looks.
 
 ### So is it good or bad?
 
-**Good, with one condition you have to meet yourself.**
+**Good, with one condition you have to meet yourself: order the 304 stainless from
+SpinTech directly, because the catalog sells aluminized and nothing else.** The sections
+above explain why.
 
-The case is chambered with no packing, which means there is nothing inside to burn out or
-blow through — the failure mode that kills a fibreglass-packed muffler after a few years
-does not exist here. The construction is welded, the sizes are consistent across the range,
-and the ratings that exist are high. If you want a compact rectangular chambered muffler
-that fits where a round one will not, this is a legitimate part and the pricing is honest
-enough to predict.
+The case is chambered with no packing, so there is nothing inside to burn out or blow
+through — the failure mode that kills a fibreglass-packed muffler after a few years does
+not exist here. The construction is welded, the sizes are consistent, and the ratings that
+exist are high. If you want a compact rectangular chambered muffler that fits where a round
+one will not, this is a legitimate part and the pricing is honest enough to predict.
 
-The condition is the material. **Buy the 304 stainless from SpinTech directly, or accept
-that you are buying a part with a service life measured in winters.** The catalog will sell
-you aluminized and nothing else, at a price that looks like a discount until you are
-replacing it.
+**Which of the three series, since the names run backwards from the sound.** The
+**9000 Super Pro Street at $101.99** is the loudest and the cheapest — nine-inch case,
+and SpinTech prints "Warning: Very aggressive muffler!" on it. The **3000 Sportsman at
+$123.99** has the largest case, **13" × 4" × 8½" against the 9000's 9" × 4" × 6"**, and
+is aimed at "racing applications where sound requirements are strict 85-90 db." The
+**6000 Pro Street at $110.99** sits between them at 12 inches and is described as
+"slightly quieter" than the 9000. **The biggest number in the series name is the loudest
+muffler, not the best one** — buying by number without reading that gets you the wrong
+part. A $121.99 nine-inch part is also not a better muffler than the $101.99 one; it is
+the same case with a second outlet.
 
-And one warning that is not about quality: SpinTech's own 9000-series page calls it "the
-most AGGRESSIVE muffler we make for sound and competition" and prints a literal warning
-label — "Warning: Very aggressive muffler!" The 6000 is described as "slightly quieter," and
-the 3000 is aimed at "racing applications where sound requirements are strict 85-90 db."
-If you are trying to stay under a sound limit, the series ladder runs the opposite way from
-what the names suggest: **9000 is the loudest, 3000 is the quiet one.** Buying by number
-without reading that will get you the wrong muffler.
+### What we could not verify
+
+**No muffler was fitted, driven or measured for this article.** There is no sound reading
+from a meter here, no back-to-back comparison against a packed muffler, and no noise test
+at a track. Where the page says a chambered case has nothing inside to burn out, that is
+construction, not durability.
+
+**Every sound description is the manufacturer's own.** "The most AGGRESSIVE muffler we
+make," the printed "Warning: Very aggressive muffler!" label and the 3000-series
+"85-90 db" figure all come from SpinTech's pages. The decibel figure does not state a
+test distance or a method, which is precisely what makes a decibel figure comparable, so
+it cannot be checked against a track limit from here.
+
+**132 reviews across 54 products is too thin to rank a manufacturer**, and 22 of the 54
+have none at all. The three weighted averages rest on 53, 59 and 14 reviews, and the
+3000-series 4.43 is explicitly a hint rather than a finding. Two one-star reviews — on
+`SIH-3441` and `SIH-3436` — are two people, not a pattern.
+
+**The 304 stainless price is not quoted here.** The advice is to buy 304 direct rather than
+aluminized from the catalog, and that advice is about material, not money. No 304 figure
+sits beside the $101.99–$143.99 aluminized band in this article because the two are not
+sold on the same shelf, and the lead time of roughly four weeks is not a stocked price.
+
+**The aluminized service life is a mechanism, not an observed outcome.** "Measured in
+winters" is what aluminized steel does in salt. No owner review in this set reports
+replacing one, and no failure rate exists in the data.
+
+**Nothing here rules on emissions or on sound legality.** A muffler is downstream of the
+converters, no listing in this set carries a CARB field, and the db figure is a
+manufacturer's description rather than a compliance statement for any jurisdiction.
+
+**Prices are Summit's, not SpinTech's**, and the two differ — Summit lists the 9000 at
+$101.99 where SpinTech's own page shows $104.95. The pricing formula in this article was
+derived from Summit's numbers only and would not necessarily reproduce on the
+manufacturer's own store.
 
 ## Sources
 

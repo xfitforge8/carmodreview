@@ -184,6 +184,35 @@ That is worth stating because the question comes up whenever a California buyer
 sees a four-figure truck part. The answer here is simply that the emissions
 rules do not reach it.
 
+### Which kit to buy
+
+Four kits, and the order of the questions is fixed — two hard filters come before
+price ever matters.
+
+1. **Lug count first.** Eight-lug (8 x 6.50 in.) removes the **AERO6 at
+   $2,692.54** outright; six-lug (6 x 5.50 in.) removes the other three. This
+   field sits above rotor diameter in the spec block and it is the fastest way to
+   stop wasting time.
+2. **Wheel diameter second.** If you are on 18s, only the AERO6 is available to
+   you, and only if you are six-lug. If you are on 20s, all three eight-lug kits
+   are in play. If you are on 17s, the **PowerStop at $1,269.84** is the only one
+   that publishes no minimum at all — which is a blank, not a promise, so confirm
+   it by part number before ordering.
+3. **Then, per axle rather than per kit.** The PowerStop is the only kit here with
+   `Rear Rotor Included: Yes`, so its **$1,269.84 buys both axles**. The two
+   TX6R kits at **$3,200.56** and **$3,268.50** are front only. Per axle, the
+   TX6R is roughly five times the PowerStop, not two and a half.
+4. **If you are choosing between the two TX6R kits:** the 16.00 in. one is **$68
+   cheaper** than the 15.00 in. one, both are six-piston and both need 20-inch
+   wheels. Buy the larger rotor.
+5. **What to go in knowing:** the PowerStop's calipers list **Remanufactured:
+   Yes**, and its rotor is 12.80 in. — smaller than the **14.25 in. rear** rotor
+   on its own $1,010.99 Jeep sibling, whose front is **13.50 in.** That is a
+   pad-and-rotor kit wearing a big-brake label, and it is priced like one.
+6. **What none of them include:** master cylinder, brake booster and front
+   spindles all read `No` on every kit. The AERO6 additionally **will not fit
+   aluminium spindles** — cast iron only.
+
 ### What I could not verify
 
 - **Stopping distance improvement for any of these kits.** No listing here
@@ -200,6 +229,17 @@ rules do not reach it.
 - **Whether the 16.00 in. rotor clears a specific 20-inch wheel.** Minimum wheel
   diameter is a diameter, not a spoke profile, and caliper clearance varies by
   wheel design.
+
+## Sources
+
+Figures in this guide are sourced as follows. Where a number is ours rather than a source's, the block below says so.
+
+Prices, ratings, review counts and the spec fields quoted above were read from the 4 summitracing.com product listings linked in this guide, each on the date stamped beside it — most recently 19 November 2026. A listing can change price or stock without notice, so treat the figures here as a snapshot of that day rather than a standing offer.
+
+- PowerStop KC2073-36, front and rear, Chevy/GMC — $1,269.84, read 19 November 2026: <https://www.summitracing.com/part/powerstop/kc2073-36/2834381>
+- Wilwood AERO6 140-9789-D, 14.25 in., 18 in. wheels — $2,692.54, read 19 November 2026: <https://www.summitracing.com/part/wilwood-disc-brakes/140-9789-d/1234264>
+- Wilwood TX6R 140-13873, 15.00 in., 20 in. wheels — $3,268.50, read 19 November 2026: <https://www.summitracing.com/part/wilwood-disc-brakes/140-13873/3432788>
+- Wilwood TX6R 140-13877, 16.00 in., 20 in. wheels — $3,200.56, read 19 November 2026: <https://www.summitracing.com/part/wilwood-disc-brakes/140-13877/3436202>
 
 ## KR
 

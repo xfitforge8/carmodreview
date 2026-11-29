@@ -85,7 +85,7 @@ The performance gain from a good tire over a cheap one is larger than the gain f
 
 ### Three all-terrains that fit, priced honestly
 
-Prices and review counts as the listings showed them on 4 November 2026. All of
+Prices and review counts as the listings showed them on 27 November 2026. All of
 these are 33-inch all-terrains, which is the size most people land on for a
 mostly-street 4x4 &mdash; big enough to look right, small enough not to demand a
 regear or a lift.
@@ -122,7 +122,7 @@ regear or a lift.
     <div><dt>Type</dt><dd>All-terrain</dd></div>
     <div><dt>Owner reviews</dt><dd>54</dd></div>
   </dl>
-  <p class="buyrow"><a class="buy" href="https://www.americantrucks.com/milestar-silverado1500-patagonia-at-r-all-terrain-tire-285-70r17-24695003.html" rel="nofollow noopener" target="_blank">See the Patagonia A/T R&nbsp;&rarr;</a> <span class="buy-note">list price checked 4 Nov 2026</span></p>
+  <p class="buyrow"><a class="buy" href="https://www.americantrucks.com/milestar-silverado1500-patagonia-at-r-all-terrain-tire-285-70r17-24695003.html" rel="nofollow noopener" target="_blank">See the Patagonia A/T R&nbsp;&rarr;</a> <span class="buy-note">list $176.95, checked 27 Nov 2026</span></p>
 </div>
 
 <div class="pick">
@@ -144,13 +144,13 @@ regear or a lift.
     <div><dt>Type</dt><dd>All-terrain, aggressive sidewall</dd></div>
     <div><dt>Owner reviews</dt><dd>33</dd></div>
   </dl>
-  <p class="buyrow"><a class="buy" href="https://www.americantrucks.com/nitto-silverado1500-ridge-grappler-all-terrain-tire-285-70r17-217710.html" rel="nofollow noopener" target="_blank">See the Ridge Grappler&nbsp;&rarr;</a> <span class="buy-note">list price checked 4 Nov 2026</span></p>
+  <p class="buyrow"><a class="buy" href="https://www.americantrucks.com/nitto-silverado1500-ridge-grappler-all-terrain-tire-285-70r17-217710.html" rel="nofollow noopener" target="_blank">See the Ridge Grappler&nbsp;&rarr;</a> <span class="buy-note">list $300.00, checked 27 Nov 2026</span></p>
 </div>
 
 <div class="pick">
   <div class="pick-label">If you tow</div>
   <h3>Mickey Thompson Baja Boss A/T (33" &mdash; 285/70R17)</h3>
-  <div class="pick-price">$307.89 &middot; 41 reviews</div>
+  <div class="pick-price">$307.89 &middot; 43 reviews</div>
   <p>The Baja Boss is the one to buy if you actually use the truck, because it
   is the tire here most likely to be offered in a heavier load range for towing
   &mdash; and this article has spent several sections explaining why that matters.
@@ -175,9 +175,9 @@ regear or a lift.
     <div><dt>Price</dt><dd>$307.89 each</dd></div>
     <div><dt>Size</dt><dd>285/70R17 &mdash; approx. 33"</dd></div>
     <div><dt>Type</dt><dd>All-terrain</dd></div>
-    <div><dt>Owner reviews</dt><dd>41</dd></div>
+    <div><dt>Owner reviews</dt><dd>43</dd></div>
   </dl>
-  <p class="buyrow"><a class="buy" href="https://www.americantrucks.com/mickey-thompson-silverado1500-baja-boss-a-t-tire-285-70r17-90000049676.html" rel="nofollow noopener" target="_blank">See the Baja Boss A/T&nbsp;&rarr;</a> <span class="buy-note">list price checked 4 Nov 2026</span></p>
+  <p class="buyrow"><a class="buy" href="https://www.americantrucks.com/mickey-thompson-silverado1500-baja-boss-a-t-tire-285-70r17-90000049676.html" rel="nofollow noopener" target="_blank">See the Baja Boss A/T&nbsp;&rarr;</a> <span class="buy-note">list $307.89, on sale at $277.10, checked 27 Nov 2026</span></p>
 </div>
 
 <div class="callout">
@@ -211,6 +211,93 @@ Yes. The 4x4 rule for rotation differs from a two-wheel-drive vehicle, and the g
 **What tire pressure should I run?**
 
 The pressure question has its own section because the answer depends on load and use rather than on a single number for the tire.
+
+### Which of the three to buy
+
+All three are 33-inch all-terrains in 285/70R17, so the size is not the decision.
+The decision is what you are paying $131 a corner for.
+
+- **Commuting, occasional towing, winters that are mostly cold rain: the Milestar
+  Patagonia A/T R at $176.95.** It is **$123.05 less a corner** than the NITTO and
+  **$130.94 less** than the Mickey Thompson — **$492.20 and $523.76 across four.**
+  Fifty-four reviews is enough to see a pattern, and the pattern is mostly happy
+  owners plus a small tail of real complaints — which is what a cheaper tyre looks
+  like in review data. Its own weak point is honest and worth knowing: one owner
+  reports losing wet traction over a couple of seasons, and that is a wear complaint
+  rather than a fitment one.
+
+- **You tow regularly, or you want the aggressive sidewall without mud-terrain
+  noise: the NITTO Ridge Grappler at $300.00.** It is the middle of the group on
+  price and **$120.00 a corner, $480.00 a set** above the Milestar. If most of your
+  driving is commuting, be honest that you are buying appearance as much as grip —
+  which is a legitimate thing to buy, as long as you know that is what it is.
+
+- **You actually use the truck and want the tyre most likely to come in a heavier
+  load range: the Mickey Thompson Baja Boss at $307.89**, currently $277.10 on sale.
+  It is within $8 of the NITTO on list, so the choice between the two is about
+  which construction you can get in your size, not about money. The caveat is real:
+  its 43 reviews are pooled across every size, and only two describe the
+  285/70R17 — both five-star, both first impressions rather than treadwear reports.
+
+- **What to buy before any of them: the right load range.** Every recommendation
+  above assumes the tyre is available in the load range your truck needs, and none
+  of these three listings states one. The same tyre name is often sold in both SL
+  and E, and buying E on a truck that never tows costs you ride quality for capacity
+  you will not use. Confirm the load range on the specific SKU, then choose the
+  brand.
+
+- **What not to do: buy on looks and skip the rotation schedule.** On a 4x4 the
+  cross-pattern rotation every 5,000–7,500 miles is what keeps all four within a
+  small circumference window, and skipping it creates the diameter mismatch that
+  eats transfer cases. That is a bigger cost than the **$523.76** between the
+  cheapest and dearest tyre here.
+
+### What we could not verify
+
+**None of these three listings states a load range on the page.** That is the field
+this entire article is built around — SL, C and E decide how much weight a tyre
+carries and how harshly it rides — and not one of the three cards gives it. The
+same tyre name is routinely sold in both SL and E, so confirm the load range on the
+specific SKU before ordering rather than assuming the size implies it.
+
+**We have not tested wet braking, treadlife, snow performance or noise on any of
+these three.** The Milestar verdict in this guide rests on 54 reviews, and the two
+complaints quoted are owners describing wear over a couple of seasons, not a
+measurement. No listing here publishes a treadwear rating, a UTQG number, a
+traction grade or a temperature grade. Where the guide says a tyre is the rational
+purchase for commuting, that is a judgement built from price, review volume and the
+shape of the complaints — not from a test.
+
+**The review counts are pooled across sizes and, in one case, across trucks.** The
+Mickey Thompson's 43 include every size that tyre is listed in; the reviews written
+against the 285/70R17 itself are two, both five-star and both first impressions
+rather than treadwear reports, which the card above says plainly. Treat 43 as a
+product-line number, not as 43 owners of this size.
+
+**Nothing here tells you what fits your truck.** The size discussion works from the
+door jamb sticker on purpose, and this article never read a fitment chart. Whether a
+285/70R17 clears your truck at stock height, with your wheel offset, is a question
+for a tape measure and your own fender, not for this page.
+
+**The rotation and pressure advice is general, not model-specific.** The
+5,000–7,500 mile interval and the cross-pattern rule are what a 4x4 needs in
+principle; the chalk test that sets pressure is a procedure, and no pressure figure
+appears in this guide because the right one depends on your load.
+
+**Prices were read on 27 November 2026 and one of them was a sale.** The Baja Boss
+is $307.89 list against $277.10 on sale, and the Milestar showed open boxes from
+$123.87. Tyre pricing and stock move constantly, and a sale figure is not a price to
+plan a set of four around.
+
+## Sources
+
+Figures in this guide are sourced as follows. Where a number is ours rather than a source's, the block below says so.
+
+Prices, ratings, review counts and the spec fields quoted above were read from the 3 americantrucks.com product listings linked in this guide, each on the date stamped beside it — most recently 27 November 2026. A listing can change price or stock without notice, so treat the figures here as a snapshot of that day rather than a standing offer.
+
+- Patagonia A/T R — $176.95, read 27 November 2026: <https://www.americantrucks.com/milestar-silverado1500-patagonia-at-r-all-terrain-tire-285-70r17-24695003.html>
+- Ridge Grappler — $300.00, read 27 November 2026: <https://www.americantrucks.com/nitto-silverado1500-ridge-grappler-all-terrain-tire-285-70r17-217710.html>
+- Baja Boss A/T — $307.89, read 27 November 2026: <https://www.americantrucks.com/mickey-thompson-silverado1500-baja-boss-a-t-tire-285-70r17-90000049676.html>
 
 ## KR
 

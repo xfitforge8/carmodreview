@@ -153,6 +153,38 @@ date matches one.
 continues DFM. GM's position is that the supplier fixes are already in. There is
 no independent failure-rate data for those engines yet, in either direction.
 
+### What these bulletins do not tell you
+
+**A bulletin is not a failure rate.** Every window named above is a range GM
+chose to write a service document about. None of the five publishes how many
+vehicles failed, how many were built, or what share of them had the problem. An
+engine outside every window is not guaranteed good, and an L84 inside the
+23-NA-043 window — **built 1 September 2020 to 31 March 2021** — is not
+guaranteed bad. The document says a concern exists; it does not say how likely
+it is.
+
+**Engine code and build date are the units, and neither is on the VIN plate.**
+This article cannot decode a VIN into an L83, L84 or L87, and nothing in the
+bulletins is indexed by VIN. Confirming the code and the build date is a dealer
+request, not something this page can do for you.
+
+**No repair cost is quoted anywhere here.** No bulletin reviewed for this
+article publishes a price, and parts and labour vary by bank count,
+camshaft damage and region. The dollar figure people search for does not exist
+in these documents.
+
+**No independent failure data for the 2027 engines, in either direction.** GM's
+position that the supplier fixes are in place is the manufacturer's statement.
+This page records it as a statement, not as a verified outcome.
+
+**The lawsuit is unresolved.** No recall, no settlement and no payout existed at
+the time of writing. Whether the case produces one is not something this
+article predicts.
+
+Bulletin numbers, applicability ranges and case dates were read on 15 November
+2026 and 2 March 2026 respectively, as cited in Sources below, and were not
+re-read for this section.
+
 ### Why this is worth more than a list of years
 
 The popular version of this article is "avoid the 5.3 from these years." That is

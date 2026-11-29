@@ -108,21 +108,21 @@ mod sound unrelated.
 ### What it costs, verified
 
 Prices and review counts below were read from live AmericanTrucks listings for the
-2019–2026 Silverado 1500 on **16 November 2026**.
+2019–2026 Silverado 1500 on **28 November 2026**.
 
 **Open element, $189.99.** The RedRock Cold Air Intake in polished finish covers the
-2019–2026 5.3L and 6.2L and carries **500+ reviews** at **$189.99**. An open cone is the
+2019–2026 5.3L and 6.2L and carries **880 reviews** at **$189.99**. An open cone is the
 loudest option per dollar and the one that will change the sound most — which is not the
 same as changing the power most.
 
-<p class="buyrow"><a class="buy" href="https://www.americantrucks.com/redrock-4x4-silverado1500-cold-air-intake-polished-s126726.html" rel="nofollow noopener" target="_blank">RedRock Cold Air Intake&nbsp;&rarr;</a> <span class="buy-note">$189.99 · 500+ reviews · checked 16 Nov 2026</span></p>
+<p class="buyrow"><a class="buy" href="https://www.americantrucks.com/redrock-4x4-silverado1500-cold-air-intake-polished-s126726.html" rel="nofollow noopener" target="_blank">RedRock Cold Air Intake&nbsp;&rarr;</a> <span class="buy-note">$189.99 · 880 reviews · In Stock · checked 28 Nov 2026</span></p>
 
 **Closed box, $475.99.** The Corsa Performance Closed Box with a Donaldson PowerCore dry
-filter fits the 2019–2026 5.3L and carries **160 reviews** at **$475.99**. It keeps a
+filter fits the 2019–2026 5.3L and carries **230 reviews** at **$475.99**. It keeps a
 sealed housing around the filter, which is the arrangement that costs you the induction
 noise.
 
-<p class="buyrow"><a class="buy" href="https://www.americantrucks.com/corsa-silverado1500-powercore-closed-box-cold-air-intake-459536.html" rel="nofollow noopener" target="_blank">Corsa Closed Box Intake&nbsp;&rarr;</a> <span class="buy-note">$475.99 · 160 reviews · checked 16 Nov 2026</span></p>
+<p class="buyrow"><a class="buy" href="https://www.americantrucks.com/corsa-silverado1500-powercore-closed-box-cold-air-intake-459536.html" rel="nofollow noopener" target="_blank">Corsa Closed Box Intake&nbsp;&rarr;</a> <span class="buy-note">$475.99 · 230 reviews · In Stock · checked 28 Nov 2026</span></p>
 
 **For the 2.7L and the 3.0L Duramax**, the aFe Momentum GT is **$435.00 with 275
 reviews** on the 2019–2026 2.7L, and the aFe Momentum HD runs **$420.00 with the oiled
@@ -177,6 +177,33 @@ number, not the product name.
 **If you want a cheaper experiment first:** a drop-in panel filter changes nothing
 acoustically and costs far less. It is the right first purchase if the sound is not
 actually the point.
+
+### What we could not verify
+
+**No sound level measurement was taken.** Nothing in this article is a decibel
+reading — not from this site and not from any listing. The owner reports of a
+"20-30%" increase are estimates, as the FAQ says, and this page has not
+converted them into a sound level.
+
+**No before-and-after clip was recorded by this article.** The comparisons here
+describe what owner-posted clips capture, not audio this site produced. Phone
+microphones compress and clip, and the same part recorded on two phones is two
+different recordings.
+
+**The California answer is a part-number question this page cannot resolve.**
+Neither product is confirmed legal here. Searching CARB's database with the
+manufacturer's part number is the check, and it was not run for every part
+number named in this article.
+
+**No airflow or intake-air-temperature measurement.** The claim that a closed box
+preserves factory acoustic behaviour is a description of how the housings are
+built; no flow bench or temperature log backs it.
+
+**No horsepower figure for any part here**, and no listing reviewed for this
+article publishes one measured on a dyno it documents.
+
+Prices and review counts were read on 28 November 2026 and were not re-read for
+this section.
 
 ### Frequently asked questions
 
@@ -241,7 +268,7 @@ themselves on 16 November 2026:
 
 Prices, review counts and fitment read from the live
 [AmericanTrucks 2019–2026 Silverado 1500 intake listings](https://www.americantrucks.com/search?q=cold+air+intake)
-on 16 November 2026. CARB language on the RedRock and AIRAID listings was read on
+on 16 November 2026 and re-checked on 28 November 2026. CARB language on the RedRock and AIRAID listings was read on
 12 November 2026 and recorded in the [California intake guide](cat:engine).
 
 CARB's own process, including the Executive Order search and the helpline mailbox, is
@@ -307,13 +334,13 @@ read on 16 November 2026.
 
 ### 가격, 확인된 수치
 
-2019–2026 실버라도 1500 기준, 2026년 11월 16일 확인했습니다.
+2019–2026 실버라도 1500 기준, 2026년 11월 28일 확인했습니다.
 
 **오픈 엘리먼트 $189.99.** 레드락 콜드 에어 인테이크(폴리시드)는 5.3L·6.2L에 맞고
 **리뷰 500개 이상**, 가격 **$189.99**입니다. 달러당 가장 큰 소리 변화입니다.
 
 **밀폐형 $475.99.** 코르사 퍼포먼스 클로즈드 박스(Donaldson PowerCore 드라이 필터)는 5.3L
-적용, **리뷰 160개**, **$475.99**입니다. 필터를 밀폐 하우징에 가두므로 인덕션 노이즈를
+적용, **리뷰 230개**, **$475.99**입니다. 필터를 밀폐 하우징에 가두므로 인덕션 노이즈를
 포기하는 선택입니다.
 
 **2.7L·3.0L 듀라맥스**는 aFe 모멘텀 GT가 **$435.00, 리뷰 275개**(2.7L), aFe 모멘텀 HD는
@@ -442,7 +469,7 @@ noviembre de 2026**.
 con **más de 500 reseñas** a **189,99 dólares**. Es el mayor cambio de sonido por dólar.
 
 **Caja sellada, 475,99 dólares.** La Corsa Performance Closed Box con filtro Donaldson
-PowerCore seco, para 5.3L, **160 reseñas**, **475,99 dólares**.
+PowerCore seco, para 5.3L, **230 reseñas**, **475,99 dólares**.
 
 **Para 2.7L y 3.0L Duramax**, la aFe Momentum GT está en **435,00 dólares con 275
 reseñas**, y la Momentum HD en **420,00 (aceitado, 12 reseñas)** o **435,00 (seco, 23

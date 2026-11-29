@@ -171,6 +171,48 @@ correct answer when the alignment printout shows the correction needed exceeds
 what a cam kit can deliver. If a shop tells you your truck needs control arms,
 this table is why: the cam kits top out around ±2.00°.
 
+### Which kit to buy
+
+The decision is made by the alignment printout, not by this page. But the printout
+usually arrives before you have looked at prices, so here is what each number buys
+you once you have it.
+
+- **A small correction, under about ±1.00°: Moog K6669 at $65.99, two kits,
+  $131.98 for the axle.** It publishes ±1.00° camber and ±1.00° caster, and it is
+  the cheapest kit here that states both numbers. The SPC 86376 at $66.99 buys you
+  ±1.50° for **one dollar more per wheel** — if the printout says 1.2°, the dollar
+  is the whole decision.
+
+- **A correction up to ±1.50°: SPC 86376, $66.99 × 2 = $133.98.** It is a
+  GM heavy-duty application and it is the best value in the table, because it is a
+  dollar more than the Moog and carries 50% more range in both camber and caster.
+  Buy this unless the printout says you need more.
+
+- **Up to ±2.00° of camber on a Ram 2500/3500: SPC 82387, $75.99 × 2 = $151.98.**
+  It is the widest published number here, and it rates camber only — caster is not
+  on the listing. On a truck that also needs caster correction it is not the
+  complete answer at any price.
+
+- **A 2019-or-newer Silverado, Sierra, Escalade, Yukon or Tahoe: SPC 86377 at
+  $99.99, and ask SPC for the degrees before you order.** It is the most expensive
+  part here and the only one that publishes no correction figure, so it cannot be
+  compared to the others on range. Its value is platform-specific design, and on
+  those trucks that is a real thing. On any other truck it is the wrong part.
+
+- **Skip the Moog K80277 at $12.99 even though it is the cheapest thing on the
+  page.** The listing publishes no correction at all — it is described as
+  adjustable plates rather than a rated cam kit — so you cannot tell whether it
+  will fix your alignment. The $65.99 Moog is the entry point that states a number.
+
+- **Skip SPC 6766099 at $14.99 entirely.** It is a hardware bag for a Subaru rear
+  control arm. It is in these search results because its part type reads *wheel
+  alignment kit replacement components*, and it is the cheapest row in the set.
+
+And whatever you pick: **have the truck measured first, and order two.** The whole
+table is per one front wheel, and the $99.99 top of the range becomes $199.98 at
+the counter. If the printout shows the needed correction is beyond ±2.00°, no cam
+kit in this article will do it and adjustable upper control arms are the answer.
+
 ### Does any of this touch California emissions law?
 
 No. Wheel alignment parts are suspension and steering components. They are not
@@ -192,6 +234,18 @@ bearing on a smog inspection. This is a geometry and tire-wear question.
 - **Labour cost.** No listing prices the alignment service itself, so this
   article compares parts only. A shop alignment is a separate charge and varies
   by region.
+
+## Sources
+
+Figures in this guide are sourced as follows. Where a number is ours rather than a source's, the block below says so.
+
+Prices, ratings, review counts and the spec fields quoted above were read from the 5 summitracing.com product listings linked in this guide, each on the date stamped beside it — most recently 18 November 2026. A listing can change price or stock without notice, so treat the figures here as a snapshot of that day rather than a standing offer.
+
+- SPC 82387, Ram 2500/3500, one front wheel — $75.99, read 18 November 2026: <https://www.summitracing.com/part/spc-performance/82387/5196749>
+- Moog K6669, ±1.00° camber and caster, one front wheel — $65.99, read 18 November 2026: <https://www.summitracing.com/part/moog-chassis-parts/k6669/987872>
+- SPC 86376 heavy-duty cam bolts, GM HD truck, ±1.50° — $66.99, read 18 November 2026: <https://www.summitracing.com/part/spc-performance/86376/3399710>
+- SPC 86377, 2019+ Silverado/Sierra front cam kit — $99.99, read 18 November 2026: <https://www.summitracing.com/part/spc-performance/86377/7141524>
+- SPC 6766099, replacement hardware only — $14.99, read 18 November 2026: <https://www.summitracing.com/part/spc-performance/6766099/4039053>
 
 ## KR
 

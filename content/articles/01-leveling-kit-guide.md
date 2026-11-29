@@ -80,7 +80,7 @@ If you're chasing actual off-road capability: skip the leveling kit entirely and
 
 ### What the kits actually cost
 
-Prices and review counts as the listings showed them on 4 November 2026. Fitment
+Prices and review counts as the listings showed them on 27 November 2026. Fitment
 ranges are the listing's own, and they are not interchangeable &mdash; the
 2019&ndash;2026 trucks take a different part from the 2007&ndash;2018 ones.
 
@@ -113,7 +113,7 @@ ranges are the listing's own, and they are not interchangeable &mdash; the
     <div><dt>Type</dt><dd>Lower strut spacer, billet</dd></div>
     <div><dt>Owner reviews</dt><dd>12</dd></div>
   </dl>
-  <p class="buyrow"><a class="buy" href="https://www.americantrucks.com/supreme-suspensions-silverado1500-150-inch-pro-billet-lower-strut-spacer-leveling-kit-chsl07fl1500.html" rel="nofollow noopener" target="_blank">See the Supreme Suspensions spacer&nbsp;&rarr;</a> <span class="buy-note">list price checked 4 Nov 2026</span></p>
+  <p class="buyrow"><a class="buy" href="https://www.americantrucks.com/supreme-suspensions-silverado1500-150-inch-pro-billet-lower-strut-spacer-leveling-kit-chsl07fl1500.html" rel="nofollow noopener" target="_blank">See the Supreme Suspensions spacer&nbsp;&rarr;</a> <span class="buy-note">list $49.95, checked 27 Nov 2026</span></p>
 </div>
 
 <div class="pick">
@@ -141,7 +141,7 @@ ranges are the listing's own, and they are not interchangeable &mdash; the
     <div><dt>Lift</dt><dd>1.50 in, front</dd></div>
     <div><dt>Owner reviews</dt><dd>17</dd></div>
   </dl>
-  <p class="buyrow"><a class="buy" href="https://www.americantrucks.com/readylift-silverado1500-150-inch-front-leveling-kit-66-39150.html" rel="nofollow noopener" target="_blank">See the ReadyLIFT kit&nbsp;&rarr;</a> <span class="buy-note">list price checked 4 Nov 2026</span></p>
+  <p class="buyrow"><a class="buy" href="https://www.americantrucks.com/readylift-silverado1500-150-inch-front-leveling-kit-66-39150.html" rel="nofollow noopener" target="_blank">See the ReadyLIFT kit&nbsp;&rarr;</a> <span class="buy-note">list $149.95, checked 27 Nov 2026</span></p>
 </div>
 
 <div class="pick">
@@ -169,7 +169,7 @@ ranges are the listing's own, and they are not interchangeable &mdash; the
     <div><dt>Lift</dt><dd>1.75 in, front</dd></div>
     <div><dt>Includes</dt><dd>Tubular upper control arms</dd></div>
   </dl>
-  <p class="buyrow"><a class="buy" href="https://www.americantrucks.com/readylift-silverado1500-175-inch-front-leveling-kit-tubular-control-arms-66-3921.html" rel="nofollow noopener" target="_blank">See the ReadyLIFT kit with UCAs&nbsp;&rarr;</a> <span class="buy-note">list price checked 4 Nov 2026</span></p>
+  <p class="buyrow"><a class="buy" href="https://www.americantrucks.com/readylift-silverado1500-175-inch-front-leveling-kit-tubular-control-arms-66-3921.html" rel="nofollow noopener" target="_blank">See the ReadyLIFT kit with UCAs&nbsp;&rarr;</a> <span class="buy-note">list $529.95, checked 27 Nov 2026</span></p>
 </div>
 
 <div class="callout">
@@ -202,6 +202,16 @@ Geometry is what changes, and the parts that wear early follow from it. The kit 
 **Do I need an alignment after installing a leveling kit?**
 
 Yes. Changing front ride height changes alignment, and the guide treats alignment as part of the job rather than an optional extra.
+
+## Sources
+
+Figures in this guide are sourced as follows. Where a number is ours rather than a source's, the block below says so.
+
+Prices, ratings, review counts and the spec fields quoted above were read from the 3 americantrucks.com product listings linked in this guide, each on the date stamped beside it — most recently 27 November 2026. A listing can change price or stock without notice, so treat the figures here as a snapshot of that day rather than a standing offer.
+
+- Supreme Suspensions spacer — $49.95, read 27 November 2026: <https://www.americantrucks.com/supreme-suspensions-silverado1500-150-inch-pro-billet-lower-strut-spacer-leveling-kit-chsl07fl1500.html>
+- ReadyLIFT kit — $149.95, read 27 November 2026: <https://www.americantrucks.com/readylift-silverado1500-150-inch-front-leveling-kit-66-39150.html>
+- ReadyLIFT kit with UCAs — $529.95, read 27 November 2026: <https://www.americantrucks.com/readylift-silverado1500-175-inch-front-leveling-kit-tubular-control-arms-66-3921.html>
 
 ## KR
 

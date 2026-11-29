@@ -148,7 +148,7 @@ as of 16 November 2026.
 | Electronic cutout kit | From **$180.00** | Weld-in bypass valve plus wiring | Partly |
 | Valved cat-back system | **$1,255.50** (XForce Varex, 19–26 5.3L) | Full rear system replacement | Yes, keep the factory parts |
 
-<p class="buyrow"><a class="buy" href="https://www.americantrucks.com/xforce-silverado1500-varex-valved-single-exhaust-system-polished-tips-side-exit-es-gm2019-vmk-cbs.html" rel="nofollow noopener" target="_blank">See the XForce Varex valved system&nbsp;&rarr;</a> <span class="buy-note">$1,255.50, Moderate loudness, checked 16 Nov 2026</span></p>
+<p class="buyrow"><a class="buy" href="https://www.americantrucks.com/xforce-silverado1500-varex-valved-single-exhaust-system-polished-tips-side-exit-es-gm2019-vmk-cbs.html" rel="nofollow noopener" target="_blank">See the XForce Varex valved system&nbsp;&rarr;</a> <span class="buy-note">$1,255.50 list, on sale at $1,067.17, 226 reviews, Moderate loudness, In Stock, checked 28 Nov 2026</span></p>
 
 ### Does any of this affect emissions or inspection?
 
@@ -186,7 +186,31 @@ The TSB exists because the noise is a defect, but a valve that rattles at idle a
 silent at speed is not a safety problem. It is an annoyance with a free fix, and that
 is the reason so many owners never bother with the permanent one.
 
-### Frequently asked questions
+### What we could not verify
+
+**No repair cost is quoted, and none is published.** The free fix is free; the
+cut-and-weld is whatever a shop quotes you, and no listing read for this guide
+prices that labour. Ask for the quote before agreeing to the permanent fix.
+
+**No dB measurement.** The claim that clamping the valve open makes the cruise
+slightly louder and boomier is a description of what owners report, not a sound
+level taken here.
+
+**No TSB remedy exists to point at.** GM documents the noise in **PIT5404E**;
+that is not the same as a campaign or a repair procedure this page can hand you.
+Nothing here establishes that GM will cover a fix.
+
+**The XForce at $1,255.50 list / $1,067.17 on sale is one listing**, and the sale
+price is a sale — the guide records the list price alongside it for that reason.
+
+**No valve part number was found as a separate purchase** on the truck catalogs
+searched, which is why the free fix and the rear-section replacement are the two
+routes offered rather than a cheap drop-in part.
+
+Prices, review counts and stock status were read on 28 November 2026 and were not
+re-read for this section.
+
+### Frequently asked questions### Frequently asked questions
 
 **What does the exhaust flapper valve do?**
 

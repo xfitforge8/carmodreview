@@ -199,6 +199,109 @@ price.**
 fitments, diameters, finishes and review counts are what the listings state, read on 27
 November 2026.
 
+### Which header to buy, decided by your truck rather than by price
+
+This article is not ranking these sixteen on quality — it did not fit any of them. What
+it can do is narrow the field, because on this shelf **fitment decides more of the choice
+than money does**. Work down the list until one line matches your truck.
+
+- **A 2002–2013 truck with the 4.8L or 5.3L, and you want a shorty: the Flowtech pair at
+  $477.95 black painted or $638.95 ceramic.** These are the same part in two coatings, so
+  the **$161.00** between them is the entire price of ceramic. Buy ceramic if you want the
+  heat held in the tube rather than radiated into the bay; buy black paint if you do not.
+  Do not buy the $412.95 polished Flowtech — it is a 14–15 part, not yours.
+
+- **A 2014–2015 truck: the polished Flowtech at $412.95 is the only one of the three you
+  can use**, and it happens to be the cheapest header on the page. That is a coincidence
+  of generation, not a value finding. There is no black or ceramic version of it here to
+  compare against.
+
+- **A 2014–2018 5.3L or a 2007–2013 5.3L, and you want a long tube: the Stainless Works
+  catted Y-pipe at $2,531.51.** Both generations are listed at the identical price, with
+  the identical 27 reviews. Read the fitment line and not the photo, because the two cards
+  are otherwise indistinguishable — this is the single easiest wrong purchase in the set.
+
+- **Any truck where you want colour without paying for it: the C&L Cerakote shorty at
+  $456.99.** Black and silver are identical to the cent, $564.99 list, 19.12% off, on the
+  same 14–18 5.3L fitment. It is the only clean demonstration on the page that a cosmetic
+  finish need not cost anything, and at 19.12% it is also one of the two genuinely
+  discounted parts here.
+
+- **A 19–26 6.2L with forced induction or big displacement: the Kooks GREEN-catted long
+  tube at $4,250.20 is the one listing aimed at you.** It is $1,908.21 more than the
+  cheapest long tube and 10.3× the cheapest shorty, and no card on the page explains that
+  gap in a comparable field. Whether the converter justifies it is not something this
+  article can tell you — but it is 6.2L only, so on a 5.3 it is not a purchase at any
+  price.
+
+- **Skip anything discounted exactly 5.00% if you are shopping on the sale.** Nine of the
+  sixteen are at precisely 5.00%, from $2,341.99 to $4,250.20, across three brands. That is
+  a promotion that was set rather than marked down. The real discounts are the C&L pair at
+  19.12% and the Flowtechs near 10%, and they are on the cheap end of the page.
+
+- **Do not read the review counts as a ranking.** All three Flowtechs show 24; four of the
+  six Stainless Works show 27. Those are family pools, not per-variant counts. The only
+  numbers here that read as per-part data are the JBA's 43 and the Kooks' 4 — and the
+  highest count belongs to a $673.92 mid-priced shorty while the dearest header has four.
+
+The one thing to take away: **the cheapest header on this page fits the fewest trucks.**
+Price and fitment are almost uncorrelated across these sixteen, which is why the fitment
+line is the first thing to read and the price is the last.
+
+### What we could not verify
+
+**No header was installed or tested, and no horsepower, torque or airflow figure exists
+anywhere in this article.** Not one of the sixteen listing cards publishes an airflow
+number or a power claim, so the diameter is the whole of the technical information
+available. Where the article says bigger primary tubes favour high rpm, that is how
+headers work, not a measured result on any of these parts.
+
+**Tube type could not be established for four listings.** The Stainless Works cards never
+say "long tube" and AmericanTrucks publishes no tube-type field on them, so they are
+recorded as "Unsuffixed" rather than assigned to a group. They price in the long-tube band
+but this article does not assert more than the title states.
+
+**The Kooks price gap is unexplained.** At $4,250.20 it is $1,391.91 above the next most
+expensive header, and nothing on the card isolates whether that is the GREEN converter,
+the 6.2L-only fitment, the brand, or a combination. The article deliberately does not call
+it overpriced, because the comparison field does not exist.
+
+**Nothing here rules on emissions legality.** Every long tube in this set is listed as
+catted, which tells you a converter is included — not that the part is legal in your state.
+No CARB Executive Order number was checked for any listing, and a catted aftermarket
+header is exactly the kind of part that needs one in California. The "does it come with a
+cat" question in the checklist above is a shopping question, not a compliance answer.
+
+**The review counts are pools, and this article says so rather than correcting them.**
+Three Flowtechs at 24 and four Stainless Works at 27 are family totals. What cannot be
+recovered from the pages is how many of those reviews describe the specific variant, so
+treat every count here as a signal about a product family.
+
+**Prices were read during a promotion on 27 November 2026.** Every listing on the page was
+discounted at the time, and the "list" column is the figure to compare against if you come
+back later. A 5.00% sale is not a permanent price.
+
+**Model-year coverage is what each card claims, not what fits.** No listing's application
+table was read in full for this article. The fitment lines above are the titles and spec
+rows as printed; verify by VIN or year/engine before ordering.
+
+## Sources
+
+Prices, ratings, review counts, finish, primary tube diameter and part numbers were read
+live from the **AmericanTrucks catalog for the Silverado 1500 on 27 November 2026**.
+
+- **AmericanTrucks**, `americantrucks.com`, the Silverado 1500 header listings — sixteen
+  products, each figure taken from the listing's own spec block on that date.
+- **The saved listing dump** is the source every number was re-derived from before
+  publication, which is what caught seven wrong figures in the first draft.
+
+**All sixteen listings carry a review count**, which is unusual for this site's categories
+and is why the article can talk about review sample size at all. It cannot talk about
+flow, because no listing publishes a CFM figure.
+
+**No header was fitted or flowed**, and no dyno figure here is ours — where the article
+mentions a claimed gain, it is the listing's claim, attributed as such.
+
 ## KR
 
 **실버라도 1500용 헤더 16개, $412.95부터 $4,250.20까지.** 10.3배 차이인데, 가장 싼 제품이

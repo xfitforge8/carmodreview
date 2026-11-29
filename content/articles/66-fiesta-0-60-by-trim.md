@@ -210,6 +210,23 @@ And if you are looking at a diesel, look at the year closely. **The 2009 car at
 14.4 is 2.5 seconds slower than the 2010 ECOnetic at 11.9**, which is the largest
 single-year diesel swing in the record.
 
+## Sources
+
+Every figure is a reading of one published compilation, not a measurement. Times are as
+Zero To 60 Times lists them on that date, including that site's own caveat that its data
+is gathered from numerous sources rather than produced by a single test programme.
+
+- **Zero To 60 Times**, `zeroto60times.com/vehicle-make/ford-0-60-mph-times/`, the Ford
+  make page carrying the Fiesta rows. Read 22 November 2026.
+
+**This is the cleanest population in the series and the article says why**: every row is
+a Ford, with no prototype entries and no ambiguity about what belongs in the set. The one
+Mountune car is a dealer-adjacent factory-sanctioned build and is labelled as such in the
+article rather than presented as a standard trim.
+
+**No figure here was re-tested**, and a diesel Fiesta at 14.4 seconds is not slow by any
+standard but this one — it is the slowest row in a set that happens to be uniformly quick.
+
 ## KR
 
 **1989년부터 2022년까지 포드 피에스타의 공장 0-60 기록 28개를 2026년 11월 22일

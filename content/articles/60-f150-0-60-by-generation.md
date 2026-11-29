@@ -188,6 +188,23 @@ The clearest thing this dataset says is that the F-150 stopped getting quicker
 around 2004 and did not start again until a battery showed up. Everything in
 between was a truck getting bigger, not faster.
 
+## Sources
+
+Every figure is a reading of one published compilation, not a measurement. Times are as
+Zero To 60 Times lists them on that date, including that site's own caveat that its data
+is gathered from numerous sources rather than produced by a single test programme.
+
+- **Zero To 60 Times**, `zeroto60times.com/vehicle-make/ford-0-60-mph-times/`, the Ford
+  make page carrying the F-150 rows — model year, cab and engine, 0-60 mph and quarter
+  mile exactly as printed. Read 21 November 2026.
+
+**Cab style, engine and drivetrain change the number more than model year does.** The
+index names each entry in full, which is why this article quotes entries rather than
+years: 'a 2011 F-150' is not a time, and the page never treats it as one.
+
+**No figure here was re-tested.** Whether a given row is two-wheel drive, four-wheel
+drive, a short bed or a long one is recorded only where the index records it.
+
 ## KR
 
 **공장 출고 기준 F-150 0-60 데이터 77개, 1992년부터 2025년까지. 핵심은 현대

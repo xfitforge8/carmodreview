@@ -175,30 +175,65 @@ purchase should be decided on how you use the bed instead.
 ### Which cover, at what price
 
 Prices and review counts below were read from the live AmericanTrucks listings for the
-2019–2026 Silverado 1500 on **16 November 2026**.
+2019–2026 Silverado 1500 on **28 November 2026**.
 
 **Soft roll-up, $189.99–$274.99.** The Proven Ground Locking Roll-Up at **$189.99 with
 136 reviews** is the volume seller in this tier, and the Barricade Soft Roll Up is
 **$274.99 with 71 reviews**. Vinyl over a frame keeps rain out and rolls flat at the
 bulkhead, which is the least intrusive open position of any type.
 
-<p class="buyrow"><a class="buy" href="https://www.americantrucks.com/proven-ground-silverado1500-locking-Roll-Up-tonneau-cover-s112594.html" rel="nofollow noopener" target="_blank">Proven Ground Locking Roll-Up&nbsp;&rarr;</a> <span class="buy-note">$189.99 · 136 reviews · checked 16 Nov 2026</span></p>
+<p class="buyrow"><a class="buy" href="https://www.americantrucks.com/proven-ground-silverado1500-locking-Roll-Up-tonneau-cover-s112594.html" rel="nofollow noopener" target="_blank">Proven Ground Locking Roll-Up&nbsp;&rarr;</a> <span class="buy-note">$189.99 · 136 reviews · In Stock · checked 28 Nov 2026</span></p>
 
-**Hard tri-fold, around $509.99.** The Proven Ground Low Profile Hard Tri-Fold is
-**$509.99 from $629.99 with 317 reviews**, the most-reviewed cover in the category. This
-is the tier where the cover becomes a security barrier rather than a weather barrier.
+**Hard tri-fold, $509.99–$649.99.** The Proven Ground Low Profile Hard Tri-Fold runs
+**$509.99 to $649.99 depending on bed length, with 318 reviews** — the most-reviewed
+cover in the category. This is the tier where the cover becomes a security barrier
+rather than a weather barrier.
 
-<p class="buyrow"><a class="buy" href="https://www.americantrucks.com/proven-ground-silverado1500-low-profile-hard-tri-fold-tonneau-cover-s112595.html" rel="nofollow noopener" target="_blank">Proven Ground Hard Tri-Fold&nbsp;&rarr;</a> <span class="buy-note">$509.99 · 317 reviews · checked 16 Nov 2026</span></p>
+<p class="buyrow"><a class="buy" href="https://www.americantrucks.com/proven-ground-silverado1500-low-profile-hard-tri-fold-tonneau-cover-s112595.html" rel="nofollow noopener" target="_blank">Proven Ground Hard Tri-Fold&nbsp;&rarr;</a> <span class="buy-note">$509.99 to $649.99 · 318 reviews · In Stock · checked 28 Nov 2026</span></p>
 
-**Hard roll-up, from $1,299.99.** The BAKFlip MX4 starts at **$1,299.99 with 220
+**Hard roll-up, from $1,199.99.** The BAKFlip MX4 starts at **$1,199.99 with 220
 reviews**; the BAK Revolver X4S — the type used in the Tacoma test above — starts at
 **$1,499.99 with 57 reviews**. Both are aluminium, both lock, and neither is worth
 buying for the fuel.
 
-<p class="buyrow"><a class="buy" href="https://www.americantrucks.com/bak-industries-bakflip-mx4-folding-tonneau-cover-s112141-silverado1500.html" rel="nofollow noopener" target="_blank">BAKFlip MX4&nbsp;&rarr;</a> <span class="buy-note">Starting at $1,299.99 · 220 reviews · checked 16 Nov 2026</span></p>
+<p class="buyrow"><a class="buy" href="https://www.americantrucks.com/bak-industries-bakflip-mx4-folding-tonneau-cover-s112141-silverado1500.html" rel="nofollow noopener" target="_blank">BAKFlip MX4&nbsp;&rarr;</a> <span class="buy-note">$1,199.99 to $1,299.99 · 220 reviews · checked 27 Nov 2026</span></p>
 
 The category itself carried **552 covers** at the last check, broken down by type and
 by which bed options they fit — see [the tonneau cover buyer's guide](cat:tonneau).
+
+### Which one to buy
+
+Not one of these is worth buying for the fuel. The margin the tests found sits inside
+the noise between two instruments on the same tank, so a cover that pays for itself in
+diesel is a story, not a measurement. Decide on the bed instead:
+
+- **You haul tools and want them out of sight, cheaply:** the Proven Ground Locking
+  Roll-Up at **$189.99**. It rolls flat at the bulkhead, which leaves the most usable
+  bed of any type here, and it is the volume seller in its tier.
+- **You want a rigid barrier and the most owner feedback:** the Proven Ground Low
+  Profile Hard Tri-Fold at **$509.99 to $649.99** depending on bed length, with 318
+  reviews — the most-reviewed cover in the category.
+- **You want it to look like it came from the factory and you keep the truck:** the
+  BAKFlip MX4 from **$1,199.99**. Aluminium, locks, sits flush. This is a resale and
+  appearance purchase, not a mileage one.
+- **You want the fuel number:** spend nothing, and check your tire pressures. That is
+  the honest ranking of these options for that goal.
+
+### What we could not verify
+
+**No fuel saving is claimed on this page, and none was measured.** Every mileage
+figure here is transcribed from a published test or a video transcript, with the
+vehicle, route and speed recorded in the sources. We did not run a controlled test of
+our own on a Silverado, and the tests that were run disagree with each other and with
+their own dash computers.
+
+**The aerodynamic papers are scale-model work from 1988.** They support the direction
+of the effect, not a miles-per-gallon number for a 2019–2026 truck, and this page does
+not convert them into one.
+
+**Prices and review counts move.** The figures above were read on 28 November 2026 and
+several of these covers were on a temporary sale that day. The list prices move far
+less than the sale prices do, which is why both are shown where they differ.
 
 ### Frequently asked questions
 
@@ -264,7 +299,7 @@ reduction from each device individually, 30% lift reduction from the bed cover, 
 
 Prices, review counts and fitment read from the live
 [AmericanTrucks 2019–2026 Silverado 1500 tonneau listing](https://www.americantrucks.com/silverado-bed-covers-tonneau-covers-2019.html)
-on 16 November 2026.
+on 16 November 2026 and re-checked on 28 November 2026.
 
 ---
 
@@ -364,16 +399,17 @@ Daily Motor는 2022 매버릭 XLT 2.0L 에코부스트로 60마일 구간을 돌
 
 ### 어떤 커버를 얼마에
 
-2019–2026 실버라도 1500 기준, 2026년 11월 16일 확인한 가격입니다.
+2019–2026 실버라도 1500 기준, 2026년 11월 28일 확인한 가격입니다.
 
 **소프트 롤업 $189.99~$274.99.** 프로븐 그라운드 록킹 롤업 **$189.99, 리뷰 136개**가 이
 가격대의 주력이고, 배리케이드 소프트 롤업은 **$274.99, 리뷰 71개**입니다. 비닐 프레임
 구조로 비는 막고, 열었을 때 가장 납작하게 눕습니다.
 
-**하드 트라이폴드 약 $509.99.** 프로븐 그라운드 로우 프로파일 하드 트라이폴드는
-**$629.99에서 $509.99, 리뷰 317개**로 카테고리 최다 리뷰입니다. 보안 장벽이 되는 지점입니다.
+**하드 트라이폴드 $509.99~$649.99.** 프로븐 그라운드 로우 프로파일 하드 트라이폴드는
+**베드 길이에 따라 $509.99에서 $649.99, 리뷰 318개**로 카테고리 최다 리뷰입니다. 보안
+장벽이 되는 지점입니다.
 
-**하드 롤업 $1,299.99부터.** BAK플립 MX4 **$1,299.99부터, 리뷰 220개**, 위 타코마 테스트에
+**하드 롤업 $1,199.99부터.** BAK플립 MX4 **$1,199.99부터, 리뷰 220개**, 위 타코마 테스트에
 쓰인 BAK 리볼버 X4S가 **$1,499.99부터, 리뷰 57개**입니다. 둘 다 알루미늄이고 잠기지만,
 연비 때문에 살 물건은 아닙니다.
 
@@ -499,15 +535,16 @@ consumo deja de importar.
 ### Qué cubierta y a qué precio
 
 Precios y reseñas leídos en los listados de AmericanTrucks para Silverado 1500 2019–2026
-el **16 de noviembre de 2026**.
+el **28 de noviembre de 2026**.
 
 **Enrollable blanda, 189,99–274,99 dólares.** La Proven Ground Locking Roll-Up cuesta
 **189,99 dólares con 136 reseñas**; la Barricade Soft Roll Up, **274,99 con 71 reseñas**.
 
-**Tríptico rígido, unos 509,99 dólares.** La Proven Ground Low Profile Hard Tri-Fold está
-en **509,99 desde 629,99, con 317 reseñas**, la más reseñada de la categoría.
+**Tríptico rígido, 509,99–649,99 dólares.** La Proven Ground Low Profile Hard Tri-Fold
+está en **509,99 a 649,99 según la longitud de la caja, con 318 reseñas**, la más
+reseñada de la categoría.
 
-**Enrollable rígida, desde 1.299,99 dólares.** La BAKFlip MX4 desde **1.299,99 con 220
+**Enrollable rígida, desde 1.199,99 dólares.** La BAKFlip MX4 desde **1.199,99 con 220
 reseñas**; la BAK Revolver X4S desde **1.499,99 con 57 reseñas**. Ninguna merece comprarse
 por el consumo.
 

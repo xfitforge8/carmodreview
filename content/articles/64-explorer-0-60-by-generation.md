@@ -179,6 +179,60 @@ paper is **1.0 second**. On a Focus it was **3.9**.
 Which is the real lesson from thirty numbers: a badge is a naming decision, not a
 specification.
 
+### Which year to buy
+
+For acceleration specifically, the record gives an unusually clean answer:
+
+- **The best value in the whole set is 2013–2016 with the 3.5 EcoBoost.** The Sport
+  AWD lands at **5.9** and **5.8** — within a few tenths of the 2025 ST at 5.1 —
+  and those are the years where the badge finally meant hardware. Pay for the
+  engine, not the year.
+- **If you are shopping 2016, the engine decides everything.** That year spans
+  **5.8 to 9.2**, a **3.4-second** gap inside one model year, and the 2.0T at 9.2 is
+  slower than a **1999** XLT at 8.3. Ask which engine is fitted before any other
+  question.
+- **Do not pay an ST premium expecting four seconds.** On this record the ST is
+  worth about **1.0 second** over the ST-Line. On the Focus the equivalent badge gap
+  was **3.9 seconds** — the same word on two different cars means two different
+  things.
+- **If you want the quickest thing here:** it is the 2025 ST at **5.1**. That is real,
+  but it is 0.8 seconds ahead of a nine-year-old Sport, and it is the most expensive
+  way on this list to buy acceleration.
+
+### What we could not verify
+
+**No Explorer was timed for this article.** Every figure is transcribed from the
+zero-to-60 index cited in the sources; this is a record of published instrumented
+tests, not our own measurement, and it is a compilation of different testers on
+different days.
+
+**Engine attribution before 1996 is inference.** The index gives trim names, not
+displacements, for the early entries. The article says where the V8 correlation is an
+inference and does not dress it as documented fact.
+
+**Same-year spread means a single number cannot describe a model year.** Where a year
+has several entries this page reports all of them; the 2016 case is the clearest
+example, and any used-car listing should be read against the engine, not the year.
+
+## Sources
+
+Every figure is a reading of one published compilation, not a measurement. Times are as
+Zero To 60 Times lists them on 21 November 2026, including that site's own caveat that
+its data is gathered from numerous sources rather than produced by a single test
+programme.
+
+- **Zero To 60 Times**, `zeroto60times.com/vehicle-make/ford-0-60-mph-times/`, the Ford
+  make page carrying the Explorer rows. Read 21 November 2026; the entry used for the
+  opening figures was re-read on 28 November 2026 and matched — 1991 Eddie Bauer 4X4 at
+  10.8 seconds and 2025 ST at 5.1.
+
+**The index does not give engine displacement for the older entries**, which is why the
+article attributes changes to model years and to rows rather than to engines where the
+page is silent. The 1996 jump from 10.9 to 8.8 is in the data; the reason for it is not.
+
+**No figure here was re-tested.** Where a year appears once, the article describes one
+measurement; where it appears several times, the spread is reported as a spread.
+
 ## KR
 
 **공장 출고 기준 익스플로러 0-60 데이터 30개, 1991년부터 2025년까지. 핵심은

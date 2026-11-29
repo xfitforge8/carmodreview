@@ -78,7 +78,7 @@ Prices and review counts read off each listing on 11 November 2026.
     <div><dt>Type</dt><dd>Lower strut spacer, billet</dd></div>
     <div><dt>Stock</dt><dd>In stock</dd></div>
   </dl>
-  <p class="buyrow"><a class="buy" href="https://www.americantrucks.com/motofab-silverado1500-150-inch-front-leveling-kit-ch-15lm-19.html" rel="nofollow noopener" target="_blank">See the MotoFab kit&nbsp;&rarr;</a> <span class="buy-note">$36.99, 84 reviews, checked 11 Nov 2026</span></p>
+  <p class="buyrow"><a class="buy" href="https://www.americantrucks.com/motofab-silverado1500-150-inch-front-leveling-kit-ch-15lm-19.html" rel="nofollow noopener" target="_blank">See the MotoFab kit&nbsp;&rarr;</a> <span class="buy-note">$36.99, 84 reviews, checked 27 Nov 2026</span></p>
 </div>
 
 <div class="pick">
@@ -99,7 +99,7 @@ Prices and review counts read off each listing on 11 November 2026.
     <div><dt>Type</dt><dd>Upper strut spacer, billet</dd></div>
     <div><dt>Stock</dt><dd>In stock</dd></div>
   </dl>
-  <p class="buyrow"><a class="buy" href="https://www.americantrucks.com/readylift-silverado1500-150-inch-front-leveling-kit-66-39150.html" rel="nofollow noopener" target="_blank">See the ReadyLIFT 1.5-inch kit&nbsp;&rarr;</a> <span class="buy-note">$149.95, 17 reviews, checked 11 Nov 2026</span></p>
+  <p class="buyrow"><a class="buy" href="https://www.americantrucks.com/readylift-silverado1500-150-inch-front-leveling-kit-66-39150.html" rel="nofollow noopener" target="_blank">See the ReadyLIFT 1.5-inch kit&nbsp;&rarr;</a> <span class="buy-note">$149.95, 17 reviews, checked 27 Nov 2026</span></p>
 </div>
 
 <div class="pick">
@@ -124,7 +124,7 @@ Prices and review counts read off each listing on 11 November 2026.
     <div><dt>Type</dt><dd>Preloaded strut, spring and damper included</dd></div>
     <div><dt>Stock</dt><dd>In stock</dd></div>
   </dl>
-  <p class="buyrow"><a class="buy" href="https://www.americantrucks.com/rough-country-silverado1500-2-inch-strut-leveling-kit-501065.html" rel="nofollow noopener" target="_blank">See the Rough Country strut kit&nbsp;&rarr;</a> <span class="buy-note">$349.95, 14 reviews, checked 11 Nov 2026</span></p>
+  <p class="buyrow"><a class="buy" href="https://www.americantrucks.com/rough-country-silverado1500-2-inch-strut-leveling-kit-501065.html" rel="nofollow noopener" target="_blank">See the Rough Country strut kit&nbsp;&rarr;</a> <span class="buy-note">$349.95, 14 reviews, checked 27 Nov 2026</span></p>
 </div>
 
 <div class="pick">
@@ -152,7 +152,7 @@ Prices and review counts read off each listing on 11 November 2026.
     <div><dt>Type</dt><dd>Top and bottom spacers with tubular upper control arms</dd></div>
     <div><dt>Stock</dt><dd>In stock</dd></div>
   </dl>
-  <p class="buyrow"><a class="buy" href="https://www.americantrucks.com/readylift-silverado1500-175-inch-front-leveling-kit-tubular-control-arms-66-3921.html" rel="nofollow noopener" target="_blank">See the ReadyLIFT kit with UCAs&nbsp;&rarr;</a> <span class="buy-note">$529.95, 50 reviews, checked 11 Nov 2026</span></p>
+  <p class="buyrow"><a class="buy" href="https://www.americantrucks.com/readylift-silverado1500-175-inch-front-leveling-kit-tubular-control-arms-66-3921.html" rel="nofollow noopener" target="_blank">See the ReadyLIFT kit with UCAs&nbsp;&rarr;</a> <span class="buy-note">$529.95, 50 reviews, checked 27 Nov 2026</span></p>
 </div>
 
 ### Which one to buy
@@ -166,7 +166,28 @@ above it they are the part that keeps the front end serviceable.
 
 ---
 
-### Frequently asked questions
+### What we could not verify
+
+**No kit was fitted and no alignment was measured.** The advice to measure your
+actual rake before buying is the recommendation precisely because this page cannot
+tell you what your truck needs.
+
+**No per-part review counts.** The ratings discussed here sit in brand-level pools,
+so they describe the brand rather than the specific kit.
+
+**No published geometry numbers** — no caster or camber change is quoted for any
+kit here, because the listings do not publish one and this page does not invent it.
+
+**No torque specification** for the strut or UCA fasteners, and none is published
+on any listing read.
+
+**No warranty outcome is established.** The Magnuson-Moss discussion describes how
+the burden works, not what a given manufacturer will do.
+
+Listing detail was read on 11 November 2026 and prices were re-checked on
+27 November 2026; nothing was re-read for this section.
+
+### Frequently asked questions### Frequently asked questions
 
 **Do I need an alignment after a leveling kit?**
 
@@ -179,4 +200,15 @@ A spacer on its own generally does not, but a front-end failure after a suspensi
 modification will get looked at. In the US the Magnuson-Moss Warranty Act puts the
 burden on the manufacturer to show the modification caused the failure. Keep the
 receipts.
+
+## Sources
+
+Figures in this guide are sourced as follows. Where a number is ours rather than a source's, the block below says so.
+
+Prices, ratings, review counts and the spec fields quoted above were read from the 4 americantrucks.com product listings linked in this guide, each on the date stamped beside it — most recently 27 November 2026. A listing can change price or stock without notice, so treat the figures here as a snapshot of that day rather than a standing offer.
+
+- MotoFab kit — $36.99, read 27 November 2026: <https://www.americantrucks.com/motofab-silverado1500-150-inch-front-leveling-kit-ch-15lm-19.html>
+- ReadyLIFT 1.5-inch kit — $149.95, read 27 November 2026: <https://www.americantrucks.com/readylift-silverado1500-150-inch-front-leveling-kit-66-39150.html>
+- Rough Country strut kit — $349.95, read 27 November 2026: <https://www.americantrucks.com/rough-country-silverado1500-2-inch-strut-leveling-kit-501065.html>
+- ReadyLIFT kit with UCAs — $529.95, read 27 November 2026: <https://www.americantrucks.com/readylift-silverado1500-175-inch-front-leveling-kit-tubular-control-arms-66-3921.html>
 

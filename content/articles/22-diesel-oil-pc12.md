@@ -135,6 +135,38 @@ This matters because both are "PC-12" in conversation, and a counter person or a
 forum post saying "the new diesel oil" is not telling you which of the two you are
 holding. Read the mark, not the marketing copy.
 
+### Which oil to buy
+
+The practical answer today is shorter than the article, and it will change on
+1 January 2027.
+
+- **Right now: the spec your owner's manual names, whatever is on the shelf.**
+  PC-12 oils are not on shelves yet. Licensing begins **January 1, 2027**, the same
+  date the EPA 2027 standards take effect, and the previous category does not
+  disappear that day. If you are mid oil change, nothing here changes your
+  purchase.
+
+- **From 2027, if you own a diesel pickup: CL-4, new truck or old.** That is the
+  category for pickups. It holds its film under the heat and load a turbo-diesel
+  pickup puts on it, and it is what the viscosity profile is built for. Age does not
+  change this — CL-4 is the pickup answer whether the truck is a 2027 or a 2008.
+
+- **FB-4 is not the budget or legacy option, and that is the mistake to avoid.**
+  It is an ultra-low-viscosity oil, which is a feature in a modern heavy-duty truck
+  engineered around it and a liability in an engine whose oil pump, bearings and
+  clearances were not. Putting FB-4 in a Cummins that expects CL-4 gives you a
+  thinner film than the engine was designed for, and "backward compatible" does not
+  cover that — the claim is about chemistry, not viscosity.
+
+- **What to buy this month: nothing new.** Write down the current spec your truck
+  calls for and keep buying it. The reason to read about PC-12 now is so that the
+  first time an unfamiliar mark appears on a jug you already know which of the two
+  categories you want — not so you can buy early.
+
+- **What not to buy on: a counter person's or a forum post's phrase "the new diesel
+  oil."** Both categories are called PC-12 in conversation. Read the FB-4 or CL-4
+  mark on the container, not the marketing copy.
+
 ### What we could not verify
 
 We have not seen these oils, tested them, or run them in anything. No independent
@@ -154,3 +186,20 @@ Lubricants on The Diesel Podcast; API PC-12 category documentation and the CL-4 
 FB-4 certification marks as described in publicly available Mobil, Chevron,
 Phillips 66 and Lubrizol specification summaries, checked November 14, 2026.*
 
+## Sources
+
+- **The Drive**, "New Diesel Engine Oil Blends Are Designed to Keep DPFs From Clogging So
+  Darn Much," reporting comments from **Shawn Whitacre**, principal engineer at Chevron
+  Lubricants, on The Diesel Podcast.
+- **API PC-12 category documentation** and the **CL-4 / FB-4** certification marks, as
+  described in publicly available Mobil, Chevron, Phillips 66 and Lubrizol specification
+  summaries. Checked **14 November 2026**.
+
+**None of these oils has been seen, tested, or run in anything by us**, and no independent
+wear or DPF-loading study was found. The Chevron formulation details — synthetic
+dispersants and non-metallic anti-wear agents in the Delo 600 family — are the
+manufacturer's engineer describing his own product on a podcast.
+
+**Pricing, container sizes and which brands will have CL-4 on a shelf on day one are all
+unknown.** The article says so rather than guessing, and it does not advise buying anything
+before the 1 January 2027 licensing date.

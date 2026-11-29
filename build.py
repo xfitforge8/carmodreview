@@ -49,6 +49,10 @@ STATIC_SOURCES = {
     'about.html': ['content/about-us.md'],
     'methodology.html': ['_prev_docs/methodology.html'],
     'data.html': ['content/reviews'],
+    # The archive is generated from the article frontmatter, so its honest
+    # lastmod is the newest guide it lists -- build_sitemap overrides this below
+    # rather than letting the article directory's commit date stand.
+    'archive.html': [],
     'contact.html': ['content/site.json'],
     'legal/privacy-policy.html': ['content/legal/privacy-policy.md'],
     'legal/terms-of-service.html': ['content/legal/terms-of-service.md'],
@@ -464,9 +468,53 @@ RETIRED_LANGS = [('kr', '/kr'), ('es', '/es')]
 # Engine guide and dropping the six real Tuning articles off the index. Removing
 # the entry fixes the hub, the nav and the homepage in one go.
 #
+# Two pages that predate this generator and are carried across by
+# build_legacy_pages: the hand-written F-150 5.0L intake guide and the
+# cold-air-intakes hub above it. They are not articles, so nothing here parses
+# them, which means nothing here lists them either -- and until this list
+# existed they were reachable only from the sitemap.
+#
+# That was a regression introduced by moving the full guide list off the
+# homepage. The old homepage appended these two under its Engine heading; the
+# card rewrite dropped that block and a comment claimed they were "reached from
+# the Engine hub and the archive". Neither was true: /archive.html builds from
+# index_entries, which holds parsed articles only, and /engine/ lists the parsed
+# Engine articles only. So both legacy URLs went to zero inbound internal links
+# while staying in the sitemap and staying indexable -- the exact shape of
+# "Discovered - currently not indexed" this file warns about elsewhere.
+#
+# Filed on the Engine hub, which is the section they belong to and the page a
+# reader looking for intake material already opens.
+LEGACY_LINKS = {
+    'engine': [
+        ('cold-air-intakes/index.html', 'All cold air intake guides',
+         'Intake hub &middot; fitment, price and CARB status'),
+        ('cold-air-intakes/best-cold-air-intake-f150-50l.html',
+         'Best cold air intake for a 5.0L F-150',
+         'F-150 5.0L buying guide'),
+    ],
+}
+
 # Kept as a mapping because the pattern is still right for a category that has
 # guides but has not earned a hub yet: add it back the day that is true.
 HUBLESS = {}
+
+# Every published guide's slug mapped to its built path, filled in by build()
+# before any page is rendered, so prose can link to a specific article with
+# `article:<slug>`.
+#
+# Without it, prose had no way to link to a particular guide: resolve_links only
+# understood `cat:<hub>` and `page:<static>`, so an author wanting to point at one
+# article either wrote a category link instead (imprecise) or a bare relative
+# path. A bare relative path is the trap this exists to close -- articles are
+# built one directory deep, so `tonneau-cover-mpg-test.html` is correct from
+# /tonneau/ and a 404 from /engine/, and nothing in the pipeline would say so.
+# Resolved here, relative to whatever page is being rendered, once.
+#
+# Populated from parsed articles only, so a link to a draft does not resolve --
+# which is right, since the draft has no page to land on.
+ARTICLE_PATH = {}
+
 
 # Vehicle types that have earned a page this build, as {slug: guide count},
 # filled in by build() before any page is rendered. The sidebar and the homepage
@@ -608,6 +656,7 @@ def hub_title_desc(catslug, name):
 
 UI = {
     'en': dict(all_posts='All posts', how='How we pick', home='Home',
+               archive='All guides',
                published='Published', updated='Updated', minread='min read', verified='What we could not verify',
                nav_cats='Categories', on='on',
                key_label='The short answer', fun_label='The detail worth repeating',
@@ -616,6 +665,7 @@ UI = {
                foot_tag=('car parts coverage that states its sources and says when it '
                          "doesn't know.")),
     'kr': dict(all_posts='모든 글', how='선정 기준', home='홈',
+               archive='모든 가이드',
                published='발행일', updated='수정', minread='분 소요', verified='확인하지 못한 것',
                nav_cats='카테고리', on='',
                key_label='한 줄 답', fun_label='기억할 만한 디테일',
@@ -623,6 +673,7 @@ UI = {
                terms='이용약관',
                foot_tag='출처를 밝히고, 모르는 것은 모른다고 말하는 자동차 부품 정보.'),
     'es': dict(all_posts='Todas las guías', how='Cómo elegimos', home='Inicio',
+               archive='Todas las guías',
                published='Publicado', updated='Actualizado', minread='min de lectura', verified='Lo que no pudimos verificar',
                nav_cats='Categorías', on='',
                key_label='La respuesta corta', fun_label='El detalle que vale repetir',
@@ -742,13 +793,21 @@ def extract_unverified(md_text):
 def resolve_links(html_text, rel=''):
     """Rewrite internal placeholder links written in markdown.
 
-    `cat:<slug>`  -> the category hub for the current language
-    `page:<path>` -> a static page (legal, about, contact, methodology)
+    `cat:<slug>`     -> the category hub for the current language
+    `page:<path>`    -> a static page (legal, about, contact, methodology)
+    `article:<slug>` -> one specific guide, in whatever directory it was built
 
     A category with no hub of its own is redirected to the article that covers
     it, so we never emit a link to a page that does not exist. A few pages are
     emitted under a different filename than the content file (about-us.md becomes
     about.html), so those are mapped explicitly.
+
+    `article:` exists because guides cross-reference each other constantly and
+    the target is one directory deep. A bare relative path only happens to work
+    when source and target share a category, and nothing in the pipeline fails
+    when they do not -- the link just goes to a 404 on a published page. An
+    unknown slug is left as written rather than rewritten to a guess, so a typo
+    shows up as itself when the link checker runs instead of being papered over.
     """
     page_alias = {'about-us': 'about'}
 
@@ -762,8 +821,15 @@ def resolve_links(html_text, rel=''):
         path = m.group(1)
         return f'href="{rel}{page_alias.get(path, path)}.html"'
 
+    def art_sub(m):
+        slug = m.group(1).strip('/')
+        if slug in ARTICLE_PATH:
+            return f'href="{rel}{ARTICLE_PATH[slug]}"'
+        return m.group(0)
+
     html_text = re.sub(r'href="cat:([a-z0-9-]+)"', cat_sub, html_text)
     html_text = re.sub(r'href="page:([a-z0-9/.-]+)"', page_sub, html_text)
+    html_text = re.sub(r'href="article:([a-z0-9/.-]+)"', art_sub, html_text)
     return html_text
 
 
@@ -1039,7 +1105,7 @@ PAGE = """<!DOCTYPE html>
     </div>
     <div class="masthead-right">
       <nav class="nav">
-        <a href="{rel}index.html">{all_posts}</a>
+        <a href="{rel}index.html">{all_posts}</a>{archive_nav}
         <a href="{rel}methodology.html">{how}</a>
         <a href="{rel}contact.html">{contact}</a>
       </nav>
@@ -1620,6 +1686,11 @@ def render_page(*, lang, title, desc, canonical, body_html, rel, jsonld='',
         cssv=css_version(), iconv=icon_version(), foot_social=foot_social_html('    '),
         analytics=('\n' + analytics_tag()) if analytics_tag() else '',
         tagline=TAGLINE[lang], all_posts=ui['all_posts'], how=ui['how'],
+        # Only English is a live language, so a link to archive.html would 404
+        # from /kr/ and /es/. Empty string, not a broken href.
+        archive=ui['archive'],
+        archive_nav=(f'\n        <a href="{rel}archive.html">{ui["archive"]}</a>'
+                     if lang == 'en' else ''),
         search=ui['search'], search_label=ui['search_label'], by=ui['by'], contact=ui['contact'],
         about=ui['about'],
         privacy=ui['privacy'], terms=ui['terms'], foot_tag=ui['foot_tag'],
@@ -1806,6 +1877,31 @@ def build():
                          path=os.path.join(SRC, 'articles', fn)))
 
     print(f'  parsed {len(arts)} articles')
+    # Fill the slug -> path map before anything renders. It is used by
+    # resolve_links, and pages render inside the loop further down, so doing this
+    # in that loop would leave every page written before an article's own turn
+    # with an incomplete map -- a link would silently not resolve.
+    for a in arts:
+        m = a['meta']
+        cslug = CATEGORIES.get(m.get('category', 'Engine'),
+                               ('engine',))[0]
+        ARTICLE_PATH[m.get('slug') or slugify(a['file'])] = \
+            f'{cslug}/{m.get("slug") or slugify(a["file"])}.html'
+
+    # Every `article:` placeholder has to name a guide that is actually built.
+    # A misspelled slug is left as written by resolve_links, so without this it
+    # ships as <a href="article:typo"> -- a dead link that no browser, and no
+    # link checker that follows rendered hrefs, would flag as broken, because it
+    # looks like a custom scheme rather than a URL. Reported before rendering so
+    # it cannot be missed in the tail of a long build log.
+    unresolved = set()
+    for a in arts:
+        for body in a['langs'].values():
+            for slug in re.findall(r'\]\(article:([a-z0-9/.-]+)\)', body):
+                if slug.strip('/') not in ARTICLE_PATH:
+                    unresolved.add((a['file'], slug))
+    for fn, slug in sorted(unresolved):
+        print(f'    ! {fn}: article:{slug} names no built guide')
     for a in arts:
         # Only the built languages are checked. The content files still carry
         # their KR and ES sections; reporting those as missing would cry wolf on
@@ -1967,6 +2063,17 @@ def build():
     if n_prod:
         print(f'  product photos: {n_prod}')
 
+    # 3:2 card thumbnails for the homepage and the archive, one per guide.
+    #
+    # Both of those pages put a photograph beside every entry, so they are the
+    # only two pages where a full-size photo multiplies. Written from the
+    # already-published 1200px file rather than from content/, so the crop is
+    # applied to exactly the bytes a reader would otherwise download and the
+    # two copies can never drift apart.
+    n_card = publish_card_thumbs(arts)
+    if n_card:
+        print(f'  card thumbnails: {n_card}')
+
     index_entries = []
     feed_items = []
     search_items = []
@@ -2025,14 +2132,18 @@ def build():
             # the site name is appended by the template, so budget for it here
             page_title = (seo_title if len(seo_title) + 18 > 60
                           else f'{seo_title} | Car Mod Review')
+            body_md = re.sub(r'^#[^\n]*\n', '', raw, count=1).lstrip()
+            pre_md = extract_preamble(body_md)
+            # The dek must be computed before seo_desc falls back to it: lining
+            # the two up the other way round leaves `dek` holding the previous
+            # article's opening, so a page with no written description silently
+            # ships another page's meta description.
+            dek = re.sub(r'\s+', ' ', re.sub(r'[#*_>`]', '', pre_md))[:300].strip()
             # the dek is the opening prose trimmed mid-sentence, which makes a
             # 300-character meta description. Use the written one when present.
             seo_desc = ((meta.get('seo_desc') or {}).get(code)
                         or (meta.get('seo_desc') or {}).get('en') or dek or title)
             seo_desc = re.sub(r'\s+', ' ', str(seo_desc)).strip()
-            body_md = re.sub(r'^#[^\n]*\n', '', raw, count=1).lstrip()
-            pre_md = extract_preamble(body_md)
-            dek = re.sub(r'\s+', ' ', re.sub(r'[#*_>`]', '', pre_md))[:300].strip()
             unver = extract_unverified(body_md)
             words = len(re.findall(r'\w+', body_md))
             mins = max(1, round(words / 220))
@@ -2123,6 +2234,7 @@ def build():
     print(f'  wrote {len(arts)} articles x {len(LANGS)} langs')
 
     build_static_pages(index_entries, sidebar_entries, arts)
+    build_archive_page(index_entries, sidebar_entries)
     build_category_pages(arts, sidebar_entries)
     build_vehicle_pages(arts, sidebar_entries)
     build_legacy_pages(sidebar_entries)
@@ -2810,6 +2922,58 @@ def hub_product_photo(slugs, rel):
     return ''
 
 
+def publish_card_thumbs(arts):
+    """Write a 3:2 card thumbnail per guide under docs/img/cards/. Returns count.
+
+    Built from docs/img/photos (the published 1200px file), not from content/,
+    so the card and the article hero are always the same photograph and there is
+    no second decode of the originals. A guide with no photography gets no card
+    image; the card then renders as text only rather than borrowing a stock
+    picture, which is the same rule the article bodies follow.
+    """
+    n = 0
+    for a in arts:
+        slug = a['meta'].get('slug') or slugify(a['file'])
+        shots = photos.find_photos(PHOTO_ROOT, slug)
+        if not shots:
+            continue
+        src = os.path.join(OUT, 'img', 'photos',
+                           os.path.relpath(shots[0], PHOTO_ROOT))
+        dst = os.path.join(OUT, 'img', 'cards', slug,
+                           os.path.splitext(os.path.basename(src))[0] + '.jpg')
+        if photos.card_thumb(src, dst):
+            n += 1
+    return n
+
+
+def card_thumb_url(slug, rel):
+    """Public URL of a guide's card image, or '' when it has none.
+
+    Checked against the published tree rather than assumed: a guide whose
+    photograph failed to copy must lose its card image, not ship a broken <img>.
+
+    Falls back to the guide's own product photograph. Six of the newest guides
+    have no body photography -- the 0-60 comparisons are about published figures
+    rather than about a car someone photographed, and the Silverado headers
+    guide is about a listing -- and without this the three sections they lead
+    would open with a hole where every other card has a picture. The product
+    shots are real photographs of the exact part each guide recommends, which is
+    the same standard the homepage rail and the category hubs already hold to,
+    and the card crops them to 3:2 with object-fit: cover.
+    """
+    d = os.path.join(OUT, 'img', 'cards', slug)
+    if os.path.isdir(d):
+        for f in sorted(os.listdir(d)):
+            if f.lower().endswith('.jpg'):
+                return f'{rel}img/cards/{slug}/{f}'
+    p = os.path.join(OUT, 'img', 'products', slug)
+    if os.path.isdir(p):
+        for f in sorted(os.listdir(p)):
+            if f.lower().endswith(('.webp', '.jpg', '.jpeg', '.png')):
+                return f'{rel}img/products/{slug}/{f}'
+    return ''
+
+
 def homepage_strip_html(index_entries, rel, limit=8):
     """A rail of real product photographs across the top of the homepage.
 
@@ -2878,51 +3042,128 @@ def homepage_strip_html(index_entries, rel, limit=8):
             '  </section>\n')
 
 
-def category_thumb_html(catslug, rel):
-    """One lead photograph for a category heading on the homepage index.
+def category_sections():
+    """(catslug, en label) in declaration order, one per directory.
 
-    The hub pages already carry a figure under their own H1, and this puts the
-    same photograph under the same category heading in the homepage index, so a
-    reader scanning the list sees the parts rather than eight lines of text.
-
-    It reuses category_photo() -- the identical image the hub picks -- so the
-    homepage and the hub a click away from it never disagree about what a
-    category looks like, and no second copy of the file is stored.
-
-    Two categories fall back to a listing shot by way of hub_product_photo():
-    tonneau (its article photographs four specific covers, not a car) and
-    anything else whose guides carry no body photography. That keeps the promise
-    the homepage makes elsewhere -- every picture is a real component, not a
-    stock truck -- rather than leaving a heading bare.
+    Two names in CATEGORIES can share one slug: Engine and Drivetrain both write
+    to /engine/, and build_category_pages merges them so one slug gets one hub.
+    This iterator exists because the homepage and the archive key their groups
+    by slug themselves, and iterating CATEGORIES.values() directly therefore
+    rendered the whole Engine group twice -- once as "Engine & Intake", once as
+    "Drivetrain" -- which put 32 duplicate cards on the archive page. The label
+    is the first-declared one, the same rule the hub uses for its own name, so
+    the homepage, the archive and the hub cannot disagree about what /engine/ is
+    called.
     """
-    fig = category_photo(catslug, 'en', rel, PHOTO_ROOT, caption=False)
-    if fig:
-        # The hub figure carries .fig fig--photo, which caps height at 620px --
-        # far too tall for eight of them stacked in the index. .cat-thumb
-        # overrides that to a 220px banner (declared after .fig--photo in the
-        # stylesheet, so it wins on equal specificity).
-        #
-        # The inline aspect-ratio photo_html() writes exists to reserve the hero
-        # box before the stylesheet resolves. Here the box is a fixed 220px tall
-        # in CSS, so the ratio is not just redundant -- it describes a box that
-        # will never be drawn. Drop it rather than ship an inline style that
-        # contradicts the rule actually in force.
-        fig = re.sub(r'\s*style="aspect-ratio:[^"]*"', '', fig)
-        return fig.replace('class="fig fig--photo', 'class="fig fig--photo cat-thumb', 1)
-    # Tonneau and nothing else: its guides photograph four specific covers
-    # rather than a car, so there is no body photography to borrow. Fall back to
-    # the listing shot, exactly as the hub does.
-    prod = hub_product_photo(CATEGORY_SOURCE.get(catslug) or [], rel)
-    return prod.replace('class="pick-photo"', 'class="cat-thumb"', 1) if prod else ''
+    seen = {}
+    for catslug, en, _kr, _es in CATEGORIES.values():
+        if catslug not in seen:
+            seen[catslug] = en
+    return list(seen.items())
 
 
-def index_list_html(index_entries, code, rel):
-    """The guides index on the homepage, in the same order as the left rail.
+def _entry_title(e, code):
+    t = (e[7].get('title') or {}).get(code) or (e[7].get('title') or {}).get('en') or e[1]
+    return re.sub(r'^#+\s*', '', t).strip().strip('"')
 
-    The order comes from CATEGORIES, not from the order the article files happen to be
-    read in and not from the alphabet. A reader who sees the rail on the left and the
-    index in the middle is looking at one page; two orders for the same six categories
-    reads as a bug, because it is one.
+
+def _entry_dek(e, code):
+    d = ((e[7].get('seo_desc') or {}).get(code)
+         or (e[7].get('seo_desc') or {}).get('en') or '')
+    return re.sub(r'\s+', ' ', str(d)).strip()
+
+
+def _entry_key_fact(e, code):
+    """The guide's own key_fact, as plain text, or '' when it has none.
+
+    Used only on cards with no photograph. Six guides have no image anywhere on
+    disk -- the 0-60 comparisons are about published figures rather than about a
+    car anyone photographed -- and three of them lead their section, so the
+    newest thing in Tuning was a card with a hole where every other card has a
+    picture. The key_fact is already written for exactly this job: it is the
+    page's own one-paragraph answer, it carries its figures from the article,
+    and it is the most useful thing that could go in that space. Nothing here is
+    invented for the card.
+    """
+    k = ((e[7].get('key_fact') or {}).get(code)
+         or (e[7].get('key_fact') or {}).get('en') or '')
+    k = re.sub(r'\s+', ' ', re.sub(r'[*_`]', '', str(k))).strip()
+    return k
+
+
+def _pretty_date(raw):
+    try:
+        return datetime.datetime.strptime(str(raw), '%Y-%m-%d').strftime('%d %B %Y').lstrip('0')
+    except (ValueError, TypeError):
+        return str(raw or '')
+
+
+def guide_card_html(e, code, rel, kicker=None, size=''):
+    """One guide as a photograph, a headline and a one-line description.
+
+    Every site this one competes with for attention -- MotorTrend, Car and
+    Driver, Road & Track, Hagerty, Grassroots -- presents its index as cards
+    carrying an image, not as a column of text. The improvement is not
+    decoration: a title alone cannot tell you whether "Two 3.5-Inch Lift Kits,
+    $230 Apart" is about a Silverado or a Tacoma, and the dek can.
+
+    The picture is the guide's own lead photograph, cropped to 3:2. A guide with
+    no photography renders without an image rather than borrowing one, so the
+    grid occasionally has a text-only card; that is the honest outcome and it is
+    why the card is in a grid with align-items:start rather than a fixed height.
+    """
+    date, slug, cat, cs, cl, ck, ce, meta = e
+    title = _entry_title(e, code)
+    dek = _entry_dek(e, code)
+    thumb = card_thumb_url(slug, rel) if code == 'en' else ''
+    field = {'en': 1, 'kr': 2, 'es': 3}[code]
+    catlabel = kicker or (cl, ck, ce)[field - 1]
+    pretty = _pretty_date(str(meta.get('published') or date))
+    img = (f'\n      <div class="gcard-plate">'
+           f'<img src="{thumb}" alt="" width="{photos.CARD_EDGE}" '
+           f'height="{round(photos.CARD_EDGE * photos.CARD_RATIO_H / photos.CARD_RATIO_W)}" '
+           f'loading="lazy" decoding="async"></div>'
+           if thumb else '')
+    # With no photograph the plate is not left empty. Six guides have no image
+    # on disk at all, so the card puts the guide's own key_fact there instead --
+    # the one-paragraph answer it already publishes, figures and all. That keeps
+    # the grid even and puts something worth reading in the space rather than a
+    # grey rectangle, and it invents nothing: the text is the page's own.
+    if not thumb:
+        kf = _entry_key_fact(e, code)
+        if kf:
+            img = (f'\n      <div class="gcard-plate gcard-plate--text">'
+                   f'<p class="gcard-fact">{html.escape(kf)}</p></div>')
+    # The alt is deliberately empty: the headline next to it is the link text,
+    # and a screen reader announcing both the filename-derived alt and the title
+    # would be reading the card twice.
+    return (f'\n    <li class="gcard{size}">\n'
+            f'      <a class="gcard-link" href="{rel}{cs}/{slug}.html">'
+            f'{img}\n'
+            f'      <div class="gcard-body">'
+            f'<span class="gcard-cat">{html.escape(catlabel)}</span>'
+            f'<h4 class="gcard-title">{html.escape(title)}</h4>'
+            + (f'<p class="gcard-dek">{html.escape(dek)}</p>' if dek else '')
+            + f'<span class="gcard-meta">{html.escape(pretty)}</span>'
+            f'</div></a>\n'
+            f'    </li>\n')
+
+
+def index_list_html(index_entries, code, rel, per_cat=4):
+    """The guides index on the homepage: newest few per category, as cards.
+
+    This used to list all 89 guides as plain text under eight letterboxed
+    category banners -- 147 entries and 104 bare links in one column. Every
+    comparable site does the opposite: a photoless, sectioned index of the
+    homepage, with the full archive on its own page reachable by one link. The
+    cost of the old shape was not just looks. A reader scanning 89 identical
+    titles cannot tell an F-150 guide from a GTI guide, because the headline is
+    the only thing on the row.
+
+    What is kept: the category order (CATEGORIES, so this page and the rail
+    cannot disagree), newest-first inside each category, the same sort key the
+    sidebar and the lead block use, and a real link to every guide -- the
+    remainder now goes to archive.html instead of being dropped.
     """
     label_i = {'en': 1, 'kr': 2, 'es': 3}[code]
     by_cat = {}
@@ -2945,50 +3186,47 @@ def index_list_html(index_entries, code, rel):
                 by_cat[tdir] = [x for x in by_cat.get(tdir, []) if x is not e]
                 break
 
+    total = sum(len(v) for v in by_cat.values())
     out = [f'\n  <h2 id="guides">{UI[code]["nav_cats"]}</h2>\n']
-    for catslug, *labels in CATEGORIES.values():
+    shown = 0
+    for catslug, name in category_sections():
         items = by_cat.get(catslug)
         if not items:
             continue
         # Newest first inside each category, by the same rule the sidebar uses.
-        # Without this the list ran in article-filename order, so a new guide
-        # appeared wherever its number happened to fall rather than at the top
-        # of its section.
         items = sorted(
             items,
             key=lambda e: (str(e[7].get('published') or ''), e[0], e[1]),
             reverse=True)
-        out.append(f'  <h3><a href="{rel}{HUBLESS.get(catslug, catslug + "/")}">'
-                   f'{html.escape(labels[label_i - 1])}</a></h3>\n')
-        out.append(category_thumb_html(catslug, rel))
-        out.append('  <ul class="post-list">\n')
-        for e in items:
-            date, slug, cat, cs, cl, ck, ce, meta = e
-            t = (meta.get('title') or {}).get(code) or (meta.get('title') or {}).get('en')
-            t = re.sub(r'^#+\s*', '', t or slug).strip().strip('"')
-            out.append(f'    <li><a href="{rel}{cs}/{slug}.html">{html.escape(t)}</a>'
-                       f'<div class="meta">{date}</div></li>\n')
-        out.append('  </ul>\n')
+        hub = HUBLESS.get(catslug, catslug + '/')
+        rest = len(items) - per_cat
+        # Counted the same way the hub itself counts: its list is these guides
+        # plus any carried-forward pages filed under it (see LEGACY_LINKS), so a
+        # link promising "All 29" that lands on a page of 31 is wrong.
+        n_hub = len(items) + len(LEGACY_LINKS.get(catslug, ()))
+        more = (f'<a class="cat-more" href="{rel}{hub}">All {n_hub} '
+                f'{html.escape(name.lower())} guides</a>' if rest > 0 else '')
+        out.append(f'\n  <section class="home-cat">\n'
+                   f'    <div class="home-cat-head">'
+                   f'<h3><a href="{rel}{hub}">{html.escape(name)}</a></h3>'
+                   f'{more}</div>\n'
+                   f'    <ul class="gcards">')
+        for e in items[:per_cat]:
+            out.append(guide_card_html(e, code, rel))
+        out.append('    </ul>\n  </section>\n')
+        shown += len(items[:per_cat])
 
-    # The legacy cold-air-intakes hub predates CATEGORIES and is not in it, so
-    # the loop above never lists it. It used to hang off a two-item "Also
-    # published" block at the bottom of the page, which made it the one
-    # indexable hub reachable by a single link -- thin pickings for a crawler
-    # deciding whether the page is worth indexing. Filed here, under the Engine
-    # heading it belongs to, so it sits beside the guides on the same subject
-    # and is found by any crawler that walks the guides index.
-    if code == 'en' and os.path.exists(os.path.join(ROOT, '_prev_docs', 'cold-air-intakes', 'index.html')):
-        out.append('    <li><a href="cold-air-intakes/index.html">All cold air intake guides</a>'
-                   '<div class="meta">Intake hub &middot; fitment, price and CARB status</div></li>\n')
-        out.append('    <li><a href="cold-air-intakes/best-cold-air-intake-f150-50l.html">'
-                   'Best cold air intake for a 5.0L F-150</a>'
-                   '<div class="meta">F-150 5.0L buying guide</div></li>\n')
+    # The two carried-forward pages (see LEGACY_LINKS) are not in CATEGORIES, so
+    # the loop above never lists them. They are linked from the Engine hub and
+    # from the archive, both of which read LEGACY_LINKS, so they keep inbound
+    # links without a bespoke block here -- and this page stays a selection
+    # rather than an index, which is the whole point of the archive existing.
 
-    # The second axis, on the page most readers land on. Every guide is filed
-    # under a part category above; these are the same guides filed by what they
-    # fit, which is the question a reader who knows their car but not this site
-    # actually arrives with. Omitted entirely while no type has cleared
-    # MIN_PAGES, so the homepage never advertises an empty section.
+    # The second axis. Every guide is filed under a part category above; these
+    # are the same guides filed by what they fit, which is the question a reader
+    # who knows their car but not this site actually arrives with. Omitted
+    # entirely while no type has cleared MIN_PAGES, so the homepage never
+    # advertises an empty section.
     if code == 'en' and VEHICLE_LIVE:
         out.append('\n  <h2 id="by-vehicle">By vehicle</h2>\n  <ul class="veh-links">\n')
         for v, n in VEHICLE_LIVE.items():
@@ -2997,7 +3235,116 @@ def index_list_html(index_entries, code, rel):
             out.append(f'    <li><a href="{rel}{v}/">{html.escape(label)}</a>'
                        f'<span class="veh-n">{n} {plural}</span></li>\n')
         out.append('  </ul>\n')
+
+    # One obvious way to the rest. The archive lists every guide in the same
+    # order, so a crawler still reaches all 89 from the homepage by one hop and
+    # a reader who wants the full list knows where it is.
+    if shown < total:
+        archive = {'en': 'archive.html', 'kr': '', 'es': ''}[code]
+        if archive:
+            # The same number the archive page puts in its own heading. They
+            # list the same rows, so two different totals here and there would
+            # be a contradiction a reader can see on two clicks.
+            n_all = total + sum(len(v) for v in LEGACY_LINKS.values())
+            out.append(f'\n  <p class="home-archive-link"><a href="{rel}{archive}">'
+                       f'All {n_all} guides, in one list &rarr;</a></p>\n')
     return ''.join(out)
+
+
+def build_archive_page(index_entries, sidebar_entries=None):
+    """Every published guide, sectioned by category, as cards.
+
+    The homepage used to be this page. Splitting the two lets the homepage do
+    what a homepage is for -- show what is new and what the site covers -- while
+    keeping a single crawlable list of every guide exactly one click away. Same
+    order and same data as before, so no URL, title or grouping changes; the
+    list simply has a page of its own now, which is how Car and Driver, Road &
+    Track and Grassroots all organise it.
+    """
+    code = 'en'
+    rel = ''
+    label_i = 1
+    by_cat = {}
+    for e in index_entries:
+        by_cat.setdefault(e[3], []).append(e)
+
+    total = sum(len(v) for v in by_cat.values())
+    # The carried-forward pages count toward the total because they are pages
+    # this index lists. A page headed "All 89 Guides" that then lists 91 is the
+    # kind of small lie that makes a reader distrust the figures in the guides.
+    total += sum(len(v) for v in LEGACY_LINKS.values())
+    parts = ['  <div class="kicker">Car Mod Review</div>\n'
+             f'  <h1>All {total} Guides</h1>\n'
+             '  <p class="dek">Every published guide, newest first inside each '
+             'category. Each one is built from published specifications with the '
+             'source named on the page.</p>\n']
+
+    # A jump list first: 89 guides is long enough that a reader arriving with a
+    # subject in mind should not have to scroll to find their section.
+    parts.append('  <ul class="archive-jump">\n')
+    for catslug, name in category_sections():
+        if not by_cat.get(catslug):
+            continue
+        n = len(by_cat[catslug]) + len(LEGACY_LINKS.get(catslug, ()))
+        parts.append(f'    <li><a href="#cat-{catslug}">{html.escape(name)}'
+                     f'<span class="jump-n">{n}</span></a></li>\n')
+    parts.append('  </ul>\n')
+
+    for catslug, name in category_sections():
+        items = by_cat.get(catslug)
+        if not items:
+            continue
+        items = sorted(items,
+                       key=lambda e: (str(e[7].get('published') or ''), e[0], e[1]),
+                       reverse=True)
+        hub = HUBLESS.get(catslug, catslug + '/')
+        # The carried-forward pages that belong to this section. This page is
+        # the site's whole promise -- every guide in one list -- so a section
+        # that omits two real, indexable pages is worse here than anywhere
+        # else. See LEGACY_LINKS.
+        n_legacy = len(LEGACY_LINKS.get(catslug, ()))
+        parts.append(f'\n  <section class="home-cat" id="cat-{catslug}">\n'
+                     f'    <div class="home-cat-head">'
+                     f'<h2><a href="{hub}">{html.escape(name)}</a></h2>'
+                     f'<a class="cat-more" href="{hub}">{len(items) + n_legacy} '
+                     f'{"guide" if len(items) + n_legacy == 1 else "guides"} in this '
+                     f'section &rarr;</a></div>\n'
+                     f'    <ul class="gcards">')
+        for e in items:
+            parts.append(guide_card_html(e, code, rel))
+        for _href, _t, _d in LEGACY_LINKS.get(catslug, ()):
+            parts.append(f'\n    <li class="gcard">\n'
+                         f'      <a class="gcard-link" href="{_href}">'
+                         f'\n      <div class="gcard-body">'
+                         f'<span class="gcard-cat">{html.escape(name)}</span>'
+                         f'<h4 class="gcard-title">{html.escape(_t)}</h4>'
+                         f'<span class="gcard-meta">{_d}</span>'
+                         f'</div></a>\n    </li>\n')
+        parts.append('    </ul>\n  </section>\n')
+
+    body = ''.join(parts)
+    canon = f'{DOMAIN}/archive.html'
+    jsonld = breadcrumb_jsonld([('Home', f'{DOMAIN}/'), ('All guides', canon)]) + (
+        '<script type="application/ld+json">\n' + json.dumps({
+            '@context': 'https://schema.org',
+            '@type': 'CollectionPage',
+            'name': 'All guides',
+            'description': 'Every published Car Mod Review guide, by category.',
+            'url': canon,
+            'isPartOf': {'@id': f'{DOMAIN}/#site'},
+            'inLanguage': 'en-US',
+        }, ensure_ascii=False, indent=2) + '\n</script>')
+    page = render_page(
+        lang='en', title='All Guides | Car Mod Review',
+        desc=f'Every one of the {total} published Car Mod Review guides, newest '
+             'first inside each category: fitment, tuning, exhaust, brakes, '
+             'suspension and the specs behind them.',
+        canonical=canon, body_html=body, rel=rel,
+        alts={'en': canon}, jsonld=jsonld, entries=sidebar_entries)
+    os.makedirs(OUT, exist_ok=True)
+    open(os.path.join(OUT, 'archive.html'), 'w', encoding='utf-8').write(page)
+    print(f'  wrote archive page: {total} guides')
+
 
 
 def build_category_pages(arts, sidebar_entries=None):
@@ -3057,6 +3404,13 @@ def build_category_pages(arts, sidebar_entries=None):
                             f'<div class="meta">{d}</div></li>\n')
             if not rows:
                 continue
+            # The two carried-forward pages that belong to this section. English
+            # only: both are English pages, and a Korean list linking them would
+            # be the same mistake as the old translated tracks.
+            if code == 'en':
+                for _href, _t, _d in LEGACY_LINKS.get(cs, ()):
+                    rows.append(f'    <li><a href="{rel}{_href}">{html.escape(_t)}</a>'
+                                f'<div class="meta">{_d}</div></li>\n')
             name = cl if code == 'en' else (ck if code == 'kr' else ce)
             hub_fig = category_photo(cs, code, rel, PHOTO_ROOT)
             if not hub_fig:
@@ -3681,6 +4035,7 @@ def build_sitemap(arts):
     # The homepage goes in as "/" rather than "/index.html": both return the
     # same bytes, so listing the second form invites the duplicate.
     static_paths = ('about.html', 'methodology.html', 'data.html', 'contact.html',
+                    'archive.html',
                     'legal/privacy-policy.html',
                     'legal/terms-of-service.html')
 
@@ -3713,7 +4068,13 @@ def build_sitemap(arts):
             built = os.path.join(OUT, *(prefix.strip('/').split('/')
                                         if prefix else []), path)
             if os.path.exists(built):
-                urls.append((f'{DOMAIN}{prefix}/{path}', _source_date(path)))
+                # The archive's lastmod is the newest guide on it, not a commit
+                # date: it is generated from the article frontmatter, so that is
+                # the only input that actually changes its bytes.
+                d = (max(newest_by_cat.values())
+                     if path == 'archive.html' and newest_by_cat
+                     else _source_date(path))
+                urls.append((f'{DOMAIN}{prefix}/{path}', d))
     for c in sorted(newest_by_cat):
         for code, _, prefix in LANGS:
             urls.append((f'{DOMAIN}{prefix}/{c}/', newest_by_cat[c]))

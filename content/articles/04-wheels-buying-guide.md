@@ -84,7 +84,7 @@ Buy for correct fitment first. A wheel that fits properly and is 2 lb heavier th
 
 ### Wheels with the numbers spelled out
 
-Prices and review counts as the listings showed them on 4 November 2026. Offset
+Prices and review counts as the listings showed them on 27 November 2026. Offset
 is listed on every one of these, which is the point &mdash; a wheel listing
 without an offset number is a wheel listing you cannot evaluate.
 
@@ -107,7 +107,7 @@ without an offset number is a wheel listing you cannot evaluate.
     <div><dt>Bolt pattern</dt><dd>6-lug</dd></div>
     <div><dt>Owner reviews</dt><dd>52</dd></div>
   </dl>
-  <p class="buyrow"><a class="buy" href="https://www.americantrucks.com/mammoth-silverado1500-vex-satin-black-machined-6-lug-wheel-17x9-6mm-offset-s167593.html" rel="nofollow noopener" target="_blank">See the Mammoth Vex 17x9&nbsp;&rarr;</a> <span class="buy-note">list price checked 4 Nov 2026</span></p>
+  <p class="buyrow"><a class="buy" href="https://www.americantrucks.com/mammoth-silverado1500-vex-satin-black-machined-6-lug-wheel-17x9-6mm-offset-s167593.html" rel="nofollow noopener" target="_blank">See the Mammoth Vex 17x9&nbsp;&rarr;</a> <span class="buy-note">list $199.99, checked 27 Nov 2026</span></p>
 </div>
 
 <div class="pick">
@@ -141,7 +141,7 @@ without an offset number is a wheel listing you cannot evaluate.
     <div><dt>Bolt pattern</dt><dd>6-lug</dd></div>
     <div><dt>Owner reviews</dt><dd>52</dd></div>
   </dl>
-  <p class="buyrow"><a class="buy" href="https://www.americantrucks.com/mammoth-silverado1500-vex-satin-black-machined-6-lug-wheel-20x9-6mm-offset-s164111.html" rel="nofollow noopener" target="_blank">See the Mammoth Vex 20x9&nbsp;&rarr;</a> <span class="buy-note">list price checked 4 Nov 2026</span></p>
+  <p class="buyrow"><a class="buy" href="https://www.americantrucks.com/mammoth-silverado1500-vex-satin-black-machined-6-lug-wheel-20x9-6mm-offset-s164111.html" rel="nofollow noopener" target="_blank">See the Mammoth Vex 20x9&nbsp;&rarr;</a> <span class="buy-note">list $269.99, checked 27 Nov 2026</span></p>
 </div>
 
 <div class="pick">
@@ -162,7 +162,7 @@ without an offset number is a wheel listing you cannot evaluate.
     <div><dt>Bolt pattern</dt><dd>6-lug</dd></div>
     <div><dt>Owner reviews</dt><dd>7</dd></div>
   </dl>
-  <p class="buyrow"><a class="buy" href="https://www.americantrucks.com/fuel-silverado1500-reaction-gloss-black-milled-red-tint-wheel-20x10-18mm-d75520009847.html" rel="nofollow noopener" target="_blank">See the Fuel Reaction&nbsp;&rarr;</a> <span class="buy-note">list price checked 4 Nov 2026</span></p>
+  <p class="buyrow"><a class="buy" href="https://www.americantrucks.com/fuel-silverado1500-reaction-gloss-black-milled-red-tint-wheel-20x10-18mm-d75520009847.html" rel="nofollow noopener" target="_blank">See the Fuel Reaction&nbsp;&rarr;</a> <span class="buy-note">list $525.00, checked 27 Nov 2026</span></p>
 </div>
 
 <div class="callout">
@@ -178,6 +178,81 @@ without an offset number is a wheel listing you cannot evaluate.
 
 ---
 
+### Which wheel to buy
+
+Three wheels below, all for a 19–26 Silverado 1500, and the decision between them
+is offset discipline against load rating against money. Nothing here is a brand
+ranking — it is what each price buys.
+
+- **Best value, and the pick for a truck on 33s: the Mammoth Vex 17x9 at
+  $199.99.** A 17-inch wheel gives you more sidewall, cheaper tyres and better
+  pothole survival than a 20, and the −6mm offset is a mild stance rather than an
+  extreme one, which keeps the scrub radius sane. It is cast at this price, so it
+  is heavier than a $400 wheel — on a 5,000 lb truck that penalty is small in
+  proportion. **52 reviews.**
+
+- **Best all-round if you want the look: the same Vex in 20x9 at $269.99.** Same
+  −6mm offset, so the geometry you already checked does not change; you are paying
+  $70.00 for two inches of diameter and giving up sidewall and tyre price for it.
+  Worth knowing: the 52 ratings on that page are pooled across the F-150, Ram and
+  Jeep fitments, and reviews written against the 19–26 Silverado 20x9 specifically
+  are scarce.
+
+- **If you put real weight on the truck: the Fuel Reaction 20x10 at $525.00.** It
+  is twice the Mammoth and carries only 7 reviews, so the evidence is thin — you
+  are buying reputation and a load rating, not a review score. The −18mm offset is
+  a genuine wide-stance number that will change scrub radius and push the tyre
+  outboard, so expect to check fender-liner clearance at full lock.
+
+- **The rule that overrides all three: buy for correct fitment first.** A wheel
+  that fits properly and is 2 lb heavier than ideal gives you a better car than a
+  lighter wheel with the wrong offset. Get the offset right, verify the load
+  rating, use hub-centric rings and the correct lug seat, then choose construction
+  on budget.
+
+- **Do not buy on price without the three numbers this article is about.** None of
+  these listings states a load rating, a weight or a construction method in the
+  visible copy. Ask the seller for all three before ordering rather than assuming
+  $525.00 buys a better wheel than $199.99 — on this shelf the price is buying
+  finish, diameter and brand, not a documented strength.
+
+- **And do not skip the lug hardware.** Aftermarket wheels often need a different
+  seat type — conical against ball, or tuner-style — and using the wrong one
+  damages the wheel and can loosen. That is a separate purchase and it is the one
+  most often forgotten.
+
+### What we could not verify
+
+**No wheel was weighed, fitted, load-tested or driven for this article.** Where the
+page says a cast wheel is heavier than a flow-formed one, that is how the two
+constructions differ, not a measurement of these three parts. Nothing here reports
+ride, braking distance or bearing life with any of them fitted.
+
+**Load rating, weight and construction are absent from all three listings.** These
+are the three numbers the article tells you to decide on and the catalog does not
+publish them, so the page records the absence rather than filling it. A cast wheel
+at $199.99 and a "$525.00 brand with a load rating" are both inferences from price
+and reputation, not from a stated figure.
+
+**The 52-review count on the Mammoth is a pooled figure**, served to every fitment
+the Vex is sold in — the F-150, Ram and Jeep versions included — so most of those
+owners are describing a different bolt pattern on a different truck. The reviews
+written against the 19–26 Silverado 20x9 specifically are scarce, which the card
+above states. The one bent-wheel one-star in that pool came from a Ram 1500 owner.
+
+**Certification was not checked for any of these.** The article lists JWL/VIA, TÜV
+and SAE J2530 as the marks to look for, and none of the three listings states one.
+Absence of a claim is not proof of absence of testing, but it is not documentation
+either.
+
+**Brake clearance is a spoke-profile question and this page cannot answer it for
+your truck.** Big brake kits and large factory brakes may not clear a wheel's inner
+barrel, and diameter alone does not settle it.
+
+**Prices are list prices read on 27 November 2026** and carry no note about stock.
+Star ratings were not reported because they render inconsistently across these
+pages, so the counts above are review volume, not quality scores.
+
 ### Frequently asked questions
 
 **What do offset and width actually change?**
@@ -191,6 +266,16 @@ Construction decides strength and weight for a given price. The guide ranks the 
 **Will these wheels fit my car?**
 
 Fitment has to be measured, not guessed. The guide gives the four numbers that decide it and what to check before buying.
+
+## Sources
+
+Figures in this guide are sourced as follows. Where a number is ours rather than a source's, the block below says so.
+
+Prices, ratings, review counts and the spec fields quoted above were read from the 3 americantrucks.com product listings linked in this guide, each on the date stamped beside it — most recently 27 November 2026. A listing can change price or stock without notice, so treat the figures here as a snapshot of that day rather than a standing offer.
+
+- Mammoth Vex 17x9 — $199.99, read 27 November 2026: <https://www.americantrucks.com/mammoth-silverado1500-vex-satin-black-machined-6-lug-wheel-17x9-6mm-offset-s167593.html>
+- Mammoth Vex 20x9 — $269.99, read 27 November 2026: <https://www.americantrucks.com/mammoth-silverado1500-vex-satin-black-machined-6-lug-wheel-20x9-6mm-offset-s164111.html>
+- Fuel Reaction — $525.00, read 27 November 2026: <https://www.americantrucks.com/fuel-silverado1500-reaction-gloss-black-milled-red-tint-wheel-20x10-18mm-d75520009847.html>
 
 ## KR
 

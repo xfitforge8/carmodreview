@@ -5,7 +5,7 @@ title:
   es: "Una abrazadera de $3.99 y otra de $199.99 hacen lo mismo, más o menos"
 seo_title:
   en: "Exhaust Clamp Types: 159 Clamps From $2.99 to $199.99 Compared"
-  seo_desc:
+seo_desc:
   en: "One hundred fifty-nine exhaust clamps from $2.99 to $199.99, sorted by style, material and what the listing actually names. Zero of them publish a torque figure."
 slug: exhaust-clamp-types-guide
 key_fact:
@@ -196,6 +196,38 @@ reflects a machined part rather than a stamped one.
 **For ten joints:** the ten-pack, and enjoy your 10%.
 
 <p class="buyrow"><a class="buy" href="https://www.summitracing.com/search/part-type/exhaust-clamps/brand/summit-racing" rel="nofollow noopener" target="_blank">Compare the Summit clamp range&nbsp;&rarr;</a> <span class="buy-note">109 clamps, $2.99 to $134.91, checked 24 Nov 2026</span></p>
+
+### What we could not verify
+
+**Zero of the 159 clamps publish a torque specification.** This is repeated here because
+it is the single largest gap in the category and it changes how you have to install one.
+Torque is the number that determines whether a clamp seals or crushes, and the listings do
+not supply it for any style at any price — not the $3.99 U-bolt, not the $31.99 V-band.
+Use the clamp maker's own instructions or the vehicle's service information, and if
+neither exists, tighten evenly and check for leaks rather than guessing at a figure.
+
+**Thirty-eight listings say "stainless" without a grade**, and this article cannot tell
+you which of 304 or 430 you are buying on those. The two behave differently: 430 is
+ferritic and will surface-rust, 304 is not. Where the grade is stated it is stated; where
+it is not, the honest reading is that the listing does not say.
+
+**Ten listings publish no diameter at all**, including a Vibrant muffler-body clamp that
+instead gives the muffler outside diameter it fits (6.250 in.). Those parts cannot be
+sized from the page.
+
+**No clamp was fitted, torqued or leak-tested for this article.** The advice about U-bolts
+crushing thin-wall tube is how the two designs work, not a bench result. The statement
+that a failed seal can throw a lean code is a mechanism, not an observed case.
+
+**Nothing here is a brand-quality ranking.** Review counts are quoted where they exist —
+the $9.99 Summit 304 lap clamp's 107 at 4.39 is the largest sample named above — but the
+set is 159 listings deep and was not surveyed for failure reports, so a low or absent
+count here means the number was not published, not that the part is untested by buyers.
+
+**The price range covers a catalog-wide search, not one shelf.** $2.99 to $134.91 across
+109 Summit clamps, and the $3.99 U-bolt against the $31.99 V-band, are figures read on one
+day. Exhaust hardware pricing moves less than most categories, but a ten-pack discount of
+exactly 10% is a promotion rather than a rule.
 
 ### Does any of this affect emissions compliance?
 

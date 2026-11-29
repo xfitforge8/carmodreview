@@ -189,6 +189,29 @@ thing.
 **And decide where it goes first,** because downstream of the converter is a noise
 question and upstream of it is a federal one.
 
+### What we could not verify
+
+**No horsepower figure, because no controlled test exists in this set.** A cutout
+removes the muffler from the path when open, and nothing here measures what that
+is worth on a specific engine.
+
+**No sound level was measured.** The legality discussion turns on measured dB,
+and this article has not measured any cutout. The 95 dBA California limit quoted
+below is the statute, not a test result.
+
+**No fitment was checked against a specific vehicle.** Pipe diameter is the
+filter, and every statement here about which kit fits is read from the listing's
+own diameter, not confirmed under a truck.
+
+**The 15% discount was not re-read**, and it applied to all eight kits on the day
+this was written — which is why it ranks nothing. Do not assume it survived.
+
+**Nothing was installed or welded.** Every kit here is described by the catalog as
+"For Fabrication," and no install result is recorded on this page.
+
+Prices and diameters were read on 22 November 2026 and were not re-read for this
+section.
+
 ### Frequently asked questions
 
 **Does a cutout add horsepower?**

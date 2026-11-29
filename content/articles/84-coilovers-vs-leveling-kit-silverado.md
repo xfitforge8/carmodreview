@@ -159,6 +159,45 @@ travel figures and review counts above are what the listings state, checked on 2
 promotion when these figures were read, so the "list" price beside each sale price is the
 one to compare against later.
 
+### What we could not verify
+
+**No coilover and no leveling kit was fitted or driven.** The ride-quality
+difference described here follows from spring rate and travel, which are published
+— not from a back-to-back test.
+
+**No measured travel figures beyond what the listings publish**, and one of the two
+categories publishes far less of it.
+
+**No review count per part.** The ratings referenced are brand pools, not
+part-specific.
+
+**No alignment figures and no torque specifications**, neither of which is
+published on any listing read for this article.
+
+**No cost for the alignment or the install labour**, both of which are separate from
+the part price and vary by shop.
+
+Prices, travel figures and review counts were read on 27 November 2026 and were
+not re-read for this section.
+
+## Sources
+
+Prices, ratings, review counts, lift figures and part numbers were read live from the
+**AmericanTrucks catalog for the 2019–2026 Silverado 1500 on 27 November 2026**.
+
+- **AmericanTrucks**, `americantrucks.com`, the Silverado 1500 leveling-kit and coilover
+  listings — every price, review count, lift range, shock style and part number in the
+  tables above is the listing's own field, recorded as it displayed on that date.
+- **The saved listing dump** (a tab-separated capture of the same pages) is what every
+  figure in the article was re-derived from, so a hand-edited number cannot drift.
+
+**A dash in a spec row is a missing measurement, not a zero.** Where a listing publishes
+no extended-length or compressed-length figure, the article records the absence rather
+than filling it, which is why several columns are sparser than the price column.
+
+**No part here was fitted.** The comparison between a spacer and a coilover is a
+comparison of what the listings state, not of two trucks driven back to back.
+
 ## KR
 
 **2019-2026 실버라도 1500용 코일오버 16종, 가격은 $449.95부터 $2,240.95까지.** 같은 일을 하는

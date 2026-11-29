@@ -188,11 +188,81 @@ which is a different job from a fixed replacement link.
 5. **Fitment exclusions**, like the Mega Cab note.
 6. **Price**, last.
 
+### Which link to buy
+
+Eight links, $22.99 to $184.99, and the length fields are not comparable — so the
+decision starts with what kind of measurement you have.
+
+- **You know your overall length and you want the cheapest verified part:** the
+  **MOOG K700539 at $22.99**, the only listing here that publishes **both** a
+  **Length of 8.500 in. and a Sleeve of 4.560 in.**, polyurethane, sold
+  individually, and the best-reviewed link in the set at **4.25 from 21
+  reviews**. It is the value pick and it is the only one that lets you check two
+  measurements against the part on your truck.
+- **You know your sleeve length:** the **Energy 9.8120G at $28.99 (1.625 in.)**
+  or **9.8117G at $29.99 (2.625 in.)**. Both are polyurethane, both are kits, and
+  they are **$1.00** apart — buy the one whose sleeve matches, not the cheaper
+  one.
+- **You have a lift and need a range:** the **Hellwig 7962 at $184.99** is the
+  only link here that publishes a lift range — *"11 to 14 in. eyelet to
+  eyelet"* — in Notes rather than in a field, and it is the only listing whose
+  `Frame Bushings` reads **Yes**. If you have a lift, that note is the only
+  fitment statement on this shelf that addresses it.
+- **You want rubber rather than polyurethane:** the **ACDelco 20822934 at
+  $40.99** is the single rubber outlier among seven polyurethane parts. If the
+  factory feel is what you are restoring, that is the only option here.
+- **What to skip:** the two listings that publish no length at all — the **MOOG
+  K750136 at $44.99** (no length and no bushing material) and the **JKS JKS2034
+  at $176.99** (no length, though it is polyurethane). Neither can be checked
+  against your truck, and the JKS is the second-dearest part here.
+
+### What we could not verify
+
+**No link was fitted or measured.** Nothing in this article was installed on a
+vehicle, and no length was taken from a part. The figures above are the
+listings' published values.
+
+**The length fields are four different measurements and this page does not
+convert between them.** Overall length, sleeve length and eyelet-to-eyelet are
+not interchangeable, and a lift range is not a dimension at all. Any comparison
+across two listings using different fields is invalid, which is the whole point
+of the table.
+
+**Length is absent on four of the eight.** The **MOOG K750136** (also no
+bushing material), **SuspensionMAXX SMX-1300L**, **JKS JKS2034** and the
+**Hellwig 7962** — whose only length statement is a lift range in Notes —
+publish no dimension field. This page has left all four blank rather than infer
+one.
+
+**No bushing durometer is published anywhere here**, so "polyurethane" is a
+material class and not a stiffness figure. Two polyurethane links cannot be
+ranked by hardness from these listings.
+
+**No torque specification is quoted**, and none of the eight publishes one.
+
+Prices, ratings and spec fields were read on 19 November 2026 and were not
+re-read for this section.
+
 ### Does any of this touch California emissions law?
 
 No. Sway bar end links are suspension components. They are not emissions
 equipment, there is no CARB Executive Order to check, and they have no bearing on
 a smog inspection.
+
+## Sources
+
+Figures in this guide are sourced as follows. Where a number is ours rather than a source's, the block below says so.
+
+Prices, ratings, review counts and the spec fields quoted above were read from the 8 summitracing.com product listings linked in this guide, each on the date stamped beside it — most recently 19 November 2026. A listing can change price or stock without notice, so treat the figures here as a snapshot of that day rather than a standing offer.
+
+- MOOG K700539, publishes both length fields — $22.99, read 19 November 2026: <https://www.summitracing.com/part/moog-chassis-parts/k700539/2609631>
+- Energy Suspension 9.8120G, 1.625 in. sleeve — $28.99, read 19 November 2026: <https://www.summitracing.com/part/energy-suspension/9-8120g/43559>
+- Energy Suspension 9.8117G, 2.625 in. sleeve — $29.99, read 19 November 2026: <https://www.summitracing.com/part/energy-suspension/9-8117g/43541>
+- ACDelco 20822934, the only rubber set — $40.99, read 19 November 2026: <https://www.summitracing.com/part/acdelco/20822934/6825167>
+- MOOG K750136 — $44.99, read 19 November 2026: <https://www.summitracing.com/part/moog-chassis-parts/k750136/2488872>
+- SuspensionMAXX SMX-1300L, 1-3 in. lift — $169.99, read 19 November 2026: <https://www.summitracing.com/part/suspensionmaxx/smx-1300l/2457553>
+- JKS JKS2034, quick disconnects, 2.5-6 in. — $176.99, read 19 November 2026: <https://www.summitracing.com/part/jks-manufacturing/jks2034/8533501>
+- Hellwig 7962, adjustable 11-14 in. — $184.99, read 19 November 2026: <https://www.summitracing.com/part/hellwig/7962/1067977>
 
 ## KR
 

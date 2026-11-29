@@ -91,7 +91,31 @@ twin-tube. That mechanism is what the $230 buys, not a cosmetic upgrade.
 M1 excludes diesel; the N3 is silent, so confirm before ordering. Neither kit
 fits Adaptive Ride Control or a Trail Boss, and no shock upgrade changes that.
 
-### The cost nobody puts in the table
+### What we could not verify
+
+**No kit was installed, and no ride was evaluated.** The case for the monotube is
+mechanical reasoning about how a monotube manages heat under sustained work, not a
+back-to-back drive of the two kits.
+
+**No company-specific review count.** Both kits' star ratings sit in a **shared
+brand pool** rather than a per-part pool, which is why the pick card says so. Those
+**481 reviews** cannot be read as 481 opinions about this kit.
+
+**Install time is the listing's estimate** — **five to six hours** on both — and
+this page has not timed either. The M1's extra requirement, a strut compressor, is
+from the listing.
+
+**No alignment cost is included**, and none is published here, because it varies by
+shop.
+
+**Diesel coverage on the N3 is genuinely unclear.** The M1 excludes diesel; the N3
+is silent. This page cannot tell you the N3 fits a diesel, and says so rather than
+assuming.
+
+Listing detail was read on 13 November 2026 and prices were re-checked on
+27 November 2026; nothing was re-read for this section.
+
+### The cost nobody puts in the table### The cost nobody puts in the table
 
 The kit is not the job. Both listings quote five to six hours, and the M1 adds a
 strut compressor. Then add an alignment, because you have changed ride height and
@@ -119,7 +143,7 @@ suspension and it is in neither price.
     <div><dt>Max tire</dt><dd>34 in</dd></div>
     <div><dt>Stock</dt><dd>In stock</dd></div>
   </dl>
-  <p class="buyrow"><a class="buy" href="https://www.americantrucks.com/rough-country-silverado1500-350-inch-uca-lift-kit-n3-struts-premium-n3-shocks-red-29532red.html" rel="nofollow noopener" target="_blank">See the Rough Country N3 kit&nbsp;&rarr;</a> <span class="buy-note">$939.95, checked 13 Nov 2026</span></p>
+  <p class="buyrow"><a class="buy" href="https://www.americantrucks.com/rough-country-silverado1500-350-inch-uca-lift-kit-n3-struts-premium-n3-shocks-red-29532red.html" rel="nofollow noopener" target="_blank">See the Rough Country N3 kit&nbsp;&rarr;</a> <span class="buy-note">$939.95, checked 27 Nov 2026</span></p>
 </div>
 
 <div class="pick">
@@ -142,7 +166,7 @@ suspension and it is in neither price.
     <div><dt>Max tire</dt><dd>295/55R20 or 34 in</dd></div>
     <div><dt>Stock</dt><dd>In stock</dd></div>
   </dl>
-  <p class="buyrow"><a class="buy" href="https://www.americantrucks.com/rough-country-silverado1500-350-inch-suspension-lift-kit-m1-struts-rear-m1-monotube-shocks-29540.html" rel="nofollow noopener" target="_blank">See the Rough Country M1 kit&nbsp;&rarr;</a> <span class="buy-note">$1,169.95, checked 13 Nov 2026</span></p>
+  <p class="buyrow"><a class="buy" href="https://www.americantrucks.com/rough-country-silverado1500-350-inch-suspension-lift-kit-m1-struts-rear-m1-monotube-shocks-29540.html" rel="nofollow noopener" target="_blank">See the Rough Country M1 kit&nbsp;&rarr;</a> <span class="buy-note">$1,169.95, checked 27 Nov 2026</span></p>
 </div>
 
 ### Frequently asked questions
@@ -175,3 +199,13 @@ it.
 The M1 monotube. A monotube damper manages heat better under repeated load, which
 is the condition a loaded trailer creates. It is the specific reason the kit costs
 $230 more, rather than a styling difference.
+
+## Sources
+
+Figures in this guide are sourced as follows. Where a number is ours rather than a source's, the block below says so.
+
+Prices, ratings, review counts and the spec fields quoted above were read from the 2 americantrucks.com product listings linked in this guide, each on the date stamped beside it — most recently 27 November 2026. A listing can change price or stock without notice, so treat the figures here as a snapshot of that day rather than a standing offer.
+
+- Rough Country N3 kit — $939.95, read 27 November 2026: <https://www.americantrucks.com/rough-country-silverado1500-350-inch-uca-lift-kit-n3-struts-premium-n3-shocks-red-29532red.html>
+- Rough Country M1 kit — $1,169.95, read 27 November 2026: <https://www.americantrucks.com/rough-country-silverado1500-350-inch-suspension-lift-kit-m1-struts-rear-m1-monotube-shocks-29540.html>
+

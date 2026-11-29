@@ -201,6 +201,61 @@ is dark and thick, keep going; you are still flushing the old fluid out.
 **5. Dispose of the old fluid properly.** It is toxic and it is not something to
 pour down a drain.
 
+### Which fluid to buy
+
+Seven fluids, and the decision is a spec question before it is a price question.
+
+- **Commuting, and you want the cheapest fluid that clears the floor:** the
+  **Brembo L04210 at $14.99 for one litre — $0.44 an ounce**. It is the cheapest
+  per ounce at a usable volume, and a litre is the right unit because a flush
+  consumes far more than a top-up. The **Wagner at $0.42 an ounce** is nominally
+  cheaper and is a **12 oz.** bottle — 354 ml, which is not enough for a full
+  flush on most vehicles.
+- **You have owner feedback to weigh:** the **Motul 600 at $23.99, 63 reviews**
+  or the **Liqui Moly at $8.99 for 500 ml, 42 reviews**. Liqui Moly is not the
+  price leader — it is **$0.53 an ounce**, third cheapest — but it is the
+  cheapest way to buy a well-reviewed fluid in a small bottle.
+- **You are boiling fluid on a track day:** the **Motul 600**, and this is the
+  one place the page's own cleanest comparison argues for the premium. Against
+  the **Summit SUM-943020 at $14.99** — the same 500 ml bottle size, 16.90 oz
+  against 500 ml — Motul's **594 °F dry / 399 °F wet** beats Summit's **572 °F
+  / 383 °F** for **$9 more**. Sixteen degrees of *wet* margin is the number that
+  does work, because wet is the state your fluid is drifting toward.
+- **You are commuting and looking at that same pair:** buy the Summit. It
+  already carries **72 °F of margin** over the **311 °F** wet floor, and the
+  premium buys a further 16 — the cheaper bottle is the honest answer.
+- **What to skip:** DOT 5 silicone in any vehicle that did not come with it. It
+  must not be mixed with the glycol fluids on this shelf, and there is no version
+  of that mistake a flush fixes cheaply.
+
+### What we could not verify
+
+**No boiling point was measured.** Every dry and wet figure quoted in this
+article is the fluid's published rating, tested to **FMVSS 116**. Nothing here
+was boiled in a lab by this site, and the wet figures in particular depend on
+moisture uptake that no listing can predict for your car.
+
+**No fluid was analysed after use.** The advice on when to change is based on
+the published wet boiling point and on the general behaviour of glycol fluids
+absorbing moisture; this page has no measured degradation curve for any of the
+seven.
+
+**No vehicle's moisture content was tested.** "Dry versus wet" describes the
+fluid's condition, and nothing on a bottle tells you which state the fluid in
+your reservoir is in. That requires a tester, which this article does not
+recommend a specific brand of.
+
+**No quantity for your vehicle is stated.** Reservoir and line volume varies by
+vehicle, so "how many litres do I need" is not answerable from these listings,
+and this page has not guessed a figure.
+
+**No DOT 5.1 compatibility claim beyond the fluid itself.** Whether a given
+vehicle's seals and ABS unit are specified for 5.1 is in the service manual, not
+on the bottle.
+
+Prices, ratings and published boiling points were read on 18 November 2026 and
+were not re-read for this section.
+
 ### Is any of this a CARB issue in California?
 
 No. Brake fluid is not emissions equipment, there is no Executive Order to look
@@ -208,6 +263,14 @@ for, and a fluid change has no effect on a smog inspection.
 
 The relevant regulation is federal, not California-specific: FMVSS 116 sets the
 boiling-point floors quoted above, and it applies in every state.
+
+## Sources
+
+Prices, ratings, review counts, part numbers and every specification field quoted in the tables above were read live from the **AmericanTrucks** catalog for brake fluid listings on **18 November 2026**.
+
+- **AmericanTrucks**, `americantrucks.com/search/part-type/brake-fluid` — each figure is the listing's own field, recorded as it displayed on that date. Prices and stock move; specification fields change far less often.
+
+**No fluid was boiled, measured for water content or analysed. The wet and dry boiling points quoted are the manufacturers' published figures, and the article does not test the claim that glycol fluid absorbs water over time.**
 
 ## KR
 

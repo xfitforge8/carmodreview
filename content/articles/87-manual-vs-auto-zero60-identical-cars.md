@@ -201,6 +201,48 @@ Strip VW out and the picture changes sharply: **of the remaining 42 pairs, the m
 wins 37 and loses 5.** The manual has not lost everywhere. It has lost in the specific
 place where the best automatics went.
 
+### Which one to buy
+
+This dataset cannot tell you which gearbox to want. It can tell you which one is
+quicker in which circumstances, and after sixty-eight pairs the answer is specific
+enough to shop by.
+
+- **If you are buying a modern performance car and the 0-60 number matters to you:
+  buy the automatic.** In the 2020s pairs the manual's median margin is **−0.2
+  seconds** — it loses. The 2022 Golf R is a full second slower with three pedals,
+  the largest manual disadvantage in the set, and the 2018 Mustang GT and 2024 Dark
+  Horse both sit half a second behind their own automatics. Those are three different
+  manufacturers and the same result.
+
+- **If you are buying a momentum car with no turbo: buy the manual.** The two modern
+  exceptions are the **2022 GR86 at 5.6 against 6.3** and the **2013 BRZ at 6.3
+  against 7.6**. The pattern behind them is the useful part: modest power, natural
+  aspiration, and an automatic the manufacturer treated as the afterthought rather
+  than the fast option. Where the car was built around the stick, the stick still
+  wins by 0.7 to 1.3 seconds, which is a margin you can feel.
+
+- **If you are shopping a used economy car from the 2000s: buy the manual, and buy it
+  for a bigger reason than the clock.** The five largest manual wins in the dataset
+  are a 2007 Fit (**+1.9**), a 2011 Mazda 2 (**+1.8**), a 1997 CR-V (**+1.7**), a 2012
+  Yaris (**+1.7**) and a 2004 Mazda 6 (**+1.5**). Every one of those automatics was a
+  torque converter with a large penalty. You are not buying a fast car; you are
+  avoiding a slow one.
+
+- **If it is a Volkswagen, check the year and the gearbox before anything else.**
+  Fifteen of the twenty manual losses here are VWs, and VW supplies 26 of the 68
+  pairs. Strip VW out and **the manual wins 37 of the remaining 42**. The manual has
+  not lost everywhere — it has lost specifically where DSG went.
+
+- **If you want the manual for reasons other than the clock, this dataset does not
+  argue with you.** The 2018 Mustang GT is 0.6 seconds slower with three pedals and
+  it is the version most Mustang buyers want. A tenth of a second is not a reason to
+  buy a car you enjoy less, and on a cold street on cold tyres the entire metric
+  dissolves.
+
+The one thing to take away: **the manual's reputation was earned beating bad
+automatics.** Against a ZF eight-speed or a DSG it is no longer the performance
+choice. Against a 2010 torque converter it still is, by a second and a half.
+
 ### What this comparison cannot tell you
 
 - **It is not a test.** These are figures published by one index, gathered from many
@@ -216,6 +258,27 @@ place where the best automatics went.
 **We did not test any of these cars.** The times, model years and trims are as one
 published index lists them, read on 27 November 2026. Where the index contradicts
 itself, we excluded the row rather than pick a side.
+
+## Sources
+
+Every figure is a reading of one published compilation, not a measurement. Times are as
+Zero To 60 Times lists them on **27 November 2026**.
+
+- **Zero To 60 Times**, the make pages for Ford, Honda, Mazda, Subaru, Toyota and
+  Volkswagen, carrying each row as `0-60 mph` and `Quarter mile` exactly as printed. Read
+  27 November 2026.
+- **The paired-row method**: a car enters the set only if the same model name, same year
+  and same section carry exactly one row marked **(Manual)** and one row without it. That
+  leaves **68 pairs**, 66 of which also publish a quarter mile.
+
+**Two earlier parses of this page were wrong and were discarded.** The source lists the
+name and the value on separate lines, and an off-by-one in either direction silently pairs
+a car with the next car's time — plausible, wrong, and invisible without re-reading the
+raw text. The published figures were re-derived from the raw page and spot-checked against
+values quoted in the article before use.
+
+**No car was tested by us**, and a manual-versus-automatic difference of a tenth between
+two rows is within the noise of a compilation that gathers figures from many outlets.
 
 ## KR
 

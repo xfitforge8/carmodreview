@@ -215,6 +215,29 @@ old car, and a quick new car is barely quicker than a quick old car.** If you wa
 car, the last thirty years have not changed much. If you want a car that is not slow, they
 changed everything.
 
+## Sources
+
+Every figure is a reading of one published compilation, not a measurement. Median times by
+decade are computed from rows read on **27 November 2026**.
+
+- **Zero To 60 Times**, the make pages for Ford, Honda, Mazda, Subaru, Toyota and
+  Volkswagen — **2,738 rows** in total, each carrying model year, badging and 0-60 mph
+  exactly as printed. Read 27 November 2026.
+- **The raw page text was saved and the parse re-derived from it** before any median was
+  trusted, because a one-row misalignment produces a plausible table rather than an error.
+
+**This is six makes, not the market.** A decade median here describes Ford, Honda, Mazda,
+Subaru, Toyota and Volkswagen as that index recorded them. It is not a claim about any
+other manufacturer, and it is not a claim about what was on sale in a given year — only
+about what someone took to a test surface and published.
+
+**Historical coverage is uneven between makes and years.** The 1960s and 1970s are thinner
+in this index than the 2010s, which affects a decade median more than it affects any single
+figure quoted in the article.
+
+**No car was tested by us.** Every number is somebody else's published measurement, read
+once, on one date.
+
 ## KR
 
 **한 성능 지표에 1954년부터 2026년까지 여섯 개 브랜드의 0-60 기록 2,738개가 올라

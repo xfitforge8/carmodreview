@@ -270,6 +270,34 @@ gasket. A missing bolt head means pricing the clamp for that specific position a
 extractor set as a fallback before deciding whether this is a driveway job or a shop
 job.
 
+### What we could not verify
+
+**No repair was performed and no leak was confirmed on a vehicle.** The
+ten-minute confirmation sequence describes how to isolate the noise; whether your
+truck has a manifold leak rather than a cracked flange or a heat shield rattle is
+for the test to decide, not this page.
+
+**No shop labour cost.** Part prices are listed; the labour to replace a manifold
+or extract a broken bolt is not published anywhere read for this article, and
+this page has not estimated it.
+
+**No torque figure** is quoted for manifold fasteners. The tightening sequence and
+values belong to the vehicle's service information.
+
+**Nothing here establishes that a given part number fits your truck.** Fitment is
+read from the listing, and the manifold for one engine family does not cross to
+another.
+
+Prices were read on 17 November 2026 and were not re-read for this section.
+
+## Sources
+
+Prices, ratings, review counts, part numbers and every specification field quoted in the tables above were read live from the **AmericanTrucks** catalog for exhaust manifold listings on **17 November 2026**.
+
+- **AmericanTrucks**, `americantrucks.com/search/part-type/exhaust-manifolds` — each figure is the listing's own field, recorded as it displayed on that date. Prices and stock move; specification fields change far less often.
+
+**Symptoms and diagnosis are a description of how a leaking manifold behaves, not a test we ran on one. The article tells you what to listen for and which parts a repair typically needs, and it does not claim to have replaced a manifold on a specific truck.**
+
 ## KR
 
 **배기 매니폴드 누유는 냉간 시동 직후 30초 동안 가장 크고, 엔진이 데워지면

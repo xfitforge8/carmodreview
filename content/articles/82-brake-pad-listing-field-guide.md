@@ -224,21 +224,38 @@ used as the common language. PowerStop's Greg Vyletel sits on the FMSI board of 
 Of the eight brands in this set, the ones publishing an FMSI row are the ones whose part
 numbers were built on that system in the first place.
 
-### What to check before you buy
+### Which pad to buy
 
-- **Find the shape number before you compare anything.** It is the four digits in the
-  middle of the part number, or the `D` number in the FMSI row. Two pads with different
-  shapes do not interchange, whatever the price says.
-- **Match front to front.** Twenty-six of these forty-three never state position. If the
-  listing will not say, the shape number will.
-- **Do not read the compound word as a quality ranking.** `Ceramic` appears at $41.99 and
-  at $123.99 on the same shape.
-- **Treat the PowerStop tiers as a ladder, and price the step.** The same four tiers cost
-  $18.00 to climb on one shape and $48.00 on another.
-- **Check `Hardware Included` separately from `Shims Included`.** They are two different
-  rows and they are not always the same answer.
-- **Read `Quantity` before you order two.** Every part here that publishes the row says
-  `Sold as a set.`, which means one box is one axle.
+Forty-three listings, eight shapes, and the answer splits by shape rather than by brand.
+
+- **Shape `2173`, eleven listings, $41.99 to $130.99:** the **ACDelco 17D2173CB at
+  $41.99** is the floor of the group. The PowerStop ladder is **Z16 $50.99, Z17 $56.99,
+  Z23 $64.99, Z36 $79.99** — the whole climb is **$29.00**. The **Mevotech TXBSM2173 at
+  $130.99** is **3.12 times** the ACDelco on the same shape and states no reason.
+- **Shape `2174`, eight listings, $28.99 to $105.99:** the cheapest pad in the group is
+  here, and the ladder is cheapest to climb at **$18.00**. This is the value shape.
+- **Shape `2407`, four listings, $66.99 to $114.99:** the same four tiers cost **$48.00**
+  to climb here, 2.7 times the `2174` step.
+- **Shapes `3067`, `3097`, `3098`, `1910`, `966`:** buy on fitment only. Spreads run
+  **1.05× to 1.72×**, tight enough that price says nothing about compound.
+- **What to skip:** any pad whose listing states no shape number — seven of the
+  forty-three.
+
+Two checks decide the rest. **Find the shape number first**: two pads with different
+shapes do not interchange. And **do not read the compound word as a ranking** — `Ceramic`
+appears at $41.99 and at $123.99 on the same shape.
+
+### What we could not verify
+
+**No friction coefficient for any of the forty-three.** Zero listings publish one. It is
+the single number that would actually rank these pads, and this article will not supply
+it — the "What forty-three listings actually publish" table above records that absence.
+
+**No stopping distance, fade test or wear measurement.** Nothing here was fitted or
+tested, and the compound words are the manufacturers' labels, not comparable performance
+classes. **Temperature figures exist on three of the forty-three, rotor thickness
+minimums on two**, and front and rear are left out of twenty-six descriptions. Prices
+were read on 25 November 2026 and not re-read for this section.
 
 ### Does any of this affect emissions compliance?
 

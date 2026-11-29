@@ -147,6 +147,56 @@ nut listing.
 - **Read `Open End Design` if you have long studs.** It is one field and it decides
   whether the nut will seat.
 
+### Which set to buy
+
+Nine nuts, and the seat style settles most of the field before price is worth
+looking at.
+
+- **Factory alloy or steel wheel with a conical seat:** the **MR Lugnut 5350K5
+  at $20.99 for 20 — $1.05 a nut** — is the value here. Twenty nuts is a full
+  truck, it is open-ended (so it tolerates long studs), and it includes locking
+  nuts. The **McGard 64000 at $15.99** is the cheaper sticker and the dearer
+  purchase: four nuts, **$4.00 each, 3.8 times** the per-nut price, closed-end,
+  no lockers. Buy the McGard only if you need exactly four and want the shorter
+  1.50 in. nut.
+- **Need a shank seat:** the **Weld 601-1426 at $22.99 for four** publishes its
+  shank dimensions — **1.38 in. long, 0.69 in. diameter** — and reads `Washer
+  Included: Yes`. The **MR Lugnut 5096PK8 at $95.99 for 32** is the volume
+  option at **$3.00 a nut**, but it publishes no shank dimension, no overall
+  length and no wrench size, so verify those against your wheel before ordering
+  thirty-two of them.
+- **What to skip:** anything whose seat style does not match the wheel, at any
+  price. That is the one field no amount of thread matching rescues, and it is
+  also the field where a wrong purchase cannot be returned once fitted.
+- **The trap in the middle of the table:** **Cragar A-27802-4** reads `ET/Ultra
+  conical 60° with shank` and `Standard with shank` — a hybrid designation that
+  is neither of the two clean categories. If your wheel is a straight conical or
+  a straight shank, that nut is not obviously the right one, and the listing does
+  not resolve it.
+
+### What we could not verify
+
+**No torque figure appears anywhere on this page**, and none of the nine
+listings published one. Tightening values are wheel- and stud-specific; this
+article has not supplied a number rather than invent one.
+
+**Shank dimensions are published on two of the three shank-style nuts.** The
+**MR Lugnut 5096PK8** gives no shank length, no shank diameter and no wrench
+size. If your wheel requires a specific shank depth, that listing cannot confirm
+it fits, and this page will not fill the blank in.
+
+**Wrench size is written in mixed units** — some listings in inches, some in
+millimetres, one as "3/4 or 13/16 in." — and this page has not converted them
+into a single convention, because a converted figure is not what the listing
+says.
+
+**Nothing here was torqued, fitted or road-tested.** Seat and thread are read
+from spec fields, not measured on a wheel. Whether a given nut seats correctly
+on a given aftermarket wheel is a question for the wheel's own documentation.
+
+Prices and review counts were read on 22 November 2026 and were not re-read for this
+section.
+
 ### Does any of this affect emissions compliance?
 
 No. A lug nut is a wheel fastening. It carries no emissions equipment, none of these

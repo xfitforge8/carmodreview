@@ -183,6 +183,22 @@ If you want the wagon, know that the later one is the slower one. **The 1996 LX
 wagon at 8.9 beats the 2000 SE wagon at 10.9 by two full seconds**, and the 2000
 wagon holds the slowest quarter mile in the whole record at 18.1.
 
+## Sources
+
+Every figure is a reading of one published compilation, not a measurement. Times are as
+Zero To 60 Times lists them on that date, including that site's own caveat that its data
+is gathered from numerous sources rather than produced by a single test programme.
+
+- **Zero To 60 Times**, `zeroto60times.com/vehicle-make/ford-0-60-mph-times/`, the Ford
+  make page carrying the Taurus rows. Read 22 November 2026.
+
+**The Vector row was excluded** as a tuner build carrying a Vector name rather than a
+factory Taurus. The SHO is kept, because Ford sold it as a factory trim.
+
+**One reading, one source.** The article says this explicitly: every number comes from a
+single index read on a single day, so a difference of a tenth between two trims may be a
+difference between two tests rather than between two cars.
+
 ## KR
 
 **1986년부터 2016년까지 포드 타우러스의 공장 0-60 기록 30개를 2026년 11월 22일

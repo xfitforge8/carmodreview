@@ -144,6 +144,56 @@ Set price against what is published and the ladder stops tracking volume:
 That last field is the one that separates SEM from the rest, and it is worth
 reading carefully in the next section.
 
+### Which kit to buy
+
+Seven kits, $18.99 to $211.99, and only two of them tell you how much bed they
+cover.
+
+- **A full-size bed and you want the coverage number published:** the
+  **Herculiner HCL1B8 at $105.99** — one gallon, **55-60 sq. ft.**, plus two
+  rollers, a roller handle, an abrasive pad, a 2 in. brush and a can opener. It
+  is the only kit in the middle of the range that states a coverage figure, and
+  it is honest about the limit: its own note says an **8 ft. bed needs an extra
+  quart** on top.
+- **The same job with the coverage claim you should read sceptically:** the
+  **SEM Rock-It XC 46650 at $211.99**, one gallon at **150 sq. ft.** That is
+  **2.5 times** Herculiner's figure for the same volume, which is the single
+  most useful number in this article — the two claims cannot both describe the
+  same film thickness.
+- **A small repair rather than a full bed:** one of the aerosols at **$18.99 or
+  $26.99**, or the **POR-15 quart at $44.99**. None publishes coverage, so buy
+  these for a patch and measure as you go.
+- **The kit with the gun:** the **Summit SUM-914250 at $174.99** — 3.75 quarts
+  plus an applicator gun. The gun is a real part of the price, and it is why
+  this kit sits where it does without a coverage claim.
+- **If the vehicle is registered in California:** the **SEM** is the only
+  **50-state compliant** product on this shelf. That is a regulatory filter, not
+  a performance one, and it may settle the choice on its own.
+
+### What we could not verify
+
+**No coverage figure exists for five of the seven kits.** Only Herculiner and
+SEM publish one, and those two disagree by a factor of 2.5 for the same gallon.
+This page has not reconciled the disagreement or picked a winner — the arithmetic
+in this article shows what each claim implies, not which is correct.
+
+**No film thickness is published by either manufacturer.** Coverage per gallon
+depends on how thick you lay it, and neither listing states a wet or dry film
+build. That is the missing variable that would explain the gap.
+
+**Nothing was applied.** No bed was coated, no square footage was measured, and
+no durability test was run. Coverage figures are the manufacturers' claims.
+
+**No cure time, recoat window or temperature limit** was read for any of the
+seven in what this article covers.
+
+**The 50-state compliance claim is SEM's own.** No Executive Order number is
+quoted on the listing as read, so this page records the badge as the
+manufacturer's statement rather than as a verified certification.
+
+Prices, ratings and spec fields were read on 19 November 2026 and were not
+re-read for this section.
+
 ### The two badges that are not about emissions
 
 Every one of these seven listings carries a **Restricted** badge, and all seven
@@ -203,6 +253,14 @@ theirs.
 
 Read that way, the $18.99 aerosol and the $211.99 kit stop being a price ladder
 and become answers to different questions.
+
+## Sources
+
+Prices, ratings, review counts, part numbers and every specification field quoted in the tables above were read live from the **AmericanTrucks** catalog for bedliner listings on **19 November 2026**.
+
+- **AmericanTrucks**, `americantrucks.com/search/part-type/bedliners` — each figure is the listing's own field, recorded as it displayed on that date. Prices and stock move; specification fields change far less often.
+
+**No bed was coated. Coverage figures are the listings' own, and the fact that only two of seven publish one is reported as a gap in the data rather than estimated around.**
 
 ## KR
 

@@ -247,20 +247,45 @@ rather than the row.
 What is fair to say is this: the field exists, it has a real answer, and twenty-five of
 twenty-six listings left it empty.
 
-### What to check before you buy
+### Which intake to buy
 
-- **Find the engine yourself.** The spec block will not do it, and twelve of these
-  twenty-six do not do it in the description either. Match the displacement, not the price.
-- **Treat `Air Filter Type` and `Air Intake Filter Material` as one field.** They agreed on
-  all twenty-six listings. Reading both tells you nothing new.
-- **Price the dry swap on the same kit, not across the page.** It is $0.00 at Volant,
-  $13.12 at aFe and $50.37 at K&N for the identical part number change.
-- **Ignore the colour rows and read `Tube Material`.** It is the only row that separates
-  four listings from the other twenty-two.
-- **Ask for the EO number in writing** if the truck is registered somewhere that inspects.
-  One listing here publishes one; a blank row is not an answer either way.
-- **Assume no horsepower number exists.** Not one of the twenty-six blocks contains one, so
-  any figure you are quoting came from somewhere you should be able to name.
+Twenty-six listings, thirteen identical spec rows, and the block resolves almost nothing
+— so the decision is made on the description line and on one row.
+
+- **Dry filter, sealed housing, cheapest defensible:** buy on `Air Filter Type: Dry` and
+  then on price among the kits that name your engine in the description. The dry swap is
+  priced nowhere near evenly — **$0.00 at Volant, $13.12 at aFe and $50.37 at K&N** for
+  the same part-number change.
+- **If you are in a state that inspects:** buy the one listing that publishes a CARB EO
+  number. It is the only one of twenty-six whose emissions row is filled in. For the
+  other twenty-five the answer is a written request to the seller, by part number — a
+  blank row is not an answer either way.
+- **If tube material matters to you:** `Tube Material` is the only row that separates the
+  three non-plastic tubes from the other twenty-three. `Tube Color` is a finish, not a
+  material, and it appears on all of them.
+- **What to skip:** the twelve of twenty-six whose description line does not name an
+  engine. On those, neither the block nor the description says what the part fits, and
+  the thirteen shared rows look equally complete on a kit that does not fit your truck.
+
+Two things worth knowing before you compare any price. **`Air Filter Type` and `Air
+Intake Filter Material` are one field** — they agreed on all twenty-six listings, so
+reading both tells you nothing new. And **no horsepower number exists**: not one of the
+twenty-six blocks contains one, so any figure you are quoting came from somewhere you
+should be able to name.
+
+### What we could not verify
+
+**No fitment row exists.** The thirteen rows that appear on all twenty-six name no engine,
+no model year and no application. This article's fitment statements are read off
+description lines, and twelve listings do not even state it there.
+
+**Nothing here was fitted or flowed.** No intake in this set was installed, sealed, or
+measured for airflow or intake-air temperature by this page. The sealed-versus-open
+distinction describes how the housings are built, not how they perform. **No filter
+efficiency data** is published either — no filtration rating in microns or a percentage —
+so the dry-versus-oiled comparison is about servicing and oil carryover.
+
+Spec fields were read on 25 November 2026 and were not re-read for this section.
 
 ### Does any of this affect emissions compliance?
 

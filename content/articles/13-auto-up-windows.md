@@ -157,7 +157,7 @@ cheap universal kits puts it at about 2 kg of resistance; the branded one-touch
 modules from AutoLöc describe one-touch operation and never mention obstacle sensing
 at all. That difference is the whole product.
 
-<p class="buyrow"><a class="buy" href="https://www.amazon.com/Window-Lifter-Electric-Harness-Universal/dp/B0CBQD4VJV" rel="nofollow noopener" target="_blank">Universal 4-door module with anti-pinch&nbsp;&rarr;</a> <span class="buy-note">listing price $20.61, checked 6 Nov 2026</span></p>
+<p class="buyrow"><a class="buy" href="https://www.amazon.com/Window-Lifter-Electric-Harness-Universal/dp/B0CBQD4VJV" rel="nofollow noopener" target="_blank">Universal 4-door module with anti-pinch&nbsp;&rarr;</a> <span class="buy-note">listing price $20.20, checked 27 Nov 2026</span></p>
 
 <p class="buyrow"><a class="buy" href="https://www.summitracing.com/parts/aul-9862" rel="nofollow noopener" target="_blank">AutoLöc one-touch up/down unit&nbsp;&rarr;</a> <span class="buy-note">one module per window; no obstacle sensing stated</span></p>
 
@@ -215,4 +215,12 @@ Yes, and the guide covers what to look for in a module. It also says which quest
 **Is auto-up on other windows legal in the US?**
 
 What the US rule says has its own section, including the part of the rule that pulls the other way, because the requirement is narrower than it is often described.
+
+## Sources
+
+Figures in this guide are sourced as follows. Where a number is ours rather than a source's, the block below says so.
+
+Prices, ratings, review counts and the spec fields quoted above were read from the 1 amazon.com product listing linked in this guide, each on the date stamped beside it — most recently 27 November 2026. A listing can change price or stock without notice, so treat the figures here as a snapshot of that day rather than a standing offer.
+
+- Universal 4-door module with anti-pinch — $20.20, read 27 November 2026: <https://www.amazon.com/Window-Lifter-Electric-Harness-Universal/dp/B0CBQD4VJV>
 

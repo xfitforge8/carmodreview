@@ -121,6 +121,42 @@ knobs survive, and whether the original climate panel can be retained or is
 discarded permanently — because if it is discarded, the retrofit is difficult to
 reverse, and the car's original specification is gone.
 
+### So should you book it
+
+There are three answers here depending on which problem you are trying to solve, and
+only one of them points at the Bentley retrofit.
+
+- **If the problem is "this car has no CarPlay," the retrofit is not the only fix and
+  may not be the best one.** The aftermarket solved this years ago, more cheaply and
+  with more features. What a factory programme buys is integration — the car's own
+  menu structure, steering-wheel and cluster inputs wired the way the car was
+  designed, and a dealer standing behind the part. On a Bentley, where climate, seat
+  controls and infotainment are one system, that integration is worth real money. It
+  is the same reason a factory tow package outsells a better aftermarket hitch.
+
+- **If the problem is how the interior looks and feels, book it only after sitting in
+  a converted car.** The retrofit deletes the climate readout, the dial bank and the
+  CD player, and keeps exactly two knobs. Whether that reads as "updated" or as
+  "someone removed my dashboard" is a taste question no specification answers. Ask a
+  dealer for a completed example and spend five minutes in it.
+
+- **If the problem is the reversing camera or the driver assistance, do not book it.**
+  Nothing in the announcement suggests the retrofit touches cameras, driver
+  assistance or audio amplification. It is a head unit and a trim panel, and the
+  camera will look exactly as dated afterwards.
+
+- **And if you are undecided, wait.** This programme was announced for an
+  undisclosed price, at the same moment Audi's US product chief was saying publicly
+  that touchscreens had gone as far as they would go. Bentley is selling, as an
+  upgrade, the design decision other manufacturers are backing away from. That does
+  not make it wrong on a ten-year-old car with no factory support otherwise — but it
+  is an argument for seeing the price and the finished product before committing.
+
+The one thing to settle before any money moves is the reversibility question: **ask
+whether the original climate panel is retained or discarded permanently.** If it is
+discarded, the retrofit is hard to undo and the car's original specification is
+gone — which on a low-volume luxury car is a resale question as much as a taste one.
+
 ### What we could not verify
 
 The price, in any form. Bentley has not disclosed it and no dealer pricing has
@@ -142,3 +178,18 @@ systems is Bentley's own material.
 Almost Every Button?", updated November 13, 2026, reporting Bentley's
 announcement.*
 
+## Sources
+
+- **The Drive**, "Would You Upgrade Your Old Car's Infotainment If It Cost You Almost
+  Every Button?", updated **13 November 2026**, reporting Bentley's retrofit announcement.
+- **Bentley's own announcement material**, including the visual comparison of the original
+  and retrofitted systems, which is Bentley's own rendering rather than an independent
+  photograph.
+
+**The price is not published anywhere.** Bentley has disclosed no figure, no dealer
+pricing has appeared, and this article does not estimate one.
+
+**Unverified beyond the announcement**: which model years within the second generation are
+eligible, whether the retrofit is offered in every market, whether the removed climate
+panel is retained or discarded (and therefore whether the conversion can be reversed), and
+any independent measurement of the new unit's performance beyond Bentley's own claims.

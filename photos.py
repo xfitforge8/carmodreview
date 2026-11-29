@@ -29,6 +29,22 @@ JPEG_QUALITY = 72
 WEBP_QUALITY = 78
 _PUBLISHED = {}
 
+# Card thumbnails for the homepage and the archive.
+#
+# Those two pages are the only ones that put one image beside *every* entry, so
+# they are the only places where the size of a photograph multiplies. The
+# article-body files above are 1200px on the long edge and a median 63 KB as
+# WebP; ten of those on one page is 630 KB of photography before a reader has
+# scrolled once. A 3:2 card at 400px wide is smaller than a phone screen and
+# needs about a seventh of that.
+CARD_EDGE = 400
+CARD_QUALITY = 70
+# The plate every card sits on is 3:2. Source photographs are 3:2 or 2:3 (body
+# shots) or 4:3 and other shapes (listing shots), so the card crops to fill
+# rather than letterboxing four different shapes inside one box.
+CARD_RATIO_W = 3
+CARD_RATIO_H = 2
+
 # cwebp, when it exists, cuts these photos by around 59% at a quality that
 # still beats the JPEG they replace -- measured across all 39 images, not
 # assumed. Cloudflare's own field data put the home hero as the worst LCP
@@ -166,6 +182,92 @@ def find_photos(photo_root, slug):
         return []
     files = [f for f in sorted(os.listdir(d)) if f.lower().endswith(IMG_EXT)]
     return [os.path.join(d, f) for f in files]
+
+
+def card_thumb(src, dst):
+    """Write a 3:2 400px card crop beside the full-size photo. Returns dst or ''.
+
+    Center-cropped to the card's ratio rather than letterboxed. The homepage
+    rail letterboxes (object-fit: contain on a white plate) because its tiles
+    are product shots on white and a crop would cut the part in half. A card is
+    a photograph of a car or a component on a vehicle, where the subject is
+    centred and the edges are background, so filling the plate looks right and
+    four source shapes stop showing up as four different card heights.
+
+    Never upscales: sips is told the long edge and leaves smaller files alone.
+    A source too small for the crop is copied as-is and the CSS plate absorbs
+    the difference, which is better than a soft crop blown up to 400px.
+    """
+    if not os.path.exists(src):
+        return ''
+    os.makedirs(os.path.dirname(dst), exist_ok=True)
+    w, h = _dimensions(src) or (0, 0)
+    if not (w and h):
+        shutil.copy(src, dst)
+        return dst
+
+    # Target size for the crop: long edge CARD_EDGE, held to 3:2.
+    if w / h > CARD_RATIO_W / CARD_RATIO_H:
+        th = h
+        tw = round(h * CARD_RATIO_W / CARD_RATIO_H)
+    else:
+        tw = w
+        th = round(w * CARD_RATIO_H / CARD_RATIO_W)
+    x, y = (w - tw) // 2, (h - th) // 2
+    out_w = min(CARD_EDGE, tw)
+
+    if os.path.splitext(src)[1].lower() == WEBP_EXT:
+        # Already WebP on disk: crop and resize in one cwebp pass.
+        if not CWEBP:
+            shutil.copy(src, dst)
+            return dst
+        tmp = dst + '.tmp.webp'
+        try:
+            subprocess.run([CWEBP, '-quiet', '-q', str(CARD_QUALITY),
+                            '-crop', str(x), str(y), str(tw), str(th),
+                            '-resize', str(out_w), '0', src, '-o', tmp],
+                           capture_output=True, timeout=60, check=True)
+            if os.path.exists(tmp) and os.path.getsize(tmp) > 0:
+                os.replace(tmp, dst)
+                return dst
+        except (OSError, subprocess.SubprocessError):
+            pass
+        finally:
+            if os.path.exists(tmp):
+                os.remove(tmp)
+        shutil.copy(src, dst)
+        return dst
+
+    # JPEG (or anything sips can read): crop, then resize and recompress.
+    crop_tmp = dst + '.crop.jpg'
+    try:
+        # sips -c takes HEIGHT then WIDTH, and crops from the centre by itself.
+        # Passing our own offset is not possible through sips, so this uses the
+        # centre crop it does natively -- which is the same result for a
+        # subject photographed in the middle of the frame, and is why the offset
+        # computed above is only used on the cwebp path.
+        subprocess.run(['sips', '-c', str(th), str(tw), src, '--out', crop_tmp],
+                       capture_output=True, timeout=60, check=True)
+        subprocess.run(['sips', '-Z', str(out_w), '-s', 'format', 'jpeg',
+                        '-s', 'formatOptions', str(CARD_QUALITY),
+                        crop_tmp, '--out', dst],
+                       capture_output=True, timeout=60, check=True)
+        if os.path.exists(dst) and os.path.getsize(dst) > 0:
+            return dst
+    except (OSError, subprocess.SubprocessError):
+        pass
+    finally:
+        if os.path.exists(crop_tmp):
+            os.remove(crop_tmp)
+    shutil.copy(src, dst)
+    return dst
+
+
+def card_html(thumb_url, alt, rel_width=CARD_EDGE, rel_height=round(CARD_EDGE * CARD_RATIO_H / CARD_RATIO_W)):
+    """The <img> for a card plate, sized so the browser reserves the box."""
+    return (f'<img src="{html.escape(thumb_url, quote=True)}" '
+            f'alt="{html.escape(alt, quote=True)}" width="{rel_width}" '
+            f'height="{rel_height}" loading="lazy" decoding="async">')
 
 
 def _caption_for(path):

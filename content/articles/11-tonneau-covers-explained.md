@@ -105,12 +105,12 @@ At $189.99 with 136 reviews, the Proven Ground Locking Roll-Up is the volume
 seller in this tier, and the review count is the useful signal there rather than
 the price.
 
-<p class="buyrow"><a class="buy" href="https://www.americantrucks.com/proven-ground-silverado1500-locking-Roll-Up-tonneau-cover-s112594.html" rel="nofollow noopener" target="_blank">See the Proven Ground Locking Roll-Up&nbsp;&rarr;</a> <span class="buy-note">$189.99, 136 reviews, checked 13 Nov 2026</span></p>
+<p class="buyrow"><a class="buy" href="https://www.americantrucks.com/proven-ground-silverado1500-locking-Roll-Up-tonneau-cover-s112594.html" rel="nofollow noopener" target="_blank">See the Proven Ground Locking Roll-Up&nbsp;&rarr;</a> <span class="buy-note">$189.99, 136 reviews, checked 27 Nov 2026</span></p>
 
 #### 2. Hard tri-fold, around $400–700 — "keep the rain out and slow someone down"
 
 **Examples:** TruShield EZ Hard Fold at $399.99 (16 reviews), Proven Ground Low
-Profile Hard Tri-Fold at $649.99 (317 reviews), TruShield Low
+Profile Hard Tri-Fold at $649.99 (318 reviews), TruShield Low
 Profile Hard Tri-Fold at $629.99 (67 reviews), Rough Country Hard Low Profile
 Tri-Fold at $699.95 (126 reviews).
 
@@ -123,16 +123,16 @@ unless it is a flip-up design, and it takes more bed length when stowed than a
 roll-up. If you carry tall items regularly, this is the tier where that starts
 to matter.
 
-**The volume pick:** Proven Ground Low Profile Hard Tri-Fold at 317 reviews is
+**The volume pick:** Proven Ground Low Profile Hard Tri-Fold at 318 reviews is
 the most-reviewed cover in the entire category. That combination — highest
 review count in the category, and a listing that carries an open-box price — is
 about as strong a signal as a listing can give.
 
-<p class="buyrow"><a class="buy" href="https://www.americantrucks.com/proven-ground-silverado1500-low-profile-hard-tri-fold-tonneau-cover-s112595.html" rel="nofollow noopener" target="_blank">See the Proven Ground Hard Tri-Fold&nbsp;&rarr;</a> <span class="buy-note">$649.99, 317 reviews, checked 13 Nov 2026</span></p>
+<p class="buyrow"><a class="buy" href="https://www.americantrucks.com/proven-ground-silverado1500-low-profile-hard-tri-fold-tonneau-cover-s112595.html" rel="nofollow noopener" target="_blank">See the Proven Ground Hard Tri-Fold&nbsp;&rarr;</a> <span class="buy-note">$649.99, 318 reviews, checked 27 Nov 2026</span></p>
 
 #### 3. Premium hard folding and roll-up, around $1,200–1,600 — "the mechanism is the product"
 
-**Examples:** BAKFlip G2 at $1,199.99 (51 reviews), BAKFlip MX4 at $1,299.99
+**Examples:** BAKFlip G2 at $1,199.99 (51 reviews), BAKFlip MX4 at $1,199.99
 (220 reviews), BAKFlip MX4 TS at $1,599.99 (4 reviews), Revolver X4S
 roll-up at $1,499.99 (60 reviews).
 
@@ -149,7 +149,7 @@ in how the panels stack, how the latch feels, and how the finish survives
 sun. None of that is visible in a spec sheet, which is why the review counts
 matter more here than anywhere else on this page.
 
-<p class="buyrow"><a class="buy" href="https://www.americantrucks.com/bak-industries-bakflip-mx4-folding-tonneau-cover-s112141-silverado1500.html" rel="nofollow noopener" target="_blank">See the BAKFlip MX4&nbsp;&rarr;</a> <span class="buy-note">$1,299.99, 220 reviews, checked 13 Nov 2026</span></p>
+<p class="buyrow"><a class="buy" href="https://www.americantrucks.com/bak-industries-bakflip-mx4-folding-tonneau-cover-s112141-silverado1500.html" rel="nofollow noopener" target="_blank">See the BAKFlip MX4&nbsp;&rarr;</a> <span class="buy-note">$1,199.99 to $1,299.99, 220 reviews, checked 27 Nov 2026</span></p>
 
 #### 4. Retractable, around $1,000–1,300 — "it lives in a canister"
 
@@ -167,7 +167,7 @@ complex option here. Review counts in this tier are low across the board (3 to
 25), so there is far less owner feedback to lean on than for roll-ups and
 tri-folds.
 
-<p class="buyrow"><a class="buy" href="https://www.americantrucks.com/barricade-silverado1500-retractable-tonneau-cover-z30481.html" rel="nofollow noopener" target="_blank">See the Barricade Retractable&nbsp;&rarr;</a> <span class="buy-note">$1,049.00, 9 reviews, checked 6 Nov 2026</span></p>
+<p class="buyrow"><a class="buy" href="https://www.americantrucks.com/barricade-silverado1500-retractable-tonneau-cover-z30481.html" rel="nofollow noopener" target="_blank">See the Barricade Retractable&nbsp;&rarr;</a> <span class="buy-note">$1,049.00, 9 reviews, checked 27 Nov 2026</span></p>
 
 #### 5. Hinged, $1,500–2,700 — "one lid, the whole bed, every time"
 
@@ -200,7 +200,7 @@ feedback. 217 reviews on a $1,499.99 cover is a real sample. 27 on the Elite, 53
 on the pre-painted LUX, and single digits on several listings is not. The SE is
 the only hinged cover here with enough owners to argue from.
 
-<p class="buyrow"><a class="buy" href="https://www.americantrucks.com/silverado-bed-covers-tonneau-covers-2019.html/f/?ta%24205=Hinged" rel="nofollow noopener" target="_blank">See the 20 hinged covers&nbsp;&rarr;</a> <span class="buy-note">$1,499.99–$2,699.99, checked 16 Nov 2026</span></p>
+<p class="buyrow"><a class="buy" href="https://www.americantrucks.com/silverado-bed-covers-tonneau-covers-2019.html/f/?ta%24205=Hinged" rel="nofollow noopener" target="_blank">See the 20 hinged covers&nbsp;&rarr;</a> <span class="buy-note">$1,499.99 to $2,699.99 across the hinged range, checked 28 Nov 2026</span></p>
 
 ### The open-box question
 
@@ -227,7 +227,7 @@ reviews is enough of a sample to trust.
 <p class="buyrow"><a class="buy" href="https://www.americantrucks.com/proven-ground-silverado1500-locking-Roll-Up-tonneau-cover-s112594.html" rel="nofollow noopener" target="_blank">Proven Ground Locking Roll-Up&nbsp;&rarr;</a> <span class="buy-note">$189.99 &middot; 136 reviews</span></p>
 
 **If you want to stand on it and stop a knife:** a hard tri-fold. The Proven
-Ground at $649.99 with 317 reviews is the strongest evidence-backed pick in the
+Ground at $649.99 with 318 reviews is the strongest evidence-backed pick in the
 whole category.
 
 <p class="buyrow"><a class="buy" href="https://www.americantrucks.com/proven-ground-silverado1500-low-profile-hard-tri-fold-tonneau-cover-s112595.html" rel="nofollow noopener" target="_blank">Proven Ground Hard Tri-Fold&nbsp;&rarr;</a> <span class="buy-note">$649.99 &middot; 317 reviews</span></p>
@@ -235,7 +235,7 @@ whole category.
 **If you want the mechanism to be the point:** the BAKFlip MX4. It is the only
 cover above $1,200 with a review count high enough to argue from.
 
-<p class="buyrow"><a class="buy" href="https://www.americantrucks.com/bak-industries-bakflip-mx4-folding-tonneau-cover-s112141-silverado1500.html" rel="nofollow noopener" target="_blank">BAKFlip MX4&nbsp;&rarr;</a> <span class="buy-note">$1,299.99 &middot; 220 reviews</span></p>
+<p class="buyrow"><a class="buy" href="https://www.americantrucks.com/bak-industries-bakflip-mx4-folding-tonneau-cover-s112141-silverado1500.html" rel="nofollow noopener" target="_blank">BAKFlip MX4&nbsp;&rarr;</a> <span class="buy-note">$1,199.99 to $1,299.99 &middot; 220 reviews &middot; checked 27 Nov 2026</span></p>
 
 **If you carry tall cargo and hate folding panels:** a retractable, with the
 caveat that the canister eats bed space permanently and owner feedback is thin.
@@ -305,6 +305,19 @@ Three things — bed length, the CarbonPro bed and the MultiFlex tailgate — an
 guide puts them before a single cover is looked at, because getting them wrong
 makes the cover choice irrelevant.
 
+## Sources
+
+Figures in this guide are sourced as follows. Where a number is ours rather than a source's, the block below says so.
+
+Prices, ratings, review counts and the spec fields quoted above were read from the 6 americantrucks.com product listings linked in this guide, each on the date stamped beside it — most recently 27 November 2026. A listing can change price or stock without notice, so treat the figures here as a snapshot of that day rather than a standing offer.
+
+- Proven Ground Locking Roll-Up — $189.99, read 27 November 2026: <https://www.americantrucks.com/proven-ground-silverado1500-locking-Roll-Up-tonneau-cover-s112594.html>
+- Proven Ground Hard Tri-Fold — $649.99, read 27 November 2026: <https://www.americantrucks.com/proven-ground-silverado1500-low-profile-hard-tri-fold-tonneau-cover-s112595.html>
+- BAKFlip MX4 — $1,199.99, read 27 November 2026: <https://www.americantrucks.com/bak-industries-bakflip-mx4-folding-tonneau-cover-s112141-silverado1500.html>
+- Barricade Retractable — $1,049.00, read 27 November 2026: <https://www.americantrucks.com/barricade-silverado1500-retractable-tonneau-cover-z30481.html>
+- 20 hinged covers — $1,499.99, read 28 November 2026: <https://www.americantrucks.com/silverado-bed-covers-tonneau-covers-2019.html/f/?ta%24205=Hinged>
+- BAKFlip MX4 — $1,199.99, read 27 November 2026: <https://www.americantrucks.com/bak-industries-bakflip-mx4-folding-tonneau-cover-s112141-silverado1500.html>
+
 ## KR
 
 토노 커버는 트럭 베드 액세서리 중 판매량이 가장 많은 품목이면서, 동시에
@@ -357,7 +370,7 @@ makes the cover choice irrelevant.
 #### 1. 소프트 롤업, 약 $190–275 — "비는 막는다"
 
 **리스팅 예시:** Proven Ground Velcro Roll-Up $189.99 (리뷰 59),
-Proven Ground Locking Roll-Up $189.99 (리뷰 213), RedRock Soft Roll-Up
+Proven Ground Locking Roll-Up $189.99 (리뷰 136), RedRock Soft Roll-Up
 $264.99 (리뷰 42), Barricade Soft Roll Up $274.99 (리뷰 69).
 
 **하는 일:** 베드를 덮고 물을 흘려보내며, 필요할 때 캡 쪽으로 말아
@@ -368,13 +381,13 @@ $264.99 (리뷰 42), Barricade Soft Roll Up $274.99 (리뷰 69).
 커버를 뜻하지 않습니다.
 
 **누구에게 맞나:** 짐을 마르고 눈에 안 띄게 두고 싶지만, 주차 환경이 절도
-위험지대는 아닌 경우. 리뷰 213개의 Proven Ground Locking Roll-Up이 이
+위험지대는 아닌 경우. 리뷰 136개의 Proven Ground Locking Roll-Up이 이
 구간의 판매 주력이고, 여기서는 가격보다 리뷰 수가 더 유용한 신호입니다.
 
 #### 2. 하드 트라이폴드, 약 $400–700 — "비를 막고, 시간을 벌어준다"
 
 **예시:** TruShield EZ Hard Fold $399.99 (리뷰 16),
-Proven Ground Low Profile Hard Tri-Fold $649.99 (리뷰 323),
+Proven Ground Low Profile Hard Tri-Fold $649.99 (리뷰 318),
 TruShield Low Profile Hard Tri-Fold $629.99 (리뷰 67),
 Rough Country Hard Low Profile Tri-Fold $699.95 (리뷰 126).
 
@@ -385,14 +398,14 @@ Rough Country Hard Low Profile Tri-Fold $699.95 (리뷰 126).
 보관 시 롤업보다 베드 길이를 더 차지합니다. 키 큰 짐을 자주 싣는다면 이
 구간에서 그 차이가 체감됩니다.
 
-**주력 선택:** Proven Ground Low Profile Hard Tri-Fold는 리뷰 323개로
+**주력 선택:** Proven Ground Low Profile Hard Tri-Fold는 리뷰 318개로
 카테고리 전체에서 가장 많고, 오픈박스 가격이 함께 표시됩니다. 최다
 리뷰에 현재 할인까지 겹친 조합은 리스팅이 줄 수 있는 가장 강한 신호에
 가깝습니다.
 
 #### 3. 프리미엄 하드 폴딩·롤업, 약 $1,200–1,600 — "기구 자체가 상품"
 
-**예시:** BAKFlip G2 $1,199.99 (리뷰 51), BAKFlip MX4 $1,299.99–$1,399.99
+**예시:** BAKFlip G2 $1,199.99 (리뷰 51), BAKFlip MX4 $1,199.99–$1,299.99
 (리뷰 222), BAKFlip MX4 TS $1,599.99 (리뷰 4), Revolver X4S 롤업 $1,499.99
 (리뷰 60).
 
@@ -463,20 +476,20 @@ Profile Hard Tri-Fold는 신품 $649.99에 오픈박스 $219.30부터입니다.
 ### 무엇을 사야 하나
 
 **베드에 장보기와 공구를 싣는 데일리 차량이라면:** $189.99 잠금형 소프트
-롤업. 역할을 다 하고, $1,300을 쓸 필요가 없으며, 리뷰 213개면 신뢰할 만한
+롤업. 역할을 다 하고, $1,300을 쓸 필요가 없으며, 리뷰 136개면 신뢰할 만한
 표본입니다.
 
-<p class="buyrow"><a class="buy" href="https://www.americantrucks.com/proven-ground-silverado1500-locking-Roll-Up-tonneau-cover-s112594.html" rel="nofollow noopener" target="_blank">Proven Ground 잠금형 롤업&nbsp;&rarr;</a> <span class="buy-note">$189.99 · 리뷰 213</span></p>
+<p class="buyrow"><a class="buy" href="https://www.americantrucks.com/proven-ground-silverado1500-locking-Roll-Up-tonneau-cover-s112594.html" rel="nofollow noopener" target="_blank">Proven Ground 잠금형 롤업&nbsp;&rarr;</a> <span class="buy-note">$189.99 · 리뷰 136</span></p>
 
-**위에 올라서고 칼을 막고 싶다면:** 하드 트라이폴드. 리뷰 323개의 Proven
+**위에 올라서고 칼을 막고 싶다면:** 하드 트라이폴드. 리뷰 318개의 Proven
 Ground $649.99가 카테고리 전체에서 근거가 가장 탄탄한 선택입니다.
 
-<p class="buyrow"><a class="buy" href="https://www.americantrucks.com/proven-ground-silverado1500-low-profile-hard-tri-fold-tonneau-cover-s112595.html" rel="nofollow noopener" target="_blank">Proven Ground 하드 트라이폴드&nbsp;&rarr;</a> <span class="buy-note">$649.99 · 리뷰 323</span></p>
+<p class="buyrow"><a class="buy" href="https://www.americantrucks.com/proven-ground-silverado1500-low-profile-hard-tri-fold-tonneau-cover-s112595.html" rel="nofollow noopener" target="_blank">Proven Ground 하드 트라이폴드&nbsp;&rarr;</a> <span class="buy-note">$649.99 · 리뷰 318</span></p>
 
 **기구 자체가 목적이라면:** BAKFlip MX4. $1,200 이상에서 근거를 댈 만큼
 리뷰가 많은 유일한 커버입니다.
 
-<p class="buyrow"><a class="buy" href="https://www.americantrucks.com/bak-industries-bakflip-mx4-folding-tonneau-cover-s112141-silverado1500.html" rel="nofollow noopener" target="_blank">BAKFlip MX4&nbsp;&rarr;</a> <span class="buy-note">$1,299.99 · 리뷰 222</span></p>
+<p class="buyrow"><a class="buy" href="https://www.americantrucks.com/bak-industries-bakflip-mx4-folding-tonneau-cover-s112141-silverado1500.html" rel="nofollow noopener" target="_blank">BAKFlip MX4&nbsp;&rarr;</a> <span class="buy-note">$1,199.99–$1,299.99 · 리뷰 220 · 2026년 11월 27일 확인</span></p>
 
 **키 큰 짐을 싣고 패널 접는 게 싫다면:** 리트랙터블. 단, 캐니스터가 베드
 공간을 영구히 차지하고 사용자 피드백이 얇다는 점은 감안해야 합니다.
@@ -557,7 +570,7 @@ a 272 que no, casi la mitad del mercado.
 #### 1. Enrollable blanda, unos $190–275 — "que no entre la lluvia"
 
 **Ejemplos en el listado:** Proven Ground Velcro Roll-Up a $189.99 (59 reseñas),
-Proven Ground Locking Roll-Up a $189.99 (213 reseñas), RedRock Soft Roll-Up a
+Proven Ground Locking Roll-Up a $189.99 (136 reseñas), RedRock Soft Roll-Up a
 $264.99 (42 reseñas), Barricade Soft Roll Up a $274.99 (69 reseñas).
 
 **Qué hace:** cubre la caja, evacua el agua y se enrolla contra la cabina cuando
@@ -570,13 +583,13 @@ reforzada.
 
 **Para quién es:** para quien lleva carga que debe mantenerse seca y fuera de la
 vista, en una camioneta que no se estaciona donde el robo sea una preocupación
-real. Con 213 reseñas, el Proven Ground Locking Roll-Up es el más vendido de este
+real. Con 136 reseñas, el Proven Ground Locking Roll-Up es el más vendido de este
 tramo, y ahí el recuento de reseñas es la señal útil, no el precio.
 
 #### 2. Tríptico rígido, unos $400–700 — "que no entre la lluvia y que tarde más"
 
 **Ejemplos:** TruShield EZ Hard Fold a $399.99 (16 reseñas), Proven Ground Low
-Profile Hard Tri-Fold a $649.99 (323 reseñas), TruShield Low Profile
+Profile Hard Tri-Fold a $649.99 (318 reseñas), TruShield Low Profile
 Hard Tri-Fold a $629.99 (67 reseñas), Rough Country Hard Low Profile Tri-Fold a
 $699.95 (126 reseñas).
 
@@ -589,14 +602,14 @@ plegado, salvo que sea de diseño abatible, y ocupa más largo de caja guardado 
 un enrollable. Si carga objetos altos con frecuencia, este es el tramo en el que
 eso empieza a notarse.
 
-**La elección de volumen:** el Proven Ground Low Profile Hard Tri-Fold, con 323
+**La elección de volumen:** el Proven Ground Low Profile Hard Tri-Fold, con 318
 reseñas, es la cubierta más reseñada de toda la categoría y está rebajada de
 $649.99 y una versión open box más barata. Esa combinación —el máximo recuento— es
 prácticamente la señal más fuerte que puede dar un listado.
 
 #### 3. Plegable y enrollable premium, unos $1,200–1,600 — "el mecanismo es el producto"
 
-**Ejemplos:** BAKFlip G2 a $1,199.99 (51 reseñas), BAKFlip MX4 de $1,299.99 a
+**Ejemplos:** BAKFlip G2 a $1,199.99 (51 reseñas), BAKFlip MX4 de $1,199.99 a
 $1,399.99 (222 reseñas), BAKFlip MX4 TS a $1,599.99 (4 reseñas), Revolver X4S
 enrollable a $1,499.99 (60 reseñas).
 
@@ -678,21 +691,21 @@ rieles antes de instalar nada.
 ### Cuál comprar
 
 **Si la camioneta es de uso diario y la caja lleva compras y herramientas:** una
-enrollable blanda con bloqueo a $189.99. Cumple, no cuesta $1,300, y 213 reseñas
+enrollable blanda con bloqueo a $189.99. Cumple, no cuesta $1,300, y 136 reseñas
 son una muestra suficiente para confiar.
 
-<p class="buyrow"><a class="buy" href="https://www.americantrucks.com/proven-ground-silverado1500-locking-Roll-Up-tonneau-cover-s112594.html" rel="nofollow noopener" target="_blank">Proven Ground enrollable con bloqueo&nbsp;&rarr;</a> <span class="buy-note">$189.99 · 213 reseñas</span></p>
+<p class="buyrow"><a class="buy" href="https://www.americantrucks.com/proven-ground-silverado1500-locking-Roll-Up-tonneau-cover-s112594.html" rel="nofollow noopener" target="_blank">Proven Ground enrollable con bloqueo&nbsp;&rarr;</a> <span class="buy-note">$189.99 · 136 reseñas</span></p>
 
 **Si quiere pararse encima y frenar un cuchillo:** un tríptico rígido. El Proven
-Ground a $649.99 con 323 reseñas es la opción mejor respaldada de toda la
+Ground a $649.99 con 318 reseñas es la opción mejor respaldada de toda la
 categoría.
 
-<p class="buyrow"><a class="buy" href="https://www.americantrucks.com/proven-ground-silverado1500-low-profile-hard-tri-fold-tonneau-cover-s112595.html" rel="nofollow noopener" target="_blank">Proven Ground tríptico rígido&nbsp;&rarr;</a> <span class="buy-note">$649.99 · 323 reseñas</span></p>
+<p class="buyrow"><a class="buy" href="https://www.americantrucks.com/proven-ground-silverado1500-low-profile-hard-tri-fold-tonneau-cover-s112595.html" rel="nofollow noopener" target="_blank">Proven Ground tríptico rígido&nbsp;&rarr;</a> <span class="buy-note">$649.99 · 318 reseñas</span></p>
 
 **Si el mecanismo es el objetivo:** el BAKFlip MX4. Es la única cubierta por
 encima de $1,200 con un recuento de reseñas lo bastante alto para argumentar.
 
-<p class="buyrow"><a class="buy" href="https://www.americantrucks.com/bak-industries-bakflip-mx4-folding-tonneau-cover-s112141-silverado1500.html" rel="nofollow noopener" target="_blank">BAKFlip MX4&nbsp;&rarr;</a> <span class="buy-note">$1,299.99 · 222 reseñas</span></p>
+<p class="buyrow"><a class="buy" href="https://www.americantrucks.com/bak-industries-bakflip-mx4-folding-tonneau-cover-s112141-silverado1500.html" rel="nofollow noopener" target="_blank">BAKFlip MX4&nbsp;&rarr;</a> <span class="buy-note">$1,199.99–$1,299.99 · 220 reseñas · consultado el 27 nov 2026</span></p>
 
 **Si lleva carga alta y odia plegar paneles:** una retráctil, con la advertencia
 de que el canister se come espacio de caja de forma permanente y la opinión de

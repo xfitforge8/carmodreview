@@ -164,6 +164,53 @@ more layer — factory-LED vehicles need **mounting rings** as a separate part.
 5. **Colour temperature.** A look, not an output.
 6. **Price**, after the first two.
 
+### Which one to buy
+
+Three products, and the quantity field inverts the ranking before anything else
+matters.
+
+- **Replacing a whole 7 in. lamp, legally, for the least money:** the **J.W.
+  Speaker 8700 Evo 2 at $464.75 for a pair — $232.38 per lamp**. It is the only
+  product here that states a standard (`DOT: Yes`, *DOT-approved*), and per
+  lamp it undercuts the **Oracle 5769-123 at $324.79 sold individually — $92.41
+  more each** — which publishes no DOT claim at all. Comparing the two sticker
+  prices gives the opposite answer, which is how these get bought wrong.
+- **If you want a halo/DRL:** the **Oracle** has one and the J.W. Speaker does
+  not. That is a real difference and it is the only reason to pay more per lamp
+  for a unit with no stated certification.
+- **If you are upgrading an existing housing rather than replacing a lamp:** the
+  **PIAA LEH172E at $148.99 for a pair** — a bulb kit, 6600K, `Street Legal:
+  Yes` with **no DOT field stated**. It is the cheapest entry point here and it
+  is a different kind of purchase from the other two: a bulb inside your
+  housing, not a sealed lamp.
+- **What to skip:** treating `Street Legal: Yes` as equivalent to a DOT
+  certification. One listing makes the claim without a certification field; the
+  one that names its standard is the one to buy if compliance is the point.
+
+### What we could not verify
+
+**No lumen, candela or beam-pattern figure for any of the three.** Every
+brightness claim in this article is contextual, not measured — the listings do
+not publish output, and this page has not supplied a figure they omit.
+
+**No lamp was fitted or photometrically tested.** Beam cutoff, glare and aim
+are not evaluated here. `DOT: Yes` is the listing's field, and this page reports
+it as a field rather than as a test result from this site.
+
+**The PIAA's `Street Legal: Yes` cannot be checked against a standard from the
+listing**, because its DOT field is blank. Whether that claim is supportable is
+a question for the seller, and this page has not answered it either way.
+
+**Colour temperature is published for one of the three.** The other two publish
+none, so the 6600K figure cannot be compared across this shelf.
+
+**This is a lighting question, not an emissions one** — see the California
+section below for why the answer there is about vehicle equipment rules rather
+than CARB.
+
+Prices and spec fields were read on 19 November 2026 and were not re-read for
+this section.
+
 ### Does any of this touch California emissions law?
 
 No. Headlights are not emissions equipment, there is no CARB Executive Order to

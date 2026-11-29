@@ -178,6 +178,25 @@ not beat it.** That is a statement about published acceleration figures and not 
 which car is better to own, which one holds value, or which one you would rather drive.
 Drive both, then decide.
 
+## Sources
+
+Every figure is a reading of one published compilation, not a measurement. Times are as
+Zero To 60 Times lists them on **27 November 2026**.
+
+- **Zero To 60 Times**, `zeroto60times.com/vehicle-make/honda-0-60-mph-times/`, the Honda
+  make page carrying the Civic Si and Type R rows. Read 27 November 2026.
+
+**Tuner builds were excluded by hand** before any number was used: the four aftermarket
+Civic builds the index lists are not dealer-orderable factory cars, and none of their
+times appears as a claim anywhere in this article. Where the page is silent on a model
+year, that is a gap in the index rather than a year the car did not exist.
+
+**The hybrid comparison is a separate row, not a correction.** The 2025 Civic Sport
+Touring hybrid appears on the same page as its own entry, and is quoted as that entry.
+
+**No car was tested by us**, so a tenth of a second between two Si model years may be two
+measurements of the same car rather than a change Ford or Honda made.
+
 ## KR
 
 **1986년부터 2025년까지 공장 출고 시빅 Si 기록 17개를 한 지표에서 읽으면, 중간에 꺾이는

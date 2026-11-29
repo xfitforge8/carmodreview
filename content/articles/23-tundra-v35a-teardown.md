@@ -147,3 +147,15 @@ difference between the two, and Toyota has not commented on the teardown.
 Engine Failures," reporting on the "I Do Cars" teardown, November 2026; NHTSA
 recall API for campaigns 24V381, 25V767 and 26V320, queried November 14, 2026.*
 
+## Sources
+
+- **NHTSA's public campaign records**, checked for a recall covering this engine.
+- Reporting on the **V35A-FTS teardown** as carried by The Drive, from which the physical
+  description of what came apart is drawn.
+
+**This article did not tear down an engine.** Every statement about what the internals
+looked like is a reading of somebody else's teardown, and where that source does not say
+what a component measured or why it failed, neither does this page.
+
+**No mileage, failure rate or repair cost is quoted**, because none was published in a
+form that could be sourced. A single teardown is one engine, not a pattern.

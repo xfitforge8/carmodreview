@@ -179,6 +179,29 @@ Three of the five listings publish both figures, which is the useful finding:
 **most of this shelf does tell you, so a listing that omits it is the exception
 rather than the norm.** Check before buying if machining is part of your plan.
 
+### Which rotor to buy
+
+Five rotors, and the arithmetic in this article only works on three of them.
+
+- **The two F-150 rotors with the full number set — PowerStop AR85130SCR at
+  $89.99 and Frozen Rotors 2527FZR at $159.28, both 1.180 in. nominal and
+  1.120 in. at discard — are the same 0.060 in. of usable material.** Decide
+  between them on surface and price, not on margin, because the margin is
+  identical and the Frozen is **$69.29 more** for it. That premium buys the
+  cryogenic treatment, whose effect on wear this page cannot measure.
+- **The 1997–1999 EBC RK7042 at 1.011 in. nominal has no discard figure
+  published.** Do not buy it planning to machine it: the listing cannot tell
+  you whether there is material to take, and this page will not supply a
+  discard thickness the listing omits.
+- **The two drilled and slotted rotors are the ones with room — PowerStop
+  AR8584XPR at 0.095 in. usable and Summit SUM-BRC-65119PR at 0.079 in.** Both
+  exceed the 0.060 in. of the solid pair, which inverts the usual assumption
+  that a drilled disc has less to give. If resurfacing headroom is what you
+  are shopping for, the drilled rotor is the answer here, not the solid one.
+- **What to skip:** buying a rotor whose discard thickness is unpublished and
+  then paying a shop to discover it cannot be machined. That is the one route
+  on this page that costs money twice.
+
 ### What I could not verify
 
 - **Machining cost.** Shop labor rates for resurfacing vary by region and none
@@ -199,6 +222,14 @@ rather than the norm.** Check before buying if machining is part of your plan.
 No. Brake rotors are not emissions equipment, there is no Executive Order to
 look for, and rotor condition has no bearing on a smog inspection. This is a
 safety and wear question, not a regulatory one.
+
+## Sources
+
+Prices, ratings, review counts, part numbers and every specification field quoted in the tables above were read live from the **AmericanTrucks** catalog for brake rotor listings on **18 November 2026**.
+
+- **AmericanTrucks**, `americantrucks.com/search/part-type/brake-rotors` — each figure is the listing's own field, recorded as it displayed on that date. Prices and stock move; specification fields change far less often.
+
+**No rotor was measured with a micrometer for this article. The minimum-thickness fields are the listings' own; where a listing publishes no minimum, the article says so rather than supplying a generic figure.**
 
 ## KR
 

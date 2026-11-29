@@ -157,6 +157,56 @@ not make it a 3,000 lb. payload truck. It makes it a truck with stiff tires.
 The reverse also holds: fitting a tire rated well above your axle's capacity
 buys you margin and nothing else. **It does not buy you legal capacity.**
 
+### Which tire to buy
+
+Five tires in one size, $300.99 to $320.99 — a **$20 spread** — and the load
+range letter is the last thing that should decide it.
+
+- **If your door jamb asks for a Load Range E:** the **Falken Wildpeak A/T4W at
+  $316.99** is the only E here and it carries **3,750 lbs. at load index
+  126/123**, the highest in the set by roughly 1,000 lbs. It also publishes
+  **10 tread plies against 3 sidewall plies** — the field that shows what ply
+  rating actually became — and it is the heaviest tire here at **65.4 lbs.**,
+  so multiply by four before deciding.
+- **If you do not need E and want the cheapest of the five:** the **Nitto Ridge
+  Grappler at $300.99**, load index 116, **2,756 lbs.** Alternatively the
+  **Mickey Thompson Baja Boss A/T at $307.99**, same 116 index and
+  **2,756 lbs.**, **48.8 lbs.** against the Nitto's 48.7. There is no
+  meaningful capacity difference between those two, so **$7.00** is the whole
+  decision.
+- **The P-metric that beats an LT on capacity:** the **Toyo Open Country A/T III
+  at $320.99** is P-metric with no load range letter listed, yet it publishes
+  **load index 117 and 2,833 lbs.** — more than the **Load Range C BFGoodrich
+  KO3's 2,755 lbs.** at the same $320.99. If you were taught that the LT
+  designation means more capacity, that pair is the correction.
+- **What to skip:** paying for a higher load range than the door jamb asks for.
+  It buys margin, not legal capacity, and it buys it in ride quality and
+  unsprung weight.
+- **What to notice before you order:** two of the five — the **Toyo** and the
+  **Mickey Thompson** — publish no ply counts at all. That is a blank in the
+  field most people think they are shopping by.
+
+### What we could not verify
+
+**No tire was weighed, mounted or run.** Weight, ply counts, load index and max
+load above are the listings' published figures, not measurements taken here. The
+load figures in particular are the manufacturer's ratings, not a tested result.
+
+**Ply counts are published on two of the five.** The Toyo, Mickey Thompson and
+Nitto listings carry no tread or sidewall ply quantity, so any ply comparison
+across this set covers two tires, not five.
+
+**No DOT date code, tread depth or compound information is included.** Those are
+the fields that decide how a tire ages, and none of the five published them in
+what was read.
+
+**The relationship between tread and sidewall plies is described, not tested.**
+This page explains why the two counts diverge; it has not verified a durability
+outcome for any of the five.
+
+Prices, ratings and spec fields were read on 19 November 2026 and were not
+re-read for this section.
+
 ### Does any of this touch CARB?
 
 No. Tires are not emissions equipment, there is no Executive Order to check, and

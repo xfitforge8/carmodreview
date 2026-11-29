@@ -67,10 +67,19 @@ an ethanol blend at all.
 | Haltech Elite 750 + harness kit | 1998–2005 NB | **$1,655.00** | 0 |
 | Haltech Elite 1500 + harness kit | 1998–2005 NB | **$2,059.00** | 0 |
 
-The $400 gap between the Gen2 and the MS3Pro is the real decision. The Gen2 is
-the older board and it is listed for 1990 through 2000 only, where the MS3Pro
-covers the whole 1990–2005 run. If your car is a 2001–2005 NB, the cheaper option
-does not exist for you.
+The Gen2-versus-MS3Pro gap is the real decision, and the size of it depends on
+which year you own. The Gen2 is the older board and it appears in exactly two of
+these listings — **1994–1995 NA at $899.99 and 1999–2000 NB at $829.99**. The
+MS3Pro covers the whole 1990–2005 run across four bands, so:
+
+- **1994–1995 NA:** $899.99 versus $1,299.99 is a **$400.00** decision.
+- **1999–2000 NB:** $829.99 versus $1,299.99 is a **$470.00** decision.
+- **1990–1993, 1996–1997, 2001–2005:** there is no Gen2 listing at all, and the
+  MS3Pro or one of the two Haltech kits is the only option in this catalog.
+
+That last line is the one worth checking before you shop. A 1996–1997 car looks
+like it should fall inside "1994–2000" and it does not: the Gen2 skips those two
+years entirely, which is exactly the kind of gap a year-range summary hides.
 
 <p class="buyrow"><a class="buy" href="https://www.maperformance.com/products/megasquirt-ms3pro-pnp-ecu-1999-2000-mazda-mx-5-miata-manual-mspnppro-mm9900" rel="nofollow noopener" target="_blank">MegaSquirt MS3Pro PnP, 1999–2000 NB&nbsp;&rarr;</a> <span class="buy-note">$1,299.99 &middot; 1 review &middot; checked 18 Nov 2026</span></p>
 
@@ -239,6 +248,66 @@ pump of the same specification are service parts and are a different question;
 the ECU and the boost are the two that change the emissions equipment. Ask the
 seller for an EO number in writing before you buy either, and if there is not
 one, the car is not a California street car any more.
+
+### What we could not verify
+
+**No boost figure exists anywhere on this page, and that is deliberate.** Not one
+of these nine ECUs, four pumps, four clutches or four radiators publishes a power
+number, and neither forced-induction kit publishes one either. Everything here is
+priced, not measured. This guide can tell you what the parts cost and in what
+order to buy them; it cannot tell you what a given combination makes.
+
+**Nothing here was fitted or run.** No ECU was installed, no pump was flowed, no
+clutch was broken in, no radiator was heat-soaked. Where the page says the pump is
+"the part that stops the engine from going lean," that is what the part is for,
+not a result.
+
+**The $38.99 Walbro has no published flow figure**, which the page says plainly.
+What the page cannot tell you is what it actually flows — the listing does not
+state it, so it is not a 340 lph pump priced cheaply, it is a pump of unknown
+rating priced cheaply.
+
+**The review counts are too low to mean much.** Nine of these ECUs carry 0 or 1
+review, as do the pumps, three of the four clutches, three of the four radiators
+and both supercharger kits. The Mishimoto's 86 is the only count on the page that
+represents a real body of owner experience, and it means what it means about
+radiators, not about the rest of the list. If you are reading a 1-review ECU
+listing as a recommendation, you are reading a number that carries no information.
+
+**No CARB Executive Order number was checked for any part on this page.** The
+California section discusses the question but this article did not search CARB's
+records part by part. A standalone ECU and a turbocharger are the two hardest
+items on any build to make legal in an inspecting state, and nothing here
+establishes that either can be.
+
+**The turbocharger is not priced because it cannot be priced from this catalog.**
+That is stated in the boost section and it is a genuine gap: on an NA or NB, the
+single largest line item in the build is the one this page has no listing for.
+
+**The $1,871.24 figure is parts only, and it is one combination.** It is the ECU,
+pump, clutch and radiator on a 1994–1995 car at the prices read on 18 November
+2026. It excludes the turbocharger, the exhaust, the manifold, the wideband's
+$229.99, the $406.00 flywheel, the $68.95 thermostat, the $47.45 rail plumbing
+and every line of labour. It is a floor for the supporting parts, not a build
+budget.
+
+**Nothing here says a specific year combination works together.** The page notes
+that the four parts in the $1,871.24 figure all fit the same model year, which is
+true. Whether a given ECU revision runs a given turbo kit on a given car is a
+question for the ECU's tuner, not for a catalog listing.
+
+## Sources
+
+Figures in this guide are sourced as follows. Where a number is ours rather than a source's, the block below says so.
+
+Prices, ratings, review counts and the spec fields quoted above were read from the 6 maperformance.com product listings linked in this guide, each on the date stamped beside it — most recently 18 November 2026. A listing can change price or stock without notice, so treat the figures here as a snapshot of that day rather than a standing offer.
+
+- MegaSquirt MS3Pro PnP, 1999–2000 NB — $1,299.99, read 18 November 2026: <https://www.maperformance.com/products/megasquirt-ms3pro-pnp-ecu-1999-2000-mazda-mx-5-miata-manual-mspnppro-mm9900>
+- MegaSquirt Gen2 PnP, 1994–1995 NA — $899.99, read 18 November 2026: <https://www.maperformance.com/products/megasquirt-gen2-pnp-ecu-1994-1995-mazda-mx-5-miata-manual-mspnp2-mm9495>
+- Haltech Elite 750 harness kit, 1998–2005 NB — $1,655.00, read 18 November 2026: <https://www.maperformance.com/products/haltech-elite-750-mazda-miata-mx-5-nb-plug-n-play-adaptor-harness-kit-1998-2005-mazda-miata-ht-150621>
+- ISR 340 lph E85 pump kit, 1989–2005 — $146.30, read 18 November 2026: <https://www.maperformance.com/products/isr-performance-340lph-e85-compatible-fuel-pump-kit-1989-2005-mazda-miata-is-fp340-na-b>
+- XClutch Stage 2 ceramic, 1990–1993 — $389.22, read 18 November 2026: <https://www.maperformance.com/products/xclutch-stage-2-single-sprung-ceramic-clutch-kit-1990-1993-mazda-miata-xkmz20002-1b>
+- Mishimoto aluminium radiator, 1990–1997 — $299.95, read 18 November 2026: <https://www.maperformance.com/products/mishimoto-aluminum-radiator-mazda-miata-1990-1997>
 
 ## KR
 

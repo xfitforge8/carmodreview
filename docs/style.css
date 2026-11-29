@@ -1112,50 +1112,10 @@ footer p { margin: 0 0 10px; }
 
 /* ---------- post list ---------- */
 
-/* The lead photograph under each category heading in the homepage index. It
-   sits between the <h3> and the post list, so it needs to be short: a full
-   .fig--photo hero would run 620px tall and turn eight category blocks into a
-   scroll.
-
-   Two earlier attempts were wrong and both are worth recording.
-
-   The first was a 220px-tall full-width banner with object-fit: cover. Most of
-   this photography is portrait (1200x1803), so cover-cropping it to a 724x220
-   strip left about 20% of the frame: the Suspension tile was a corner of a
-   wheel arch and nothing else. That breaks the rule the whole site runs on --
-   a picture shows the part it claims to show.
-
-   The second dropped the crop (height: auto, max-height: 260px) and preserved
-   every frame, but eight tiles of very different widths -- 174px for the
-   portraits, 389px for the one landscape -- made the column look ragged and
-   broken rather than deliberate.
-
-   This version takes the convention the site already uses for mixed-orientation
-   product shots (.home-strip-item): a fixed 3:2 plate, a white background, and
-   object-fit: contain. Every tile is the same size, nothing is cropped, and a
-   portrait frame is centred on the plate instead of cropped to fill it. */
-.cat-thumb {
-  margin: 14px 0 18px;
-  padding: 0;
-}
-
-.cat-thumb img {
-  display: block;
-  width: 100%;
-  max-width: 420px;
-  height: auto;
-  aspect-ratio: 3 / 2;
-  object-fit: contain;
-  background: #fff;
-  border: 1px solid var(--rule);
-  border-radius: 3px;
-  padding: 10px;
-}
-
-@media (max-width: 560px) {
-  .cat-thumb img { max-width: 100%; }
-}
-
+/* Still used by the category and vehicle hubs, where a plain dated list is the
+   right shape: a hub is a complete index of one narrow subject, so there is
+   nothing to choose between and nothing a thumbnail would add. The homepage and
+   /archive.html use .gcards instead. */
 .post-list { list-style: none; padding: 0; margin: 0; }
 
 .post-list li {
@@ -1188,6 +1148,225 @@ footer p { margin: 0 0 10px; }
   .spec dt { flex: 0 0 96px; }
   .masthead { margin-bottom: 32px; }
 }
+
+/* ---------- guide cards (homepage index + archive) ----------
+
+   The homepage used to list all 89 guides as plain text rows under eight
+   letterboxed category banners: 147 entries, 104 bare links, one column, no
+   pictures beside the headlines. Every site this one competes with for the same
+   searches does the opposite -- MotorTrend, Car and Driver, Road & Track,
+   Hagerty and Grassroots all present their index as image-led cards, sectioned,
+   with the full archive on its own page.
+
+   A card earns its space by carrying the one thing a headline cannot: what the
+   guide is actually about. "Two 3.5-Inch Lift Kits, $230 Apart" does not say
+   Silverado anywhere in it. The dek does.
+
+   Grid, not flex: the cards have unequal text lengths, and a wrapped flex row
+   stretches every item in a row to the tallest. `align-items: start` keeps each
+   card its own height so a two-line title does not leave a 90px hole above the
+   card below it. */
+
+.home-cat { margin: 0 0 44px; }
+
+.home-cat-head {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 16px;
+  flex-wrap: wrap;
+  margin: 0 0 16px;
+  padding-bottom: 8px;
+  border-bottom: 2px solid var(--ink);
+}
+
+.home-cat-head h2,
+.home-cat-head h3 {
+  margin: 0;
+  padding: 0;
+  border: 0;
+  font-size: 22px;
+  letter-spacing: -.4px;
+}
+
+.home-cat-head a { color: var(--ink); text-decoration: none; }
+.home-cat-head a:hover { color: var(--rust); }
+
+.cat-more {
+  font-family: var(--sans);
+  font-size: 13px;
+  font-weight: 400;
+  color: var(--rust-dk);
+  text-decoration: none;
+  white-space: nowrap;
+}
+
+.cat-more:hover { text-decoration: underline; }
+
+.gcards {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  /* auto-fit on a minimum card width, not a fixed 2-column template.
+     The article column is 724px at desktop but only a viewport-keyed media
+     query would know that; a 900px tablet viewport keeps the desktop rule
+     while the column itself shrinks, so two 350px cards would not fit and
+     they would either overflow or squeeze below the width their dek needs.
+     Sizing from the card means the grid decides for itself: two 260px-plus
+     columns when there is room, one when there is not, at any viewport. */
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 28px 24px;
+  align-items: start;
+}
+
+.gcard { margin: 0; }
+
+.gcard-link {
+  display: block;
+  color: inherit;
+  text-decoration: none;
+}
+
+/* The plate reserves the image box at the real 3:2 ratio, so the headline
+   below it never jumps as photos decode. The background is the placeholder a
+   reader sees for that whole window -- a neutral rule colour, not white, so a
+   card that never loads still reads as a frame rather than as an empty gap. */
+.gcard-plate {
+  aspect-ratio: 3 / 2;
+  overflow: hidden;
+  border-radius: 3px;
+  background: var(--paper-2);
+  border: 1px solid var(--rule);
+}
+
+.gcard-plate img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform .35s ease;
+}
+
+.gcard-link:hover .gcard-plate img { transform: scale(1.03); }
+
+/* A card whose guide has no photograph anywhere on disk. Rather than leave the
+   plate empty, the guide's own key_fact goes in it: a tinted panel with the
+   page's one-paragraph answer. The type is small and the clamp is generous
+   because this is a whole paragraph in a 3:2 box, not a caption. */
+.gcard-plate--text {
+  background: var(--paper-2);
+  border-color: var(--rule);
+  padding: 18px 18px 20px;
+  display: flex;
+  align-items: flex-start;
+  overflow: hidden;
+}
+
+.gcard-fact {
+  font-size: 13.5px;
+  line-height: 1.5;
+  color: var(--ink-2);
+  margin: 0;
+  display: -webkit-box;
+  -webkit-line-clamp: 8;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+.gcard-cat {
+  display: block;
+  font-family: var(--sans);
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: .8px;
+  text-transform: uppercase;
+  color: var(--rust-dk);
+  margin: 12px 0 5px;
+}
+
+.gcard-title {
+  font-size: 18.5px;
+  line-height: 1.28;
+  letter-spacing: -.3px;
+  margin: 0 0 7px;
+  color: var(--ink);
+}
+
+.gcard-link:hover .gcard-title { color: var(--rust); }
+
+.gcard-dek {
+  font-family: var(--sans);
+  font-size: 14px;
+  line-height: 1.5;
+  color: var(--ink-2);
+  margin: 0 0 8px;
+  /* Three lines, then clipped. The dek is the guide's own meta description,
+     which runs to about 155 characters -- four to five lines in a half-width
+     card. Left unclamped, card heights swung from 380 to 443px within one row
+     and the grid read as ragged. The full text is still in the page and still
+     in the meta tag; this is a presentation clamp, not a content cut. */
+  display: -webkit-box;
+  -webkit-line-clamp: 3;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+.gcard-meta {
+  font-family: var(--sans);
+  font-size: 11.5px;
+  color: var(--ink-3);
+}
+
+@media (max-width: 620px) {
+  .gcards { gap: 26px; }
+  .gcard-title { font-size: 17.5px; }
+}
+
+.home-archive-link {
+  margin: 8px 0 44px;
+  font-size: 17px;
+}
+
+.home-archive-link a { color: var(--rust-dk); font-weight: 700; }
+
+/* ---------- archive page ---------- */
+
+.archive-jump {
+  list-style: none;
+  margin: 0 0 40px;
+  padding: 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.archive-jump a {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  font-family: var(--sans);
+  font-size: 14px;
+  padding: 7px 12px;
+  border: 1px solid var(--rule);
+  border-radius: 999px;
+  color: var(--ink);
+  text-decoration: none;
+}
+
+.archive-jump a:hover { border-color: var(--rust); color: var(--rust-dk); }
+
+.jump-n {
+  font-size: 11.5px;
+  color: var(--ink-3);
+  background: var(--paper-2);
+  border-radius: 999px;
+  padding: 1px 7px;
+}
+
+.archive-jump a:hover .jump-n { color: var(--rust-dk); }
+
+.home-cat[id] { scroll-margin-top: 20px; }
 
 /* ---------- search ---------- */
 

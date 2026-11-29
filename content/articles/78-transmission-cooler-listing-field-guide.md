@@ -260,6 +260,24 @@ Because a tightening torque belongs to the vehicle — the fitting, the thread, 
 to the cooler. None of the twenty-five listings publishes one. Use the vehicle's own service
 information.
 
+### Which cooler to buy
+
+**Find the rating before the price, and expect to work for it.** The one number a buyer needs is not a field on these listings:
+
+- **Treat a row count as a rating and you will buy the wrong cooler.** Two dollars separate a genuine rating from a row count here. If the number is not labelled as a BTU or GVW rating, it is not a rating.
+- **Sort by height only if you have space to respect** — Hayden's own line does, and the price follows the height. Otherwise start from the rating.
+- **Check the core against the cooler.** Two of these publish a core wider than the cooler itself, which is a transcription error you catch by comparing the fields.
+- **Read "Stock" as a blank.** Five listings put the word in a measurement field. That is an unpublished number, not a stock-height dimension.
+- **Confirm the thread before ordering.** One listing writes the same thread two ways, and fittings are not interchangeable.
+
+### What we could not verify
+
+**No cooler was fitted or tested.** No temperature-drop, towing-capacity or transmission-life claim is made; every figure is transcribed from the listing's own fields.
+
+**The rating buyers actually need is not published on most of these.** Where a listing gives no BTU or GVW figure, this page does not infer one from height or from price.
+
+**No torque figure is quoted anywhere in this article**, because not one of these listings publishes one.
+
 ### Does any of this affect emissions compliance?
 
 No. A transmission cooler is a heat exchanger in the transmission fluid circuit, with no part in
