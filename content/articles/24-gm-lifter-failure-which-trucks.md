@@ -204,4 +204,3 @@ build date, then decide.
 - Getty's Garage — Ian Stahl interview, as reported in the Pickup Truck Talk piece above
 
 ---
-

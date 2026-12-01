@@ -1,8 +1,6 @@
 ---
 title:
   en: "Silverado Headers: The Cheapest One Fits a Different Truck"
-  kr: "실버라도 헤더: 가장 싼 제품은 다른 트럭에 맞습니다"
-  es: "Colectores para Silverado: el más barato es para otro camión"
 seo_title:
   en: "Silverado Headers: 16 Listings, $413 to $4,250, and a Fitment Trap"
 seo_desc:
@@ -301,47 +299,3 @@ flow, because no listing publishes a CFM figure.
 
 **No header was fitted or flowed**, and no dyno figure here is ours — where the article
 mentions a claimed gain, it is the listing's claim, attributed as such.
-
-## KR
-
-**실버라도 1500용 헤더 16개, $412.95부터 $4,250.20까지.** 10.3배 차이인데, 가장 싼 제품이
-옆에 있는 두 제품의 저렴한 버전이 아닙니다.
-
-이 16개는 한 세대가 아니라 **2002년형부터 2026년형까지** 걸쳐 있습니다. 먼저 확인할 것은
-숏헤더와 롱튜브가 가격에서 전혀 겹치지 않는다는 점입니다. **숏헤더 8개는
-$412.95~$989.10, 롱튜브 8개는 $2,341.99~$4,250.20**이고, 가장 싼 롱튜브가 가장 비싼
-숏헤더보다 $1,352.89 비쌉니다. 더 좋은 제품이 아니라 **촉매와 연결관이 함께 오는 다른
-제품**을 사는 겁니다.
-
-가장 조심할 부분은 플로우테크입니다. 1-5/8인치 숏헤더 세 개가 같은 제품의 마감 차이처럼
-보이지만, **광택 $412.95는 14-15년형 V8용이고 검정 도장 $477.95와 세라믹 $638.95는 둘 다
-02-13년형 4.8L·5.3L용입니다.** 같은 차에 맞는 두 개만 비교하면 세라믹이 검정 도장보다
-$161.00 비쌉니다. 광택이 싼 건 폴리싱이 절약돼서가 아니라 다른 세대의 다른 부품이기
-때문입니다.
-
-반대로 **C&L은 같은 14-18년형 5.3L 피팅에 세라믹 블랙과 실버를 똑같이 $456.99**에,
-할인율까지 똑같이 19.12%로 팝니다. 색은 부품이 하는 일을 바꾸지 않으니 값도 안 받는
-겁니다. 세라믹 코팅은 열을 잡아두는 기능이라 돈을 받는 게 맞고, 색은 아닙니다.
-
-## ES
-
-**Dieciséis colectores para el Silverado 1500, desde $412.95 hasta $4,250.20.** Una
-diferencia de 10,3 veces, y el más barato no es una versión económica de los dos que tiene al
-lado.
-
-Estos dieciséis no son de una sola generación: cubren **desde el año 2002 hasta el 2026**. Lo
-primero que conviene mirar es que shorty y tubo largo no se tocan en precio. **Los ocho shorty
-van de $412.95 a $989.10 y los ocho de tubo largo de $2,341.99 a $4,250.20**, y el tubo largo
-más barato cuesta $1,352.89 más que el shorty más caro. No es un producto mejor: es **otro
-producto**, y viene con su catalizador y su conexión.
-
-La trampa está en Flowtech. Tres shorty de 1-5/8 parecen la misma pieza en tres acabados, pero
-**el pulido de $412.95 está listado para camiones V8 de 14-15, mientras que el negro pintado
-($477.95) y el cerámico ($638.95) son ambos para 02-13 4.8L y 5.3L.** Comparando solo los dos
-que comparten montaje, el cerámico cuesta **$161.00 más** que el negro pintado. El pulido es
-barato porque es otra pieza para otra generación, no porque pulir ahorre dinero.
-
-En el extremo opuesto, **C&L cobra exactamente lo mismo — $456.99 — por Cerakote negro y
-Cerakote plata, con el mismo precio de lista y el mismo 19,12% de descuento, sobre el mismo
-montaje 14-18 5.3L.** Cuando el acabado no cambia lo que hace la pieza, el precio no cambia.
-El cerámico de Flowtech sí cambia algo —guarda el calor dentro del tubo— y por eso se cobra.

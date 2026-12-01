@@ -241,15 +241,19 @@ check('has a limitation section', 'cannot tell you' in low)
 check('does not frame it as Silverado-only', low.count('silverado') == 0)
 
 # Section sanity
-for sec in ('## EN', '## KR', '## ES'):
-    check(f'has section {sec}', sec in art)
-en = art.split('## EN')[1].split('## KR')[0]
-kr = art.split('## KR')[1].split('## ES')[0]
-es = art.split('## ES')[1]
+check('has the EN section', '## EN' in art)
+check('has exactly one EN section', art.count('## EN') == 1)
+# English only as of 2 December 2026: the KR/ES translations were removed from
+# the sources, so a leftover section is now a failure rather than a requirement.
+for gone in ('## KR', '## ES'):
+    check(f'retired section {gone} is gone', gone not in art)
+en = art.split('## EN')[1]
+if '## Sources' in en:
+    en = en.split('## Sources')[0]
 wen = len(re.findall(r"[A-Za-z0-9][A-Za-z0-9'\-\.]*", en))
 check(f'EN in range ({wen})', 1100 <= wen <= 1900)
 check('EN under 1800', wen <= 1800)
-print(f'EN words: {wen} | KR words: {len(kr.split())} | ES words: {len(es.split())}')
+print(f'EN words: {wen}')
 
 print(f'{len(SPOT)} raw spot-checks, {n_checks[0]} assertions, {len(fails)} failure(s)')
 for f in fails:

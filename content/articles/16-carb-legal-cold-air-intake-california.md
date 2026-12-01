@@ -269,4 +269,3 @@ Prices, ratings, review counts and the spec fields quoted above were read from t
 - Corsa Closed Box, Donaldson PowerCore — $475.99, read 27 November 2026: <https://www.americantrucks.com/corsa-silverado1500-powercore-closed-box-cold-air-intake-459536.html>
 
 Primary document: <https://ww2.arb.ca.gov/executive-orders-certifications-verifications>
-

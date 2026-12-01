@@ -1,11 +1,8 @@
 ---
 title:
   en: "Twenty-One Pinion Angle Shims, and the Brand That Charges $25 More for the Same Angle"
-  kr: "피니언 앵글 심 21종, 그리고 같은 각도에 25달러를 더 받는 브랜드"
-  es: "Veintiún calzos de ángulo de piñón, y la marca que cobra $25 más por el mismo ángulo"
 seo_title:
   en: "Pinion Angle Shims: What the Degrees Cost and What the Width Doesn't Tell You"
-  es: "Calzos de ángulo de piñón: qué cuestan los grados y qué no dice el ancho"
 seo_desc:
   en: "Twenty-one pinion angle shims from $25.49 to $84.99. Five brands sell every angle they offer at one price. One doesn't. And the width field leaves out the dimension that decides fitment."
 slug: pinion-angle-shim-guide
@@ -309,89 +306,3 @@ twenty-one publishes one. No claim about which angle suits a given lift — that
 on the driveshaft and the suspension geometry, and nothing here addresses it.
 
 ---
-
-## KR
-
-**피니언 앵글 심은 쐐기 하나입니다.** 리프 스프링과 그 안착면 사이에 들어가 피니언 노즈를 정해진 각도만큼 위아래로 돌리는 것이 전부입니다. 여섯 개 브랜드에 21종이 있고 가격은 **$25.49부터 $84.99**까지입니다.
-
-가격은 각도를 따라가지 않습니다. 여섯 브랜드 중 다섯 곳에서는 모든 각도가 같은 가격입니다. 나머지 한 곳만 각도에 따라 가격이 다르고, 그게 흥미로운 부분입니다.
-
-**아래 모든 수치는 2026년 11월 22일 Summit Racing의 실제 제품 페이지 사양란과 해당 제품의 가격 요소에서 읽은 것입니다.**
-
-### 심 21종, 공개된 항목 전부
-
-표의 구성은 영문과 같습니다. 브랜드, 부품 번호, 가격, 각도, 재질, 폭 순서입니다. 정렬해서 보면 각도순으로는 가격이 흩어지지만, 브랜드로 묶으면 여섯 중 다섯이 하나의 숫자로 모입니다.
-
-### 여섯 각도, 한 가격, 한 브랜드
-
-Belltech는 1도, 2도, 3도, 4도, 5도, 6도를 모두 **$35.99**에 팝니다. 스트리트 트럭에서 실제로 고르는 전 범위이고 가격은 하나입니다. 6도 쐐기와 1도 쐐기가 같은 돈입니다.
-
-Fishbone은 2.5도, 4도, 6도, 8도를 모두 $25.49에, SPC는 1도와 1.5도를 모두 $59.99에 팝니다. **0.5도 차이에 같은 가격**이라는 점이 핵심입니다. 각도는 가공 설정이지 가격 등급이 아닙니다.
-
-### 각도로 가격을 매기는 브랜드
-
-Warrior Products는 이 패턴을 깹니다. 4도 $59.99, 6도 $68.99, 2도 $71.99, 6도 $84.99로 **$25.00** 폭입니다. 하지만 순서가 각도를 따르지도 않습니다. 2도가 두 번째로 비싸고, 같은 6도인 800052와 800062는 **$16.00** 차이입니다.
-
-Warrior의 폭은 "각도가 클수록 비싸다"가 아니라, 카탈로그 라인 단위가 아니라 부품별로 가격을 매긴 결과입니다. 그래서 나머지 다섯 브랜드가 유용한 비교가 됩니다.
-
-### 한 치수를 빠뜨리는 항목
-
-모든 목록에 *Width (in.)* 항목이 있습니다. 그런데 길이는 없습니다. Superlift 003과 006은 폭 2.000인치로 적고, Notes에 *"Shims measure 2 in. x 4.750 in. Shims have 1 flat side and 1 contoured side."*라고 적습니다.
-
-이 문장에만 담긴 것이 세 가지입니다. 첫째, **길이 4.750인치** — 이 21종 어디에도 길이 항목은 없습니다. 둘째, **한쪽은 평평하고 한쪽은 곡면**이라는 형상. 셋째, 폭 2.000인치 항목과 대조할 수 있는 축 기준입니다.
-
-Tuff Country 90013은 *"Shims include 3/8 in. center pins."*라고 적어 하드웨어 포함 여부를 산문으로만 밝힙니다. **폭 항목은 틀린 것이 아니라 세 치수 중 하나입니다.**
-
-### 사기 전에 재야 할 것
-
-1. **원하는 각도가 아니라 지금 각도를 재십시오.** 차량을 바퀴에 내린 상태로 잽니다.
-2. **폭을 스프링 안착면과 대조하십시오.** 3.000인치 심은 2.500인치 안착면에서 삐져나옵니다.
-3. **Notes에서 길이와 센터핀을 확인하십시오.** 일부 브랜드만, 산문으로만 적습니다.
-4. **그다음 브랜드를 고르십시오.** 이 선반에서 가격은 각도 결정이 아니라 브랜드 결정입니다.
-
-### 배출가스 법과 무관한가?
-
-무관합니다. 피니언 앵글 심은 서스펜션·구동계 부품이고 CARB Executive Order와 관계가 없습니다. 다만 각도를 바꾸면 U조인트 작동 각도가 달라지고, 이는 진동과 마모의 문제입니다.
-
-## ES
-
-**Un calzo de ángulo de piñón es una cuña.** Va entre la ballesta y su asiento, y su única función es girar la nariz del piñón arriba o abajo un número fijo de grados. Hay veintiuno en el estante, de seis marcas, desde **$25.49 hasta $84.99**.
-
-Los precios no siguen al ángulo. En cinco de las seis marcas, todos los ángulos cuestan exactamente lo mismo. La sexta sí cobra por ángulo, y esa es la interesante.
-
-**Cada cifra de abajo se leyó del bloque de especificaciones y del elemento de precio de la propia pieza en la ficha real de Summit Racing el 22 de noviembre de 2026.**
-
-### Veintiún calzos, todos los campos publicados
-
-La tabla sigue el mismo orden que la versión inglesa: marca, referencia, precio, ángulo, material y ancho. Ordenados por ángulo los precios se dispersan; ordenados por marca, cinco de las seis se reducen a un solo número.
-
-### Seis ángulos, un precio, una marca
-
-Belltech vende 1, 2, 3, 4, 5 y 6 grados a **$35.99** cada uno. Es todo el rango que se elige en una camioneta de calle, y es un solo precio. La cuña de 6 grados y la de 1 grado cuestan lo mismo.
-
-Fishbone hace lo mismo con 2.5, 4, 6 y 8 grados a $25.49, y SPC con 1 y 1.5 grados a $59.99. Ese último par es el más claro: **medio grado de diferencia, mismo precio.** El ángulo es un ajuste de mecanizado, no un nivel de precio.
-
-### La marca que sí cobra por ángulo
-
-Warrior Products rompe el patrón: 4° a $59.99, 6° a $68.99, 2° a $71.99 y 6° a $84.99. Son **$25.00** de diferencia entre la más barata y la más cara, pero el orden tampoco sigue al ángulo: la de 2° es la segunda más cara, y las dos de 6° están a **$16.00** una de otra.
-
-No significa «más ángulo, más caro»: significa que esta marca pone precio pieza por pieza en vez de por línea de catálogo. Por eso las otras cinco son la comparación útil.
-
-### El campo que omite una dimensión
-
-Todas las fichas publican *Width (in.)*. Ninguna publica el largo. Superlift 003 y 006 dan ancho 2.000 in. y añaden en las notas: *"Shims measure 2 in. x 4.750 in. Shims have 1 flat side and 1 contoured side."*
-
-Esa frase trae tres cosas que ningún campo trae: **el largo, 4.750 in.**; **la forma, una cara plana y una contorneada**; y el criterio de ejes, que permite contrastar el ancho con el campo de 2.000 in.
-
-Tuff Country 90013 añade en prosa que *"Shims include 3/8 in. center pins."* Es un herraje incluido sin campo correspondiente. **El campo de ancho no está mal: es una dimensión de tres.**
-
-### Qué medir antes de comprar
-
-1. **Mida el ángulo que tiene, no el que quiere**, con el vehículo apoyado en sus ruedas.
-2. **Contraste el ancho con el asiento de la ballesta.** Un calzo de 3.000 in. sobresale en un asiento de 2.500 in.
-3. **Lea las notas** para el largo y el pasador central: solo algunas marcas los publican, y solo en prosa.
-4. **Después elija marca.** En este estante el precio es una decisión de marca, no de ángulo.
-
-### ¿Toca la ley de emisiones?
-
-No. Es un componente de suspensión y transmisión: no hay Executive Order de CARB que comprobar. Lo que sí cambia es el ángulo de funcionamiento de las juntas cardán, que es una cuestión de vibración y desgaste.

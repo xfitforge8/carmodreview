@@ -270,11 +270,15 @@ ck('does not frame it as Silverado-only', 'silverado' not in low)
 ck('does not promote a /posts/ URL', '/posts/' not in art)
 
 # Sections and length
-for sec in ('## EN', '## KR', '## ES'):
-    ck(f'has section {sec}', sec in art)
-en = art.split('## EN')[1].split('## KR')[0]
-kr = art.split('## KR')[1].split('## ES')[0]
-es = art.split('## ES')[1]
+ck('has the EN section', '## EN' in art)
+ck('has exactly one EN section', art.count('## EN') == 1)
+# English only as of 2 December 2026: the KR/ES translations were removed from
+# the sources, so a leftover section is now a failure rather than a requirement.
+for gone in ('## KR', '## ES'):
+    ck(f'retired section {gone} is gone', gone not in art)
+en = art.split('## EN')[1]
+if '## Sources' in en:
+    en = en.split('## Sources')[0]
 wen = len(re.findall(r"[A-Za-z0-9][A-Za-z0-9'\-\.]*", en))
 ck(f'EN in range ({wen})', 1100 <= wen <= 1900)
 
@@ -284,7 +288,7 @@ ck('has a slug', re.search(r'^slug: gti-0-60-every-year-1981-2025$', art, re.M) 
 ck('has seo_title', re.search(r'^seo_title:', art, re.M) is not None)
 ck('category is Tuning', re.search(r'^category: Tuning$', art, re.M) is not None)
 
-print(f'EN words: {wen} | KR words: {len(kr.split())} | ES words: {len(es.split())}')
+print(f'EN words: {wen}')
 print(f'{len(SPOT)} raw spot-checks, {n_checks[0]} assertions, {len(fails)} failure(s)')
 for f in fails:
     print('  FAIL:', f)

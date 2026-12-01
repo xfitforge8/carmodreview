@@ -1,14 +1,10 @@
 ---
 title:
   en: "Muffler Delete vs Straight Pipe: What Each Actually Does"
-  kr: "머플러 삭제 vs 스트레이트 파이프: 실제로 무엇이 달라지나"
-  es: "Quitar el silenciador vs tubo recto: qué hace cada uno"
 seo_title:
   en: "Muffler Delete vs Straight Pipe: Sound, Drone and the Law"
-  es: "Silenciador vs tubo recto: sonido, zumbido y ley"
 seo_desc:
   en: "A muffler delete keeps your factory pipe and drops the muffler. A straight pipe replaces everything. What each costs, how they sound, and the drone risk."
-  es: "Quitar el silenciador mantiene el tubo de fábrica. Un tubo recto reemplaza todo. Qué cuesta cada uno, cómo suenan y el riesgo de zumbido."
 slug: muffler-delete-vs-straight-pipe
 key_fact:
   en: "**A muffler delete removes one component; a straight pipe replaces the whole system.** They cost different amounts and fail in different ways — and the muffler delete can usually be undone with a clamp, while the straight pipe usually needs the factory parts you were told to throw away."
@@ -272,4 +268,3 @@ Statutory text from
 both read directly on 28 November 2026.
 
 ---
-

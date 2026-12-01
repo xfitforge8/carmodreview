@@ -218,12 +218,12 @@ if blob:
 
 # ---------------------------------------------------------------- structure
 has('## Sources')
-has('## KR')
-has('## ES')
+# English only as of 2 December 2026: the KR/ES translations were removed.
+ck('## KR' not in s, 'retired KR section should be gone')
+ck('## ES' not in s, 'retired ES section should be gone')
 has('Notes on method')
 has('24 November 2026')
-ck(len(re.findall(r'\n## KR', s)) == 1, 'exactly one KR section')
-ck(len(re.findall(r'\n## ES', s)) == 1, 'exactly one ES section')
+ck(len(re.findall(r'\n## (KR|ES)', s)) == 0, 'no retired-language sections')
 ck('![' not in s, 'no inline markdown images')
 ck('commission' not in s.lower(), 'no commission disclosure anywhere')
 ck('affiliate' not in s.lower(), 'no affiliate disclosure anywhere')

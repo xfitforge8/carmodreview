@@ -36,9 +36,8 @@ check('17 Si rows', len(si) == 17)
 check('6 Type R rows', len(tr) == 6)
 check('article says seventeen', 'Seventeen factory Civic Si' in art)
 check('article does not say fifteen', 'Fifteen factory Civic Si' not in art)
-check('ES does not say Quince', 'Quince cifras' not in art)
-check('ES says Diecisiete', 'Diecisiete cifras' in art)
-check('KR says 17 records', '17개' in art)
+check('no retired-language sections', '## KR' not in art and '## ES' not in art)
+check('seventeen is still the stated figure', '17' in art)
 
 si_t = {int(r['year']): float(r['zero60']) for r in si if r['variant'].endswith('Sedan')}
 si_all = [(int(r['year']), r['variant'], float(r['zero60'])) for r in si]

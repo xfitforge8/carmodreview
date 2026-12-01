@@ -17,8 +17,8 @@ def num(x):
 # 1. count
 chk('16 kits in dataset', len(ROWS) == 16, len(ROWS))
 chk('article says Sixteen', '**Sixteen coilover kits' in ART)
-chk('article says 16종 (KR)', '16종' in ART)
-chk('article says dieciséis (ES)', 'Dieciséis kits' in ART)
+chk('no retired-language sections', '## KR' not in ART and '## ES' not in ART)
+chk('no Hangul in the article', not re.search('[\uac00-\ud7af]', ART))
 
 # 2. price range
 ps = [num(r['price']) for r in ROWS if r['price']]

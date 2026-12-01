@@ -1,8 +1,6 @@
 ---
 title:
   en: "One Badge, Ten Seconds Apart: The 2015 Golf Is Both a 4.5 and a 10.8"
-  kr: "같은 이름, 10초 차이 — 2015년 골프는 4.5초이기도 하고 10.8초이기도 합니다"
-  es: "Una insignia, diez segundos de diferencia: el Golf de 2015 es un 4.5 y un 10.8"
 seo_title:
   en: "Same Name, Same Year, 6.3 Seconds Apart: 190 Model-Year Groups Compared"
 seo_desc:
@@ -215,53 +213,3 @@ the piece — it is not a claim that two physically identical cars differed by t
 
 **No car was tested by us.** Where a row names a body style or engine, the article quotes
 the name; where it does not, the article does not supply one.
-
-## KR
-
-**"골프"라는 이름 하나에 2015년식 열일곱 개가 올라 있는데, 0-60이 4.5초부터 10.8초까지
-벌어집니다. 같은 이름, 같은 연식, 같은 지표에서 2.4배 차이입니다.** 앞의 값은 골프 R,
-뒤의 값은 1.6 TDI 에스테이트입니다. 둘 다 오기가 아닙니다.
-
-**모든 수치는 2026년 11월 27일에 Zero To 60 Times에서 읽었습니다.** 포드, 혼다, 마쓰다,
-스바루, 도요타, 폴크스바겐 여섯 브랜드 2,738개 기록을 **모델명과 연식**으로 묶었습니다.
-세 줄 미만인 묶음은 뺐습니다. 그렇게 남은 것이 **190개 묶음, 2,663개 기록**입니다.
-
-**애프터마켓 튜닝차는 제외했습니다.** 라우시나 스테다, 플라인 미아타는 대리점에서 주문하는
-트림이 아니고, 3.5초 슈퍼차저 미아타는 미아타를 사는 일과 무관합니다. 그리고 **폴로 GTI는
-골프가 아닙니다.** 배지만 보고 묶으면 6.5초짜리 폴로가 2015년 골프 묶음에 섞입니다.
-코롤라 크로스도 코롤라가 아닙니다.
-
-핵심은 이렇습니다. 190개 묶음의 **중간값이 정확히 2.00초**, 평균이 2.25초입니다.
-**2초 이상 벌어지는 묶음이 98개, 절반이 넘습니다.**
-
-가장 넓은 것은 **1980년 래빗**으로 12.1초부터 22.9초까지 10.8초입니다. 3도어와 디젤 디럭스의
-차이입니다. 그다음이 **2015년 골프 6.3초**, **2003년 비틀 6.1초** 순입니다.
-
-**교훈은 배지가 아니라 트림입니다.** 2015년 골프는 4.5초에서 10.8초까지이고, 그 모든 숫자가
-각각 다른 차의 정확한 값입니다.
-
-## ES
-
-**Un mismo nombre, diecisiete coches de 2015, y una horquilla de 4,5 a 10,8 segundos.**
-El primero es un Golf R; el último, un familiar 1.6 TDI. Ninguno de los dos es un error.
-
-**Todas las cifras se leyeron en Zero To 60 Times el 27 de noviembre de 2026.** Agrupamos
-2.738 registros de Ford, Honda, Mazda, Subaru, Toyota y Volkswagen por **modelo y año**, y
-descartamos los grupos con menos de tres filas. Quedan **190 grupos y 2.663 filas
-comparables**.
-
-**Excluimos los preparadores.** Un Roush o un Steeda no es un acabado de concesionario. Y un
-**Polo GTI no es un Golf**: agrupar solo por la insignia metía un Polo de 6,5 segundos en el
-grupo del Golf de 2015. Lo mismo ocurre con el **Corolla Cross**.
-
-La mediana de los 190 grupos es de **2,00 segundos exactos** y la media de 2,25. **En 98 de
-los 190 grupos la diferencia es de dos segundos o más.**
-
-El caso más amplio es el **Rabbit de 1980**, de 12,1 a 22,9. Le siguen el **Golf de 2015**
-con 6,3 segundos y el **Beetle de 2003** con 6,1.
-
-Lo revelador es el otro extremo: la **F-150 de 2021** tiene ocho filas —un Raptor, un
-Tremor, un híbrido PowerBoost y un EcoBoost de 2,7 litros— y todas caben en un segundo de
-5,2 a 6,2. **La camioneta es más predecible que el coche.**
-
-**La lección: la insignia no predice el 0-60. El acabado sí.**

@@ -1,8 +1,6 @@
 ---
 title:
   en: "The 2025 Civic Si Is Slower Than the Hybrid Sold Beside It"
-  kr: "2025년 시빅 Si는 옆에 같이 파는 하이브리드보다 느립니다"
-  es: "El Civic Si de 2025 es más lento que el híbrido que se vende a su lado"
 seo_title:
   en: "Honda Civic Si 0-60 by Year: 1986 to 2025, Every Generation"
 seo_desc:
@@ -196,42 +194,3 @@ Touring hybrid appears on the same page as its own entry, and is quoted as that 
 
 **No car was tested by us**, so a tenth of a second between two Si model years may be two
 measurements of the same car rather than a change Ford or Honda made.
-
-## KR
-
-**1986년부터 2025년까지 공장 출고 시빅 Si 기록 17개를 한 지표에서 읽으면, 중간에 꺾이는
-지점이 보입니다.** 10.6초에서 6.1초까지 좋아졌다가 다시 나빠집니다.
-
-가장 빠른 기록은 **2012년 세단의 6.1초**이고, 이후 13년 동안 어떤 Si도 그 숫자를 넘지
-못했습니다. **2025년 Si는 6.9초로 2012년보다 0.8초 느립니다.** 1986년(10.6초)과 비교하면
-여전히 3.7초 빠르지만, 그 사이 2012년에 이미 6.1초를 찍었다는 사실이 같은 비교에서는
-가려집니다.
-
-시대별로 나누면 더 분명합니다. **1986년에서 1992년까지 6년 동안 3.1초**를 줄였는데,
-**1992년에서 2012년까지 20년 동안 줄인 것은 1.4초**입니다.
-
-**가장 눈에 띄는 비교는 같은 해, 같은 전시장에서 팔린 차입니다.** 2025년 시빅 스포츠
-투어링 **하이브리드 세단은 6.2초**로, 같은 해 **Si 세단의 6.9초보다 0.7초 빠릅니다.**
-타입 R이 아니라 하이브리드이고, 튜닝카도 아닙니다.
-
-타입 R도 방향이 같습니다. **2017년 Si 세단 6.4초 대 타입 R 5.0초로 1.4초 차이였는데,
-2020년에는 6.6초 대 4.9초로 1.7초**까지 벌어졌습니다. 같은 해에 같이 팔린 두 차인데
-격차가 커진 겁니다.
-
-## ES
-
-**Diecisiete cifras de fábrica del Civic Si, de 1986 a 2025, en un mismo índice: suben hasta
-6,1 segundos y después vuelven a bajar.**
-
-La marca más rápida de toda la lista es el **sedán de 2012 con 6,1 segundos**, y el **Si
-de 2025 marca 6,9: 0,8 segundos más lento trece años después.** Frente al de 1986 (10,6)
-sigue siendo 3,7 segundos más rápido, pero esa comparación esconde que en 2012 ya había
-llegado a 6,1.
-
-Lo más llamativo está en el mismo año y el mismo concesionario: el **Civic Sport Touring
-híbrido de 2025 marca 6,2 segundos**, siete décimas más rápido que el **Si de 6,9**.
-
-El Type R cuenta la misma historia con otros números, y lo más revelador es la distancia
-entre ambos: **en 2017 el Si sedán hacía 6,4 frente a los 5,0 del Type R —1,4 segundos—,
-y en 2020 eran 6,6 frente a 4,9: 1,7 segundos.** El Si no solo no alcanzó al Type R, sino
-que se alejó de él mientras los dos se vendían en el mismo concesionario.

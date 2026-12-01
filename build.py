@@ -314,7 +314,7 @@ def stamp_email(html_text, email=None):
 
     Content files carry {email} rather than a literal address, so changing the
     mailbox is a one-line edit to site.json and a rebuild, not a hunt through
-    three languages of legal text.
+    three legal documents.
     """
     return html_text.replace('{email}', email or CONTACT_EMAIL)
 
@@ -1082,9 +1082,10 @@ PAGE = """<!DOCTYPE html>
 <meta name="twitter:description" content="{desc}">
 <meta name="twitter:image" content="{og_image}">
 <link rel="alternate" type="application/rss+xml" title="Car Mod Review" href="{domain}/feed.xml">
-<!-- Icons are absolute paths on purpose: pages live at /, /es/ and /kr/, so a
-     relative href would resolve to /es/favicon.ico and 404 in two languages.
-     The ?v= token is the content hash of the icon set; see icon_version(). -->
+<!-- Icons are absolute paths on purpose. The retired /es/ and /kr/ stubs sit
+     two directories down, so a relative href there would resolve to
+     /es/favicon.ico and 404. The ?v= token is the content hash of the icon set;
+     see icon_version(). -->
 <link rel="icon" href="/favicon.ico?v={iconv}" sizes="any">
 <link rel="icon" type="image/svg+xml" href="/favicon.svg?v={iconv}">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png?v={iconv}">
@@ -3757,9 +3758,9 @@ def build_search(items):
     """Emit search-index.json and search.html.
 
     A static site has no server to query, so the index is a flat JSON file the
-    page filters in the browser. It covers English only: the captions and
-    summaries are English, and mixing three languages into one result list
-    returns near-duplicates for every query.
+    page filters in the browser. The site is English-only now, so the filter
+    below keeps only English entries; it stays as a guard rather than an
+    assumption, because the loader still feeds every language it finds.
     """
     en = [i for i in items if i['l'] == 'en']
     payload = [{'u': i['u'], 't': i['t'], 'd': i['d'], 'c': i['c']} for i in en]

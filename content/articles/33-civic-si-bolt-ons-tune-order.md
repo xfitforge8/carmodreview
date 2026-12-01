@@ -1,11 +1,8 @@
 ---
 title:
   en: "Civic Si Bolt-Ons and Tune: What to Buy First, and What It Actually Gains"
-  kr: "시빅 Si 볼트온과 튠: 무엇을 먼저 사고, 실제로 얼마나 오르는가"
-  es: "Bolt-ons y tune para el Civic Si: qué comprar primero y qué gana de verdad"
 seo_title:
   en: "Civic Si Bolt-Ons and Tune: The Order That Works"
-  es: "Bolt-ons y tune del Civic Si: el orden correcto"
 seo_desc:
   en: "KTuner's own dyno sheets show +56 wtq and +34 whp from a 23 PSI basemap on the 1.5T Si. Six live-priced parts, and why the tune comes before the exhaust."
 slug: civic-si-bolt-ons-tune-order
@@ -257,85 +254,3 @@ Prices, ratings, review counts and the spec fields quoted above were read from t
 
 - KTuner Flash V2 Touch — $749.00, read 17 November 2026: <https://www.maperformance.com/products/ktuner-flash-v2-touch-multiple-honda-acura-fitments-ktunerfleu-v2>
 - MAP cat-back, 17–21 Si sedan — $999.99, read 17 November 2026: <https://www.maperformance.com/products/map-catback-exhaust-2017-honda-civic-si-sedan-hdax-cbe-sn>
-
-## KR
-
-**시빅 Si의 1.5터보는 가장 싼 단일 구매가 모든 하드 파트를 합친 것보다 큰 이득을 주는
-희귀한 엔진입니다. 그리고 튜닝 소프트웨어 제조사가 직접 다이노 그래프를 공개합니다.**
-
-KTuner의 2017–2021 Si 페이지는 23 PSI 베이스맵에서 **토크 +56 lb-ft, 최고 출력 +34 whp**
-(중간 영역 35–40 whp)를 명시합니다. 플렉스퓨얼 키트로 E35를 쓰면 **+75 lb-ft, +65 whp**가
-됩니다.
-
-이번 조사에서 다이노 수치를 공개한 캣백 배기 시스템은 **하나도 없었습니다.** 이것은 우연이
-아니라 이 카테고리의 정직한 상태이고, 어디에 먼저 돈을 써야 하는지 알려줍니다.
-
-| 세대 | 연식 | EPA 복합 (수동) |
-|---|---|---|
-| 10세대 | 2017–2019 | **32** (시내 28 / 고속 38) |
-| 10세대 | 2020 | **30** (26 / 36) |
-| 11세대 | 2022+ | **31** (27 / 37) |
-
-### 구매 순서
-
-**1. 튠 먼저.** $749로, 리뷰가 가장 많은 캣백($999.99)보다 쌉니다. 이 페이지에서 다이노
-수치가 공개된 유일한 부품이고, 레브행과 스로틀 반응을 고칩니다.
-
-**2. 그다음 다운파이프.** 캐티드 다운파이프 $599.99 (16–21, 리뷰 85개)가 터보 차에서
-가장 값어치 있는 하드 파트입니다.
-
-**3. 캣백은 소리를 위해.** MAP 세단용은 $999.99에 리뷰 **209개**로 이 카탈로그에서 가장
-근거가 많은 배기입니다. 다이노 수치를 기대하고 사지는 마세요.
-
-**4. 프런트 파이프는 마지막.** $349.99로 가장 싸고 가장 영향이 적습니다.
-
-**5. 플렉스퓨얼은 E85 주유소가 있을 때만.** 가장 큰 이득이지만 주유소가 없으면 무의미합니다.
-
-### 캘리포니아
-
-위 부품 중 CARB Executive Order 번호를 명시한 제품은 없습니다. KTuner 자체도
-"off-road research and development testing only"라고 명시합니다. **EO 번호가 없으면
-다운파이프와 튠은 캘리포니아 도로 사용이 불법이고 스모그 육안 검사에서 떨어집니다.**
-캣백은 촉매 뒤에 있어 다르지만, 어느 리스트도 상태를 명시하지 않았습니다. 구매 전에
-판매자에게 EO 번호를 요구하세요.
-
-## ES
-
-**El 1.5 turbo del Civic Si es el motor donde la compra más barata supera a todas las
-piezas físicas juntas — y el fabricante del software publica la hoja de dyno que lo
-demuestra.** La página de KTuner para el Si 2017–2021 declara **+56 lb-ft y +34 whp**
-con un mapa base de 23 PSI, y **+75 lb-ft y +65 whp** con E35.
-
-Ningún cat-back de este barrido publica una cifra de dyno. Ni uno. No es casualidad: es
-el estado honesto de la categoría, e indica dónde gastar primero.
-
-| Generación | Años | EPA combinado (manual) |
-|---|---|---|
-| 10.ª | 2017–2019 | **32** (28/38) |
-| 10.ª | 2020 | **30** (26/36) |
-| 11.ª | 2022+ | **31** (27/37) |
-
-### El orden de compra
-
-**1. El tune primero.** A $749 es más barato que el cat-back con más reseñas ($999.99),
-es la única pieza de la página con hoja de dyno publicada, y elimina el rev hang.
-
-**2. El downpipe después.** El catted de 16–21 a $599.99 con 85 reseñas es la pieza
-física de mayor valor en un turbo.
-
-**3. El cat-back por sonido.** El MAP sedán a $999.99 con **209 reseñas** es el escape
-mejor documentado del catálogo. No lo compres esperando la hoja de dyno que no existe.
-
-**4. El front pipe al final.** $349.99, la pieza menos decisiva.
-
-**5. Flex fuel solo con E85 cerca.** El mayor incremento, pero inútil sin una estación
-a la que puedas llegar.
-
-### California
-
-Ninguna de estas piezas declara un número de Executive Order de CARB, y KTuner indica
-que su software es "for off-road research and development testing only". **Sin EO, un
-downpipe y un tune no son legales para uso en calle en California y fallan la
-inspección visual de smog.** El cat-back está detrás del convertidor y es distinto, pero
-ningún listado declara su estado. Pide el número de EO antes de comprar.
-

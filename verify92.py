@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Re-derive every figure in article 92 from the raw TSV and the stated inputs.
 
-The article is a table of arithmetic: 17 prices, one per-mile saving, 17 payback
+The article is a table of arithmetic: 16 prices, one per-mile saving, 16 payback
 figures. Any of those can drift from the source without the prose looking wrong,
 which is exactly how an invented number reaches a near-final draft. So nothing
 here is checked against what the article says -- every number is recomputed from
@@ -12,10 +12,10 @@ import re
 import sys
 
 ART = 'content/articles/92-tonneau-cover-fuel-savings-payback.md'
-TSV = 'content/data/tonneau-payback-2026-11-28.tsv'
+TSV = 'content/data/tonneau-payback-2026-12-01.tsv'
 
 # The video's own pump-calculated figures, as used in the article.
-GAL = 3.642          # EIA US regular, week of 2026-11-23
+GAL = 3.505          # EIA US regular, week of 2026-11-30
 BASE_MPG = 22.1      # cover off
 ON_MPG = 23.9        # cover on ("just a hair under 24")
 YEARS_ASSUMED = 15000
@@ -49,14 +49,34 @@ pct = (ON_MPG / BASE_MPG - 1) * 100
 print(f'inputs: gain {gain:.2f} mpg, {pct:.2f}%, ${saving_per_1000:.2f} per 1000 mi')
 
 check(abs(gain - 1.8) < 1e-9, f'gain is {gain}, article says 1.8')
-check(abs(saving_per_1000 - 12.41) < 0.005, f'saving/1000 is {saving_per_1000:.4f}, article says $12.41')
+check(abs(saving_per_1000 - 11.94) < 0.005, f'saving/1000 is {saving_per_1000:.4f}, article says $11.94')
 
 # Every literal the prose states about the economics.
-for literal in ['$3.642', '22.1', '23.9', '1.8 mpg', '$12.41', '$0.16480', '$0.15238',
-                '$164.80', '$152.38', '15,308', '104,741', '6.8']:
+#
+# Presence alone is not enough for the headline saving. "$11.94" appears eight
+# times in the EN section, so a half-applied refresh that updates seven of them
+# and leaves one stale still satisfies an `in` test -- and that is exactly the
+# defect this file exists to catch. These figures are therefore also checked by
+# absence of the superseded value and by a count, so a partial edit fails here
+# instead of shipping.
+for literal in ['$3.505', '22.1', '23.9', '1.8 mpg', '$11.94', '$0.15860', '$0.14665',
+                '$158.60', '$146.65', '14,315', '108,835', '7.6']:
     check(literal in en, f'prose is missing stated figure {literal!r}')
 
-# ---- the 17-row payback table ------------------------------------------------
+# The superseded values must be gone from the EN section entirely. Two deliberate
+# exceptions are excluded by name below: the 28 November video publication date
+# and the discontinued listing, which the article names on purpose.
+STALE = ['$12.41', '$0.01241', '$3.642', '$0.16480', '$0.15238', '$164.80',
+         '$152.38', '15,308', '104,741', '$10.97', '17,316', '6.8×', '17 different']
+for stale in STALE:
+    check(stale not in en, f'EN prose still carries the superseded figure {stale!r}')
+
+check(en.count('$11.94') == 5, f'new saving stated {en.count("$11.94")} times, expected 5')
+check(en.count('$10.56') == 1, f'25-mpg saving stated {en.count("$10.56")} times, expected exactly 1')
+check(en.count('14,315') == 4, f'shortest payback stated {en.count("14,315")} times, expected 4')
+check(en.count('108,835') == 3, f'longest payback stated {en.count("108,835")} times, expected 3')
+
+# ---- the 16-row payback table ------------------------------------------------
 table = re.findall(r'^\| ([^|]+?) \| \$([\d,]+\.\d\d) \| ([\d,]+) \| \*?\*?([\d,]+)\*?\*? \| '
                    r'\*?\*?([\d.]+)\*?\*? \|$', en, re.M)
 check(len(table) == len(rows), f'table has {len(table)} rows, TSV has {len(rows)}')
@@ -103,33 +123,37 @@ for name, price, reviews, miles, years in table:
 
 # ---- the claims made about the table as a whole ------------------------------
 prices = sorted(num(r['price_usd']) for r in rows)
-check(prices[0] == 189.99, f'cheapest cover is {prices[0]}, article says $189.99')
+check(prices[0] == 170.99, f'cheapest cover is {prices[0]}, article says $170.99')
 check(prices[-1] == 1299.99, f'dearest cover is {prices[-1]}, article says $1,299.99')
 ratio = prices[-1] / prices[0]
-check(abs(ratio - 6.8) < 0.05, f'price ratio {ratio:.2f}, article says 6.8x')
-check(len(rows) == 17, f'TSV has {len(rows)} rows, article says 17')
+check(abs(ratio - 7.6) < 0.05, f'price ratio {ratio:.2f}, article says 7.6x')
+check(len(rows) == 16, f'TSV has {len(rows)} rows, article says 16')
 
 # Cheapest payback named as the shortest in the article.
 cheapest_payback = prices[0] / saving_per_mile
-check(round(cheapest_payback) == 15308, f'cheapest payback {round(cheapest_payback)}')
+check(round(cheapest_payback) == 14315, f'cheapest payback {round(cheapest_payback)}')
 check(cheapest_payback / YEARS_ASSUMED < 1.05, 'cheapest should pay back in about one year')
 
 # The 25-mpg erosion claim.
 alt_mpg = 25.0
 alt_saving = GAL / alt_mpg - GAL / (alt_mpg * (1 + pct / 100))
-check(abs(alt_saving * 1000 - 10.97) < 0.02,
-      f'25-mpg saving/1000 is ${alt_saving*1000:.2f}, article says $10.97')
-check(round(prices[0] / alt_saving) == 17316, f'25-mpg payback {round(prices[0]/alt_saving)}')
+check(abs(alt_saving * 1000 - 10.56) < 0.02,
+      f'25-mpg saving/1000 is ${alt_saving*1000:.2f}, article says $10.56')
+check(round(prices[0] / alt_saving) == 16194, f'25-mpg payback {round(prices[0]/alt_saving)}')
 
-# The $3.995 gas-price sensitivity.
-check(abs(3.995 / 3.642 - 1 - 0.097) < 0.002, 'gas sensitivity should be about 9.7%')
+# The $3.805 gas-price sensitivity (two weeks before the stated week).
+check(abs(3.805 / 3.505 - 1 - 0.086) < 0.002, 'gas sensitivity should be about 8.6%')
 
 # Annual figure for the average driver.
-check(abs(saving_per_mile * 13500 - 168) < 1.5, 'annual saving should be about $168')
+check(abs(saving_per_mile * 13500 - 161) < 1.5, 'annual saving should be about $161')
 
 # ---- structural and house-style rules ----------------------------------------
 check('## Sources' in src, 'missing ## Sources')
-check(src.index('## Sources') < src.index('## KR'), '## Sources must come before ## KR')
+# English only as of 2 December 2026: the KR/ES translations were removed. The rule
+# that mattered -- sources sit above any other trailing section -- is kept, and the
+# retired sections are now checked for absence instead of order.
+for gone in ('## KR', '## ES'):
+    check(gone not in src, f'{gone} section should have been removed')
 check('commission' not in src.lower(), 'commission language must not appear')
 # Publishing this article is a legitimate later step, so the rule is not "must
 # still be a draft" -- it is that status: has one of the two values the build
@@ -149,8 +173,14 @@ check('eia.gov' in src and 'youtube.com/watch?v=_O4FHvWSqCg' in src,
       'source URLs missing')
 
 # The prices must be dated.
-check('28 November 2026' in en, 'price read date missing from prose')
-check('23 November 2026' in en, 'fuel price week missing from prose')
+check('1 December 2026' in en, 'price read date missing from prose')
+# The gas week is stated three times (lede, calculation, sources). A refresh that
+# updates two of them still satisfies `in`, so the superseded week is checked for
+# absence and the count is pinned.
+check('30 November 2026' in en, 'fuel price week missing from prose')
+check('23 November 2026' not in src, 'superseded fuel-price week still present')
+check(src.count('30 November 2026') == 3,
+      f'fuel-price week stated {src.count("30 November 2026")} times, expected 3')
 
 # ---- internal links ----------------------------------------------------------
 # Guides are written with `article:<slug>` placeholders that build.py resolves

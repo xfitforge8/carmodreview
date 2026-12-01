@@ -223,4 +223,3 @@ Figures in this guide are sourced as follows. Where a number is ours rather than
 Prices, ratings, review counts and the spec fields quoted above were read from the 1 amazon.com product listing linked in this guide, each on the date stamped beside it — most recently 27 November 2026. A listing can change price or stock without notice, so treat the figures here as a snapshot of that day rather than a standing offer.
 
 - Universal 4-door module with anti-pinch — $20.20, read 27 November 2026: <https://www.amazon.com/Window-Lifter-Electric-Harness-Universal/dp/B0CBQD4VJV>
-

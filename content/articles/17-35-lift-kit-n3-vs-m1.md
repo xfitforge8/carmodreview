@@ -208,4 +208,3 @@ Prices, ratings, review counts and the spec fields quoted above were read from t
 
 - Rough Country N3 kit — $939.95, read 27 November 2026: <https://www.americantrucks.com/rough-country-silverado1500-350-inch-uca-lift-kit-n3-struts-premium-n3-shocks-red-29532red.html>
 - Rough Country M1 kit — $1,169.95, read 27 November 2026: <https://www.americantrucks.com/rough-country-silverado1500-350-inch-suspension-lift-kit-m1-struts-rear-m1-monotube-shocks-29540.html>
-

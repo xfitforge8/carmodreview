@@ -260,4 +260,3 @@ Prices, ratings, review counts and the spec fields quoted above were read from t
 - aFe Momentum GT — $435.00, read 27 November 2026: <https://www.americantrucks.com/afe-silverado1500-momentum-gt-cold-air-intake-pro-dry-s-filter-black-50-70042d.html>
 - AIRAID intake — $368.00, read 27 November 2026: <https://www.americantrucks.com/airaid-silverado1500-performance-cold-air-intake-yellow-synthamax-dry-filter-205-394.html>
 - K&N drop-in — $68.99, read 27 November 2026: <https://www.americantrucks.com/kn-silverado1500-drop-in-replacement-air-filter-33-5083.html>
-

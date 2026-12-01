@@ -211,4 +211,3 @@ Prices, ratings, review counts and the spec fields quoted above were read from t
 - ReadyLIFT 1.5-inch kit — $149.95, read 27 November 2026: <https://www.americantrucks.com/readylift-silverado1500-150-inch-front-leveling-kit-66-39150.html>
 - Rough Country strut kit — $349.95, read 27 November 2026: <https://www.americantrucks.com/rough-country-silverado1500-2-inch-strut-leveling-kit-501065.html>
 - ReadyLIFT kit with UCAs — $529.95, read 27 November 2026: <https://www.americantrucks.com/readylift-silverado1500-175-inch-front-leveling-kit-tubular-control-arms-66-3921.html>
-

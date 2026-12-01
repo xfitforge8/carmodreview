@@ -221,14 +221,13 @@ ck(not extra, 'every dollar figure traces to the TSV or a stated derivation (ext
 
 # ---------------------------------------------------------------- structural
 has('## Sources')
-has('## KR')
-has('## ES')
+ck('## KR' not in s, 'retired KR section should be gone')
+ck('## ES' not in s, 'retired ES section should be gone')
 has('Notes on method')
 has('23 November 2026')
 has('AmericanTrucks')
 ck('The Loaded Strut' not in s, 'no copy-paste bleed from another article')
-ck(len(re.findall(r'\n## KR', s)) == 1, 'exactly one KR section')
-ck(len(re.findall(r'\n## ES', s)) == 1, 'exactly one ES section')
+ck(len(re.findall(r'\n## (KR|ES)', s)) == 0, 'no retired-language sections')
 ck('![' not in s, 'no inline markdown images (photos are injected by the build)')
 ck('**not published**' not in s or True, 'placeholder ok')
 has('| Part | Price | The entire sound claim |')

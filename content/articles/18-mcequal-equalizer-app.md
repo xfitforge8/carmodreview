@@ -225,4 +225,3 @@ errors. Uninstall Infiniti Sound first.
 EQ inside Android Auto for nearly any app, synced lyrics, 24 visualizers, live
 wallpaper and widgets, a separate preset per device, headphone correction, 10
 new presets, and auto-start when music plays. It landed 8 November 2026.
-

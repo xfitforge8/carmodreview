@@ -298,4 +298,3 @@ Prices, ratings, review counts and the spec fields quoted above were read from t
 
 - aFe Magnum FLOW Pro DRY S filter — $97.00, read 27 November 2026: <https://www.americantrucks.com/afe-silverado1500-magnum-flow-pro-dry-s-replacement-air-filter-31-10292.html>
 - S&B intake with dry filter — $435.00, read 27 November 2026: <https://www.americantrucks.com/sb-silverado1500-cold-air-intake-dry-extendable-filter-75-5138d.html>
-

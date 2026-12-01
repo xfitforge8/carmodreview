@@ -78,7 +78,11 @@ check(abs(miles_on / on_mpg - 3.826) < 0.02,
 
 # ---- structural and house-style rules ---------------------------------------
 check('## Sources' in src, 'missing ## Sources')
-check(src.index('## Sources') < src.index('## KR'), '## Sources must come before ## KR')
+# English only as of 2 December 2026: the KR/ES translations were removed. The rule
+# that mattered -- sources sit above any other trailing section -- is kept, and the
+# retired sections are now checked for absence instead of order.
+for gone in ('## KR', '## ES'):
+    check(gone not in src, f'{gone} section should have been removed')
 check('commission' not in src.lower(), 'commission language must not appear')
 # Publishing this article is a legitimate later step, so the rule is not "must
 # still be a draft" -- it is that status: has one of the two values the build

@@ -1,8 +1,6 @@
 ---
 title:
   en: "The Average Car Gained 9.65 Seconds. The Fast Ones Gained 2.3."
-  kr: "평균적인 차는 9.65초 빨라졌지만, 빠른 차는 2.3초뿐이었습니다"
-  es: "El coche medio ganó 9,65 segundos. Los rápidos, solo 2,3."
 seo_title:
   en: "0-60 Times by Decade: 2,738 Cars, 1954 to 2026"
 seo_desc:
@@ -237,42 +235,3 @@ figure quoted in the article.
 
 **No car was tested by us.** Every number is somebody else's published measurement, read
 once, on one date.
-
-## KR
-
-**한 성능 지표에 1954년부터 2026년까지 여섯 개 브랜드의 0-60 기록 2,738개가 올라
-있습니다. 십 년 단위로 묶으면 대부분의 사람이 예상하지 못하는 결과가 나옵니다.
-중위값은 엄청나게 좋아졌는데, 가장 빠른 차들은 거의 그대로입니다.**
-
-1960년대와 비교하면 **중위값은 16.7초에서 7.05초로 9.65초 빨라졌습니다.** 그런데 **상위
-10% 지점은 7.3초에서 5.0초로 2.3초밖에 줄지 않았습니다.** 느린 차일수록 더 많이 빨라진
-겁니다. 1960년대에는 느린 쪽과 빠른 쪽 차이가 16.7초였는데 지금은 4.2초로, 격차가 4분의
-3 줄었습니다.
-
-가장 선명한 숫자는 이것입니다. **2020년대 기록 468개 중 15초를 넘는 차가 하나도
-없습니다.** 1960년대에는 31개 중 17개(55%)가 15초를 넘었습니다.
-
-그리고 **2020년대에 가장 느린 차인 2022년 토요타 아이고 X(14.4초)는 1970년대 기록 91개
-중 26개보다 빠릅니다.** 1974년 머스탱 II(15.5초)도 그중 하나입니다.
-
-빠른 쪽은 1969년 머스탱 마하 1(5.7초)에서 2025년 머스탱 GTD(2.8초)로 56년 동안 2.9초
-줄었습니다. 중위값이 9.65초를 줄인 것과 비교하면 거의 제자리입니다.
-
-## ES
-
-**Un índice público reúne 2.738 registros de 0 a 60 de seis marcas entre 1954 y 2026.
-Agrupados por década dicen algo que casi nadie espera: la mediana mejoró muchísimo y los
-coches más rápidos apenas se movieron.**
-
-Frente a los años sesenta, **la mediana pasó de 16,7 a 7,05 segundos: 9,65 segundos de
-mejora.** Pero **el percentil 10 solo bajó de 7,3 a 5,0, es decir 2,3 segundos.** Cuanto
-más lento era el coche, más ganó. La brecha entre el extremo rápido y el lento pasó de
-16,7 segundos a 4,2: se estrechó tres cuartas partes.
-
-El dato más claro: **ninguno de los 468 registros de los años veinte supera los 15
-segundos.** En los sesenta lo hacían 17 de 31.
-
-Y el coche más lento de la década actual, un **Toyota Aygo X de 2022 con 14,4 segundos**,
-es más rápido que **26 de los 91 registros de los años setenta**, incluido un **Mustang II
-de 1974 con 15,5**.
-

@@ -1,8 +1,6 @@
 ---
 title:
   en: "Coilovers for a Silverado: Two Kits, Same Part Number, Different Spring"
-  kr: "실버라도 코일오버: 같은 부품번호, 다른 스프링 레이트"
-  es: "Coilovers para Silverado: dos kits, misma referencia, distinto muelle"
 seo_title:
   en: "Silverado Coilovers: 16 Kits, $450 to $2,241, One Priced by Spring Rate"
 seo_desc:
@@ -197,52 +195,3 @@ than filling it, which is why several columns are sparser than the price column.
 
 **No part here was fitted.** The comparison between a spacer and a coilover is a
 comparison of what the listings state, not of two trucks driven back to back.
-
-## KR
-
-**2019-2026 실버라도 1500용 코일오버 16종, 가격은 $449.95부터 $2,240.95까지.** 같은 일을 하는
-부품의 가격이 다섯 배 차이 납니다.
-
-흥미로운 건 가격 폭이 아니라 **가격이 매겨지는 방식**입니다.
-
-**알단 아메리칸은 1999-2006 실버라도용 로드 콤프 코일오버를 두 가지로 팝니다. 스프링 레이트
-700 lb와 800 lb, 그런데 가격은 둘 다 정확히 $807.26입니다.** 같은 100 lb 차이를 RCX 시리즈에서
-고르면 가격이 $9.00 움직입니다. 한쪽에서는 스프링 레이트가 체크박스이고, 다른 쪽에서는
-품목입니다.
-
-**$1,042짜리 부품에서 $9.00은 가격 신호가 아닙니다.** 700과 800 사이에서 고민하고 있다면,
-가격은 가격을 무시하라고 말하고 있는 셈입니다. 스프링 레이트는 앞쪽에 실린 무게가 결정합니다.
-윈치와 스틸 범퍼를 달았다면 더 단단한 쪽이 맞습니다.
-
-트래블에서도 같은 일이 벌어집니다. **가장 싼 $449.95 ICON EXP가 2.375~3.75인치로 가장 넓은
-범위를 덮습니다.** $2,240.95짜리 두 제품은 0~1.50인치와 1.50~3.50인치로 범위가 다릅니다.
-같은 가격, 같은 패밀리, 교환 불가입니다.
-
-리뷰는 이렇습니다. **16종 중 리뷰가 있는 제품은 하나뿐**입니다. 그것도 가장 싼 $639.99
-매머드(리뷰 7개)이고, $2,240짜리 ICON에는 리뷰가 없습니다. 리뷰가 없다는 건 별점 0이 아니라
-**데이터가 없다**는 뜻입니다.
-
-## ES
-
-**Dieciséis kits de coilover para el Silverado 1500 de 2019-2026, desde $449.95 hasta
-$2,240.95.** Cinco veces de diferencia para piezas que hacen el mismo trabajo.
-
-Lo interesante no es el rango. Es **cómo se pone el precio.**
-
-**Aldan American vende dos coilover Road Comp para el Silverado 1999-2006, uno con muelle de
-700 lb y otro de 800 lb, y los dos cuestan exactamente $807.26.** El mismo salto de 100 lb en
-la serie RCX mueve el precio $9.00. En una página la tasa del muelle es una casilla; en la
-otra es un concepto de la factura.
-
-**Nueve dólares sobre una pieza de $1,042 no son una señal de precio.** Si estás eligiendo
-entre 700 y 800 lb, el precio te está diciendo que lo ignores. La tasa correcta la decide el
-peso que llevas delante: un cabrestante y un parachoques de acero piden más que un frontal
-de serie.
-
-Con el recorrido pasa lo mismo. **El kit más barato, el ICON EXP de $449.95, cubre el rango
-más amplio: 2.375 a 3.75 pulgadas.** Los dos kits de $2,240.95 cubren 0 a 1.50 y 1.50 a 3.50
-pulgadas. Mismo precio, misma familia, no intercambiables.
-
-Y las reseñas: **de dieciséis kits, solo uno tiene reseñas.** Es el más barato, el Mammoth de
-$639.99, con 7. Los ICON de $2,240.95 no tienen ninguna. Ausencia de reseñas no es cero
-estrellas: es dato que falta.

@@ -1,8 +1,6 @@
 ---
 title:
   en: "The Manual Was Faster for Fifty Years. Then It Wasn't."
-  kr: "수동이 50년 동안 더 빨랐습니다. 그러다 아니게 됐습니다"
-  es: "El manual fue más rápido durante cincuenta años. Y dejó de serlo."
 seo_title:
   en: "Manual vs Automatic 0-60: 68 Identical Cars, Both Gearboxes Tested"
 seo_desc:
@@ -279,42 +277,3 @@ values quoted in the article before use.
 
 **No car was tested by us**, and a manual-versus-automatic difference of a tenth between
 two rows is within the noise of a compilation that gathers figures from many outlets.
-
-## KR
-
-**같은 성능 지표에 두 번씩 올라 있는 차 68대를 비교하면, 수동이 45대에서 더 빠릅니다.**
-숫자만 보면 논쟁은 끝난 것 같지만, 실제로는 우위가 30년째 줄어들다가 최근에 부호가
-바뀐 이야기입니다.
-
-방법은 좁게 잡았습니다. 같은 지표에 **같은 모델, 같은 연식, 같은 트림**으로 올라 있으면서
-한쪽만 **(Manual)** 표기가 붙은 경우만 골랐습니다. 68쌍 중 66쌍은 1/4마일 기록도 함께
-있습니다.
-
-결과는 **수동 우세 45, 자동 우세 20, 동일 3**입니다. 중앙값 우위는 **0.5초**입니다. 하지만
-이 평균은 시대별로 나누면 완전히 달라집니다. **2000년대에는 중앙값 +1.0초였지만
-2010년대에는 +0.1초, 2020년대에는 −0.2초**로 뒤집힙니다.
-
-가장 선명한 예는 머스탱입니다. **1974년에는 수동이 2.4초 빨랐고, 2013년 GT도 0.7초
-빨랐는데, 2018년 GT 퍼포먼스 팩은 0.6초 느리고 2024년 다크호스는 0.5초 느립니다.**
-같은 이름, 같은 지표에서 한 세대 만에 뒤집혔습니다. 가장 큰 격차는 **2022년 골프 R로
-수동 5.0초, 자동 4.0초**입니다.
-
-## ES
-
-**Sesenta y ocho coches aparecen dos veces en el mismo índice de prestaciones —una fila
-con "(Manual)" y otra sin—, y el manual gana en 45 de las 68.** Eso parece cerrar el
-debate, pero en realidad la ventaja lleva tres décadas encogiéndose y hace poco cambió
-de signo.
-
-El filtro es estricto: misma sección, mismo año, mismo nombre de modelo, exactamente una
-fila marcada **(Manual)** y otra sin marcar. Quedan **68 pares** de seis marcas, y 66 de
-ellos publican también el cuarto de milla.
-
-**El manual gana 45, el automático 20 y hay 3 empates**, con una ventaja mediana de
-**0,5 segundos**. Pero por décadas la historia cambia: **+1,0 s en los 2000, +0,1 s en los
-2010 y −0,2 s en los 2020.**
-
-El Mustang lo muestra mejor que nada: **en 1974 el manual sacaba 2,4 segundos; en 2018 el
-GT Performance Pack es 0,6 s más lento con manual y el Dark Horse de 2024, 0,5 s más
-lento.** El mayor castigo de toda la lista es el **Golf R de 2022: 5,0 manual frente a
-4,0 automático.**

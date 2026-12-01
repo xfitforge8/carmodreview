@@ -1,8 +1,6 @@
 ---
 title:
   en: "A Loose Trailer Hitch and a Worn Hitch Pin Rattle Differently. Only One Costs $27."
-  kr: "헐거운 트레일러 히치와 마모된 히치 핀은 다르게 덜그럭댑니다. 싼 건 하나뿐입니다"
-  es: "Un enganche suelto y un pasador desgastado suenan distinto. Solo uno cuesta $27."
 seo_title:
   en: "Hitch Rattle: Why It Rattles and Which $25-to-$60 Fix Actually Stops It"
 seo_desc:
@@ -156,45 +154,3 @@ BulletProof clamp.
 
 **We did not install or test any of these parts and we are not ranking them.** The
 prices, sizes and review counts are what the listings state, read on 27 November 2026.
-
-## KR
-
-**견인할 때 실버라도 아래에서 나는 덜그럭 소리는 대개 히치 고장이 아니라 히치 생크와
-리시버 사이의 유격입니다.** 그 틈을 조여주는 클램프가 약 $27이고, 문제는 소리가 어디서
-나는지를 먼저 구분해야 한다는 점입니다.
-
-리시버 히치는 일부러 헐겁게 만들어집니다. 생크가 들어갔다 나와야 하니 억지 끼워맞춤일
-수가 없고, 그 유격이 소리를 냅니다. **주차 상태에서 볼마운트를 손으로 좌우로 흔들어
-보세요.** 생크가 튜브 안에서 움직이면 클램프로 해결되고, 조립체 전체가 핀을 기준으로
-움직이면 핀과 핀 구멍 문제라서 클램프로는 안 됩니다.
-
-이 카테고리 16개 중 **11개만 유격을 다루는 부품이고 5개는 아닙니다.** D링 샤클 두 개,
-정렬 보조구, 스텝 하드웨어 키트, 그리고 **$180.00 베이스 데크**가 여기 해당합니다.
-소리를 없애는 페이지에서 가장 비싼 물건이 짐받이 플랫폼이라는 뜻입니다. 다만 이 다섯
-개도 각자 용도는 분명한 제품입니다.
-
-가장 싼 실질적 해결책은 **Rhino USA의 $26.90 콤보**로, 클램프에 사일런서 패드까지
-포함되어 조이는 일과 접촉을 막는 일을 한 번에 합니다. 2인치와 2.50인치 가격이 똑같이
-$26.90입니다. 반면 **Gen-Y는 2인치 $28.99, 2.50인치 $29.99로 $1.00 차이**를 받습니다.
-
-## ES
-
-**El ruido bajo el Silverado al remolcar casi nunca es el enganche fallando: es el juego
-entre el vástago y el tubo receptor**, y una abrazadera que aprieta ese hueco cuesta unos
-$27. El problema es distinguir cuál de los tres ruidos estás oyendo.
-
-Un enganche receptor está hecho para quedar flojo a propósito: el vástago tiene que
-entrar y salir. **Mueve el soporte de bola con la mano y el camión parado.** Si el vástago
-se mueve dentro del tubo, la abrazadera lo arregla. Si se mueve todo contra el pasador,
-el problema es el pasador y la abrazadera no sirve.
-
-De los dieciséis productos de esta categoría, **solo once atienden el movimiento; cinco
-no.** Dos grilletes en D, una herramienta de alineación, un kit de tornillería para
-escalón y una **base portaequipajes de $180.00** no pueden quitar un ruido, aunque cada
-uno sirva para otra cosa.
-
-La solución real más barata es el **combo de Rhino USA a $26.90** —abrazadera más
-almohadilla silenciadora, que hace los dos trabajos— y cuesta lo mismo en 2 y en 2,50
-pulgadas. **Gen-Y, en cambio, cobra $28.99 por la de 2 pulgadas y $29.99 por la de
-2,50: un dólar de diferencia.** Las dos abrazaderas más caras, a $59.99 y $54.99, son
-justamente las que no dicen quién las fabrica.

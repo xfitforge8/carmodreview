@@ -43,9 +43,11 @@ ck(len(rows) == 24, '24 listings in the dump, got %d' % len(rows))
 ck(re.search(r'^status: published$', s, re.M) is not None, 'status must be published')
 ck(re.search(r'^slug: engine-mount-listing-field-guide$', s, re.M) is not None,
    'slug')
-for lang in ('en', 'kr', 'es'):
-    ck(re.search(r'^  %s: ' % lang, s, re.M) is not None,
-       'frontmatter has a %s value' % lang)
+ck(re.search(r'^  en: ', s, re.M) is not None, 'frontmatter has an en value')
+# The site publishes English only as of 2 December 2026; kr:/es: keys are retired.
+for lang in ('kr', 'es'):
+    ck(re.search(r'^  %s: ' % lang, s, re.M) is None,
+       'retired frontmatter key %s is still present' % lang)
 fk = re.search(r'^fun_fact:\n  en: "(.*?)"\n', s, re.M | re.S)
 ck(fk is not None, 'fun_fact en present')
 if fk:
@@ -105,8 +107,8 @@ common = [k for k in ('style', 'attach', 'bush', 'bushc', 'bracket', 'trans',
 ck(len(common) == 8, 'eight fields describe the same part, got %d' % len(common))
 has('They agree on every field that describes the part itself',
     'field-agreement sentence (EN)')
-has('부품 자체를 설명하는 항목은 모두 일치합니다', 'field-agreement sentence (KR)')
-has('Coinciden en todos los campos que describen', 'field-agreement sentence (ES)')
+for gone in ('## KR', '## ES'):
+    ck(gone not in s, 'retired section %s should be gone' % gone)
 no('Ten fields agree', 'stale field count removed')
 for r in a:
     ck(r['style'] == 'Complete mount', '2142 style is Complete mount')
@@ -127,8 +129,9 @@ ck(len({r['style'] for r in b}) == 2, '2329 styles differ')
 ck(len({r['bush'] for r in b}) == 2, '2329 bushing materials differ')
 ck(len({r['qty'] for r in b}) == 2, '2329 sale units differ')
 has('8.4 times the price', 'ratio in EN')
-has('8.4배', 'ratio in KR')
-has('8,4 veces', 'ratio in ES')
+has('8.4', 'ratio is missing')
+for gone in ('8.4배', '8,4 veces'):
+    ck(gone not in s, 'retired-language ratio %r should be gone' % gone)
 
 # --- per-unit arithmetic ----------------------------------------------
 pairs = sorted(float(r['price']) / 2 for r in rows if 'pair' in r['qty'])

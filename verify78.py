@@ -56,9 +56,11 @@ def med(vals):
 ck(re.search(r'^status: published$', s, re.M) is not None, 'status must be published')
 ck(re.search(r'^slug: transmission-cooler-listing-field-guide$', s, re.M)
    is not None, 'slug')
-for lang in ('en', 'kr', 'es'):
-    ck(re.search(r'^  %s: ' % lang, s, re.M) is not None,
-       'frontmatter has a %s value' % lang)
+ck(re.search(r'^  en: ', s, re.M) is not None, 'frontmatter has an en value')
+# The site publishes English only as of 2 December 2026; kr:/es: keys are retired.
+for lang in ('kr', 'es'):
+    ck(re.search(r'^  %s: ' % lang, s, re.M) is None,
+       'retired frontmatter key %s is still present' % lang)
 
 # --- the article must not claim things the site does not do ------------
 no('<iframe', 'no iframe')
@@ -109,8 +111,8 @@ ck(qc['Sold as a kit.'] == 10, 'ten kits, got %d' % qc['Sold as a kit.'])
 ck(len(qc) == 2, 'only two sale units, got %s' % list(qc))
 has('Fifteen are sold individually and ten as a kit',
     'quantity prose (EN)')
-has('Quince por unidad, diez por kit', 'quantity prose (ES)')
-has('15종은 개별, 10종은 키트', 'quantity prose (KR)')
+for gone in ('## KR', '## ES'):
+    ck(gone not in s, 'retired section %s should be gone' % gone)
 
 kits = sorted(price[r['mpn']] for r in rows if 'kit' in r['qty'])
 ind = sorted(price[r['mpn']] for r in rows if 'individ' in r['qty'])
