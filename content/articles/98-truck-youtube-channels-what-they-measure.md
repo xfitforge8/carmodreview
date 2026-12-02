@@ -2,14 +2,14 @@
 title:
   en: "360 Truck-Mod Video Titles, 10 Power Numbers — and 8 of Those From One Channel"
 seo_title:
-  en: "Truck YouTube: 10 Power Claims in 360 Titles, 4 Channels of 12 Tests"
+  en: "Truck YouTube: 10 Power Numbers in 360 Titles — and 8 From One Channel"
 seo_desc:
   en: "12 GM and Ford truck channels, 360 recent uploads: 13 titles state any number with a unit, 10 state horsepower, and 8 of the 10 come from one channel. Only 4 of 46 descriptions name an instrument — all four on one channel."
 slug: truck-youtube-channels-what-they-measure
 key_fact:
   en: "**Across the 30 most recent uploads of twelve truck-mod channels — 360 titles — 13 state a number with a unit, and 10 of those are a horsepower figure. Eight of the ten come from a single channel.** The other eleven channels produced two between them. In the titles, the measurement is not distributed; it is one person's house style."
 fun_fact:
-  en: "**Four of the 46 video descriptions read name a measuring instrument, and all four are Banks Power.** A mass airflow bench, a flow bench, an instrumented chassis dyno, a rented $50,000 climate chamber. Of the other 42 descriptions, none names any apparatus at all — and those 42 belong to channels whose business is building, installing and reviewing the parts in question."
+  en: "**Four of the 46 video descriptions name a measuring instrument, and all four are Banks Power.** A mass airflow bench, a flow bench, an instrumented chassis dyno, a rented $50,000 climate chamber. Of the other 42 descriptions, none names any apparatus at all — and those 42 belong to channels whose business is building, installing and reviewing the parts in question."
 category: Engine
 vehicle: truck
 status: published
@@ -97,10 +97,12 @@ not distinguish them:
   description of a truck that is already producing 850, which is a measurement claim.
 
 Counting the titles by the words they use: **six contain "BUILD" or "BUILDING"**, which is
-a target; **one contains "CAPABLE"**, which is capacity; **one contains "TEARDOWN"**, which
-is a part, not an engine; **one contains "FIRST DRIVE"**, which is the only phrasing in the
-set that reads as a measurement already taken. The other two state a number with no verb at
-all — "Adding 120 HP to a 20 year-old Diesel" and "My 3000hp Cummins Race Truck Is BACK".
+a target — and that six includes both a teardown ("JUNKYARD 6.0 TEARDOWN!!! (LQ4 TURBO
+BUILD) 800HP+") and an explicit capacity claim ("BUILDING A 1000HP CAPABLE 4L80E"). **One
+contains "FIRST DRIVE"**, the only phrasing in the set that reads as a measurement already
+taken. The other three state a number with no verb at all — "GLAMIS TRIP 350HP RAZR R,
+CANAMS & MORE!!!", "Adding 120 HP to a 20 year-old Diesel" and "My 3000hp Cummins Race
+Truck Is BACK".
 
 We cannot tell you what any of them means from the title, and that is the finding. Nothing
 in the title format separates "this made 850 on a dyno" from "this is built for 850" from
@@ -200,7 +202,7 @@ trust for which question.
 job actually takes, what the parts cost. They are excellent at this and it is not something
 a spec sheet can tell you.
 
-**Use a figure in a title as a question, not an answer.** Eight of the ten are phrased as
+**Use a figure in a title as a question, not an answer.** Six of the ten are phrased as
 a build, a capacity or a part rather than a measured result. If the number decides your
 purchase, the thing to find is the run where it was measured — and the titles in this
 sample do not tell you which video that is.

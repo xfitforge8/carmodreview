@@ -17,6 +17,7 @@ that shares the article's counting code can only prove the two agree, not that t
 rule is right. They are written out in full so a reader can check the rule itself
 against the tables in content/data/yt-power-titles-2026-12-01.tsv.
 """
+import collections
 import json
 import re
 import sys
@@ -204,28 +205,72 @@ check('it is a Polaris RZR in a trip' in flat_en,
 # mistake was made once while writing this article; the check below is what
 # stops it coming back.
 ptitles = [l['title'] for _, l in power_titles]
-phrasing = {
-    'BUILD (which includes BUILDING)': sum(1 for t in ptitles if 'BUILD' in t.upper()),
-    'CAPABLE': sum(1 for t in ptitles if 'CAPABLE' in t.upper()),
-    'TEARDOWN': sum(1 for t in ptitles if 'TEARDOWN' in t.upper()),
-    'FIRST DRIVE': sum(1 for t in ptitles if 'FIRST DRIVE' in t.upper()),
-}
-print(f'  phrasing: {phrasing}')
-check(phrasing['BUILD (which includes BUILDING)'] == 6,
-      f"six titles say BUILD/BUILDING, got {phrasing['BUILD (which includes BUILDING)']}")
-for k, want in (('CAPABLE', 1), ('TEARDOWN', 1), ('FIRST DRIVE', 1)):
-    check(phrasing[k] == want, f'{k} should appear in {want} title(s), got {phrasing[k]}')
+
+# The partition must be DISJOINT and must cover all ten. An earlier version of
+# this file asserted "BUILD 6 + CAPABLE 1 + TEARDOWN 1 == 8", which is exactly
+# the double-count the article then published: the CAPABLE title and the
+# TEARDOWN title are both already inside the six BUILD titles. Summing buckets
+# that overlap proves nothing, so the check below builds a real partition and
+# requires every one of the ten titles to land in exactly one bucket.
+def bucket(t):
+    u = t.upper()
+    if 'BUILD' in u:            # BUILDING and BUILD are one word family
+        return 'BUILD'
+    if 'FIRST DRIVE' in u:
+        return 'FIRST DRIVE'
+    return 'NO VERB'
+
+
+part = collections.Counter(bucket(t) for t in ptitles)
+print(f'  phrasing partition: {dict(part)}')
+
+check(len(ptitles) == 10, f'ten power titles, got {len(ptitles)}')
+check(sum(part.values()) == 10,
+      f'the partition covers all ten titles exactly once, got {sum(part.values())}')
+check(part['BUILD'] == 6, f"six titles say BUILD/BUILDING, got {part['BUILD']}")
+check(part['FIRST DRIVE'] == 1, f"one title says FIRST DRIVE, got {part['FIRST DRIVE']}")
+check(part['NO VERB'] == 3, f'three titles carry no verb, got {part["NO VERB"]}')
+check(set(part) == {'BUILD', 'FIRST DRIVE', 'NO VERB'},
+      f'exactly three buckets exist, got {sorted(part)}')
+
+# The two titles the article names as already-inside-the-six really are.
+subtitles = {k: [t for t in ptitles if bucket(t) == k] for k in part}
+cap = [t for t in ptitles if 'CAPABLE' in t.upper()]
+tea = [t for t in ptitles if 'TEARDOWN' in t.upper()]
+check(len(cap) == 1 and cap[0] in subtitles['BUILD'],
+      'the CAPABLE title is counted inside the BUILD six, not beside it')
+check(len(tea) == 1 and tea[0] in subtitles['BUILD'],
+      'the TEARDOWN title is counted inside the BUILD six, not beside it')
 
 check('**six contain "BUILD" or "BUILDING"**' in flat_en,
       'the six-BUILD claim is missing or its number drifted')
-check('**eight of the ten are phrased as' in flat_en.lower()
-      or 'Eight of the ten are phrased as' in flat_en,
-      'the eight-of-ten phrasing claim is missing')
+check('**One\ncontains "FIRST DRIVE"**' in flat_en
+      or 'One contains "FIRST DRIVE"' in flat_en,
+      'the one-FIRST-DRIVE claim is missing')
 
-# The eight-of-ten sum must actually hold: build 6 + capable 1 + teardown 1.
-check(phrasing['BUILD (which includes BUILDING)'] + phrasing['CAPABLE']
-      + phrasing['TEARDOWN'] == 8,
-      'the eight phrased as a build/capacity/part must add to 8')
+# The prose must not resurrect the overlapping buckets.
+for banned in ('**one contains "CAPABLE"**', '**one contains "TEARDOWN"**',
+               'The other two state a number with no verb',
+               'Eight of the ten are phrased as'):
+    check(banned not in flat_en, f'the double-counted phrasing is back: {banned!r}')
+
+# The three no-verb titles must be named INSIDE the counting paragraph. Checking
+# only the whole article is not enough: the RZR title also appears in the RZR
+# disclosure further down, so a whole-article search passes even after the title
+# is deleted from the paragraph that counts it.
+_count = re.search(r'Counting the titles by the words they use:(.*?)We cannot tell you',
+                   flat_en, re.S)
+check(_count is not None, 'the counting paragraph is locatable')
+_counting = _count.group(1) if _count else ''
+for t in subtitles['NO VERB']:
+    key = t.split('!!!')[0].split(',')[0].strip()[:22]
+    check(key in _counting,
+          f'the no-verb title is named inside the counting paragraph: {t!r}')
+check(_counting.count('"') >= 6,
+      'the counting paragraph quotes its titles rather than summarizing them')
+
+check('Six of the ten are phrased as' in flat_en,
+      'the shopper-advice paragraph states six of the ten')
 
 # ---- the totals -------------------------------------------------------------
 subs_total = sum(subs_n(CH[h]['subs']) for h in ALL)
@@ -537,6 +582,51 @@ _pfound = {f for f in TOKEN.findall(_probe) if f not in ALLOWED_NUMBERS}
 check(_pfound, 'the unexplained-number check is vacuous: it missed an invented figure')
 check('4L80E' in flat_en and '80' not in {f for f in TOKEN.findall('4L80E')},
       'a digit inside a model name must not register as a figure')
+
+# ---- corrections applied 2 December 2026 ------------------------------------
+# These three defects shipped in the 1 December version and were caught by the
+# 2 December daily check. Each assertion exists so the defect cannot return.
+
+# 1. The key_fact typo: "descriptions read name" -> "descriptions name".
+flat_src = re.sub(r'\s+', ' ', src)
+head = re.match(r'^---\n(.*?)\n---\n', src, re.S)
+head = head.group(1) if head else ''
+check('descriptions read name' not in src,
+      'the key_fact typo "descriptions read name" is back')
+check('Four of the 46 video descriptions name a measuring instrument' in flat_src,
+      'the corrected key_fact sentence is present')
+
+# 2. The <title> claimed "4 Channels of 12 Tests", which matched nothing.
+check('4 Channels of 12 Tests' not in head,
+      'the garbled seo_title "4 Channels of 12 Tests" is back')
+check('10 Power Numbers in 360 Titles' in head,
+      'the corrected seo_title is present')
+
+# 3. The fifth-description claim. The daily check read the Sources table, saw one
+#    transmission-pan video, and concluded the 5 PSI sentence must be in the same
+#    description as the +18.3 hp quote. It is not: they are two different videos.
+#    Assert the data actually says what the article says.
+FIVE_PSI = 'b3PDspZXCRU'      # "We just tested the best Ford transmission pan"
+HP_183 = 'an6yOZz77PU'        # "The King of Airflow: Banks Ram-Air Vs Stock Tacoma Intake"
+check(FIVE_PSI != HP_183, 'the 5 PSI test and the +18.3 hp quote are different videos')
+check('5 PSI' in DESC[FIVE_PSI]['desc'], 'the 5 PSI sentence is in the pan-test description')
+check('18.3' in DESC[HP_183]['desc'], 'the +18.3 hp quote is in the Ram-Air description')
+check('5 PSI' not in DESC[HP_183]['desc'],
+      'the +18.3 hp description does not contain the 5 PSI sentence')
+
+INSTR = re.compile(r'dyno|flow bench|mass airflow|climate chamber|datalogger|'
+                   r'thermocouple', re.I)
+instrumented = sorted(v for v, r in DESC.items() if INSTR.search(r['desc']))
+check(len(instrumented) == 4,
+      f'four descriptions name an instrument, got {len(instrumented)}')
+check(FIVE_PSI not in instrumented,
+      'the 5 PSI pan test names no instrument, so it is genuinely a fifth description')
+check(HP_183 in instrumented,
+      'the +18.3 hp description is one of the four instrument-naming ones')
+check(len(DESC) == 46, f'46 descriptions captured, got {len(DESC)}')
+check('There is a fifth description' in flat_en,
+      'the article states the fifth description, and the data supports it')
+
 
 print()
 print(f'assertions checked: {checks}')
