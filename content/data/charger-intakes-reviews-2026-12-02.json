@@ -1,0 +1,342 @@
+{
+ "captured": "2026-12-02",
+ "source": "americanmuscle.com review summary widgets",
+ "products": {
+  "CR3313": {
+   "brand": "SR Performance",
+   "fit": "11-23 5.7L HEMI Charger",
+   "jsonld_reviews": 5755,
+   "jsonld_rating": "4.4",
+   "heading": "500+",
+   "widget_rating": "4.4",
+   "widget_count": "500+",
+   "dist": {
+    "5": 63,
+    "4": 26,
+    "3": 6,
+    "2": 2,
+    "1": 3
+   },
+   "dist_sum": 100,
+   "subscores": {
+    "performance": "3.9",
+    "fit": "4.1",
+    "quality": "4.4",
+    "value": "4.6"
+   },
+   "raw_widget": "4.4 out of 5500+ customer ratingsWrite a Review5 Stars63%4 Stars26%3 Stars6%2 Stars2%1 Stars3%Performance Gain3.9Fit4.1Quality4.4Bang For Your Buck4.6Installation Time: Less than 1 Hour"
+  },
+  "CR3310": {
+   "brand": "SR Performance",
+   "fit": "06-10 3.5L Charger",
+   "jsonld_reviews": 5755,
+   "jsonld_rating": "4.4",
+   "heading": "500+",
+   "widget_rating": "4.4",
+   "widget_count": "500+",
+   "dist": {
+    "5": 63,
+    "4": 26,
+    "3": 6,
+    "2": 2,
+    "1": 3
+   },
+   "dist_sum": 100,
+   "subscores": {
+    "performance": "3.9",
+    "fit": "4.1",
+    "quality": "4.4",
+    "value": "4.6"
+   },
+   "raw_widget": "4.4 out of 5500+ customer ratingsWrite a Review5 Stars63%4 Stars26%3 Stars6%2 Stars2%1 Stars3%Performance Gain3.9Fit4.1Quality4.4Bang For Your Buck4.6Installation Time: Less than 1 Hour"
+  },
+  "CR3311": {
+   "brand": "SR Performance",
+   "fit": "11-19 6.4L HEMI Charger",
+   "jsonld_reviews": 5755,
+   "jsonld_rating": "4.4",
+   "heading": "500+",
+   "widget_rating": "4.4",
+   "widget_count": "500+",
+   "dist": {
+    "5": 63,
+    "4": 26,
+    "3": 6,
+    "2": 2,
+    "1": 3
+   },
+   "dist_sum": 100,
+   "subscores": {
+    "performance": "3.9",
+    "fit": "4.1",
+    "quality": "4.4",
+    "value": "4.6"
+   },
+   "raw_widget": "4.4 out of 5500+ customer ratingsWrite a Review5 Stars63%4 Stars26%3 Stars6%2 Stars2%1 Stars3%Performance Gain3.9Fit4.1Quality4.4Bang For Your Buck4.6Installation Time: Less than 1 Hour"
+  },
+  "CR3575": {
+   "brand": "AFE",
+   "fit": "12-23 6.4L HEMI Charger",
+   "jsonld_reviews": 182,
+   "jsonld_rating": "4.7",
+   "heading": "182",
+   "widget_rating": "4.7",
+   "widget_count": "183",
+   "dist": {
+    "5": 83,
+    "4": 13,
+    "3": 1,
+    "2": 0,
+    "1": 3
+   },
+   "dist_sum": 100,
+   "subscores": {
+    "performance": "4.2",
+    "fit": "4.6",
+    "quality": "4.9",
+    "value": "4.6"
+   },
+   "raw_widget": "4.7 out of 5183 customer ratingsWrite a Review5 Stars83%4 Stars13%3 Stars1%2 Stars0%1 Stars3%Performance Gain4.2Fit4.6Quality4.9Bang For Your Buck4.6Installation Time: Less than 1 Hour"
+  },
+  "CR1591": {
+   "brand": "AFE",
+   "fit": "11-23 6.4L HEMI Charger w/o Shaker Hood",
+   "jsonld_reviews": 227,
+   "jsonld_rating": "4.8",
+   "heading": "227",
+   "widget_rating": "4.8",
+   "widget_count": "227",
+   "dist": {
+    "5": 82,
+    "4": 14,
+    "3": 2,
+    "2": 0,
+    "1": 1
+   },
+   "dist_sum": 99,
+   "subscores": {
+    "performance": "4.0",
+    "fit": "4.7",
+    "quality": "4.8",
+    "value": "4.3"
+   },
+   "raw_widget": "4.8 out of 5227 customer ratingsWrite a Review5 Stars82%4 Stars14%3 Stars2%2 Stars0%1 Stars1%Performance Gain4.0Fit4.7Quality4.8Bang For Your Buck4.3Installation Time: Less than 1 Hour"
+  },
+  "CR1589": {
+   "brand": "AFE",
+   "fit": "11-23 3.6L Charger",
+   "jsonld_reviews": 227,
+   "jsonld_rating": "4.8",
+   "heading": "227",
+   "widget_rating": "4.8",
+   "widget_count": "227",
+   "dist": {
+    "5": 82,
+    "4": 14,
+    "3": 2,
+    "2": 0,
+    "1": 1
+   },
+   "dist_sum": 99,
+   "subscores": {
+    "performance": "4.0",
+    "fit": "4.7",
+    "quality": "4.8",
+    "value": "4.3"
+   },
+   "raw_widget": "4.8 out of 5227 customer ratingsWrite a Review5 Stars82%4 Stars14%3 Stars2%2 Stars0%1 Stars1%Performance Gain4.0Fit4.7Quality4.8Bang For Your Buck4.3Installation Time: Less than 1 Hour"
+  },
+  "CR1592": {
+   "brand": "AFE",
+   "fit": "11-23 3.6L Charger",
+   "jsonld_reviews": 227,
+   "jsonld_rating": "4.8",
+   "heading": "227",
+   "widget_rating": "4.8",
+   "widget_count": "227",
+   "dist": {
+    "5": 82,
+    "4": 14,
+    "3": 2,
+    "2": 0,
+    "1": 1
+   },
+   "dist_sum": 99,
+   "subscores": {
+    "performance": "4.0",
+    "fit": "4.7",
+    "quality": "4.8",
+    "value": "4.3"
+   },
+   "raw_widget": "4.8 out of 5227 customer ratingsWrite a Review5 Stars82%4 Stars14%3 Stars2%2 Stars0%1 Stars1%Performance Gain4.0Fit4.7Quality4.8Bang For Your Buck4.3Installation Time: Less than 1 Hour"
+  },
+  "CR1578": {
+   "brand": "AFE",
+   "fit": "11-23 5.7L HEMI Charger",
+   "jsonld_reviews": 182,
+   "jsonld_rating": "4.7",
+   "heading": "182",
+   "widget_rating": "4.7",
+   "widget_count": "183",
+   "dist": {
+    "5": 83,
+    "4": 13,
+    "3": 1,
+    "2": 0,
+    "1": 3
+   },
+   "dist_sum": 100,
+   "subscores": {
+    "performance": "4.2",
+    "fit": "4.6",
+    "quality": "4.9",
+    "value": "4.6"
+   },
+   "raw_widget": "4.7 out of 5183 customer ratingsWrite a Review5 Stars83%4 Stars13%3 Stars1%2 Stars0%1 Stars3%Performance Gain4.2Fit4.6Quality4.9Bang For Your Buck4.6Installation Time: Less than 1 Hour"
+  },
+  "CR1272": {
+   "brand": "K&N",
+   "fit": "11-23 3.6L Charger",
+   "jsonld_reviews": 970,
+   "jsonld_rating": "4.7",
+   "heading": "500+",
+   "widget_rating": "4.7",
+   "widget_count": "500+",
+   "dist": {
+    "5": 78,
+    "4": 18,
+    "3": 2,
+    "2": 1,
+    "1": 1
+   },
+   "dist_sum": 100,
+   "subscores": {
+    "performance": "4.2",
+    "fit": "4.7",
+    "quality": "4.7",
+    "value": "4.5"
+   },
+   "raw_widget": "4.7 out of 5500+ customer ratingsWrite a Review5 Stars78%4 Stars18%3 Stars2%2 Stars1%1 Stars1%Performance Gain4.2Fit4.7Quality4.7Bang For Your Buck4.5Installation Time: Less than 1 Hour"
+  },
+  "CR2478": {
+   "brand": "K&N",
+   "fit": "12-23 6.4L HEMI Charger",
+   "jsonld_reviews": 970,
+   "jsonld_rating": "4.7",
+   "heading": "500+",
+   "widget_rating": "4.7",
+   "widget_count": "500+",
+   "dist": {
+    "5": 78,
+    "4": 18,
+    "3": 2,
+    "2": 1,
+    "1": 1
+   },
+   "dist_sum": 100,
+   "subscores": {
+    "performance": "4.2",
+    "fit": "4.7",
+    "quality": "4.7",
+    "value": "4.5"
+   },
+   "raw_widget": "4.7 out of 5500+ customer ratingsWrite a Review5 Stars78%4 Stars18%3 Stars2%2 Stars1%1 Stars1%Performance Gain4.2Fit4.7Quality4.7Bang For Your Buck4.5Installation Time: Less than 1 Hour"
+  },
+  "CR2386": {
+   "brand": "Injen",
+   "fit": "11-23 5.7L HEMI Charger",
+   "jsonld_reviews": 198,
+   "jsonld_rating": "4.8",
+   "heading": "198",
+   "widget_rating": "4.8",
+   "widget_count": "198",
+   "dist": {
+    "5": 83,
+    "4": 13,
+    "3": 2,
+    "2": 3,
+    "1": 0
+   },
+   "dist_sum": 101,
+   "subscores": {
+    "performance": "4.2",
+    "fit": "4.8",
+    "quality": "4.8",
+    "value": "4.5"
+   },
+   "raw_widget": "4.8 out of 5198 customer ratingsWrite a Review5 Stars83%4 Stars13%3 Stars2%2 Stars3%1 Stars0%Performance Gain4.2Fit4.8Quality4.8Bang For Your Buck4.5Installation Time: Less than 1 Hour"
+  },
+  "CR2389": {
+   "brand": "Injen",
+   "fit": "11-23 5.7L HEMI Charger",
+   "jsonld_reviews": 198,
+   "jsonld_rating": "4.8",
+   "heading": "198",
+   "widget_rating": "4.8",
+   "widget_count": "198",
+   "dist": {
+    "5": 83,
+    "4": 13,
+    "3": 2,
+    "2": 3,
+    "1": 0
+   },
+   "dist_sum": 101,
+   "subscores": {
+    "performance": "4.2",
+    "fit": "4.8",
+    "quality": "4.8",
+    "value": "4.5"
+   },
+   "raw_widget": "4.8 out of 5198 customer ratingsWrite a Review5 Stars83%4 Stars13%3 Stars2%2 Stars3%1 Stars0%Performance Gain4.2Fit4.8Quality4.8Bang For Your Buck4.5Installation Time: Less than 1 Hour"
+  },
+  "CR1064-57": {
+   "brand": "JLT",
+   "fit": "06-20 5.7L HEMI Charger",
+   "jsonld_reviews": 776,
+   "jsonld_rating": "4.8",
+   "heading": "500+",
+   "widget_rating": "4.8",
+   "widget_count": "500+",
+   "dist": {
+    "5": 83,
+    "4": 12,
+    "3": 3,
+    "2": 1,
+    "1": 1
+   },
+   "dist_sum": 100,
+   "subscores": {
+    "performance": "4.3",
+    "fit": "4.6",
+    "quality": "4.8",
+    "value": "4.6"
+   },
+   "raw_widget": "4.8 out of 5500+ customer ratingsWrite a Review5 Stars83%4 Stars12%3 Stars3%2 Stars1%1 Stars1%Performance Gain4.3Fit4.6Quality4.8Bang For Your Buck4.6Installation Time: Less than 1 Hour"
+  },
+  "CR1234": {
+   "brand": "JLT",
+   "fit": "15-20 Charger SRT Hellcat",
+   "jsonld_reviews": 776,
+   "jsonld_rating": "4.8",
+   "heading": "500+",
+   "widget_rating": "4.8",
+   "widget_count": "500+",
+   "dist": {
+    "5": 83,
+    "4": 12,
+    "3": 3,
+    "2": 1,
+    "1": 1
+   },
+   "dist_sum": 100,
+   "subscores": {
+    "performance": "4.3",
+    "fit": "4.6",
+    "quality": "4.8",
+    "value": "4.6"
+   },
+   "raw_widget": "4.8 out of 5500+ customer ratingsWrite a Review5 Stars83%4 Stars12%3 Stars3%2 Stars1%1 Stars1%Performance Gain4.3Fit4.6Quality4.8Bang For Your Buck4.6Installation Time: Less than 1 Hour"
+  }
+ }
+}
