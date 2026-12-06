@@ -1,0 +1,1588 @@
+{
+ "captured": "2026-12-06",
+ "source": "americantrucks.com",
+ "method": "For each category: load the 2019-2026 URL, read the H1, the listing counter, the four era-tab links from the page's era selector, and the product list from the page's own JSON-LD. Then load each sibling era URL and read the same three things. \"same_set\" compares the two 30-product lists as sets; \"same_order\" compares them as ordered lists; \"same_counter\" compares the \"Showing 1-N of X\" strings. Products are identified by their own product URL, not by position, so a card that simply moved cannot register as a new product.",
+ "categories_captured": 17,
+ "top_level_categories": 12,
+ "subcategories": 5,
+ "sibling_comparisons": 51,
+ "siblings_with_identical_product_set": 51,
+ "siblings_with_identical_counter": 51,
+ "siblings_with_identical_order": 46,
+ "siblings_whose_order_differs": 5,
+ "distinct_overlap_values": [
+  6,
+  15,
+  30
+ ],
+ "categories_rendering_30_products": 15,
+ "categories_not_rendering_30": [
+  {
+   "category": "Lift Kits",
+   "products_on_page": 15,
+   "showing": "Showing 1-15 of 920 Lift Kits"
+  },
+  {
+   "category": "Cold Air Intake & Tuner Kits",
+   "products_on_page": 6,
+   "showing": "Showing 1-6 of 6 Cold Air Intake & Tuner Kits"
+  }
+ ],
+ "categories": [
+  {
+   "category": "Bed Covers",
+   "level": "top",
+   "url": "https://www.americantrucks.com/silverado-bedcovers-2019.html",
+   "h1": "2019-2026 Chevy Silverado Bed Covers & Tonneau Covers",
+   "showing": "Showing 1-30 of 612 Bed Covers & Tonneau Covers",
+   "cards": 30,
+   "products_on_page": 30,
+   "grid": [
+    "https://www.americantrucks.com/proven-ground-silverado1500-low-profile-hard-tri-fold-tonneau-cover-s112595.html",
+    "https://www.americantrucks.com/proven-ground-silverado1500-low-profile-hard-tri-fold-tonneau-cover-s112600.html",
+    "https://www.americantrucks.com/bak-industries-bakflip-mx4-folding-tonneau-cover-s112141-silverado1500.html",
+    "https://www.americantrucks.com/trushield-silverado1500-low-profile-hard-tri-fold-tonneau-cover-s198635.html",
+    "https://www.americantrucks.com/trushield-silverado1500-low-profile-hard-tri-fold-tonneau-cover-s198634.html",
+    "https://www.americantrucks.com/bak-industries-silverado1500-revolver-x4s-roll-up-tonneau-cover-s122521.html",
+    "https://www.americantrucks.com/proven-ground-silverado1500-premium-ez-hard-fold-tonneau-cover-s122303.html",
+    "https://www.americantrucks.com/barricade-silverado1500-soft-roll-up-tonneau-cover-s142384.html",
+    "https://www.americantrucks.com/redrock-silverado1500-soft-roll-up-tonneau-cover-s159641.html",
+    "https://www.americantrucks.com/trushield-silverado1500-velcro-roll-up-tonneau-cover-s112592.html",
+    "https://www.americantrucks.com/trushield-silverado1500-aluminum-retractable-tonneau-cover-s198625.html",
+    "https://www.americantrucks.com/redrock-silverado1500-soft-roll-up-tonneau-cover-s159642.html",
+    "https://www.americantrucks.com/barricade-silverado1500-retractable-tonneau-cover-z30481.html",
+    "https://www.americantrucks.com/proven-ground-silverado1500-locking-Roll-Up-tonneau-cover-s112594.html",
+    "https://www.americantrucks.com/trushield-silverado1500-ez-hard-fold-tonneau-cover-s198627.html",
+    "https://www.americantrucks.com/redrock-silverado1500-soft-tri-fold-tonneau-cover-s162129.html",
+    "https://www.americantrucks.com/trushield-silverado1500-soft-tri-fold-tonneau-cover-s198638.html",
+    "https://www.americantrucks.com/trushield-silverado1500-ez-hard-fold-tonneau-cover-s198628.html",
+    "https://www.americantrucks.com/trushield-silverado1500-locking-roll-up-tonneau-cover-s198632.html",
+    "https://www.americantrucks.com/retrax-silverado1500-ix-flush-mount-retractable-tonneau-cover-s154101.html",
+    "https://www.americantrucks.com/proven-ground-silverado1500-locking-Roll-Up-tonneau-cover-s112589.html",
+    "https://www.americantrucks.com/rough-country-silverado1500-hard-tri-fold-flip-up-tonneau-cover-49120580.html",
+    "https://www.americantrucks.com/bakdustries-bakflip-mx4-folding-tonneau-cover-1418-silverado-1500.html",
+    "https://www.americantrucks.com/proven-ground-silverado1500-locking-Roll-Up-tonneau-cover-s112601.html",
+    "https://www.americantrucks.com/bak-industries-bakflip-g2-tri-fold-tonneau-cover-s112140-silverado1500.html",
+    "https://www.americantrucks.com/redrock-silverado1500-soft-tri-fold-tonneau-cover-s162128.html",
+    "https://www.americantrucks.com/truxedo-truxport-soft-rollup-tonneau-cover-2019-silverado-1500-w-short-box-chevy.html",
+    "https://www.americantrucks.com/proven-ground-silverado1500-locking-Roll-Up-tonneau-cover-s112602.html",
+    "https://www.americantrucks.com/truxedo-lo-pro-soft-rollup-tonneau-cover-2019-silverado-1500-w-short-box-chevy.html",
+    "https://www.americantrucks.com/trushield-silverado1500-velcro-roll-up-tonneau-cover-s198641.html"
+   ],
+   "era_tabs": [
+    {
+     "label": "1999-2006",
+     "url": "https://www.americantrucks.com/silverado-bed-covers-1999.html"
+    },
+    {
+     "label": "2007-2013",
+     "url": "https://www.americantrucks.com/silverado-bed-covers-2007.html"
+    },
+    {
+     "label": "2014-2018",
+     "url": "https://www.americantrucks.com/silverado-bed-covers-2014.html"
+    },
+    {
+     "label": "2019-2026 Selected",
+     "url": "https://www.americantrucks.com/silverado-bed-covers-tonneau-covers-2019.html"
+    }
+   ],
+   "siblings": [
+    {
+     "url": "https://www.americantrucks.com/silverado-bed-covers-1999.html",
+     "h1": "1999-2006 Chevy Silverado Bed Covers & Tonneau Covers",
+     "showing": "Showing 1-30 of 612 Bed Covers & Tonneau Covers",
+     "cards": 30,
+     "products_on_page": 30,
+     "same_counter": true,
+     "overlap_with_main": 30,
+     "same_set": true,
+     "same_order": true
+    },
+    {
+     "url": "https://www.americantrucks.com/silverado-bed-covers-2007.html",
+     "h1": "2007-2013 Chevy Silverado Bed Covers & Tonneau Covers",
+     "showing": "Showing 1-30 of 612 Bed Covers & Tonneau Covers",
+     "cards": 30,
+     "products_on_page": 30,
+     "same_counter": true,
+     "overlap_with_main": 30,
+     "same_set": true,
+     "same_order": true
+    },
+    {
+     "url": "https://www.americantrucks.com/silverado-bed-covers-2014.html",
+     "h1": "2014-2018 Chevy Silverado Bed Covers & Tonneau Covers",
+     "showing": "Showing 1-30 of 612 Bed Covers & Tonneau Covers",
+     "cards": 30,
+     "products_on_page": 30,
+     "same_counter": true,
+     "overlap_with_main": 30,
+     "same_set": true,
+     "same_order": true
+    }
+   ]
+  },
+  {
+   "category": "Brakes",
+   "level": "top",
+   "url": "https://www.americantrucks.com/silverado-brakes-2019.html",
+   "h1": "2019-2026 Chevy Silverado Brakes",
+   "showing": "Showing 1-30 of 3,120 Brakes",
+   "cards": 30,
+   "products_on_page": 30,
+   "grid": [
+    "https://www.americantrucks.com/power-stop-z36-extreme-truck-tow-carbon-ceramic-brake-pads-front-pair-07117-sil.html",
+    "https://www.americantrucks.com/power-stop-silverado1500-z36-extreme-truck-tow-carbon-fiber-ceramic-brake-pads-front-pair-z36-2173.html",
+    "https://www.americantrucks.com/cl-silverado1500-proven-ground-series-super-sport-ceramic-brake-pads-front-pair-s158214.html",
+    "https://www.americantrucks.com/proven-ground-silverado1500-cnl-series-super-sport-hd-ceramic-brake-pads-front-s123634.html",
+    "https://www.americantrucks.com/power-stop-z36-extreme-truck-tow-carbon-ceramic-brake-pads-rear-pair-14117-sil.html",
+    "https://www.americantrucks.com/silverado1500-ceramic-brake-pads-front-and-rear-bfa15240.html",
+    "https://www.americantrucks.com/silverado1500-ceramic-brake-pads-apbpd504.html",
+    "https://www.americantrucks.com/powerstop-silverado1500-z36-extreme-truck-tow-carbon-ceramic-brake-pads-rear-pair-z36-2174.html",
+    "https://www.americantrucks.com/proven-ground-silverado1500-cnl-series-super-sport-hd-ceramic-brake-pads-rear-s123637.html",
+    "https://www.americantrucks.com/power-stop-silverado1500-z23-evolution-sport-carbon-fiber-ceramic-brake-pads-front-pair-z23-2173.html",
+    "https://www.americantrucks.com/cl-silverado1500-proven-ground-series-super-sport-ceramic-brake-pads-rear-pair-s158215.html",
+    "https://www.americantrucks.com/power-stop-z23-evolution-sport-ceramic-brake-pads-front-pair-07117-sil-1.html",
+    "https://www.americantrucks.com/powerstop-silverado1500-z17-evolution-plus-clean-ride-ceramic-brake-pads-front-pair-17-1363.html",
+    "https://www.americantrucks.com/silverado1500-rear-drum-brake-shoe-drum-kit-bka19966.html",
+    "https://www.americantrucks.com/power-stop-z36-extreme-truck-tow-carbonceramic-brake-pads-front-pair-9906-silverado-chevy.html",
+    "https://www.americantrucks.com/powerstop-silverado1500-autospecialty-drum-brake-shoes-hardware-rear-ssh960.html",
+    "https://www.americantrucks.com/powerstop-silverado1500-z17-evolution-plus-clean-ride-ceramic-brake-pads-rear-pair-17-1707.html",
+    "https://www.americantrucks.com/ebc-brakes-silverado1500-orangestuff-extra-duty-carbon-granular-brake-pads-front-pair-ed93097.html",
+    "https://www.americantrucks.com/powerstop-silverado1500-z23-evolution-sport-ceramic-brake-pads-rear-pair-z23-2174.html",
+    "https://www.americantrucks.com/power-stop-z23-evolution-sport-ceramic-brake-pads-rear-pair-14117-sil.html",
+    "https://www.americantrucks.com/baer-silverado1500-claw-ceramic-brake-pads-rear-pair-d2174.html",
+    "https://www.americantrucks.com/powerstop-silverado1500-autospecialty-drum-brake-shoes-hardware-rear-ssh855.html",
+    "https://www.americantrucks.com/power-stop-silverado1500-autospecialty-parking-brake-shoes-b855.html",
+    "https://www.americantrucks.com/silverado1500-parking-brake-shoe-drum-kit-rear-bka19943.html",
+    "https://www.americantrucks.com/ebc-brakes-silverado1500-orangestuff-extra-duty-carbon-granular-brake-pads-rear-pair-ed93098.html",
+    "https://www.americantrucks.com/silverado1500-rear-drum-brake-shoe-drum-kit-bfs04812.html",
+    "https://www.americantrucks.com/silverado1500-brake-shoe-drum-kit-rear-bfs00100.html",
+    "https://www.americantrucks.com/ebc-brakes-silverado1500-greenstuff-6000-street-sport-organic-brake-pads-front-pair-dp63097.html",
+    "https://www.americantrucks.com/ebc-brakes-silverado1500-greenstuff-6000-street-sport-organic-brake-pads-rear-pair-dp63022.html",
+    "https://www.americantrucks.com/ebc-brakes-silverado1500-greenstuff-6000-street-sport-organic-brake-pads-front-pair-dp61830.html"
+   ],
+   "era_tabs": [
+    {
+     "label": "1999-2006",
+     "url": "https://www.americantrucks.com/silverado-brakes-parts-1999.html"
+    },
+    {
+     "label": "2007-2013",
+     "url": "https://www.americantrucks.com/silverado-brakes-parts-2007.html"
+    },
+    {
+     "label": "2014-2018",
+     "url": "https://www.americantrucks.com/silverado-brakes-parts-2014.html"
+    },
+    {
+     "label": "2019-2026 Selected",
+     "url": "https://www.americantrucks.com/silverado-brakes-2019.html"
+    }
+   ],
+   "siblings": [
+    {
+     "url": "https://www.americantrucks.com/silverado-brakes-parts-1999.html",
+     "h1": "1999-2006 Chevy Silverado Brakes",
+     "showing": "Showing 1-30 of 3,120 Brakes",
+     "cards": 30,
+     "products_on_page": 30,
+     "same_counter": true,
+     "overlap_with_main": 30,
+     "same_set": true,
+     "same_order": true
+    },
+    {
+     "url": "https://www.americantrucks.com/silverado-brakes-parts-2007.html",
+     "h1": "2007-2013 Chevy Silverado Brakes",
+     "showing": "Showing 1-30 of 3,120 Brakes",
+     "cards": 30,
+     "products_on_page": 30,
+     "same_counter": true,
+     "overlap_with_main": 30,
+     "same_set": true,
+     "same_order": true
+    },
+    {
+     "url": "https://www.americantrucks.com/silverado-brakes-parts-2014.html",
+     "h1": "2014-2018 Chevy Silverado Brakes",
+     "showing": "Showing 1-30 of 3,120 Brakes",
+     "cards": 30,
+     "products_on_page": 30,
+     "same_counter": true,
+     "overlap_with_main": 30,
+     "same_set": true,
+     "same_order": false
+    }
+   ]
+  },
+  {
+   "category": "Bumpers",
+   "level": "top",
+   "url": "https://www.americantrucks.com/silverado-bumpers-2019.html",
+   "h1": "2019-2026 Chevy Silverado Bumpers",
+   "showing": "Showing 1-30 of 1,235 Bumpers",
+   "cards": 30,
+   "products_on_page": 30,
+   "grid": [
+    "https://www.americantrucks.com/barricade-silverado1500-hd-stubby-front-bumper-winch-mount-20inch-single-row-led-light-bar-s182388.html",
+    "https://www.americantrucks.com/silverado1500-rear-bumper-chrome-ztl-y-0043.html",
+    "https://www.americantrucks.com/redrock-silverado1500-tcx-hd-front-bumper-s197641.html",
+    "https://www.americantrucks.com/barricade-extreme-hd-tubular-rear-bumper-0718-silverado-1500.html",
+    "https://www.americantrucks.com/barricade-silverado1500-extreme-hd-modular-front-bumper-s154467.html",
+    "https://www.americantrucks.com/barricade-extreme-hd-rear-bump-led-flood-lts-0717-chevy.html",
+    "https://www.americantrucks.com/redrock-silverado1500-tcx-hd-front-bumper-s197642.html",
+    "https://www.americantrucks.com/barricade-silverado1500-hd-off-road-front-bumper-with-led-lighting-s112574.html",
+    "https://www.americantrucks.com/duratrek-silverado-1500-hd-off-road-rear-bumper-s112214.html",
+    "https://www.americantrucks.com/opr-silverado1500-oem-style-steel-rear-bumper-pre-drilled-for-backup-sensors-unpainted-s143666.html",
+    "https://www.americantrucks.com/duratrek-silverado-1500-hd-off-road-front-bumper-with-led-fog-lights-s112215.html",
+    "https://www.americantrucks.com/barricade-silverado1500-hd-off-road-rear-bumper-s112577.html",
+    "https://www.americantrucks.com/barricade-extreme-hd-front-bumper-w-led-fog-lights-16117.html",
+    "https://www.americantrucks.com/barricade-silverado-hd-winch-front-bumper-with-led-lighting-s112233.html",
+    "https://www.americantrucks.com/silverado1500-rear-bumper-pre-drilled-for-backup-sensors-black-stepbum-10070.html",
+    "https://www.americantrucks.com/silverado1500-hd-replacement-front-bumper-hd10490rc.html",
+    "https://www.americantrucks.com/silverado1500-factory-style-rear-bumper-parking-sensors-chrome-stepbum-10014.html",
+    "https://www.americantrucks.com/barricade-silverado1500-extreme-hd-front-bumper-s165547.html",
+    "https://www.americantrucks.com/ranch-hand-silverado1500-summit-front-bumper-fsc16hbl1.html",
+    "https://www.americantrucks.com/barricade-silverado1500-hd-front-bumper-led-fog-lights-spot-lights-20-in-led-light-bar-s113037.html",
+    "https://www.americantrucks.com/barricade-extreme-hd-front-bumper-07113.html",
+    "https://www.americantrucks.com/barricade-silverado1500-extreme-hd-modular-front-bumper-led-drl-s141900.html",
+    "https://www.americantrucks.com/barricade-silverado1500-extreme-hd-modular-front-bumper-skid-plate-s154473.html",
+    "https://www.americantrucks.com/barricade-extreme-hd-rear-bumper-0717-chevy.html",
+    "https://www.americantrucks.com/barricade-extreme-hd-front-bumper-w-led-fog-lights-14115.html",
+    "https://www.americantrucks.com/silverado1500-oem-style-steel-rear-bumper-not-pre-drilled-for-backup-sensors-chrome-9048852.html",
+    "https://www.americantrucks.com/silverado1500-rear-bumper-not-pre-drilled-for-backup-sensors-black-stepbum-10071.html",
+    "https://www.americantrucks.com/barricade-silverado1500-extreme-hd-modular-front-bumper-with-led-drl-s161530.html",
+    "https://www.americantrucks.com/silverado1500-rear-bumper-pre-drilled-for-backup-sensors-chrome-stepbum-10066.html",
+    "https://www.americantrucks.com/ironbison-silverado1500-barde-front-bumper-ibbfc003.html"
+   ],
+   "era_tabs": [
+    {
+     "label": "1999-2006",
+     "url": "https://www.americantrucks.com/silverado-bumpers-1999.html"
+    },
+    {
+     "label": "2007-2013",
+     "url": "https://www.americantrucks.com/silverado-bumper-2007.html"
+    },
+    {
+     "label": "2014-2018",
+     "url": "https://www.americantrucks.com/silverado-bumper-2014.html"
+    },
+    {
+     "label": "2019-2026 Selected",
+     "url": "https://www.americantrucks.com/silverado-bumpers-2019.html"
+    }
+   ],
+   "siblings": [
+    {
+     "url": "https://www.americantrucks.com/silverado-bumper-2007.html",
+     "h1": "2007-2013 Chevy Silverado Bumpers",
+     "showing": "Showing 1-30 of 1,235 Bumpers",
+     "cards": 30,
+     "products_on_page": 30,
+     "same_counter": true,
+     "overlap_with_main": 30,
+     "same_set": true,
+     "same_order": true
+    },
+    {
+     "url": "https://www.americantrucks.com/silverado-bumper-2014.html",
+     "h1": "2014-2018 Chevy Silverado Bumpers",
+     "showing": "Showing 1-30 of 1,235 Bumpers",
+     "cards": 30,
+     "products_on_page": 30,
+     "same_counter": true,
+     "overlap_with_main": 30,
+     "same_set": true,
+     "same_order": true
+    },
+    {
+     "url": "https://www.americantrucks.com/silverado-bumpers-1999.html",
+     "h1": "1999-2006 Chevy Silverado Bumpers",
+     "showing": "Showing 1-30 of 1,235 Bumpers",
+     "cards": 30,
+     "products_on_page": 30,
+     "same_counter": true,
+     "overlap_with_main": 30,
+     "same_set": true,
+     "same_order": true
+    }
+   ]
+  },
+  {
+   "category": "Drivetrain",
+   "level": "top",
+   "url": "https://www.americantrucks.com/silverado-drivetrain-2019.html",
+   "h1": "2019-2026 Chevy Silverado Drivetrain",
+   "showing": "Showing 1-30 of 1,377 Drivetrain",
+   "cards": 30,
+   "products_on_page": 30,
+   "grid": [
+    "https://www.americantrucks.com/motive-gear-silverado1500-825-inch-front-850-inch-rear-axle-ring-pinion-gear-kit-411-mgk-219.html",
+    "https://www.americantrucks.com/usa-standard-gear-silverado1500-86-inch-posi-rear-axle-ring-pinion-gear-install-456-zgk2029.html",
+    "https://www.americantrucks.com/motive-gear-silverado1500-825-inch-front-850-inch-rear-axle-ring-pinion-gear-kit-456-mgk-221.html",
+    "https://www.americantrucks.com/excel-from-richmond-85-86-rear-ring-gear-and-pinion-kit-410-gears-0718-si.html",
+    "https://www.americantrucks.com/usa-standard-gear-silverado1500-86-inch-rear-axle-ring-pinion-gear-install-373-gear-ratio-zgk2022.html",
+    "https://www.americantrucks.com/usa-standard-gear-silverado1500-86-inch-posi-rear-axle-ring-pinion-gear-install-373-zgk2017.html",
+    "https://www.americantrucks.com/usa-standard-gear-silverado1500-86-inch-posi-rear-axle-ring-pinion-gear-install-411-zgk2028.html",
+    "https://www.americantrucks.com/usa-standard-gear-silverado1500-86-inch-posi-rear-axle-ring-pinion-gear-install-456-zgk2019.html",
+    "https://www.americantrucks.com/usa-standard-gear-silverado1500-95-inch-posi-rear-axle-ring-pinion-gear-install-456-zgk2255.html",
+    "https://www.americantrucks.com/usa-standard-gear-silverado1500-95-inch-posi-rear-axle-ring-pinion-gear-install-411-zgk2254.html",
+    "https://www.americantrucks.com/motive-gear-silverado1500-850-inch-rear-axle-ring-pinion-gear-kit-456-gm10-456a.html",
+    "https://www.americantrucks.com/motive-gear-silverado1500-850-inch-rear-axle-ring-pinion-gear-kit-411-gm10-411a.html",
+    "https://www.americantrucks.com/usa-standard-gear-silverado1500-95-inch-rear-axle-ring-pinion-gear-kit-install-kit-456-zgk2251.html",
+    "https://www.americantrucks.com/motive-gear-silverado1500-825-inch-front-850-inch-rear-axle-ring-pinion-gear-kit-411-mgk-223.html",
+    "https://www.americantrucks.com/excel-from-richmond-85-86-rear-ring-gear-and-pinion-kit-456-gears-0718-si.html",
+    "https://www.americantrucks.com/usa-standard-gear-silverado1500-86-inch-rear-axle-ring-pinion-gear-install-456-gear-ratio-zgk2034.html",
+    "https://www.americantrucks.com/motive-gear-silverado1500-825-inch-front-850-inch-rear-axle-ring-pinion-gear-kit-488-mgk-222.html",
+    "https://www.americantrucks.com/usa-standard-gear-silverado1500-86-inch-rear-axle-ring-pinion-gear-install-342-gear-ratio-zgk2031.html",
+    "https://www.americantrucks.com/silverado1500-825-inch-front-axle-ring-pinion-gear-kit-456-gear-ratio-697-360.html",
+    "https://www.americantrucks.com/usa-standard-gear-silverado1500-86-inch-rear-axle-ring-pinion-gear-install-456-gear-ratio-zgk2024.html",
+    "https://www.americantrucks.com/motive-performance-825-ifs-front-ring-gear-and-pinion-kit-411-gears-0713-silvera.html",
+    "https://www.americantrucks.com/usa-standard-gear-silverado1500-850-inch-axle-ring-and-pinion-gear-kit-390-gear-ratio-zg-gm85-390.html",
+    "https://www.americantrucks.com/motive-85-86-rear-ring-gear-and-pinion-kit-456-gears-0713-silverado-1500.html",
+    "https://www.americantrucks.com/motive-85-86-rear-ring-gear-and-pinion-kit-411-gears-0713-silverado-1500.html",
+    "https://www.americantrucks.com/motive-performance-85-86-rear-ring-gear-and-pinion-kit-488-gears-0718-sil.html",
+    "https://www.americantrucks.com/motive-performance-825-ifs-front-ring-gear-and-pinion-kit-488-gears-0713-silvera.html",
+    "https://www.americantrucks.com/usa-standard-gear-silverado1500-825-inch-axle-ring-pinion-gear-411-reverse-zg-gm825-411r.html",
+    "https://www.americantrucks.com/motive-825-ifs-front-ring-gear-and-pinion-kit-456-gears-0713-silverado-1500.html",
+    "https://www.americantrucks.com/yukon-gear-85in-86in-411-gears-0717-chevy.html",
+    "https://www.americantrucks.com/motive-gear-silverado1500-850-inch-rear-axle-ring-pinion-gear-kit-373-gm10-373a.html"
+   ],
+   "era_tabs": [
+    {
+     "label": "1999-2006",
+     "url": "https://www.americantrucks.com/silverado-drivetrain-1999.html"
+    },
+    {
+     "label": "2007-2013",
+     "url": "https://www.americantrucks.com/silverado-drivetrain-2007.html"
+    },
+    {
+     "label": "2014-2018",
+     "url": "https://www.americantrucks.com/silverado-drivetrain-2014.html"
+    },
+    {
+     "label": "2019-2026 Selected",
+     "url": "https://www.americantrucks.com/silverado-drivetrain-2019.html"
+    }
+   ],
+   "siblings": [
+    {
+     "url": "https://www.americantrucks.com/silverado-drivetrain-1999.html",
+     "h1": "1999-2006 Chevy Silverado Drivetrain",
+     "showing": "Showing 1-30 of 1,377 Drivetrain",
+     "cards": 30,
+     "products_on_page": 30,
+     "same_counter": true,
+     "overlap_with_main": 30,
+     "same_set": true,
+     "same_order": true
+    },
+    {
+     "url": "https://www.americantrucks.com/silverado-drivetrain-2007.html",
+     "h1": "2007-2013 Chevy Silverado Drivetrain",
+     "showing": "Showing 1-30 of 1,377 Drivetrain",
+     "cards": 30,
+     "products_on_page": 30,
+     "same_counter": true,
+     "overlap_with_main": 30,
+     "same_set": true,
+     "same_order": true
+    },
+    {
+     "url": "https://www.americantrucks.com/silverado-drivetrain-2014.html",
+     "h1": "2014-2018 Chevy Silverado Drivetrain",
+     "showing": "Showing 1-30 of 1,377 Drivetrain",
+     "cards": 30,
+     "products_on_page": 30,
+     "same_counter": true,
+     "overlap_with_main": 30,
+     "same_set": true,
+     "same_order": true
+    }
+   ]
+  },
+  {
+   "category": "Engine",
+   "level": "top",
+   "url": "https://www.americantrucks.com/silverado-engine-2019.html",
+   "h1": "2019-2026 Chevy Silverado Engine",
+   "showing": "Showing 1-30 of 4,281 Engine",
+   "cards": 30,
+   "products_on_page": 30,
+   "grid": [
+    "https://www.americantrucks.com/corsa-silverado1500-drytech-3d-closed-box-cold-air-intake-45953d.html",
+    "https://www.americantrucks.com/redrock-4x4-silverado1500-cold-air-intake-black-s126727.html",
+    "https://www.americantrucks.com/speedform-silverado1500-cold-air-intake-s112851.html",
+    "https://www.americantrucks.com/sr-performance-cold-airtake-1415-53l-silverado-1500.html",
+    "https://www.americantrucks.com/corsa-performance-silverado1500-closed-box-cold-air-intake-drytech-3d-dry-filter-45553d-1.html",
+    "https://www.americantrucks.com/redrock-4x4-silverado1500-cold-air-intake-polished-s126726.html",
+    "https://www.americantrucks.com/sb-53silverado1500-cold-air-intake-oiled-cleanable-cotton-filter-75-5128-1.html",
+    "https://www.americantrucks.com/afe-silverado1500-momentum-gt-cold-air-intake-pro-dry-s-filter-black-50-70042d.html",
+    "https://www.americantrucks.com/sb-53silverado1500-cold-air-intake-dry-extendable-filter-75-5116d.html",
+    "https://www.americantrucks.com/sr-performance-cold-airtake-0913-53l-silverado-1500.html",
+    "https://www.americantrucks.com/afe-silverado1500-momentum-gt-cold-air-intake-pro-5r-oiled-filter-black-50-70042r.html",
+    "https://www.americantrucks.com/corsa-silverado1500-powercore-closed-box-cold-air-intake-459546.html",
+    "https://www.americantrucks.com/corsa-performance-silverado1500-closed-box-cold-air-intake-powercore-dry-filter-455536-1.html",
+    "https://www.americantrucks.com/sb-53silverado1500-cold-air-intake-oiled-cleanable-cotton-filter-75-5116.html",
+    "https://www.americantrucks.com/corsa-silverado1500-maxflow-5-closed-box-cold-air-intake-45953.html",
+    "https://www.americantrucks.com/hps-silverado1500-shortram-cold-air-intake-red-827-603r.html",
+    "https://www.americantrucks.com/sb-silverado1500-cold-air-intake-oiled-cleanable-cotton-filter-75-5138.html",
+    "https://www.americantrucks.com/sb-silverado1500-cold-air-intake-oiled-cleanable-cotton-filter-75-5128-1.html",
+    "https://www.americantrucks.com/corsa-silverado1500-powercore-closed-box-cold-air-intake-459536.html",
+    "https://www.americantrucks.com/kn-53silverado1500-series-50-nextgen-cold-air-intake-50-3110.html",
+    "https://www.americantrucks.com/s-b-cold-airtake-w-dry-extendable-filter-1417-53l-silverado-1500.html",
+    "https://www.americantrucks.com/sb-silverado1500-cold-air-intake-dry-extendable-filter-75-5155d.html",
+    "https://www.americantrucks.com/chevy-afe-momentum-gt-pro-dry-s-cold-air-intake-black-1417-53l.html",
+    "https://www.americantrucks.com/speedform-48l-silverado1500-cold-air-intake-s112851.html",
+    "https://www.americantrucks.com/sr-performance-cold-airtake-2014-43l-silverado-1500.html",
+    "https://www.americantrucks.com/corsa-silverado1500-drytech-3d-closed-box-cold-air-intake-45954d.html",
+    "https://www.americantrucks.com/s-b-cold-airtake-w-oiled-cleanable-cotton-filter-1417-53l-silverado-1500.html",
+    "https://www.americantrucks.com/rough-country-53silverado1500-cold-air-intake-10551.html",
+    "https://www.americantrucks.com/sb-silverado1500-cold-air-intake-oiled-cleanable-cotton-filter-75-5155.html",
+    "https://www.americantrucks.com/kn-series-77-high-flow-cai-1417-53.html"
+   ],
+   "era_tabs": [
+    {
+     "label": "1999-2006",
+     "url": "https://www.americantrucks.com/silverado-engine-1999.html"
+    },
+    {
+     "label": "2007-2013",
+     "url": "https://www.americantrucks.com/silverado-engine-2007.html"
+    },
+    {
+     "label": "2014-2018",
+     "url": "https://www.americantrucks.com/silverado-engine-2014.html"
+    },
+    {
+     "label": "2019-2026 Selected",
+     "url": "https://www.americantrucks.com/silverado-engine-2019.html"
+    }
+   ],
+   "siblings": [
+    {
+     "url": "https://www.americantrucks.com/silverado-engine-1999.html",
+     "h1": "1999-2006 Chevy Silverado Engine",
+     "showing": "Showing 1-30 of 4,281 Engine",
+     "cards": 30,
+     "products_on_page": 30,
+     "same_counter": true,
+     "overlap_with_main": 30,
+     "same_set": true,
+     "same_order": true
+    },
+    {
+     "url": "https://www.americantrucks.com/silverado-engine-2007.html",
+     "h1": "2007-2013 Chevy Silverado Engine",
+     "showing": "Showing 1-30 of 4,281 Engine",
+     "cards": 30,
+     "products_on_page": 30,
+     "same_counter": true,
+     "overlap_with_main": 30,
+     "same_set": true,
+     "same_order": true
+    },
+    {
+     "url": "https://www.americantrucks.com/silverado-engine-2014.html",
+     "h1": "2014-2018 Chevy Silverado Engine",
+     "showing": "Showing 1-30 of 4,281 Engine",
+     "cards": 30,
+     "products_on_page": 30,
+     "same_counter": true,
+     "overlap_with_main": 30,
+     "same_set": true,
+     "same_order": true
+    }
+   ]
+  },
+  {
+   "category": "Exhaust",
+   "level": "top",
+   "url": "https://www.americantrucks.com/silverado-exhaust-2019.html",
+   "h1": "2019-2026 Chevy Silverado Exhaust",
+   "showing": "Showing 1-30 of 2,262 Exhaust",
+   "cards": 30,
+   "products_on_page": 30,
+   "grid": [
+    "https://www.americantrucks.com/proven-ground-53silverado1500-3-inch-single-exhaust-system-with-polished-tip-side-exit-s115448-53.html",
+    "https://www.americantrucks.com/cnl-silverado1500-dual-exhaust-system-polished-tips-side-exit-s137818.html",
+    "https://www.americantrucks.com/flowmaster-outlaw-catback-exhaust-split-side-rear-exit-1417-53l-silverado-1500.html",
+    "https://www.americantrucks.com/awe-silverado1500-0fg-dual-exhaust-system-quad-diamond-black-tips-rear-exit-3015-43202.html",
+    "https://www.americantrucks.com/proven-ground-silverado1500-dual-exhaust-system-polished-tips-side-exit-s137204.html",
+    "https://www.americantrucks.com/silverado1500-dual-exhaust-system-polished-tips-rear-exit-cbe-ur-018.html",
+    "https://www.americantrucks.com/proven-ground-43silverado1500-3-inch-single-exhaust-system-with-polished-tip-side-exit-s115448-43.html",
+    "https://www.americantrucks.com/proven-ground-silverado1500-dual-exhaust-system-polished-tips-side-rear-exit-s153371.html",
+    "https://www.americantrucks.com/borla-silverado1500-stinger-s-type-dual-exhaust-system-black-chrome-tips-rear-exit-140770bc.html",
+    "https://www.americantrucks.com/cl-silverado1500-dual-exhaust-system-black-tips-side-exit-s212932.html",
+    "https://www.americantrucks.com/flowmaster-silverado1500-american-thunder-dual-exhaust-system-quad-black-tips-rear-exit-817895.html",
+    "https://www.americantrucks.com/mbrp-silverado1500-3-in-installer-series-dual-exhaust-system-middle-side-exit-s5081al.html",
+    "https://www.americantrucks.com/mbrp-installer-3in-catback-single-exit-53l-1417-chevy.html",
+    "https://www.americantrucks.com/carven-53silverado1500-competitor-series-single-exhaust-system-dual-polished-tips-side-exit-cs1018.html",
+    "https://www.americantrucks.com/borla-silverado1500-stinger-s-type-dual-exhaust-system-rear-exit-140769.html",
+    "https://www.americantrucks.com/carven-exhaust-competitor-series-catback-exhaust-single-side-exit-1418-53l-silverado.html",
+    "https://www.americantrucks.com/awe-silverado1500-0fg-dual-exhaust-system-rear-exit-3015-31200.html",
+    "https://www.americantrucks.com/mbrp-silverado1500-25-in-installer-series-dual-exhaust-system-rear-exit-s5085al.html",
+    "https://www.americantrucks.com/silverado1500-dual-exhaust-system-polished-tips-rear-exit-cbe-ur-014.html",
+    "https://www.americantrucks.com/awe-silverado1500-0fg-dual-exhaust-system-quad-diamond-black-tips-side-exit-3015-23208.html",
+    "https://www.americantrucks.com/cl-silverado1500-dual-exhaust-system-black-tips-side-rear-exit-s186693.html",
+    "https://www.americantrucks.com/awe-silverado1500-0fg-dual-exhaust-system-quad-diamond-black-tips-rear-exit-3015-43204.html",
+    "https://www.americantrucks.com/cl-silverado1500-dual-exhaust-system-polished-muffler-polished-tips-rear-exit-s212933.html",
+    "https://www.americantrucks.com/cnl-silverado1500-single-exhaust-system-polished-tip-side-exit-s201588.html",
+    "https://www.americantrucks.com/flowmaster-silverado1500-outlaw-extreme-single-exhaust-system-turn-down-817916.html",
+    "https://www.americantrucks.com/cnl-silverado1500-dual-exhaust-system-polished-tips-rear-exit-s145870.html",
+    "https://www.americantrucks.com/mbrp-installer-3in-catback-side-exit-53l-0713-chevy.html",
+    "https://www.americantrucks.com/mbrp-p-series-3-catback-exhaust-single-side-exit-0713-53l-silverado-1500.html",
+    "https://www.americantrucks.com/corsa-3-sport-catback-exhaust-w-twin-polished-tips-single-side-exit-1417-53l-si.html",
+    "https://www.americantrucks.com/53silverado1500-single-exhaust-system-side-exit-cbe-cs99-v6v8-3dr.html"
+   ],
+   "era_tabs": [
+    {
+     "label": "1999-2006",
+     "url": "https://www.americantrucks.com/silverado-exhaust-1999.html"
+    },
+    {
+     "label": "2007-2013",
+     "url": "https://www.americantrucks.com/silverado-exhaust-2007.html"
+    },
+    {
+     "label": "2014-2018",
+     "url": "https://www.americantrucks.com/silverado-exhaust-2014.html"
+    },
+    {
+     "label": "2019-2026 Selected",
+     "url": "https://www.americantrucks.com/silverado-exhaust-2019.html"
+    }
+   ],
+   "siblings": [
+    {
+     "url": "https://www.americantrucks.com/silverado-exhaust-1999.html",
+     "h1": "1999-2006 Chevy Silverado Exhaust",
+     "showing": "Showing 1-30 of 2,262 Exhaust",
+     "cards": 30,
+     "products_on_page": 30,
+     "same_counter": true,
+     "overlap_with_main": 30,
+     "same_set": true,
+     "same_order": true
+    },
+    {
+     "url": "https://www.americantrucks.com/silverado-exhaust-2007.html",
+     "h1": "2007-2013 Chevy Silverado Exhaust",
+     "showing": "Showing 1-30 of 2,262 Exhaust",
+     "cards": 30,
+     "products_on_page": 30,
+     "same_counter": true,
+     "overlap_with_main": 30,
+     "same_set": true,
+     "same_order": true
+    },
+    {
+     "url": "https://www.americantrucks.com/silverado-exhaust-2014.html",
+     "h1": "2014-2018 Chevy Silverado Exhaust",
+     "showing": "Showing 1-30 of 2,262 Exhaust",
+     "cards": 30,
+     "products_on_page": 30,
+     "same_counter": true,
+     "overlap_with_main": 30,
+     "same_set": true,
+     "same_order": false
+    }
+   ]
+  },
+  {
+   "category": "Exterior",
+   "level": "top",
+   "url": "https://www.americantrucks.com/silverado-exterior-2019.html",
+   "h1": "2019-2026 Chevy Silverado Exterior",
+   "showing": "Showing 1-30 of 10,000+ Exterior",
+   "cards": 30,
+   "products_on_page": 30,
+   "grid": [
+    "https://www.americantrucks.com/barricade-silverado1500-hd-stubby-front-bumper-winch-mount-20inch-single-row-led-light-bar-s182388.html",
+    "https://www.americantrucks.com/silverado1500-rear-bumper-chrome-ztl-y-0043.html",
+    "https://www.americantrucks.com/redrock-silverado1500-tcx-hd-front-bumper-s197641.html",
+    "https://www.americantrucks.com/barricade-extreme-hd-tubular-rear-bumper-0718-silverado-1500.html",
+    "https://www.americantrucks.com/barricade-silverado1500-extreme-hd-modular-front-bumper-s154467.html",
+    "https://www.americantrucks.com/barricade-extreme-hd-rear-bump-led-flood-lts-0717-chevy.html",
+    "https://www.americantrucks.com/redrock-silverado1500-tcx-hd-front-bumper-s197642.html",
+    "https://www.americantrucks.com/barricade-silverado1500-hd-off-road-front-bumper-with-led-lighting-s112574.html",
+    "https://www.americantrucks.com/duratrek-silverado-1500-hd-off-road-rear-bumper-s112214.html",
+    "https://www.americantrucks.com/opr-silverado1500-oem-style-steel-rear-bumper-pre-drilled-for-backup-sensors-unpainted-s143666.html",
+    "https://www.americantrucks.com/duratrek-silverado-1500-hd-off-road-front-bumper-with-led-fog-lights-s112215.html",
+    "https://www.americantrucks.com/barricade-silverado1500-hd-off-road-rear-bumper-s112577.html",
+    "https://www.americantrucks.com/barricade-extreme-hd-front-bumper-w-led-fog-lights-16117.html",
+    "https://www.americantrucks.com/barricade-silverado-hd-winch-front-bumper-with-led-lighting-s112233.html",
+    "https://www.americantrucks.com/silverado1500-rear-bumper-pre-drilled-for-backup-sensors-black-stepbum-10070.html",
+    "https://www.americantrucks.com/silverado1500-hd-replacement-front-bumper-hd10490rc.html",
+    "https://www.americantrucks.com/silverado1500-factory-style-rear-bumper-parking-sensors-chrome-stepbum-10014.html",
+    "https://www.americantrucks.com/barricade-silverado1500-extreme-hd-front-bumper-s165547.html",
+    "https://www.americantrucks.com/ranch-hand-silverado1500-summit-front-bumper-fsc16hbl1.html",
+    "https://www.americantrucks.com/barricade-silverado1500-hd-front-bumper-led-fog-lights-spot-lights-20-in-led-light-bar-s113037.html",
+    "https://www.americantrucks.com/barricade-extreme-hd-front-bumper-07113.html",
+    "https://www.americantrucks.com/barricade-silverado1500-extreme-hd-modular-front-bumper-led-drl-s141900.html",
+    "https://www.americantrucks.com/barricade-silverado1500-extreme-hd-modular-front-bumper-skid-plate-s154473.html",
+    "https://www.americantrucks.com/barricade-extreme-hd-rear-bumper-0717-chevy.html",
+    "https://www.americantrucks.com/barricade-extreme-hd-front-bumper-w-led-fog-lights-14115.html",
+    "https://www.americantrucks.com/silverado1500-oem-style-steel-rear-bumper-not-pre-drilled-for-backup-sensors-chrome-9048852.html",
+    "https://www.americantrucks.com/silverado1500-rear-bumper-not-pre-drilled-for-backup-sensors-black-stepbum-10071.html",
+    "https://www.americantrucks.com/barricade-silverado1500-extreme-hd-modular-front-bumper-with-led-drl-s161530.html",
+    "https://www.americantrucks.com/silverado1500-rear-bumper-pre-drilled-for-backup-sensors-chrome-stepbum-10066.html",
+    "https://www.americantrucks.com/ironbison-silverado1500-barde-front-bumper-ibbfc003.html"
+   ],
+   "era_tabs": [
+    {
+     "label": "1999-2006",
+     "url": "https://www.americantrucks.com/silverado-exterior-1999.html"
+    },
+    {
+     "label": "2007-2013",
+     "url": "https://www.americantrucks.com/silverado-exterior-2007.html"
+    },
+    {
+     "label": "2014-2018",
+     "url": "https://www.americantrucks.com/silverado-exterior-2014.html"
+    },
+    {
+     "label": "2019-2026 Selected",
+     "url": "https://www.americantrucks.com/silverado-exterior-2019.html"
+    }
+   ],
+   "siblings": [
+    {
+     "url": "https://www.americantrucks.com/silverado-exterior-1999.html",
+     "h1": "1999-2006 Chevy Silverado Exterior",
+     "showing": "Showing 1-30 of 10,000+ Exterior",
+     "cards": 30,
+     "products_on_page": 30,
+     "same_counter": true,
+     "overlap_with_main": 30,
+     "same_set": true,
+     "same_order": true
+    },
+    {
+     "url": "https://www.americantrucks.com/silverado-exterior-2007.html",
+     "h1": "2007-2013 Chevy Silverado Exterior",
+     "showing": "Showing 1-30 of 10,000+ Exterior",
+     "cards": 30,
+     "products_on_page": 30,
+     "same_counter": true,
+     "overlap_with_main": 30,
+     "same_set": true,
+     "same_order": true
+    },
+    {
+     "url": "https://www.americantrucks.com/silverado-exterior-2014.html",
+     "h1": "2014-2018 Chevy Silverado Exterior",
+     "showing": "Showing 1-30 of 10,000+ Exterior",
+     "cards": 30,
+     "products_on_page": 30,
+     "same_counter": true,
+     "overlap_with_main": 30,
+     "same_set": true,
+     "same_order": true
+    }
+   ]
+  },
+  {
+   "category": "Intake",
+   "level": "top",
+   "url": "https://www.americantrucks.com/silverado-intake-2019.html",
+   "h1": "2019-2026 Chevy Silverado Intake",
+   "showing": "Showing 1-30 of 2,063 Intake",
+   "cards": 30,
+   "products_on_page": 30,
+   "grid": [
+    "https://www.americantrucks.com/afe-silverado1500-magnum-flow-pro-dry-s-replacement-air-filter-31-10292.html",
+    "https://www.americantrucks.com/sb-silverado1500-cold-air-intake-replacement-oiled-cleanable-cotton-air-filter-kf-1060.html",
+    "https://www.americantrucks.com/sb-silverado1500-cold-air-intake-replacement-dry-extendable-air-filter-kf-1060d.html",
+    "https://www.americantrucks.com/sr-performance-silverado1500-replacement-air-filter-cold-air-intake-s112851-hs64731.html",
+    "https://www.americantrucks.com/kn-silverado1500-drop-in-replacement-air-filter-33-5083.html",
+    "https://www.americantrucks.com/sb-53silverado1500-replacement-oiled-cleanable-cotton-filter-kf-1072.html",
+    "https://www.americantrucks.com/sb-silverado1500-cold-air-intake-replacement-dry-extendable-air-filter-kf-1077d.html",
+    "https://www.americantrucks.com/corsa-performance-silverado1500-replacement-powercore-dry-filter-round-7-inch-tall-615091.html",
+    "https://www.americantrucks.com/sr-performance-silverado1500-replacement-air-filter-cold-air-intake-s108267-hs64731.html",
+    "https://www.americantrucks.com/k-n-drop-replacement-air-filter-07117-gmc.html",
+    "https://www.americantrucks.com/chevy-afe-magnum-flow-pro-dry-s-air-filter-0717.html",
+    "https://www.americantrucks.com/sb-silverado1500-cold-air-intake-replacement-oiled-cleanable-cotton-air-filter-kf-1077.html",
+    "https://www.americantrucks.com/kn-silverado1500-cabin-air-filter-vf2071.html",
+    "https://www.americantrucks.com/corsa-dryflow-3d-air-filter-6x75x8-07117.html",
+    "https://www.americantrucks.com/sb-silverado1500-cold-air-intake-replacement-oiled-cleanable-cotton-air-filter-kf-1055.html",
+    "https://www.americantrucks.com/sb-silverado1500-replacement-oiled-cleanable-cotton-filter-kf-1072.html",
+    "https://www.americantrucks.com/sb-silverado1500-cold-air-intake-replacement-dry-extendable-air-filter-kf-1055d.html",
+    "https://www.americantrucks.com/sr-performance-silverado1500-replacement-air-filter-cold-air-intake-s108259-467036.html",
+    "https://www.americantrucks.com/k-n-cabin-air-filter-1417-silverado-1500.html",
+    "https://www.americantrucks.com/afe-silverado1500-magnum-flow-pro-5r-oiled-replacement-air-filter-30-10292.html",
+    "https://www.americantrucks.com/cold-air-inductions-silverado1500-replacement-high-performance-air-filter-cf-9400.html",
+    "https://www.americantrucks.com/afe-silverado1500-carbon-cabin-air-filter-35-10035c.html",
+    "https://www.americantrucks.com/cold-air-inductions-silverado1500-replacement-high-performance-air-filter-cf-7540.html",
+    "https://www.americantrucks.com/sb-silverado1500-cold-air-intake-replacement-oiled-cleanable-cotton-air-filter-kf-1035.html",
+    "https://www.americantrucks.com/sb-silverado1500-cold-air-intake-replacement-oiled-cleanable-cotton-air-filter-kf-1068.html",
+    "https://www.americantrucks.com/airaid-silverado1500-direct-fit-replacement-airfilter-yellow-synthamax-dry-filter-855-083.html",
+    "https://www.americantrucks.com/afe-silverado1500-carbon-cabin-air-filter-35-10029c.html",
+    "https://www.americantrucks.com/silverado1500-engine-air-filter-red-afpn-106-rd.html",
+    "https://www.americantrucks.com/silverado1500-air-filter-15908916.html",
+    "https://www.americantrucks.com/silverado1500-activated-carbon-cabin-air-filter-set-of-two-apcaf040.html"
+   ],
+   "era_tabs": [
+    {
+     "label": "1999-2006",
+     "url": "https://www.americantrucks.com/silverado-intake-parts-1999.html"
+    },
+    {
+     "label": "2007-2013",
+     "url": "https://www.americantrucks.com/silverado-intake-parts-2007.html"
+    },
+    {
+     "label": "2014-2018",
+     "url": "https://www.americantrucks.com/silverado-intake-parts-2014.html"
+    },
+    {
+     "label": "2019-2026 Selected",
+     "url": "https://www.americantrucks.com/silverado-intake-2019.html"
+    }
+   ],
+   "siblings": [
+    {
+     "url": "https://www.americantrucks.com/silverado-intake-parts-1999.html",
+     "h1": "1999-2006 Chevy Silverado Intake",
+     "showing": "Showing 1-30 of 2,063 Intake",
+     "cards": 30,
+     "products_on_page": 30,
+     "same_counter": true,
+     "overlap_with_main": 30,
+     "same_set": true,
+     "same_order": true
+    },
+    {
+     "url": "https://www.americantrucks.com/silverado-intake-parts-2007.html",
+     "h1": "2007-2013 Chevy Silverado Intake",
+     "showing": "Showing 1-30 of 2,063 Intake",
+     "cards": 30,
+     "products_on_page": 30,
+     "same_counter": true,
+     "overlap_with_main": 30,
+     "same_set": true,
+     "same_order": false
+    },
+    {
+     "url": "https://www.americantrucks.com/silverado-intake-parts-2014.html",
+     "h1": "2014-2018 Chevy Silverado Intake",
+     "showing": "Showing 1-30 of 2,063 Intake",
+     "cards": 30,
+     "products_on_page": 30,
+     "same_counter": true,
+     "overlap_with_main": 30,
+     "same_set": true,
+     "same_order": true
+    }
+   ]
+  },
+  {
+   "category": "Interior",
+   "level": "top",
+   "url": "https://www.americantrucks.com/silverado-interior-2019.html",
+   "h1": "2019-2026 Chevy Silverado Interior",
+   "showing": "Showing 1-30 of 9,506 Interior",
+   "cards": 30,
+   "products_on_page": 30,
+   "grid": [
+    "https://www.americantrucks.com/proven-ground-silverado1500-precision-molded-front-and-rear-floor-liners-black-s123349.html",
+    "https://www.americantrucks.com/proven-ground-silverado1500-precision-molded-front-and-rear-floor-liners-black-s116608.html",
+    "https://www.americantrucks.com/rough-country-silverado1500-sure-fit-floor-mats-black-sm21613.html",
+    "https://www.americantrucks.com/weathertech-front-liner-hump-blk-0713-noshift-chevy.html",
+    "https://www.americantrucks.com/husky-silverado1500-weatherbeater-front-second-seat-floor-liners-black-94021.html",
+    "https://www.americantrucks.com/weathertech-silverado1500-front-and-rear-floor-liner-hp-black-441436-1-2im.html",
+    "https://www.americantrucks.com/silverado1500-custom-fit-front-floor-mats-bowtie-logo-black-001796r01.html",
+    "https://www.americantrucks.com/proven-ground-silverado1500-precision-molded-front-and-rear-floor-liners-black-s123351.html",
+    "https://www.americantrucks.com/weathertech-front-rear-liners-hump-blk-1417-crew-chevy.html",
+    "https://www.americantrucks.com/chevy-weathertech-digitalfit-front-floor-liner-over-the-hump-black-1417.html",
+    "https://www.americantrucks.com/weathertech-digitalfit-front-floor-liners-black-9906-silverado-1500-w-o-floor-shifter-chevy.html",
+    "https://www.americantrucks.com/husky-weatherbeater-frontrear-footwell-black-1417-chevy.html",
+    "https://www.americantrucks.com/rough-country-silverado1500-heavy-duty-front-over-the-hump-and-rear-floor-mats-black-m-21073.html",
+    "https://www.americantrucks.com/weathertech-silverado1500-digitalfit-front-and-rear-floor-liners-black-441436-1-3.html",
+    "https://www.americantrucks.com/weathertech-silverado1500-front-and-rear-floor-liner-hp-black-446071im-445422im.html",
+    "https://www.americantrucks.com/weathertech-silverado1500-digitalfit-front-over-the-hump-floor-liner-black-4414911.html",
+    "https://www.americantrucks.com/husky-silverado1500-x-act-contour-front-second-seat-floor-liners-black-54208.html",
+    "https://www.americantrucks.com/weathertech-silverado1500-digitalfit-front-and-rear-floor-liners-black-441436-1-5.html",
+    "https://www.americantrucks.com/weathertech-silverado1500-front-and-rear-floor-liner-hp-cocoa-476071im-475422im.html",
+    "https://www.americantrucks.com/weathertech-digitalfit-front-rear-floor-liners-tan-0406-silverado-1500-crew-cab-chevy.html",
+    "https://www.americantrucks.com/weathertech-silverado1500-front-rear-floor-liner-hp-black-441436-1-5im.html",
+    "https://www.americantrucks.com/next-edge-silverado-sure-fit-front-floor-liners-black-72-110052.html",
+    "https://www.americantrucks.com/weathertech-digitalfit-front-liners-blk-1417-chevy.html",
+    "https://www.americantrucks.com/silverado1500-custom-fit-front-floor-mats-bowtie-logo-black-001795r01.html",
+    "https://www.americantrucks.com/silverado1500-elite-series-front-floor-mats-gold-bowtie-logo-black-001620r03.html",
+    "https://www.americantrucks.com/weathertech-rear-liner-blk-0713-crew-chevy.html",
+    "https://www.americantrucks.com/rough-country-heavy-duty-front-rear-floor-mats-black-1418-silverado-1500-crew-cab.html",
+    "https://www.americantrucks.com/weathertech-digitalfit-front-rear-floor-liners-w-underseat-coverage-black-9906-silv-chevy.html",
+    "https://www.americantrucks.com/husky-weatherbeater-front-liners-blk-0713-chevy.html",
+    "https://www.americantrucks.com/husky-weatherbeater-front2nd-footwell-blk-0713-chevy.html"
+   ],
+   "era_tabs": [
+    {
+     "label": "1999-2006",
+     "url": "https://www.americantrucks.com/silverado-interior-1999.html"
+    },
+    {
+     "label": "2007-2013",
+     "url": "https://www.americantrucks.com/silverado-interior-2007.html"
+    },
+    {
+     "label": "2014-2018",
+     "url": "https://www.americantrucks.com/silverado-interior-2014.html"
+    },
+    {
+     "label": "2019-2026 Selected",
+     "url": "https://www.americantrucks.com/silverado-interior-2019.html"
+    }
+   ],
+   "siblings": [
+    {
+     "url": "https://www.americantrucks.com/silverado-interior-1999.html",
+     "h1": "1999-2006 Chevy Silverado Interior",
+     "showing": "Showing 1-30 of 9,506 Interior",
+     "cards": 30,
+     "products_on_page": 30,
+     "same_counter": true,
+     "overlap_with_main": 30,
+     "same_set": true,
+     "same_order": true
+    },
+    {
+     "url": "https://www.americantrucks.com/silverado-interior-2007.html",
+     "h1": "2007-2013 Chevy Silverado Interior",
+     "showing": "Showing 1-30 of 9,506 Interior",
+     "cards": 30,
+     "products_on_page": 30,
+     "same_counter": true,
+     "overlap_with_main": 30,
+     "same_set": true,
+     "same_order": true
+    },
+    {
+     "url": "https://www.americantrucks.com/silverado-interior-2014.html",
+     "h1": "2014-2018 Chevy Silverado Interior",
+     "showing": "Showing 1-30 of 9,506 Interior",
+     "cards": 30,
+     "products_on_page": 30,
+     "same_counter": true,
+     "overlap_with_main": 30,
+     "same_set": true,
+     "same_order": true
+    }
+   ]
+  },
+  {
+   "category": "Lift Kits",
+   "level": "top",
+   "url": "https://www.americantrucks.com/silverado-lift-leveling-kits-2019.html",
+   "h1": "2019-2026 Chevy Silverado Lift Kits",
+   "showing": "Showing 1-15 of 920 Lift Kits",
+   "cards": 0,
+   "products_on_page": 15,
+   "grid": [
+    "https://www.americantrucks.com/readylift-silverado1500-4-inch-sst-suspension-lift-kit-69-39400.html",
+    "https://www.americantrucks.com/readylift-silverado1500-2-in-sst-lift-kit-69-3920.html",
+    "https://www.americantrucks.com/rough-country-silverado1500-350-inch-lift-kit-m1-struts-rear-m1-monotube-shocks-red-29540red.html",
+    "https://www.americantrucks.com/readylift-silverado1500-4-inch-sst-suspension-lift-kit-upper-control-arms-69-35400.html",
+    "https://www.americantrucks.com/rough-country-silverado1500-350-inch-lift-kit-upper-control-arms-struts-premium-n3-shocks-29532.html",
+    "https://www.americantrucks.com/superlift-silverado1500-3-in-suspension-lift-kit-bilstein-shocks-3900b.html",
+    "https://www.americantrucks.com/chv-readylift-4in-fr-175in-rear-sst-lift-kit-1417-4wd.html",
+    "https://www.americantrucks.com/rough-country-silverado1500-6-inch-suspension-lift-kit-lifted-n3-struts-premium-n3-shocks-22632.html",
+    "https://www.americantrucks.com/rough-country-silverado1500-6-inch-suspension-lift-kit-lifted-struts-premium-n3-shocks-21732.html",
+    "https://www.americantrucks.com/rough-country-silverado1500-350-inch-uca-lift-kit-n3-struts-premium-n3-shocks-red-29532red.html",
+    "https://www.americantrucks.com/readylift-silverado1500-6-inch-big-lift-suspension-lift-kit-falcon-11-monotube-shocks-44-39620.html",
+    "https://www.americantrucks.com/rough-country-silverado1500-350-inch-knuckle-suspension-lift-kit-m1-monotube-shocks-12440.html",
+    "https://www.americantrucks.com/readylift-silverado1500-2-inch-sst-suspension-lift-kit-upper-control-arms-69-35200.html",
+    "https://www.americantrucks.com/rough-country-silverado1500-350-inch-lift-kit-upper-control-arms-premium-n3-shocks-19431a.html",
+    "https://www.americantrucks.com/rough-country-75-suspension-lift-kit-w-shocks-0713-4wd.html"
+   ],
+   "era_tabs": [
+    {
+     "label": "1999-2006",
+     "url": "https://www.americantrucks.com/silverado-lift-leveling-kits-1999.html"
+    },
+    {
+     "label": "2007-2013",
+     "url": "https://www.americantrucks.com/silverado-lift-leveling-kits-2007.html"
+    },
+    {
+     "label": "2014-2018",
+     "url": "https://www.americantrucks.com/silverado-lift-leveling-kits-2014.html"
+    },
+    {
+     "label": "2019-2026 Selected",
+     "url": "https://www.americantrucks.com/silverado-lift-leveling-kits-2019.html"
+    }
+   ],
+   "siblings": [
+    {
+     "url": "https://www.americantrucks.com/silverado-lift-leveling-kits-1999.html",
+     "h1": "1999-2006 Chevy Silverado Lift Kits",
+     "showing": "Showing 1-15 of 920 Lift Kits",
+     "cards": 0,
+     "products_on_page": 15,
+     "same_counter": true,
+     "overlap_with_main": 15,
+     "same_set": true,
+     "same_order": true
+    },
+    {
+     "url": "https://www.americantrucks.com/silverado-lift-leveling-kits-2007.html",
+     "h1": "2007-2013 Chevy Silverado Lift Kits",
+     "showing": "Showing 1-15 of 920 Lift Kits",
+     "cards": 0,
+     "products_on_page": 15,
+     "same_counter": true,
+     "overlap_with_main": 15,
+     "same_set": true,
+     "same_order": true
+    },
+    {
+     "url": "https://www.americantrucks.com/silverado-lift-leveling-kits-2014.html",
+     "h1": "2014-2018 Chevy Silverado Lift Kits",
+     "showing": "Showing 1-15 of 920 Lift Kits",
+     "cards": 0,
+     "products_on_page": 15,
+     "same_counter": true,
+     "overlap_with_main": 15,
+     "same_set": true,
+     "same_order": true
+    }
+   ]
+  },
+  {
+   "category": "Lights",
+   "level": "top",
+   "url": "https://www.americantrucks.com/silverado-lights-2019.html",
+   "h1": "2019-2026 Chevy Silverado Lights",
+   "showing": "Showing 1-30 of 6,589 Lights",
+   "cards": 30,
+   "products_on_page": 30,
+   "grid": [
+    "https://www.americantrucks.com/silverado1500-black-super-white-halo-projector-headlights-02-az-cl07-pbc-rx-a.html",
+    "https://www.americantrucks.com/axial-silverado1500-oem-style-replacement-headlights-chrome-housing-clear-lens-s122320.html",
+    "https://www.americantrucks.com/raxiom-silverado1500-oe-style-headlights-chrome-trim-black-housing-clear-lens-s169259.html",
+    "https://www.americantrucks.com/raxiom-silverado1500-oe-style-projector-headlights-chrome-trim-black-housing-clear-lens-s169261.html",
+    "https://www.americantrucks.com/raxiom-silverado1500-oe-style-headlights-black-trim-black-housing-clear-lens-s169260.html",
+    "https://www.americantrucks.com/silverado1500-drl-bar-projector-headlights-chrome-housing-clear-lens-wj10-0382c-01.html",
+    "https://www.americantrucks.com/silverado1500-led-drl-headlights-clear-corners-black-housing-clear-lens-hl-lb-csil03-bk-cl1.html",
+    "https://www.americantrucks.com/silverado1500-switchback-sequential-led-bar-projector-headlights-chrome-trim-2lhp-siv14jm-c-sq-rs.html",
+    "https://www.americantrucks.com/silverado1500-switchback-sequential-led-bar-projector-headlights-black-trim-2lhp-siv14jm-sq-rs.html",
+    "https://www.americantrucks.com/silverado1500-switchback-sequential-led-bar-projector-headlights-2lhp-siv14-c-sq-rs.html",
+    "https://www.americantrucks.com/silverado1500-black-euro-headlights-02-az-cl07-b-a.html",
+    "https://www.americantrucks.com/silverado1500-full-led-headlights-chrome-housing-black-lens-9950629.html",
+    "https://www.americantrucks.com/axial-silverado1500-headlights-with-sequential-led-bar-s138004.html",
+    "https://www.americantrucks.com/silverado1500-headlight-hl-lb-cs15-ch-cl1.html",
+    "https://www.americantrucks.com/axial-silverado1500-oem-style-replacement-headlights-chrome-housing-smoked-lens-s122321.html",
+    "https://www.americantrucks.com/raxiom-silverado1500-oe-style-headlights-bumper-lights-chrome-housing-clear-lens-s169255.html",
+    "https://www.americantrucks.com/raxiom-silverado1500-oem-style-replacement-headlights-chrome-housing-clear-lens-s224914.html",
+    "https://www.americantrucks.com/silverado1500-projector-headlight-2lhp-siv07-g2-tm.html",
+    "https://www.americantrucks.com/silverado1500-led-drl-projector-headlights-black-housing-clear-lens-wj10-0382c-04.html",
+    "https://www.americantrucks.com/nilight-silverado1500-oe-style-headlights-clear-corners-chrome-housing-clear-lens-na013.html",
+    "https://www.americantrucks.com/silverado1500-projector-headlight-2lhp-siv14bk-c-go.html",
+    "https://www.americantrucks.com/silverado1500-led-drl-headlights-clear-corners-chrome-housing-clear-lens-hl-lb-csil99-ch-cl1.html",
+    "https://www.americantrucks.com/silverado1500-factory-style-headlights-chrome-housing-clear-lens-hl-oh-cs03-4p-ch-cl1.html",
+    "https://www.americantrucks.com/silverado1500-oem-style-headlights-bumper-lights-chrome-housing-clear-lens-9035111.html",
+    "https://www.americantrucks.com/silverado1500-oem-style-headlight-chrome-trim-passenger-side-black-housing-clear-lens-9949814.html",
+    "https://www.americantrucks.com/silverado1500-projector-headlight-2lhp-siv07sm-rs.html",
+    "https://www.americantrucks.com/silverado1500-factory-style-headlights-amber-corners-black-housing-clear-lens-hl-oh-cs03-4p-bk-am.html",
+    "https://www.americantrucks.com/silverado1500-headights-clear-corners-chrome-housing-clear-lens-hl-oh-csil07-ch-cl1.html",
+    "https://www.americantrucks.com/silverado1500-factory-style-headlights-amber-corners-hl-oh-csil14-ch-am-b.html",
+    "https://www.americantrucks.com/silverado1500-u-shaped-led-drl-sequential-headlights-clear-corners-hl-lb2-csil14-ch-cl.html"
+   ],
+   "era_tabs": [
+    {
+     "label": "1999-2006",
+     "url": "https://www.americantrucks.com/silverado-lights-1999.html"
+    },
+    {
+     "label": "2007-2013",
+     "url": "https://www.americantrucks.com/silverado-lights-2007.html"
+    },
+    {
+     "label": "2014-2018",
+     "url": "https://www.americantrucks.com/silverado-lights-2014.html"
+    },
+    {
+     "label": "2019-2026 Selected",
+     "url": "https://www.americantrucks.com/silverado-lights-2019.html"
+    }
+   ],
+   "siblings": [
+    {
+     "url": "https://www.americantrucks.com/silverado-lights-1999.html",
+     "h1": "1999-2006 Chevy Silverado Lights",
+     "showing": "Showing 1-30 of 6,589 Lights",
+     "cards": 30,
+     "products_on_page": 30,
+     "same_counter": true,
+     "overlap_with_main": 30,
+     "same_set": true,
+     "same_order": true
+    },
+    {
+     "url": "https://www.americantrucks.com/silverado-lights-2007.html",
+     "h1": "2007-2013 Chevy Silverado Lights",
+     "showing": "Showing 1-30 of 6,589 Lights",
+     "cards": 30,
+     "products_on_page": 30,
+     "same_counter": true,
+     "overlap_with_main": 30,
+     "same_set": true,
+     "same_order": true
+    },
+    {
+     "url": "https://www.americantrucks.com/silverado-lights-2014.html",
+     "h1": "2014-2018 Chevy Silverado Lights",
+     "showing": "Showing 1-30 of 6,589 Lights",
+     "cards": 30,
+     "products_on_page": 30,
+     "same_counter": true,
+     "overlap_with_main": 30,
+     "same_set": true,
+     "same_order": true
+    }
+   ]
+  },
+  {
+   "category": "Suspension",
+   "level": "top",
+   "url": "https://www.americantrucks.com/silverado-suspension-2019.html",
+   "h1": "2019-2026 Chevy Silverado Suspension",
+   "showing": "Showing 1-30 of 4,522 Suspension",
+   "cards": 30,
+   "products_on_page": 30,
+   "grid": [
+    "https://www.americantrucks.com/readylift-silverado1500-4-inch-sst-suspension-lift-kit-69-39400.html",
+    "https://www.americantrucks.com/readylift-silverado1500-2-in-sst-lift-kit-69-3920.html",
+    "https://www.americantrucks.com/rough-country-silverado1500-350-inch-lift-kit-m1-struts-rear-m1-monotube-shocks-red-29540red.html",
+    "https://www.americantrucks.com/readylift-silverado1500-4-inch-sst-suspension-lift-kit-upper-control-arms-69-35400.html",
+    "https://www.americantrucks.com/rough-country-silverado1500-350-inch-lift-kit-upper-control-arms-struts-premium-n3-shocks-29532.html",
+    "https://www.americantrucks.com/superlift-silverado1500-3-in-suspension-lift-kit-bilstein-shocks-3900b.html",
+    "https://www.americantrucks.com/chv-readylift-4in-fr-175in-rear-sst-lift-kit-1417-4wd.html",
+    "https://www.americantrucks.com/rough-country-silverado1500-6-inch-suspension-lift-kit-lifted-n3-struts-premium-n3-shocks-22632.html",
+    "https://www.americantrucks.com/rough-country-silverado1500-6-inch-suspension-lift-kit-lifted-struts-premium-n3-shocks-21732.html",
+    "https://www.americantrucks.com/rough-country-silverado1500-350-inch-uca-lift-kit-n3-struts-premium-n3-shocks-red-29532red.html",
+    "https://www.americantrucks.com/readylift-silverado1500-6-inch-big-lift-suspension-lift-kit-falcon-11-monotube-shocks-44-39620.html",
+    "https://www.americantrucks.com/rough-country-silverado1500-350-inch-knuckle-suspension-lift-kit-m1-monotube-shocks-12440.html",
+    "https://www.americantrucks.com/readylift-silverado1500-2-inch-sst-suspension-lift-kit-upper-control-arms-69-35200.html",
+    "https://www.americantrucks.com/rough-country-silverado1500-350-inch-lift-kit-upper-control-arms-premium-n3-shocks-19431a.html",
+    "https://www.americantrucks.com/rough-country-75-suspension-lift-kit-w-shocks-0713-4wd.html",
+    "https://www.americantrucks.com/freedom-offroad-silverado1500-3-inch-suspension-lift-kit-shocks-fo-g807-3-kit.html",
+    "https://www.americantrucks.com/rough-country-4-suspension-lift-kit-9906-4wd-silverado-1500-chevy.html",
+    "https://www.americantrucks.com/rough-country-silverado1500-4-inch-suspension-lift-kit-lifted-struts-premium-n3-shocks-27532.html",
+    "https://www.americantrucks.com/superlift-65-suspension-lift-kit-w-bilstein-shocks-1417-4wd-silverado-1500.html",
+    "https://www.americantrucks.com/rough-country-silverado1500-6-inch-suspension-lift-kit-strut-spacer-n3-rear-shocks-21630.html",
+    "https://www.americantrucks.com/cognito-silverado1500-4-inch-performance-suspension-lift-kit-fox-ps-ifp-shocks-210-p0963.html",
+    "https://www.americantrucks.com/superlift-silverado1500-6-inch-suspension-lift-kit-bilstein-shocks-k182b.html",
+    "https://www.americantrucks.com/rough-country-silverado1500-6-inch-suspension-lift-kit-with-premium-n3-shocks-21730.html",
+    "https://www.americantrucks.com/rough-country-silverado1500-350-inch-forged-upper-control-arm-lift-kit-v2-monotube-shocks-19440.html",
+    "https://www.americantrucks.com/rough-country-6-nontorsion-drop-suspension-lift-kit-9906-4wd-silverado-1500-chevy.html",
+    "https://www.americantrucks.com/cognito-silverado1500-4-inch-performance-suspension-lift-kit-fox-ps-ifp-shocks-210-p0958.html",
+    "https://www.americantrucks.com/rough-country-silverado1500-7-in-knuckle-suspension-lift-kit-premium-n3-shocks-s113424.html",
+    "https://www.americantrucks.com/readylift-silverado1500-6-inch-big-suspension-lift-kit-bilstein-shocks-44-3965.html",
+    "https://www.americantrucks.com/rough-country-silverado1500-5-inch-knuckle-lift-kit-lifted-struts-premium-n3-shocks-22434.html",
+    "https://www.americantrucks.com/rough-country-silverado1500-6-inch-suspension-lift-kit-lifted-n3-struts-premium-n3-shocks-23633.html"
+   ],
+   "era_tabs": [
+    {
+     "label": "1999-2006",
+     "url": "https://www.americantrucks.com/silverado-suspension-1999.html"
+    },
+    {
+     "label": "2007-2013",
+     "url": "https://www.americantrucks.com/silverado-suspension-2007.html"
+    },
+    {
+     "label": "2014-2018",
+     "url": "https://www.americantrucks.com/silverado-suspension-2014.html"
+    },
+    {
+     "label": "2019-2026 Selected",
+     "url": "https://www.americantrucks.com/silverado-suspension-2019.html"
+    }
+   ],
+   "siblings": [
+    {
+     "url": "https://www.americantrucks.com/silverado-suspension-1999.html",
+     "h1": "1999-2006 Chevy Silverado Suspension",
+     "showing": "Showing 1-30 of 4,522 Suspension",
+     "cards": 30,
+     "products_on_page": 30,
+     "same_counter": true,
+     "overlap_with_main": 30,
+     "same_set": true,
+     "same_order": true
+    },
+    {
+     "url": "https://www.americantrucks.com/silverado-suspension-2007.html",
+     "h1": "2007-2013 Chevy Silverado Suspension",
+     "showing": "Showing 1-30 of 4,522 Suspension",
+     "cards": 30,
+     "products_on_page": 30,
+     "same_counter": true,
+     "overlap_with_main": 30,
+     "same_set": true,
+     "same_order": true
+    },
+    {
+     "url": "https://www.americantrucks.com/silverado-suspension-2014.html",
+     "h1": "2014-2018 Chevy Silverado Suspension",
+     "showing": "Showing 1-30 of 4,522 Suspension",
+     "cards": 30,
+     "products_on_page": 30,
+     "same_counter": true,
+     "overlap_with_main": 30,
+     "same_set": true,
+     "same_order": true
+    }
+   ]
+  },
+  {
+   "category": "Mufflers",
+   "slug": "mufflers",
+   "level": "sub",
+   "url": "https://www.americantrucks.com/silverado-mufflers-2019.html",
+   "h1": "2019-2026 Chevy Silverado Mufflers",
+   "showing": "Showing 1-30 of 621 Mufflers",
+   "cards": 30,
+   "products_on_page": 30,
+   "grid": [
+    "https://www.americantrucks.com/mbrp-silverado1500-3-inch-xp-series-muffler-bypass-s5001409.html",
+    "https://www.americantrucks.com/afe-silverado1500-apollo-gt-series-3-inch-muffler-delete-pipe-49c44121nm.html",
+    "https://www.americantrucks.com/afe-silverado1500-apollo-gt-series-3-inch-muffler-upgrade-49c44121.html",
+    "https://www.americantrucks.com/flowmaster-outlaw-series-center-center-race-muffler-30-0717-silverado-1500.html",
+    "https://www.americantrucks.com/mbrp-silverado1500-3-inch-xp-series-muffler-bypass-s5003409.html",
+    "https://www.americantrucks.com/carven-exhaust-silverado1500-tr-performance-muffler-3-inch-inlet-outlet-cvestr30.html",
+    "https://www.americantrucks.com/flowmaster-silverado1500-flowfx-center-center-muffler-3-inch-inlet-3-inch-outlet-71249.html",
+    "https://www.americantrucks.com/flowmaster-silverado1500-40-series-offset-center-oval-muffler-3-inch-inlet-3-inch-outlet-43041.html",
+    "https://www.americantrucks.com/magnaflow-silverado1500-performance-center-center-oval-satin-muffler-3-inch-11219.html",
+    "https://www.americantrucks.com/pypes-silverado1500-violator-muffler-replacement-kit-sgt31v.html",
+    "https://www.americantrucks.com/flowmaster-silverado1500-super-10-series-center-center-oval-muffler-843015.html",
+    "https://www.americantrucks.com/flowmaster-silverado1500-super-10-center-center-oval-muffler-842515.html",
+    "https://www.americantrucks.com/borla-silverado1500-pro-xs-center-center-oval-muffler-250-inch-400496.html",
+    "https://www.americantrucks.com/borla-silverado1500-atak-to-s-type-exhaust-system-conversion-muffler-60679.html",
+    "https://www.americantrucks.com/flowmaster-super-10-series-center-dual-out-oval-muffler-30-25-0717-silvera.html",
+    "https://www.americantrucks.com/black-widow-exhaust-silverado1500-neighborhater-series-muffler-bw0012-30.html",
+    "https://www.americantrucks.com/magnaflow-silverado1500-direct-fit-replacement-muffler-19476.html",
+    "https://www.americantrucks.com/magnaflow-silverado1500-direct-fit-replacement-muffler-19491.html",
+    "https://www.americantrucks.com/carven-exhaust-silverado1500-tr-performance-muffler-250-inch-inlet-outlet-cvestr25.html",
+    "https://www.americantrucks.com/afe-silverado1500-apollo-gt-series-muffler-delete-49c44137nm.html",
+    "https://www.americantrucks.com/afe-silverado1500-apollo-gt-series-muffler-upgrade-49c44137.html",
+    "https://www.americantrucks.com/flowmaster-silverado1500-flowfx-direct-fit-muffler-active-valve-717911.html",
+    "https://www.americantrucks.com/flowmaster-silverado1500-outlaw-series-center-center-shorty-race-muffler-3-inch-inlet-15430s.html",
+    "https://www.americantrucks.com/mbrp-silverado1500-3-inch-xp-series-muffler-bypass-s5002409.html",
+    "https://www.americantrucks.com/flowmaster-silverado1500-super-44-series-center-dual-out-oval-muffler-9430452.html",
+    "https://www.americantrucks.com/flowmaster-silverado1500-super-44-series-center-center-oval-muffler-943045.html",
+    "https://www.americantrucks.com/flowmaster-silverado1500-super-40-series-center-center-oval-muffler-953045.html",
+    "https://www.americantrucks.com/flowmaster-silverado1500-40-series-delta-flow-center-offset-oval-muffler-943042.html",
+    "https://www.americantrucks.com/flowmaster-silverado1500-outlaw-series-center-center-race-muffler-12-inch-long-815425s.html",
+    "https://www.americantrucks.com/flowmaster-flowfx-center-dual-oval-muffler-3-25-universal-fitment-chevy.html"
+   ],
+   "era_tabs": [
+    {
+     "label": "1999-2006",
+     "url": "https://www.americantrucks.com/silverado-mufflers-1999.html"
+    },
+    {
+     "label": "2007-2013",
+     "url": "https://www.americantrucks.com/silverado-mufflers-2007.html"
+    },
+    {
+     "label": "2014-2018",
+     "url": "https://www.americantrucks.com/silverado-mufflers-2014.html"
+    },
+    {
+     "label": "2019-2026 Selected",
+     "url": "https://www.americantrucks.com/silverado-mufflers-2019.html"
+    }
+   ],
+   "siblings": [
+    {
+     "url": "/silverado-mufflers-2014.html",
+     "showing": "Showing 1-30 of 621 Mufflers",
+     "cards": 30,
+     "products_on_page": 30,
+     "same_counter": true,
+     "overlap_with_main": 30,
+     "same_set": true,
+     "same_order": true
+    },
+    {
+     "url": "/silverado-mufflers-2007.html",
+     "showing": "Showing 1-30 of 621 Mufflers",
+     "cards": 30,
+     "products_on_page": 30,
+     "same_counter": true,
+     "overlap_with_main": 30,
+     "same_set": true,
+     "same_order": true
+    },
+    {
+     "url": "/silverado-mufflers-1999.html",
+     "showing": "Showing 1-30 of 621 Mufflers",
+     "cards": 30,
+     "products_on_page": 30,
+     "same_counter": true,
+     "overlap_with_main": 30,
+     "same_set": true,
+     "same_order": true
+    }
+   ]
+  },
+  {
+   "category": "Headers",
+   "slug": "headers",
+   "level": "sub",
+   "url": "https://www.americantrucks.com/silverado-headers-2019.html",
+   "h1": "2019-2026 Chevy Silverado Headers",
+   "showing": "Showing 1-30 of 136 Headers",
+   "cards": 30,
+   "products_on_page": 30,
+   "grid": [
+    "https://www.americantrucks.com/bbk-silverado1500-1-3-4-inch-shorty-headers-titanium-ceramic-4048.html",
+    "https://www.americantrucks.com/cnl-silverado1500-1-7-8-inch-shorty-headers-cerakote-black-s203950.html",
+    "https://www.americantrucks.com/afe-silverado1500-1-3-4-inch-twisted-steel-shorty-headers-48-34134.html",
+    "https://www.americantrucks.com/hooker-blackheart-silverado1500-1-7-8-inch-shorty-headers-raw-70301411-rhkr.html",
+    "https://www.americantrucks.com/jba-silverado1500-1-58-inch-shorty-headers-silver-ceramic-1850s-4js.html",
+    "https://www.americantrucks.com/flowtech-silverado1500-1-58-inch-shorty-headers-black-painted-11548flt.html",
+    "https://www.americantrucks.com/jba-silverado1500-1-12-inch-shorty-headers-natural-1842s-2.html",
+    "https://www.americantrucks.com/jba-silverado1500-1-58-inch-shorty-headers-silver-ceramic-1842s-10js.html",
+    "https://www.americantrucks.com/jba-silverado1500-1-58-inch-shorty-headers-natural-1850s-4.html",
+    "https://www.americantrucks.com/jba-silverado1500-1-58-inch-shorty-headers-natural-1842s-10.html",
+    "https://www.americantrucks.com/jba-silverado1500-1-58-inch-shorty-headers-natural-1850s-2.html",
+    "https://www.americantrucks.com/jba-silverado1500-1-58-inch-shorty-headers-silver-ceramic-1850s-5js.html",
+    "https://www.americantrucks.com/jba-silverado1500-1-58-inch-shorty-headers-silver-ceramic-1850s-2js.html",
+    "https://www.americantrucks.com/afe-silverado1500-1-5-8-inch-twisted-steel-shorty-headers-48-44001.html",
+    "https://www.americantrucks.com/jba-silverado1500-1-12-inch-shorty-headers-silver-ceramic-1842s-9js.html",
+    "https://www.americantrucks.com/jba-silverado1500-1-58-inch-shorty-headers-natural-1850s.html",
+    "https://www.americantrucks.com/jba-silverado1500-1-12-inch-shorty-headers-silver-ceramic-1842s-2js.html",
+    "https://www.americantrucks.com/jba-silverado1500-1-58-inch-shorty-headers-natural-1850s-3.html",
+    "https://www.americantrucks.com/jba-silverado1500-1-58-inch-shorty-headers-silver-ceramic-1850s-3js.html",
+    "https://www.americantrucks.com/jba-silverado1500-1-58-inch-shorty-headers-natural-1850s-5.html",
+    "https://www.americantrucks.com/jba-silverado1500-1-12-inch-shorty-headers-natural-1842s-9.html",
+    "https://www.americantrucks.com/jba-silverado1500-1-58-inch-shorty-headers-silver-ceramic-1850sjs.html",
+    "https://www.americantrucks.com/jba-silverado1500-1-5-8-inch-shorty-headers-natural-1851s.html",
+    "https://www.americantrucks.com/afe-13-4-twisted-steel-shorty-headers-1418-53l-62l-silverado-1500-chevy.html",
+    "https://www.americantrucks.com/jba-silverado1500-1-58-inch-shorty-headers-titanium-ceramic-1842s-10jt.html",
+    "https://www.americantrucks.com/jba-silverado1500-1-12-inch-shorty-headers-titanium-ceramic-1842s-9jt.html",
+    "https://www.americantrucks.com/jba-silverado1500-1-58-inch-shorty-headers-titanium-ceramic-1850s-3jt.html",
+    "https://www.americantrucks.com/stainless-works-silverado1500-1-78in-catted-long-tube-headers-performance-connect-ct19hcat.html",
+    "https://www.americantrucks.com/stainless-works-silverado1500-1-78in-catted-long-tube-headers-factory-connect-ct19hcaty.html",
+    "https://www.americantrucks.com/kooks-silverado1500-1-78-inch-long-tube-headers-catted-y-pipe-2862h420.html"
+   ],
+   "era_tabs": [
+    {
+     "label": "1999-2006",
+     "url": "https://www.americantrucks.com/silverado-headers-1999.html"
+    },
+    {
+     "label": "2007-2013",
+     "url": "https://www.americantrucks.com/silverado-headers-2007.html"
+    },
+    {
+     "label": "2014-2018",
+     "url": "https://www.americantrucks.com/silverado-headers-2014.html"
+    },
+    {
+     "label": "2019-2026 Selected",
+     "url": "https://www.americantrucks.com/silverado-headers-2019.html"
+    }
+   ],
+   "siblings": [
+    {
+     "url": "/silverado-headers-2014.html",
+     "showing": "Showing 1-30 of 136 Headers",
+     "cards": 30,
+     "products_on_page": 30,
+     "same_counter": true,
+     "overlap_with_main": 30,
+     "same_set": true,
+     "same_order": true
+    },
+    {
+     "url": "/silverado-headers-2007.html",
+     "showing": "Showing 1-30 of 136 Headers",
+     "cards": 30,
+     "products_on_page": 30,
+     "same_counter": true,
+     "overlap_with_main": 30,
+     "same_set": true,
+     "same_order": true
+    },
+    {
+     "url": "/silverado-headers-1999.html",
+     "showing": "Showing 1-30 of 136 Headers",
+     "cards": 30,
+     "products_on_page": 30,
+     "same_counter": true,
+     "overlap_with_main": 30,
+     "same_set": true,
+     "same_order": true
+    }
+   ]
+  },
+  {
+   "category": "Exhaust Systems",
+   "slug": "exhaust-systems",
+   "level": "sub",
+   "url": "https://www.americantrucks.com/silverado-exhaust-systems-2019.html",
+   "h1": "2019-2026 Chevy Silverado Exhaust Systems",
+   "showing": "Showing 1-30 of 838 Exhaust Systems",
+   "cards": 30,
+   "products_on_page": 30,
+   "grid": [
+    "https://www.americantrucks.com/proven-ground-53silverado1500-3-inch-single-exhaust-system-with-polished-tip-side-exit-s115448-53.html",
+    "https://www.americantrucks.com/cnl-silverado1500-dual-exhaust-system-polished-tips-side-exit-s137818.html",
+    "https://www.americantrucks.com/flowmaster-outlaw-catback-exhaust-split-side-rear-exit-1417-53l-silverado-1500.html",
+    "https://www.americantrucks.com/awe-silverado1500-0fg-dual-exhaust-system-quad-diamond-black-tips-rear-exit-3015-43202.html",
+    "https://www.americantrucks.com/proven-ground-silverado1500-dual-exhaust-system-polished-tips-side-exit-s137204.html",
+    "https://www.americantrucks.com/silverado1500-dual-exhaust-system-polished-tips-rear-exit-cbe-ur-018.html",
+    "https://www.americantrucks.com/proven-ground-43silverado1500-3-inch-single-exhaust-system-with-polished-tip-side-exit-s115448-43.html",
+    "https://www.americantrucks.com/proven-ground-silverado1500-dual-exhaust-system-polished-tips-side-rear-exit-s153371.html",
+    "https://www.americantrucks.com/borla-silverado1500-stinger-s-type-dual-exhaust-system-black-chrome-tips-rear-exit-140770bc.html",
+    "https://www.americantrucks.com/cl-silverado1500-dual-exhaust-system-black-tips-side-exit-s212932.html",
+    "https://www.americantrucks.com/flowmaster-silverado1500-american-thunder-dual-exhaust-system-quad-black-tips-rear-exit-817895.html",
+    "https://www.americantrucks.com/mbrp-silverado1500-3-in-installer-series-dual-exhaust-system-middle-side-exit-s5081al.html",
+    "https://www.americantrucks.com/mbrp-installer-3in-catback-single-exit-53l-1417-chevy.html",
+    "https://www.americantrucks.com/carven-53silverado1500-competitor-series-single-exhaust-system-dual-polished-tips-side-exit-cs1018.html",
+    "https://www.americantrucks.com/borla-silverado1500-stinger-s-type-dual-exhaust-system-rear-exit-140769.html",
+    "https://www.americantrucks.com/carven-exhaust-competitor-series-catback-exhaust-single-side-exit-1418-53l-silverado.html",
+    "https://www.americantrucks.com/awe-silverado1500-0fg-dual-exhaust-system-rear-exit-3015-31200.html",
+    "https://www.americantrucks.com/mbrp-silverado1500-25-in-installer-series-dual-exhaust-system-rear-exit-s5085al.html",
+    "https://www.americantrucks.com/silverado1500-dual-exhaust-system-polished-tips-rear-exit-cbe-ur-014.html",
+    "https://www.americantrucks.com/awe-silverado1500-0fg-dual-exhaust-system-quad-diamond-black-tips-side-exit-3015-23208.html",
+    "https://www.americantrucks.com/cl-silverado1500-dual-exhaust-system-black-tips-side-rear-exit-s186693.html",
+    "https://www.americantrucks.com/awe-silverado1500-0fg-dual-exhaust-system-quad-diamond-black-tips-rear-exit-3015-43204.html",
+    "https://www.americantrucks.com/cnl-silverado1500-single-exhaust-system-polished-tip-side-exit-s201588.html",
+    "https://www.americantrucks.com/cl-silverado1500-dual-exhaust-system-polished-muffler-polished-tips-rear-exit-s212933.html",
+    "https://www.americantrucks.com/flowmaster-silverado1500-outlaw-extreme-single-exhaust-system-turn-down-817916.html",
+    "https://www.americantrucks.com/cnl-silverado1500-dual-exhaust-system-polished-tips-rear-exit-s145870.html",
+    "https://www.americantrucks.com/mbrp-installer-3in-catback-side-exit-53l-0713-chevy.html",
+    "https://www.americantrucks.com/mbrp-p-series-3-catback-exhaust-single-side-exit-0713-53l-silverado-1500.html",
+    "https://www.americantrucks.com/corsa-3-sport-catback-exhaust-w-twin-polished-tips-single-side-exit-1417-53l-si.html",
+    "https://www.americantrucks.com/53silverado1500-single-exhaust-system-side-exit-cbe-cs99-v6v8-3dr.html"
+   ],
+   "era_tabs": [
+    {
+     "label": "1999-2006",
+     "url": "https://www.americantrucks.com/silverado-catback-1999.html"
+    },
+    {
+     "label": "2007-2013",
+     "url": "https://www.americantrucks.com/silverado-exhaust-systems-2007.html"
+    },
+    {
+     "label": "2014-2018",
+     "url": "https://www.americantrucks.com/silverado-exhaust-systems-2014.html"
+    },
+    {
+     "label": "2019-2026 Selected",
+     "url": "https://www.americantrucks.com/silverado-exhaust-systems-2019.html"
+    }
+   ],
+   "siblings": [
+    {
+     "url": "/silverado-exhaust-systems-2014.html",
+     "showing": "Showing 1-30 of 838 Exhaust Systems",
+     "cards": 30,
+     "products_on_page": 30,
+     "same_counter": true,
+     "overlap_with_main": 30,
+     "same_set": true,
+     "same_order": false
+    },
+    {
+     "url": "/silverado-exhaust-systems-2007.html",
+     "showing": "Showing 1-30 of 838 Exhaust Systems",
+     "cards": 30,
+     "products_on_page": 30,
+     "same_counter": true,
+     "overlap_with_main": 30,
+     "same_set": true,
+     "same_order": false
+    },
+    {
+     "url": "/silverado-catback-1999.html",
+     "showing": "Showing 1-30 of 838 Exhaust Systems",
+     "cards": 30,
+     "products_on_page": 30,
+     "same_counter": true,
+     "overlap_with_main": 30,
+     "same_set": true,
+     "same_order": true
+    }
+   ]
+  },
+  {
+   "category": "Cold Air Intakes",
+   "slug": "cold-air-intakes",
+   "level": "sub",
+   "url": "https://www.americantrucks.com/silverado-cold-air-intakes-2019.html",
+   "h1": "2019-2026 Chevy Silverado Cold Air Intakes",
+   "showing": "Showing 1-30 of 516 Cold Air Intakes",
+   "cards": 30,
+   "products_on_page": 30,
+   "grid": [
+    "https://www.americantrucks.com/corsa-silverado1500-drytech-3d-closed-box-cold-air-intake-45953d.html",
+    "https://www.americantrucks.com/redrock-4x4-silverado1500-cold-air-intake-black-s126727.html",
+    "https://www.americantrucks.com/speedform-silverado1500-cold-air-intake-s112851.html",
+    "https://www.americantrucks.com/sr-performance-cold-airtake-1415-53l-silverado-1500.html",
+    "https://www.americantrucks.com/corsa-performance-silverado1500-closed-box-cold-air-intake-drytech-3d-dry-filter-45553d-1.html",
+    "https://www.americantrucks.com/redrock-4x4-silverado1500-cold-air-intake-polished-s126726.html",
+    "https://www.americantrucks.com/sb-53silverado1500-cold-air-intake-oiled-cleanable-cotton-filter-75-5128-1.html",
+    "https://www.americantrucks.com/afe-silverado1500-momentum-gt-cold-air-intake-pro-dry-s-filter-black-50-70042d.html",
+    "https://www.americantrucks.com/sb-53silverado1500-cold-air-intake-dry-extendable-filter-75-5116d.html",
+    "https://www.americantrucks.com/sr-performance-cold-airtake-0913-53l-silverado-1500.html",
+    "https://www.americantrucks.com/afe-silverado1500-momentum-gt-cold-air-intake-pro-5r-oiled-filter-black-50-70042r.html",
+    "https://www.americantrucks.com/corsa-silverado1500-powercore-closed-box-cold-air-intake-459546.html",
+    "https://www.americantrucks.com/corsa-performance-silverado1500-closed-box-cold-air-intake-powercore-dry-filter-455536-1.html",
+    "https://www.americantrucks.com/sb-53silverado1500-cold-air-intake-oiled-cleanable-cotton-filter-75-5116.html",
+    "https://www.americantrucks.com/corsa-silverado1500-maxflow-5-closed-box-cold-air-intake-45953.html",
+    "https://www.americantrucks.com/hps-silverado1500-shortram-cold-air-intake-red-827-603r.html",
+    "https://www.americantrucks.com/sb-silverado1500-cold-air-intake-oiled-cleanable-cotton-filter-75-5138.html",
+    "https://www.americantrucks.com/sb-silverado1500-cold-air-intake-oiled-cleanable-cotton-filter-75-5128-1.html",
+    "https://www.americantrucks.com/corsa-silverado1500-powercore-closed-box-cold-air-intake-459536.html",
+    "https://www.americantrucks.com/kn-53silverado1500-series-50-nextgen-cold-air-intake-50-3110.html",
+    "https://www.americantrucks.com/s-b-cold-airtake-w-dry-extendable-filter-1417-53l-silverado-1500.html",
+    "https://www.americantrucks.com/sb-silverado1500-cold-air-intake-dry-extendable-filter-75-5155d.html",
+    "https://www.americantrucks.com/chevy-afe-momentum-gt-pro-dry-s-cold-air-intake-black-1417-53l.html",
+    "https://www.americantrucks.com/speedform-48l-silverado1500-cold-air-intake-s112851.html",
+    "https://www.americantrucks.com/sr-performance-cold-airtake-2014-43l-silverado-1500.html",
+    "https://www.americantrucks.com/corsa-silverado1500-drytech-3d-closed-box-cold-air-intake-45954d.html",
+    "https://www.americantrucks.com/s-b-cold-airtake-w-oiled-cleanable-cotton-filter-1417-53l-silverado-1500.html",
+    "https://www.americantrucks.com/rough-country-53silverado1500-cold-air-intake-10551.html",
+    "https://www.americantrucks.com/sb-silverado1500-cold-air-intake-oiled-cleanable-cotton-filter-75-5155.html",
+    "https://www.americantrucks.com/kn-series-77-high-flow-cai-1417-53.html"
+   ],
+   "era_tabs": [
+    {
+     "label": "1999-2006",
+     "url": "https://www.americantrucks.com/silverado-intake-1999.html"
+    },
+    {
+     "label": "2007-2013",
+     "url": "https://www.americantrucks.com/silverado-intake-2007.html"
+    },
+    {
+     "label": "2014-2018",
+     "url": "https://www.americantrucks.com/silverado-intake-2014.html"
+    },
+    {
+     "label": "2019-2026 Selected",
+     "url": "https://www.americantrucks.com/silverado-cold-air-intakes-2019.html"
+    }
+   ],
+   "siblings": [
+    {
+     "url": "/silverado-intake-2014.html",
+     "showing": "Showing 1-30 of 516 Cold Air Intakes",
+     "cards": 30,
+     "products_on_page": 30,
+     "same_counter": true,
+     "overlap_with_main": 30,
+     "same_set": true,
+     "same_order": true
+    },
+    {
+     "url": "/silverado-intake-2007.html",
+     "showing": "Showing 1-30 of 516 Cold Air Intakes",
+     "cards": 30,
+     "products_on_page": 30,
+     "same_counter": true,
+     "overlap_with_main": 30,
+     "same_set": true,
+     "same_order": true
+    },
+    {
+     "url": "/silverado-intake-1999.html",
+     "showing": "Showing 1-30 of 516 Cold Air Intakes",
+     "cards": 30,
+     "products_on_page": 30,
+     "same_counter": true,
+     "overlap_with_main": 30,
+     "same_set": true,
+     "same_order": true
+    }
+   ]
+  },
+  {
+   "category": "Cold Air Intake & Tuner Kits",
+   "slug": "tuner-kits",
+   "level": "sub",
+   "url": "https://www.americantrucks.com/silverado-cold-air-intakes-tuner-kits-2019.html",
+   "h1": "2019-2026 Chevy Silverado Cold Air Intake & Tuner Kits",
+   "showing": "Showing 1-6 of 6 Cold Air Intake & Tuner Kits",
+   "cards": 6,
+   "products_on_page": 6,
+   "grid": [
+    "https://www.americantrucks.com/corsa-silverado1500-drycold-air-intake-3-in-sport-dual-exhaust-system-power-bundle-rear-exit-21028pb.html",
+    "https://www.americantrucks.com/holley-silverado1500-off-road-performance-package-60-108.html",
+    "https://www.americantrucks.com/corsa-silverado1500-drycold-air-intake-3-in-sport-dual-exhaust-system-power-bundle-rear-exit-21033pb.html",
+    "https://www.americantrucks.com/holley-silverado1500-off-road-performance-package-60-106.html",
+    "https://www.americantrucks.com/afe-silverado1500-power-pack-stage-3-54-74110-bp.html",
+    "https://www.americantrucks.com/afe-silverado1500-power-pack-stage-3-50-70121tbp.html"
+   ],
+   "era_tabs": [
+    {
+     "label": "1999-2006",
+     "url": "https://www.americantrucks.com/silverado-cold-air-intake-tuner-kits-1999.html"
+    },
+    {
+     "label": "2007-2013",
+     "url": "https://www.americantrucks.com/silverado-cold-air-intake-tuner-kits-2007.html"
+    },
+    {
+     "label": "2014-2018",
+     "url": "https://www.americantrucks.com/silverado-cold-air-intake-tuner-kits-2014.html"
+    },
+    {
+     "label": "2019-2026 Selected",
+     "url": "https://www.americantrucks.com/silverado-cold-air-intakes-tuner-kits-2019.html"
+    }
+   ],
+   "siblings": [
+    {
+     "url": "/silverado-cold-air-intake-tuner-kits-2014.html",
+     "showing": "Showing 1-6 of 6 Cold Air Intake & Tuner Kits",
+     "cards": 6,
+     "products_on_page": 6,
+     "same_counter": true,
+     "overlap_with_main": 6,
+     "same_set": true,
+     "same_order": true
+    },
+    {
+     "url": "/silverado-cold-air-intake-tuner-kits-2007.html",
+     "showing": "Showing 1-6 of 6 Cold Air Intake & Tuner Kits",
+     "cards": 6,
+     "products_on_page": 6,
+     "same_counter": true,
+     "overlap_with_main": 6,
+     "same_set": true,
+     "same_order": true
+    },
+    {
+     "url": "/silverado-cold-air-intake-tuner-kits-1999.html",
+     "showing": "Showing 1-6 of 6 Cold Air Intake & Tuner Kits",
+     "cards": 6,
+     "products_on_page": 6,
+     "same_counter": true,
+     "overlap_with_main": 6,
+     "same_set": true,
+     "same_order": true
+    }
+   ]
+  }
+ ],
+ "notes": {
+  "card_component": "Most categories render 30 div.ProductGridItem cards. The Lift Kits category renders 15 div.horizontalProductGridItem elements instead - a different, shorter list layout - so a card-count probe reads 0 there even though the page is complete. The product count in this file comes from JSON-LD for that reason, which is also what article 103 used.",
+  "era_selector": "The era tabs are the anchors inside the page's single ul.gen_select_menu. They are NOT derivable from the category URL: the cold air intake category is /silverado-cold-air-intakes-2019.html and its 2014 tab is /silverado-intake-2014.html, a different slug entirely.",
+  "counters": "Every sibling URL repeats the parent's \"Showing 1-N of X\" string verbatim, including the total. No sibling anywhere in this capture reports a smaller total than the category it belongs to.",
+  "not_a_survey_of_the_site": "This is 17 Silverado 1500 categories with an era-tab widget, read once each plus once per sibling URL. It is not every page on the site, and it says nothing about the other vehicle families americantrucks.com sells for."
+ }
+}
