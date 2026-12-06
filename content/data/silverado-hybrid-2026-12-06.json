@@ -1,0 +1,262 @@
+{
+ "captured": "2026-12-06",
+ "source": "americantrucks.com",
+ "category": "Silverado 1500 Cold Air Intakes",
+ "era_url": "https://www.americantrucks.com/silverado-intake-2007.html",
+ "method": "All 18 listing pages of the 2007-2013 era URL were read live, and every product parenthetical in the whole category (516 products) was classified for what it says about the Silverado Hybrid. A product is in scope if its year window contains 2009 - the only model year the hybrid was built - and it names the 6.0L, the engine the hybrid used. Each in-scope product is then classed as naming the hybrid, explicitly excluding it ('Excluding Hybrid'), or silent.",
+ "listing_total": 516,
+ "pages_read": 18,
+ "live_page_readings": [
+  {
+   "lo": 1,
+   "hi": 30,
+   "showing": "Showing 1-30 of 516",
+   "n_parens": 56
+  },
+  {
+   "lo": 31,
+   "hi": 60,
+   "showing": "Showing 31-60 of 516",
+   "n_parens": 51
+  },
+  {
+   "lo": 61,
+   "hi": 90,
+   "showing": "Showing 61-90 of 516",
+   "n_parens": 56
+  },
+  {
+   "lo": 91,
+   "hi": 120,
+   "showing": "Showing 91-120 of 516",
+   "n_parens": 56
+  },
+  {
+   "lo": 121,
+   "hi": 150,
+   "showing": "Showing 121-150 of 516",
+   "n_parens": 56
+  },
+  {
+   "lo": 151,
+   "hi": 180,
+   "showing": "Showing 151-180 of 516",
+   "n_parens": 56
+  },
+  {
+   "lo": 181,
+   "hi": 210,
+   "showing": "Showing 181-210 of 516",
+   "n_parens": 56
+  },
+  {
+   "lo": 211,
+   "hi": 240,
+   "showing": "Showing 211-240 of 516",
+   "n_parens": 56
+  },
+  {
+   "lo": 241,
+   "hi": 270,
+   "showing": "Showing 241-270 of 516",
+   "n_parens": 56
+  },
+  {
+   "lo": 271,
+   "hi": 300,
+   "showing": "Showing 271-300 of 516",
+   "n_parens": 56
+  },
+  {
+   "lo": 301,
+   "hi": 330,
+   "showing": "Showing 301-330 of 516",
+   "n_parens": 56
+  },
+  {
+   "lo": 331,
+   "hi": 360,
+   "showing": "Showing 331-360 of 516",
+   "n_parens": 56
+  },
+  {
+   "lo": 361,
+   "hi": 390,
+   "showing": "Showing 361-390 of 516",
+   "n_parens": 56
+  },
+  {
+   "lo": 391,
+   "hi": 420,
+   "showing": "Showing 391-420 of 516",
+   "n_parens": 56
+  },
+  {
+   "lo": 421,
+   "hi": 450,
+   "showing": "Showing 421-450 of 516",
+   "n_parens": 56
+  },
+  {
+   "lo": 451,
+   "hi": 480,
+   "showing": "Showing 451-480 of 516",
+   "n_parens": 56
+  },
+  {
+   "lo": 481,
+   "hi": 510,
+   "showing": "Showing 481-510 of 516",
+   "n_parens": 56
+  },
+  {
+   "lo": 511,
+   "hi": 516,
+   "showing": "Showing 511-516 of 516",
+   "n_parens": 32
+  }
+ ],
+ "distinct_parentheticals_live": 86,
+ "products_total": 516,
+ "products_with_a_year_window": 512,
+ "hybrid_engine": "6.0L",
+ "hybrid_model_year": 2009,
+ "products_covering_2009_and_naming_6_0L": 28,
+ "of_those_naming_the_hybrid": 4,
+ "of_those_excluding_the_hybrid": 11,
+ "of_those_silent_on_the_hybrid": 13,
+ "naming": [
+  {
+   "brand": "Airaid",
+   "reviews": 138,
+   "rating": 4.6,
+   "parenthetical": "2009 6.0L Hybrid Silverado 1500 w/ Electric Cooling Fan",
+   "url": "https://www.americantrucks.com/airaid-jrtake-tube-kit-w-synthaflow-oiled-filter-200960l-hybrid-w-electric-cooling-fan-sil.html"
+  },
+  {
+   "brand": "Airaid",
+   "reviews": 138,
+   "rating": 4.6,
+   "parenthetical": "2009 6.0L Hybrid Silverado 1500 w/ Electric Cooling Fan",
+   "url": "https://www.americantrucks.com/airaid-jr-synthamax-2009-60hybrid.html"
+  },
+  {
+   "brand": "Corsa Performance",
+   "reviews": 232,
+   "rating": 4.6,
+   "parenthetical": "09-13 6.0L Hybrid Silverado 1500",
+   "url": "https://www.americantrucks.com/corsa-powercore-closed-box-cold-airtake-0913-60l-hybrid-silverado-1500.html"
+  },
+  {
+   "brand": "Flowmaster",
+   "reviews": 46,
+   "rating": 4.7,
+   "parenthetical": "2009 6.0L Hybrid Silverado 1500",
+   "url": "https://www.americantrucks.com/flowmaster-delta-force-cold-airtake-2009-60l-hybrid-silverado-1500.html"
+  }
+ ],
+ "excluding": [
+  {
+   "brand": "Airaid",
+   "reviews": 356,
+   "rating": 4.7,
+   "parenthetical": "07-09 6.0L Silverado 1500 w/ Electric Cooling Fan, Excluding Hybrid",
+   "url": "https://www.americantrucks.com/airaid-modulartake-tube-0709-60l-w-electric-cooling-fan-excluding-hybrid-sil.html"
+  },
+  {
+   "brand": "K&N",
+   "reviews": 513,
+   "rating": 4.7,
+   "parenthetical": "2009 6.0L Silverado 1500, Excluding Hybrid",
+   "url": "https://www.americantrucks.com/kn-blackhawk-cai-2009-60.html"
+  },
+  {
+   "brand": "K&N",
+   "reviews": 2158,
+   "rating": 4.7,
+   "parenthetical": "2009 6.0L Silverado 1500, Excluding Hybrid",
+   "url": "https://www.americantrucks.com/k-n-series-77-high-flow-performance-cold-airtake-200960l-excluding-hybrid-sil.html"
+  },
+  {
+   "brand": "Airaid",
+   "reviews": 138,
+   "rating": 4.6,
+   "parenthetical": "07-09 6.0L Silverado 1500 w/ Electric Cooling Fan, Excluding Hybrid",
+   "url": "https://www.americantrucks.com/airaid-jrtake-tube-kit-w-synthaflow-oiled-filter-0709-60l-w-electric-cooling-fan-excluding-hybrd-sil.html"
+  },
+  {
+   "brand": "Injen",
+   "reviews": 40,
+   "rating": 4.7,
+   "parenthetical": "09-13 6.0L Silverado 1500, Excluding Hybrid",
+   "url": "https://www.americantrucks.com/injen-evolution-cold-airtake-0913-60l-excluding-hybrid-sil.html"
+  },
+  {
+   "brand": "Airaid",
+   "reviews": 138,
+   "rating": 4.6,
+   "parenthetical": "07-09 6.0L Silverado 1500 w/ Electric Cooling Fan, Excluding Hybrid",
+   "url": "https://www.americantrucks.com/airaid-jr-synthamax-0709-60.html"
+  },
+  {
+   "brand": "Spectre",
+   "reviews": 1297,
+   "rating": 4.5,
+   "parenthetical": "2009 6.0L Silverado 1500, Excluding Hybrid",
+   "url": "https://www.americantrucks.com/spectre-cold-airtake-polished-200960l-excluding-hybrid-sil.html"
+  },
+  {
+   "brand": "CGS Motorsports",
+   "reviews": 3,
+   "rating": 4.3,
+   "parenthetical": "2009 6.0L Silverado 1500, Excluding Hybrid",
+   "url": "https://www.americantrucks.com/cgs-motorsports-cold-airtake-ceramic-silver-200960l-excluding-hybrid-sil.html"
+  },
+  {
+   "brand": "AFE",
+   "reviews": 456,
+   "rating": 4.8,
+   "parenthetical": "2009 6.0L Silverado 1500, Excluding Hybrid",
+   "url": "https://www.americantrucks.com/afe-momentum-gt-5r-cai-blk-60l-0913chevy.html"
+  },
+  {
+   "brand": "AFE",
+   "reviews": 456,
+   "rating": 4.8,
+   "parenthetical": "2009 6.0L Silverado 1500, Excluding Hybrid",
+   "url": "https://www.americantrucks.com/afe-momentum-gt-pro-drys-cai-blk-60l-0913chevy.html"
+  },
+  {
+   "brand": "Corsa Performance",
+   "reviews": 232,
+   "rating": 4.6,
+   "parenthetical": "2009 6.0L Silverado 1500, Excluding Hybrid",
+   "url": "https://www.americantrucks.com/corsa-powercore-closed-box-cold-airtake-2009-60l-silverado-1500-excluding-hybrid.html"
+  }
+ ],
+ "silent_parentheticals": {
+  "09-13 6.0L Silverado 1500": 11,
+  "2009 6.0L Silverado 1500": 1,
+  "09-10 6.0L Silverado 1500 w/ Electric Cooling Fan": 1
+ },
+ "products_covering_2009": 134,
+ "covering_2009_by_class": {
+  "silent": 119,
+  "excludes": 11,
+  "names": 4
+ },
+ "categories_advertising_hybrid_in_their_2007_2013_note": 17,
+ "the_shared_trim_list": "LS, WT, LT, LTZ, Hybrid, XFE",
+ "cooling_fan_counts": {
+  "electric": 41,
+  "mechanical": 3,
+  "unstated": 468
+ },
+ "electric_fan_products": 41,
+ "electric_fan_products_silent_on_hybrid": 36,
+ "notes": {
+  "why_2009_and_6_0L": "The Silverado Hybrid was built for model year 2009 only and used the 6.0L. Restricting to that intersection keeps every in-scope product a candidate for the hybrid, rather than counting all 134 products that merely cover 2009.",
+  "exclusion_is_explicit": "The exclusion is written in the same comma slot a second engine would occupy: '2009 6.0L Silverado 1500, Excluding Hybrid'. That is why a naive comma split of the parenthetical reads 'Excluding Hybrid' as a second engine.",
+  "fan_is_a_separate_axis": "The cooling-fan qualifier is not a proxy for the hybrid: 36 of the 41 electric-fan products say nothing about the hybrid at all."
+ }
+}
