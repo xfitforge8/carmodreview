@@ -1,0 +1,687 @@
+{
+ "captured": "2026-12-06",
+ "source": "americantrucks.com",
+ "fails": [],
+ "reads": {
+  "steel": {
+   "url": "https://www.americantrucks.com/silverado-exhaust-systems-2007.html/f/?ta$189=Steel",
+   "ready": "complete",
+   "showing": "Showing 1-7 of 7 Exhaust Systems",
+   "n": 7,
+   "pending_links": 0,
+   "cards": [
+    {
+     "i": 1,
+     "url": "https://www.americantrucks.com/flowmaster-silverado1500-american-thunder-exhaust-system-polished-tips-middle-side-exit-s114485-53.html",
+     "text": "Save Sale (296) Customer Photos (22) Flowmaster American Thunder Dual Exhaust System with Polished Tips; Middle Side Exit (99-06 5.3L Silverado 1500) Starting at $513.95 $571.95 Sound Level: Moderate Free Delivery Get it by Thu, Dec 10 Arrives by Christmas"
+    },
+    {
+     "i": 2,
+     "url": "https://www.americantrucks.com/flowmaster-silverado1500-american-thunder-exhaust-system-polished-tips-side-rear-exit-s114478-53.html",
+     "text": "Save Sale (296) Customer Photos (5) Flowmaster American Thunder Dual Exhaust System with Polished Tips; Side/Rear Exit (99-06 5.3L Silverado 1500) Starting at $763.95 $849.95 Sound Level: Moderate Free Delivery Get it by Thu, Dec 10 Arrives by Christmas"
+    },
+    {
+     "i": 3,
+     "url": "https://www.americantrucks.com/flowmaster-silverado1500-american-thunder-exhaust-system-polished-tips-middle-side-exit-s114485-48.html",
+     "text": "Save Sale (296) Customer Photos (7) Flowmaster American Thunder Dual Exhaust System with Polished Tips; Middle Side Exit (99-06 4.8L Silverado 1500) Starting at $513.95 $571.95 Sound Level: Moderate Free Delivery Get it by Thu, Dec 10 Arrives by Christmas"
+    },
+    {
+     "i": 4,
+     "url": "https://www.americantrucks.com/flowmaster-silverado1500-american-thunder-exhaust-system-polished-tips-side-rear-exit-s114478-48.html",
+     "text": "Save Sale (296) Customer Photos (6) Flowmaster American Thunder Dual Exhaust System with Polished Tips; Side/Rear Exit (99-06 4.8L Silverado 1500) Starting at $763.95 $849.95 Sound Level: Moderate Free Delivery Get it by Thu, Dec 10 Arrives by Christmas"
+    },
+    {
+     "i": 5,
+     "url": "https://www.americantrucks.com/dynomax-53silverado1500-ultra-flo-welded-single-exhaust-system-polished-tip-side-exit-39311.html",
+     "text": "Save (5) Dynomax Ultra Flo Welded Single Exhaust System with Polished Tip; Side Exit (99-06 5.3L Silverado 1500) $508.81 Sound Level: Moderate"
+    },
+    {
+     "i": 6,
+     "url": "https://www.americantrucks.com/dynomax-48silverado1500-ultra-flo-welded-single-exhaust-system-polished-tip-side-exit-39311.html",
+     "text": "Save (5) Dynomax Ultra Flo Welded Single Exhaust System with Polished Tip; Side Exit (99-06 4.8L Silverado 1500) $508.81 Sound Level: Moderate"
+    },
+    {
+     "i": 7,
+     "url": "https://www.americantrucks.com/dynomax-silverado1500-ultra-flo-welded-single-exhaust-system-polished-tip-side-exit-39311.html",
+     "text": "Save (5) Dynomax Ultra Flo Welded Single Exhaust System with Polished Tip; Side Exit (99-06 4.3L Silverado 1500) $508.81 Sound Level: Moderate"
+    }
+   ]
+  },
+  "stainless_p11": {
+   "url": "https://www.americantrucks.com/silverado-exhaust-systems-2007.html/f/?ta$189=Stainless%20Steel&page=11",
+   "ready": "complete",
+   "showing": "Showing 301-330 of 652 Exhaust Systems",
+   "n": 30,
+   "pending_links": 0,
+   "cards": [
+    {
+     "i": 1,
+     "url": "https://www.americantrucks.com/silverado1500-250-inch-stainless-dual-exhaust-system-hvs-welded-muffer-rear-exit-s200516-53.html",
+     "text": "Save 2.50-Inch Stainless Dual Exhaust System with HVS Welded Muffer; Rear Exit (07-08 5.3L Silverado 1500) Starting at $729.99 Sound Level: Moderate Free Delivery Mon, Dec 14 - Thu, Dec 17"
+    },
+    {
+     "i": 2,
+     "url": "https://www.americantrucks.com/corsa-3-sport-catback-exhaust-w-twin-polished-tips-single-side-exit-1013-62l-si.html",
+     "text": "Save (103) Corsa Performance Sport Single Exhaust System with Twin Polished Tips; Side Exit (10-13 6.2L Silverado 1500) $1728.99 Sound Level: Moderate"
+    },
+    {
+     "i": 3,
+     "url": "https://www.americantrucks.com/magnaflow-silverado1500-35-inch-mf-series-dual-exhaust-system-quad-tips-side-exit-19489.html",
+     "text": "Save (298) Magnaflow Street Series Dual Exhaust System with Quad Polished Tips; Rear Exit (19-26 6.2L Silverado 1500 w/ Factory Dual Exhaust) $2031.00 Sound Level: Aggressive Free Delivery Mon, Dec 14 - Tue, Dec 15 Arrives by Christmas"
+    },
+    {
+     "i": 4,
+     "url": "https://www.americantrucks.com/magnaflow-mfseries-catback-splitrear-0713-48l-chevy.html",
+     "text": "Save (298) Magnaflow Street Series Dual Exhaust System with Polished Tips; Rear Exit (07-13 4.8L Silverado 1500) Starting at $1090.00 Sound Level: Aggressive"
+    },
+    {
+     "i": 5,
+     "url": "https://www.americantrucks.com/corsa-3-sport-single-exhaust-system-w-twin-polished-tips-side-exit-9906-48l-silv-chevy.html",
+     "text": "Save (103) Corsa Performance Sport Single Exhaust System with Twin Polished Tips; Side Exit (99-06 4.8L Silverado 1500) Starting at $1458.99 Sound Level: Moderate"
+    },
+    {
+     "i": 6,
+     "url": "https://www.americantrucks.com/carven-exhaust-progressive-series-catback-exhaust-single-side-exit-1418-43l-silverad.html",
+     "text": "Save (33) Carven Exhaust Progressive Series Single Exhaust System with Black Tip; Side Exit (10-18 4.3L Silverado 1500) $729.99 Sound Level: Mild Free Delivery Get it by Thu, Dec 10 Arrives by Christmas"
+    },
+    {
+     "i": 7,
+     "url": "https://www.americantrucks.com/borla-silverado1500-s-type-dual-exhaust-system-carbon-fiber-tips-rear-exit-141000cfba.html",
+     "text": "Save (402) Borla S-Type Dual Exhaust System with Carbon Fiber Tips; Rear Exit (24-26 6.2L Silverado 1500 w/ Factory Dual Exhaust, Excluding ZR2) $2989.99 Sound Level: Moderate Free Delivery Thu, Dec 10 - Fri, Dec 11 Arrives by Christmas"
+    },
+    {
+     "i": 8,
+     "url": "https://www.americantrucks.com/dynomax-53silverado1500-ultra-flo-welded-dual-exhaust-system-polished-tips-rear-exit-39530.html",
+     "text": "Save (1) Dynomax Ultra Flo Welded Dual Exhaust System with Polished Tips; Rear Exit (14-18 5.3L Silverado 1500) $721.30 Sound Level: Moderate"
+    },
+    {
+     "i": 9,
+     "url": "https://www.americantrucks.com/flowmaster-american-thunder-catback-exhaust-split-side-rear-exit-0708-48l-silverado.html",
+     "text": "Save (296) Customer Photos (8) Flowmaster American Thunder Dual Exhaust System; Side/Rear Exit (07-08 4.8L Silverado 1500) $1249.95 Sound Level: Moderate Free Delivery Get it by Thu, Dec 10 Arrives by Christmas"
+    },
+    {
+     "i": 10,
+     "url": "https://www.americantrucks.com/magnaflow-mf-series-black-cat-back-exhaust-split-side-exit-1417-53l-sil.html",
+     "text": "Save (24) Magnaflow Street Series Black Dual Exhaust System; Side Exit (14-18 5.3L Silverado 1500) $1632.00 Sound Level: Aggressive Free Delivery Mon, Dec 14 - Tue, Dec 15 Arrives by Christmas"
+    },
+    {
+     "i": 11,
+     "url": "https://www.americantrucks.com/flowmaster-force-ii-catback-exhaust-single-side-exit-1117-62l-silverado-1500.html",
+     "text": "Save Sale (33) Flowmaster Force II Single Exhaust System; Side Exit (11-18 6.2L Silverado 1500) $1005.95 $1117.95 Sound Level: Mild Free Delivery Fri, Dec 11 - Sat, Dec 12 Arrives by Christmas"
+    },
+    {
+     "i": 12,
+     "url": "https://www.americantrucks.com/mpi-silverado1500-performance-plus-series-dual-exhaust-system-black-tips-rear-exit-g822-ubpsblk-ss.html",
+     "text": "Save (5) MPI Exhaust Technologies Stainless Steel Performance Series Clamp-On Dual Exhaust System with Black Tips; Rear Exit (14-18 5.3L Silverado 1500) $995.00 Sound Level: Moderate Free Delivery Fri, Dec 18 - Sat, Dec 26"
+    },
+    {
+     "i": 13,
+     "url": "https://www.americantrucks.com/flowmaster-silverado1500-flowfx-dual-exhaust-system-rear-exit-718207.html",
+     "text": "Save Sale (231) Flowmaster FlowFX Dual Exhaust System; Rear Exit (24-26 6.2L Silverado 1500 w/ Factory Dual Exhaust) $1303.95 $1449.95 Sound Level: Moderate Free Delivery Fri, Dec 11 - Sat, Dec 12 Arrives by Christmas"
+    },
+    {
+     "i": 14,
+     "url": "https://www.americantrucks.com/afe-silverado1500-gemini-xv-3-inch-dual-exhaust-system-polished-tips-side-exit-49-34132-p.html",
+     "text": "Save (2) AFE Gemini XV 3-Inch Dual Exhaust System with Polished Tips; Side Exit (14-18 5.3L Silverado 1500) $1684.00 Sound Level: Aggressive Free Delivery Thu, Dec 10 - Fri, Dec 11 Arrives by Christmas"
+    },
+    {
+     "i": 15,
+     "url": "https://www.americantrucks.com/stainless-works-silverado1500-redline-series-dual-exhaust-system-rear-exit-ct19cbubyr.html",
+     "text": "Save (10) Stainless Works Redline Series Dual Exhaust System; Factory Connect; Rear Exit (19-26 5.3L Silverado 1500 w/ Factory Dual Exhaust) $1990.25 Sound Level: Aggressive Free Delivery Mon, Dec 14 - Thu, Dec 17"
+    },
+    {
+     "i": 16,
+     "url": "https://www.americantrucks.com/ppe-silverado1500-single-exhaust-system-polished-tubes-polished-tip-side-exit-117053030.html",
+     "text": "Save (3) PPE Single Exhaust System with Polished Tubes and Polished Tip; Side Exit (20-22 3.0L Duramax Silverado 1500) $539.99 Sound Level: Moderate Free Delivery Sat, Dec 12 - Mon, Dec 14 Arrives by Christmas"
+    },
+    {
+     "i": 17,
+     "url": "https://www.americantrucks.com/magnaflow-silverado1500-3-inch-mf-series-dual-exhaust-system-side-exit-19473.html",
+     "text": "Save (298) Magnaflow Street Series Dual Exhaust System with Polished Tips; Side Exit (19-26 5.3L Silverado 1500 w/o Factory Dual Exhaust) $1369.00 Sound Level: Aggressive Free Delivery Fri, Dec 11 - Sat, Dec 12 Arrives by Christmas"
+    },
+    {
+     "i": 18,
+     "url": "https://www.americantrucks.com/borla-cat-back-exhaust-dual-rear-exit-09.html",
+     "text": "Save (402) Borla S-Type Dual Exhaust System with Polished Tips; Rear Exit (2009 6.0L Silverado 1500, Excluding Hybrid) $1433.99 Sound Level: Moderate Free Delivery Get it by Thu, Dec 10 Arrives by Christmas"
+    },
+    {
+     "i": 19,
+     "url": "https://www.americantrucks.com/mpi-silverado1500-performance-plus-series-dual-exhaust-system-rear-exit-g123-ibpsno-ss.html",
+     "text": "Save (5) MPI Exhaust Technologies Stainless Steel Performance Series Clamp-On Dual Exhaust System; Rear Exit (19-26 5.3L Silverado 1500 w/ Factory Dual Exhaust) $975.00 Sound Level: Moderate Free Delivery Fri, Dec 18 - Sat, Dec 26"
+    },
+    {
+     "i": 20,
+     "url": "https://www.americantrucks.com/chevy-afe-mach-force-xp-3in-cat-back-exhaust-polished-0913-43l.html",
+     "text": "Save (36) AFE MACH Force-XP 3-Inch Single Exhaust System with Polished Tip; Side Exit (09-13 4.3L Silverado 1500) $911.00 Sound Level: Moderate Free Delivery Sat, Dec 12 - Mon, Dec 14 Arrives by Christmas"
+    },
+    {
+     "i": 21,
+     "url": "https://www.americantrucks.com/mpi-silverado1500-performance-plus-series-dual-exhaust-system-black-tips-side-exit-g721-btpsblk-ss.html",
+     "text": "Save (5) MPI Exhaust Technologies Stainless Steel Performance Series Clamp-On Dual Exhaust System with Black Tips; Side Exit (07-13 5.3L Silverado 1500) $995.00 Sound Level: Moderate Free Delivery Fri, Dec 18 - Sat, Dec 26"
+    },
+    {
+     "i": 22,
+     "url": "https://www.americantrucks.com/ppe-silverado1500-dual-exhaust-system-polished-tubes-polished-tips-side-exit-117033030.html",
+     "text": "Save (15) PPE Dual Exhaust System with Polished Tubes and Polished Tips; Side Exit (09-13 5.3L Silverado 1500) $539.99 Sound Level: Moderate Free Delivery Sat, Dec 12 - Mon, Dec 14 Arrives by Christmas"
+    },
+    {
+     "i": 23,
+     "url": "https://www.americantrucks.com/magnaflow-silverado1500-overland-series-dual-exhaust-system-turn-down-19626.html",
+     "text": "Save Magnaflow Overland Series Dual Exhaust System; Turn Down (19-26 6.2L Silverado 1500) $1785.00 Sound Level: Moderate Free Delivery Get it by Tue, Dec 15 Arrives by Christmas"
+    },
+    {
+     "i": 24,
+     "url": "https://www.americantrucks.com/solo-performance-53silverado-mach-40-dual-exhaust-system-with-polished-tips-side-exit-994340.html",
+     "text": "Save (2) Customer Photos (2) Mach 40 Dual Exhaust System with Polished Tips; Side Exit (14-18 5.3L Silverado 1500) $894.99 Sound Level: Moderate Free Delivery Sat, Dec 12 - Mon, Dec 14 Arrives by Christmas"
+    },
+    {
+     "i": 25,
+     "url": "https://www.americantrucks.com/afe-silverado1500-apollo-gt-series-4-inch-single-exhaust-system-black-tip-side-exit-49-44116-b.html",
+     "text": "Save (1) AFE Apollo GT Series 4-Inch Single Exhaust System with Black Tip; Side Exit (14-18 6.2L Silverado 1500) $884.00 Sound Level: Moderate Free Delivery Sat, Dec 12 - Mon, Dec 14 Arrives by Christmas"
+    },
+    {
+     "i": 26,
+     "url": "https://www.americantrucks.com/afe-53silverado1500-vulcan-series-dual-exhaust-system-polished-tips-rear-exit-49-34104-p.html",
+     "text": "Save (1) AFE Vulcan Series 3 to 2.50-Inch Dual Exhaust System with Polished Tips; Rear Exit (19-26 5.3L Silverado 1500 w/o Factory Dual Exhaust) $1394.00 Sound Level: Moderate Free Delivery Sat, Dec 12 - Mon, Dec 14 Arrives by Christmas"
+    },
+    {
+     "i": 27,
+     "url": "https://www.americantrucks.com/mpi-silverado1500-performance-plus-series-dual-exhaust-system-black-tips-side-exit-g821-btpsblk-ss.html",
+     "text": "Save (5) MPI Exhaust Technologies Stainless Steel Performance Series Clamp-On Dual Exhaust System with Black Tips; Side Exit (14-18 5.3L Silverado 1500) $995.00 Sound Level: Moderate Free Delivery Fri, Dec 18 - Sat, Dec 26"
+    },
+    {
+     "i": 28,
+     "url": "https://www.americantrucks.com/magnaflow-silverado1500-3-inch-mf-series-black-dual-exhaust-system-side-exit-19474.html",
+     "text": "Save (24) Customer Photos (1) Magnaflow Street Series Black Dual Exhaust System; Side Exit (19-26 5.3L Silverado 1500 w/o Factory Dual Exhaust) $1606.00 Sound Level: Aggressive Free Delivery Mon, Dec 14 - Tue, Dec 15 Arrives by Christmas"
+    },
+    {
+     "i": 29,
+     "url": "https://www.americantrucks.com/magnaflow-silverado1500-3-inch-mf-series-black-single-exhaust-system-side-exit-19470.html",
+     "text": "Save (24) Customer Photos (4) Magnaflow Street Series Black Single Exhaust System; Side Exit (19-26 5.3L Silverado 1500 w/o Factory Dual Exhaust) $1433.00 Sound Level: Moderate Free Delivery Mon, Dec 14 - Tue, Dec 15 Arrives by Christmas"
+    },
+    {
+     "i": 30,
+     "url": "https://www.americantrucks.com/corsa-silverado1500-3-in-sport-dual-exhaust-system-rear-exit-21033.html",
+     "text": "Save (39) Corsa Performance Sport Dual Exhaust System; Rear Exit (19-26 6.2L Silverado 1500 w/ Factory Dual Exhaust) $1724.99 Sound Level: Moderate Free 3 Day Get it by Thu, Dec 10 Arrives by Christmas"
+    }
+   ]
+  },
+  "stainless_p12": {
+   "url": "https://www.americantrucks.com/silverado-exhaust-systems-2007.html/f/?ta$189=Stainless%20Steel&page=12",
+   "ready": "complete",
+   "showing": "Showing 331-360 of 652 Exhaust Systems",
+   "n": 30,
+   "pending_links": 0,
+   "cards": [
+    {
+     "i": 1,
+     "url": "https://www.americantrucks.com/american-racing-headers-silverado1500-3-inch-pure-thunder-dual-exhaust-system-cst-19300300ctbk.html",
+     "text": "Save American Racing Headers 3-Inch Pure Thunder Dual Exhaust System (19-26 6.2L Silverado 1500 w/ Factory Dual Exhaust) $1796.58 Sound Level: Aggressive Free Delivery"
+    },
+    {
+     "i": 2,
+     "url": "https://www.americantrucks.com/afe-silverado1500-gemini-xv-3-inch-dual-exhaust-system-polished-tips-rear-exit-49-34139-p.html",
+     "text": "Save (2) AFE Gemini XV 3-Inch Dual Exhaust System with Polished Tips; Rear Exit (19-26 5.3L Silverado 1500 w/ Factory Dual Exhaust) $1532.00 Sound Level: Aggressive Free Delivery Sat, Dec 12 - Mon, Dec 14 Arrives by Christmas"
+    },
+    {
+     "i": 3,
+     "url": "https://www.americantrucks.com/magnaflow-43lsilverado1500-3-inch-mf-series-black-dual-exhaust-system-rear-exit-19472.html",
+     "text": "Save (24) Magnaflow Street Series Black Dual Exhaust System; Rear Exit (19-26 4.3L Silverado 1500 w/o Factory Dual Exhaust) $1766.60 Sound Level: Aggressive Free Delivery Mon, Dec 14 - Tue, Dec 15 Arrives by Christmas"
+    },
+    {
+     "i": 4,
+     "url": "https://www.americantrucks.com/mbrp-25-xp-series-dual-exhaust-system-side-exit-0306-48l-silverado-1500-chevy.html",
+     "text": "Save Sale (161) Customer Photos (4) MBRP Armor Plus Tour Profile Dual Exhaust System with Polished Tips; Side Exit (03-06 4.8L Silverado 1500) $624.74 $734.99 Sound Level: Moderate Free 2 Day Get it by Wed, Dec 09 Arrives by Christmas"
+    },
+    {
+     "i": 5,
+     "url": "https://www.americantrucks.com/bold-performance-silverado1500-single-exhaust-system-black-polished-tip-side-exit-rbd-c1076c-02.html",
+     "text": "Save (3) Bold Performance Single Exhaust System with Black and Polished Tip; Side Exit (04-06 5.3L Silverado 1500) $474.05 Sound Level: Moderate Free Delivery Mon, Dec 14 - Thu, Dec 17"
+    },
+    {
+     "i": 6,
+     "url": "https://www.americantrucks.com/magnaflow-mf-series-black-cat-back-exhaust-single-side-exit-1417-53l-sil.html",
+     "text": "Save (24) Magnaflow Street Series Black Single Exhaust System; Side Exit (14-18 5.3L Silverado 1500) $1424.00 Sound Level: Moderate Free Delivery Mon, Dec 14 - Tue, Dec 15 Arrives by Christmas"
+    },
+    {
+     "i": 7,
+     "url": "https://www.americantrucks.com/cgs-motorsports-silverado1500-stainless-single-exhaust-system-70034.html",
+     "text": "Save (16) CGS Motorsports Stainless Single Exhaust System; Side Exit (07-08 6.0L Silverado 1500) $499.99 Sound Level: Aggressive Free Delivery Mon, Dec 14 - Thu, Dec 17"
+    },
+    {
+     "i": 8,
+     "url": "https://www.americantrucks.com/afe-48silverado1500-mach-force-xp-dual-exhaust-system-polished-tips-side-exit-49-44057-p.html",
+     "text": "Save AFE MACH Force-XP Dual Exhaust System with Polished Tips; Side Exit (09-18 4.3L Silverado 1500) $1394.00 Sound Level: Aggressive Free Delivery Sat, Dec 12 - Mon, Dec 14 Arrives by Christmas"
+    },
+    {
+     "i": 9,
+     "url": "https://www.americantrucks.com/53silverado1500-250-inch-stainless-dual-exhaust-system-hvs-welded-muffer-middle-side-exit-2408370.html",
+     "text": "Save 2.50-Inch Stainless Dual Exhaust System with HVS Welded Muffer; Middle Side Exit (99-06 5.3L Silverado 1500) $844.99 Sound Level: Moderate Free Delivery Mon, Dec 14 - Thu, Dec 17"
+    },
+    {
+     "i": 10,
+     "url": "https://www.americantrucks.com/borla-silverado1500-stinger-s-type-dual-exhaust-system-quad-chrome-tips-rear-exit-140785.html",
+     "text": "Save (5) Borla S-Type True Dual Exhaust System with Quad Chrome Tips; Rear Exit (19-23 6.2L Silverado 1500 w/ Factory Dual Exhaust, Excluding ZR2) $2097.99 Sound Level: Moderate Free Delivery Thu, Dec 10 - Fri, Dec 11 Arrives by Christmas"
+    },
+    {
+     "i": 11,
+     "url": "https://www.americantrucks.com/flowmaster-force-ii-catback-exhaust-single-side-exit-1417-43l-silverado-1500.html",
+     "text": "Save Sale (33) Customer Photos (10) Flowmaster Force II Single Exhaust System; Side Exit (14-18 4.3L Silverado 1500) $1123.95 $1249.95 Sound Level: Mild Free Delivery Thu, Dec 10 - Fri, Dec 11 Arrives by Christmas"
+    },
+    {
+     "i": 12,
+     "url": "https://www.americantrucks.com/mbrp-43l-silverado1500-3-in-pro-series-dual-exhaust-system-middle-side-exit-s5081304.html",
+     "text": "Save Sale (36) Customer Photos (4) MBRP Armor Pro Race Profile Dual Exhaust System with Polished Tips; Middle Side Exit (09-18 4.3L Silverado 1500) $773.49 $909.99 Sound Level: Moderate Free Delivery Mon, Dec 14 - Tue, Dec 15 Arrives by Christmas"
+    },
+    {
+     "i": 13,
+     "url": "https://www.americantrucks.com/afe-43silverado1500-gemini-xv-3-inch-dual-exhaust-system-polished-tips-side-exit-49-34133-p.html",
+     "text": "Save (2) AFE Gemini XV 3-Inch Dual Exhaust System with Polished Tips; Side Exit (09-18 4.3L Silverado 1500) $1684.00 Sound Level: Aggressive Free Delivery Sat, Dec 12 - Mon, Dec 14 Arrives by Christmas"
+    },
+    {
+     "i": 14,
+     "url": "https://www.americantrucks.com/afe-43silverado1500-apollo-gt-series-3-inch-single-exhaust-system-polished-tip-side-exit-49-44136-p.html",
+     "text": "Save (1) AFE Apollo GT Series 3-Inch Single Exhaust System with Polished Tip; Side Exit (09-18 4.3L Silverado 1500) $858.00 Sound Level: Aggressive Free Delivery Sat, Dec 12 - Mon, Dec 14 Arrives by Christmas"
+    },
+    {
+     "i": 15,
+     "url": "https://www.americantrucks.com/afe-silverado1500-apollo-gt-series-single-exhaust-system-polished-tip-side-exit-49-44108-p.html",
+     "text": "Save (4) AFE Apollo GT Series Single Exhaust System with Polished Tip; Side Exit (19-26 2.7L Silverado 1500) $884.00 Sound Level: Moderate Free Delivery Sat, Dec 12 - Mon, Dec 14 Arrives by Christmas"
+    },
+    {
+     "i": 16,
+     "url": "https://www.americantrucks.com/stainless-works-53silverado1500-legend-dual-exhaust-system-side-exit-performance-connect-ct19cbl.html",
+     "text": "Save (1) Stainless Works Legend Series Dual Exhaust System; Performance Connect; Same Side Exit (19-26 5.3L Silverado 1500) $1895.25 Sound Level: Moderate Free Delivery Mon, Dec 14 - Thu, Dec 17"
+    },
+    {
+     "i": 17,
+     "url": "https://www.americantrucks.com/mpi-silverado1500-performance-plus-series-dual-exhaust-system-black-tips-side-exit-g921-btpsblk-ss.html",
+     "text": "Save (5) MPI Exhaust Technologies Stainless Steel Performance Series Clamp-On Dual Exhaust System with Black Tips; Side Exit (19-26 5.3L Silverado 1500 w/o Factory Dual Exhaust) $995.00 Sound Level: Moderate Free Delivery Fri, Dec 18 - Sat, Dec 26"
+    },
+    {
+     "i": 18,
+     "url": "https://www.americantrucks.com/flowmaster-43silverado1500-signature-series-single-exhaust-system-black-chrome-tip-737857.html",
+     "text": "Save Sale (6) Customer Photos (3) Flowmaster Signature Series Single Exhaust System with Black Chrome Tip; Side Exit (14-18 4.3L Silverado 1500) $934.95 $1099.95 Sound Level: Moderate Free Delivery Fri, Dec 11 - Sat, Dec 12 Arrives by Christmas"
+    },
+    {
+     "i": 19,
+     "url": "https://www.americantrucks.com/silverado1500-stainless-deep-tone-dual-exhaust-system-stainless-angle-tips-rear-exit-s200507-53.html",
+     "text": "Save Stainless Deep-Tone Dual Exhaust System with Stainless Angle Tips; Rear Exit (99-06 5.3L Silverado 1500) $999.99 Sound Level: Moderate Free Delivery Mon, Dec 14 - Thu, Dec 17"
+    },
+    {
+     "i": 20,
+     "url": "https://www.americantrucks.com/borla-silverado1500-atak-dual-exhaust-system-carbon-fiber-tips-rear-exit-140997cfba.html",
+     "text": "Save (500+) Borla ATAK Dual Exhaust System with Carbon Fiber Tips; Rear Exit (24-26 6.2L Silverado 1500 w/ Factory Dual Exhaust, Excluding ZR2) $2699.99 Sound Level: Aggressive Free Delivery Thu, Dec 10 - Fri, Dec 11 Arrives by Christmas"
+    },
+    {
+     "i": 21,
+     "url": "https://www.americantrucks.com/53silverado1500-350-inch-stainless-single-exhaust-system-hvs-welded-muffer-side-exit-3405815.html",
+     "text": "Save 3.50-Inch Stainless Single Exhaust System with HVS Welded Muffer; Side Exit (09-18 5.3L Silverado 1500) $1254.99 Sound Level: Moderate Free Delivery Mon, Dec 14 - Thu, Dec 17"
+    },
+    {
+     "i": 22,
+     "url": "https://www.americantrucks.com/borla-43lsilverado1500-stinger-s-type-single-exhaust-system-chrome-tip-side-exit-s113519.html",
+     "text": "Save (131) Borla S-Type Single Exhaust System with Chrome Tip; Side Exit (19-26 4.3L Silverado 1500) $1097.99 Sound Level: Moderate Free Delivery Get it by Thu, Dec 10 Arrives by Christmas"
+    },
+    {
+     "i": 23,
+     "url": "https://www.americantrucks.com/borla-touring-catback-splitsideexit-48l-chevy.html",
+     "text": "Save (111) Borla Touring Dual Exhaust System with Polished Tips; Side Exit (07-13 4.8L Silverado 1500) $1399.99 Sound Level: Mild"
+    },
+    {
+     "i": 24,
+     "url": "https://www.americantrucks.com/magnaflow-mfseries-catback-splitrear-0709-60l-chevy.html",
+     "text": "Save (298) Magnaflow Street Series Dual Exhaust System with Polished Tips; Rear Exit (07-09 6.0L Silverado 1500, Excluding Hybrid) $1090.00 Sound Level: Aggressive"
+    },
+    {
+     "i": 25,
+     "url": "https://www.americantrucks.com/magnaflow-mf-series-black-cat-back-exhaust-split-rear-exit-1013-53l-sil.html",
+     "text": "Save (24) Magnaflow Street Series Black Dual Exhaust System; Rear Exit (10-13 5.3L Silverado 1500) $1519.00 Sound Level: Aggressive Free Delivery Mon, Dec 14 - Tue, Dec 15 Arrives by Christmas"
+    },
+    {
+     "i": 26,
+     "url": "https://www.americantrucks.com/jba-43silverado1500-single-exhaust-system-chrome-tip-side-exit-40-3051.html",
+     "text": "Save (11) Customer Photos (1) JBA Single Exhaust System with Chrome Tip; Side Exit (14-18 4.3L Silverado 1500) $532.04 Sound Level: Aggressive Free Delivery Fri, Dec 11 - Sat, Dec 12 Arrives by Christmas"
+    },
+    {
+     "i": 27,
+     "url": "https://www.americantrucks.com/afe-silverado1500-vulcan-series-4-to-3-inch-dual-exhaust-system-polished-tips-rear-exit-49-34102-p.html",
+     "text": "Save (1) AFE Vulcan Series 4 to 3-Inch Dual Exhaust System with Polished Tips; Rear Exit (19-26 6.2L Silverado 1500 w/ Factory Dual Exhaust) $1684.00 Sound Level: Moderate Free Delivery Sat, Dec 12 - Mon, Dec 14 Arrives by Christmas"
+    },
+    {
+     "i": 28,
+     "url": "https://www.americantrucks.com/jba-silverado1500-single-exhaust-system-chrome-tips-side-exit-30-3054.html",
+     "text": "Save (11) JBA Single Exhaust System with Chrome Tips; Side Exit (04-18 5.3L Silverado 1500) $973.47 Sound Level: Moderate Free Delivery Fri, Dec 11 - Sat, Dec 12 Arrives by Christmas"
+    },
+    {
+     "i": 29,
+     "url": "https://www.americantrucks.com/borla-silverado1500-atak-dual-exhaust-system-chrome-tips-rear-exit-140998.html",
+     "text": "Save (500+) Borla ATAK Dual Exhaust System with Chrome Tips; Rear Exit (24-26 6.2L Silverado 1500 w/ Factory Dual Exhaust, Excluding ZR2) $1829.99 Sound Level: Aggressive Free Delivery Thu, Dec 10 - Fri, Dec 11 Arrives by Christmas"
+    },
+    {
+     "i": 30,
+     "url": "https://www.americantrucks.com/dynomax-silverado1500-ultra-flo-welded-dual-exhaust-system-polished-tips-rear-exit-39530.html",
+     "text": "Save (1) Dynomax Ultra Flo Welded Dual Exhaust System with Polished Tips; Rear Exit (14-18 4.3L Silverado 1500) $721.30 Sound Level: Moderate"
+    }
+   ]
+  },
+  "stainless_p13": {
+   "url": "https://www.americantrucks.com/silverado-exhaust-systems-2007.html/f/?ta$189=Stainless%20Steel&page=13",
+   "ready": "complete",
+   "showing": "Showing 361-390 of 652 Exhaust Systems",
+   "n": 30,
+   "pending_links": 0,
+   "cards": [
+    {
+     "i": 1,
+     "url": "https://www.americantrucks.com/afe-53silverado1500-vulcan-series-3-in-single-exhaust-system-black-tips-side-exit-49-34106-b.html",
+     "text": "Save (4) AFE Vulcan Series 3-Inch Single Exhaust System with Black Tips; Side Exit (19-26 5.3L Silverado 1500) $1268.00 Sound Level: Moderate Free Delivery Sat, Dec 12 - Mon, Dec 14 Arrives by Christmas"
+    },
+    {
+     "i": 2,
+     "url": "https://www.americantrucks.com/mpi-48silverado1500-performance-plus-series-dual-exhaust-system-black-tips-g022-ubpsblk-ss.html",
+     "text": "Save (5) MPI Exhaust Technologies Stainless Steel Performance Series Clamp-On Dual Exhaust System with Black Tips; Rear Exit (99-06 4.8L Silverado 1500) $995.00 Sound Level: Moderate Free Delivery Fri, Dec 18 - Sat, Dec 26"
+    },
+    {
+     "i": 3,
+     "url": "https://www.americantrucks.com/cgs-motorsports-silverado1500-stainless-single-exhaust-system-black-tip-side-exit-80078.html",
+     "text": "Save (16) CGS Motorsports Stainless Single Exhaust System with Black Tip; Side Exit (14-18 5.3L Silverado 1500) $679.99 Sound Level: Moderate Free Delivery Mon, Dec 14 - Thu, Dec 17"
+    },
+    {
+     "i": 4,
+     "url": "https://www.americantrucks.com/borla-43lsilverado1500-touring-single-exhaust-system-chrome-tip-side-exit-140793.html",
+     "text": "Save (7) Borla Touring Single Exhaust System with Chrome Tip; Side Exit (19-26 4.3L Silverado 1500) $1149.99 Sound Level: Mild Free Delivery Thu, Dec 10 - Fri, Dec 11 Arrives by Christmas"
+    },
+    {
+     "i": 5,
+     "url": "https://www.americantrucks.com/silverado1500-stainless-deep-tone-dual-exhaust-system-stainless-angle-tips-rear-exit-s200507-48.html",
+     "text": "Save Stainless Deep-Tone Dual Exhaust System with Stainless Angle Tips; Rear Exit (99-06 4.8L Silverado 1500) $999.99 Sound Level: Moderate Free Delivery Mon, Dec 14 - Thu, Dec 17"
+    },
+    {
+     "i": 6,
+     "url": "https://www.americantrucks.com/silverado1500-350-inch-stainless-single-exhaust-system-hvs-welded-muffer-side-exit-3405830.html",
+     "text": "Save 3.50-Inch Stainless Single Exhaust System with HVS Welded Muffler; Side Exit (19-26 2.7L Silverado 1500) $1254.99 Sound Level: Moderate Free Delivery Mon, Dec 14 - Thu, Dec 17"
+    },
+    {
+     "i": 7,
+     "url": "https://www.americantrucks.com/cgs-motorsports-60silverado1500-stainless-single-exhaust-system-black-tip-side-exit-80062.html",
+     "text": "Save (16) CGS Motorsports Stainless Single Exhaust System with Black Tip; Side Exit (09-13 6.0L Silverado 1500) $599.99 Sound Level: Moderate Free Delivery Mon, Dec 14 - Thu, Dec 17"
+    },
+    {
+     "i": 8,
+     "url": "https://www.americantrucks.com/dynomax-53silverado1500-ultra-flo-welded-dual-exhaust-system-polished-tips-rear-exit-39468.html",
+     "text": "Save (1) Dynomax Ultra Flo Welded Dual Exhaust System with Polished Tips; Rear Exit (07-08 5.3L Silverado 1500) $569.66 Sound Level: Moderate"
+    },
+    {
+     "i": 9,
+     "url": "https://www.americantrucks.com/cgs-stainless-catback-singlesideexit-48l-0708chevy.html",
+     "text": "Save (16) CGS Motorsports Stainless Single Exhaust System; Side Exit (07-08 4.8L Silverado 1500) $499.99 Sound Level: Moderate Free Delivery Mon, Dec 14 - Thu, Dec 17"
+    },
+    {
+     "i": 10,
+     "url": "https://www.americantrucks.com/mbrp-xp-series-25-cat-back-exhaust-split-side-exit-0713-48l.html",
+     "text": "Save Sale (32) MBRP Armor Plus Dual Exhaust System with Polished Tips; Side Exit (07-13 4.8L Silverado 1500) $641.74 $754.99 Sound Level: Moderate"
+    },
+    {
+     "i": 11,
+     "url": "https://www.americantrucks.com/afe-57l-silverado1500-rebel-series-dual-exhaust-system-black-tips-middle-side-exit-49-44098-b.html",
+     "text": "Save (8) AFE Rebel Series 3 to 2.50-Inch Dual Exhaust System with Black Tips; Middle Side Exit (14-18 5.3L Silverado 1500) $1153.00 Sound Level: Moderate Free Delivery Sat, Dec 12 - Mon, Dec 14 Arrives by Christmas"
+    },
+    {
+     "i": 12,
+     "url": "https://www.americantrucks.com/afe-53silverado1500-rebel-series-3-to-250-inch-dual-exhaust-system-polished-tips-49-44070-p.html",
+     "text": "Save AFE Rebel Series 3 to 2.50-Inch Dual Exhaust System with Polished Tips; Middle Side Exit (09-15 5.3L Silverado 1500) $1049.00 Sound Level: Moderate Free Delivery Sat, Dec 12 - Mon, Dec 14 Arrives by Christmas"
+    },
+    {
+     "i": 13,
+     "url": "https://www.americantrucks.com/silverado1500-dual-exhaust-system-polished-tips-side-rear-exit-lex4219.html",
+     "text": "Save (9) Dual Exhaust System with Polished Tips; Side/Rear Exit (19-26 4.3L Silverado 1500) $519.99 Sound Level: Moderate Free Delivery Thu, Dec 10 - Sat, Dec 12 Arrives by Christmas"
+    },
+    {
+     "i": 14,
+     "url": "https://www.americantrucks.com/48silverado1500-250-inch-stainless-dual-exhaust-system-hvs-welded-muffer-middle-side-exit-2408370.html",
+     "text": "Save 2.50-Inch Stainless Dual Exhaust System with HVS Welded Muffer; Middle Side Exit (99-06 4.8L Silverado 1500) $844.99 Sound Level: Moderate Free Delivery Mon, Dec 14 - Thu, Dec 17"
+    },
+    {
+     "i": 15,
+     "url": "https://www.americantrucks.com/borla-touring-catback-splitsideexit-6l-0709-chevy.html",
+     "text": "Save (111) Borla Touring Dual Exhaust System with Polished Tips; Side Exit (07-09 6.0L Silverado 1500, Excluding Hybrid) $1399.99 Sound Level: Mild"
+    },
+    {
+     "i": 16,
+     "url": "https://www.americantrucks.com/carven-exhaust-progressive-series-single-exhaust-system-w-dual-polished-tips-side-exit-1.html",
+     "text": "Save (33) Carven Exhaust Progressive Series Single Exhaust System with Dual Polished Tips; Side Exit (10-18 4.3L Silverado 1500) $824.99 Sound Level: Mild Free Delivery Get it by Thu, Dec 10 Arrives by Christmas"
+    },
+    {
+     "i": 17,
+     "url": "https://www.americantrucks.com/mbrp-xp-3in-catback-single-exit-48l-0913-chevy.html",
+     "text": "Save Sale (161) Customer Photos (7) MBRP Armor Plus Tour Profile Single Exhaust System with Polished Tip; Side Exit (09-13 4.8L Silverado 1500) $573.74 $674.99 Sound Level: Moderate Free Delivery Get it by Fri, Dec 11 Arrives by Christmas"
+    },
+    {
+     "i": 18,
+     "url": "https://www.americantrucks.com/afe-43silverado1500-gemini-xv-3-inch-dual-exhaust-system-black-tips-side-exit-49-34132-b.html",
+     "text": "Save (2) AFE Gemini XV 3-Inch Dual Exhaust System with Black Tips; Side Exit (14-18 4.3L Silverado 1500) $1852.00 Sound Level: Aggressive Free Delivery Thu, Dec 10 - Fri, Dec 11 Arrives by Christmas"
+    },
+    {
+     "i": 19,
+     "url": "https://www.americantrucks.com/afe-silverado1500-apollo-gt-series-3-inch-dual-exhaust-system-polished-tips-side-exit-49-44134-p.html",
+     "text": "Save (1) AFE Apollo GT Series 3-Inch Dual Exhaust System with Polished Tips; Side Exit (09-18 5.3L Silverado 1500) $1049.00 Sound Level: Aggressive Free Delivery Thu, Dec 10 - Fri, Dec 11 Arrives by Christmas"
+    },
+    {
+     "i": 20,
+     "url": "https://www.americantrucks.com/afe-43silverado1500-apollo-gt-series-3-inch-dual-exhaust-system-black-tips-side-exit-49-44134-b.html",
+     "text": "Save (1) AFE Apollo GT Series 3-Inch Dual Exhaust System with Black Tips; Side Exit (09-18 4.3L Silverado 1500) $1153.00 Sound Level: Aggressive Free Delivery Thu, Dec 10 - Fri, Dec 11 Arrives by Christmas"
+    },
+    {
+     "i": 21,
+     "url": "https://www.americantrucks.com/afe-silverado1500-gemini-xv-3-inch-dual-exhaust-system-rear-exit-49-34138.html",
+     "text": "Save (2) AFE Gemini XV 3-Inch Dual Exhaust System; Rear Exit (19-26 5.3L Silverado 1500 w/ Factory Dual Exhaust) $1532.00 Sound Level: Aggressive Free Delivery Sat, Dec 12 - Mon, Dec 14 Arrives by Christmas"
+    },
+    {
+     "i": 22,
+     "url": "https://www.americantrucks.com/ppe-silverado1500-single-exhaust-system-polished-tubes-black-ceramic-tip-side-exit-117053020.html",
+     "text": "Save (3) PPE Single Exhaust System with Polished Tubes and Black Ceramic Tip; Side Exit (20-22 3.0L Duramax Silverado 1500) $539.99 Sound Level: Moderate Free Delivery Sat, Dec 12 - Mon, Dec 14 Arrives by Christmas"
+    },
+    {
+     "i": 23,
+     "url": "https://www.americantrucks.com/magnaflow-43lsilverado1500-3-inch-mf-series-dual-exhaust-system-rear-exit-19471.html",
+     "text": "Save (298) Magnaflow Street Series Dual Exhaust System with Polished Tips; Rear Exit (19-26 4.3L Silverado 1500 w/o Factory Dual Exhaust) $1540.00 Sound Level: Aggressive Free Delivery Mon, Dec 14 - Tue, Dec 15 Arrives by Christmas"
+    },
+    {
+     "i": 24,
+     "url": "https://www.americantrucks.com/borla-43lsilverado1500-touring-single-exhaust-system-black-chrome-tip-side-exit-140793bc.html",
+     "text": "Save (7) Customer Photos (2) Borla Touring Single Exhaust System with Black Chrome Tip; Side Exit (19-26 4.3L Silverado 1500) $1199.99 Sound Level: Mild Free Delivery Thu, Dec 10 - Fri, Dec 11 Arrives by Christmas"
+    },
+    {
+     "i": 25,
+     "url": "https://www.americantrucks.com/cgs-motorsports-48silverado1500-stainless-single-exhaust-system-black-tip-side-exit-80010.html",
+     "text": "Save (16) CGS Motorsports Stainless Single Exhaust System with Black Tip; Side Exit (02-06 4.8L Silverado 1500) $569.99 Sound Level: Aggressive Free Delivery Mon, Dec 14 - Thu, Dec 17"
+    },
+    {
+     "i": 26,
+     "url": "https://www.americantrucks.com/bold-performance-48silverado1500-single-exhaust-system-black-polished-tip-side-exit-rbd-c1076c-02.html",
+     "text": "Save (3) Bold Performance Single Exhaust System with Black and Polished Tip; Side Exit (04-06 4.8L Silverado 1500) $474.05 Sound Level: Moderate Free Delivery Mon, Dec 14 - Thu, Dec 17"
+    },
+    {
+     "i": 27,
+     "url": "https://www.americantrucks.com/flowmaster-silverado1500-american-thunder-dual-exhaust-system-polished-tips-side-rear-exit-817435.html",
+     "text": "Save Sale (1) Flowmaster American Thunder Stainless Steel Dual Exhaust System with Polished Tips; Side/Rear Exit (99-06 4.8L/5.3L Silverado 1500 Regular Cab w/ 6.50-Foot Standard Box) $1123.95 $1249.95 Sound Level: Moderate Free Delivery Fri, Dec 11 - Sat, Dec 12 Arrives by Christmas"
+    },
+    {
+     "i": 28,
+     "url": "https://www.americantrucks.com/afe-silverado1500-apollo-gt-series-3-inch-single-exhaust-system-polished-tip-side-exit-49-44136-p.html",
+     "text": "Save (1) AFE Apollo GT Series 3-Inch Single Exhaust System with Polished Tip; Side Exit (09-18 5.3L Silverado 1500) $858.00 Sound Level: Aggressive Free Delivery Sat, Dec 12 - Mon, Dec 14 Arrives by Christmas"
+    },
+    {
+     "i": 29,
+     "url": "https://www.americantrucks.com/afe-48silverado1500-apollo-gt-series-3-inch-dual-exhaust-system-black-tips-side-exit-49-44134-b.html",
+     "text": "Save (1) AFE Apollo GT Series 3-Inch Dual Exhaust System with Black Tips; Side Exit (09-18 4.8L Silverado 1500) $1153.00 Sound Level: Aggressive Free Delivery Thu, Dec 10 - Fri, Dec 11 Arrives by Christmas"
+    },
+    {
+     "i": 30,
+     "url": "https://www.americantrucks.com/afe-silverado1500-gemini-xv-3-inch-dual-exhaust-system-rear-exit-49-34140.html",
+     "text": "Save (2) AFE Gemini XV 3-Inch Dual Exhaust System; Rear Exit (19-26 6.2L Silverado 1500 w/ Factory Dual Exhaust) $1942.00 Sound Level: Aggressive Free Delivery Sat, Dec 12 - Mon, Dec 14 Arrives by Christmas"
+    }
+   ]
+  },
+  "stainless_p14": {
+   "url": "https://www.americantrucks.com/silverado-exhaust-systems-2007.html/f/?ta$189=Stainless%20Steel&page=14",
+   "ready": "complete",
+   "showing": "Showing 391-420 of 652 Exhaust Systems",
+   "n": 30,
+   "pending_links": 0,
+   "cards": [
+    {
+     "i": 1,
+     "url": "https://www.americantrucks.com/jba-48silverado1500-single-exhaust-system-chrome-tips-side-exit-30-3054.html",
+     "text": "Save (11) JBA Single Exhaust System with Chrome Tips; Side Exit (04-13 4.8L Silverado 1500) $973.47 Sound Level: Moderate Free Delivery Fri, Dec 11 - Sat, Dec 12 Arrives by Christmas"
+    },
+    {
+     "i": 2,
+     "url": "https://www.americantrucks.com/magnaflow-mf-series-single-exhaust-system-side-exit-9906-48l-silverado-1500-chevy.html",
+     "text": "Save (175) Magnaflow Street Series Single Exhaust System with Polished Tip; Side Exit (99-06 4.8L Silverado 1500) Starting at $946.00 Sound Level: Moderate"
+    },
+    {
+     "i": 3,
+     "url": "https://www.americantrucks.com/magnaflow-mf-series-single-exhaust-system-side-exit-9906-53l-silverado-1500-chevy.html",
+     "text": "Save (175) Magnaflow Street Series Single Exhaust System with Polished Tip; Side Exit (99-06 5.3L Silverado 1500) Starting at $946.00 Sound Level: Moderate"
+    },
+    {
+     "i": 4,
+     "url": "https://www.americantrucks.com/borla-touring-catback-sse-48l-chevy.html",
+     "text": "Save (7) Borla Touring Single Exhaust System with Polished Tip; Side Exit (07-13 4.8L Silverado 1500) $999.99 Sound Level: Mild"
+    },
+    {
+     "i": 5,
+     "url": "https://www.americantrucks.com/dynomax-silverado1500-ultra-flo-welded-single-exhaust-system-polished-tip-side-exit-s116299-48.html",
+     "text": "Save (5) Dynomax Ultra Flo Welded Single Exhaust System with Polished Tip; Side Exit (07-08 4.8L Silverado 1500) $436.19 Sound Level: Moderate"
+    },
+    {
+     "i": 6,
+     "url": "https://www.americantrucks.com/dynomax-silverado1500-ultra-flo-welded-single-exhaust-system-polished-tip-side-exit-s116302-48.html",
+     "text": "Save (5) Dynomax Ultra Flo Welded Single Exhaust System with Polished Tip; Side Exit (09-13 4.8L Silverado 1500) Starting at $482.05 Sound Level: Moderate"
+    },
+    {
+     "i": 7,
+     "url": "https://www.americantrucks.com/corsa-3-sport-catback-exhaust-w-twin-polished-tips-single-side-exit-0709-60l-si.html",
+     "text": "Save (103) Corsa Performance Sport Single Exhaust System with Twin Polished Tips; Side Exit (07-09 6.0L Silverado 1500, Excluding Hybrid) Starting at $1689.99 Sound Level: Moderate"
+    },
+    {
+     "i": 8,
+     "url": "https://www.americantrucks.com/mbrp-xp-3in-catback-split-side-43l-1417-chevy.html",
+     "text": "Save Sale (134) Customer Photos (34) MBRP Armor Plus Street Profile Dual Exhaust System with Polished Tips; Side Exit (14-18 4.3L Silverado 1500) $718.24 $844.99 Sound Level: Moderate Free Delivery Mon, Dec 14 - Tue, Dec 15 Arrives by Christmas"
+    },
+    {
+     "i": 9,
+     "url": "https://www.americantrucks.com/mbrp-43l-silverado1500-3-in-xp-series-dual-exhaust-system-middle-side-exit-s5081409.html",
+     "text": "Save Sale (190) Customer Photos (31) MBRP Armor Plus Race Profile Dual Exhaust System with Polished Tips; Middle Side Exit (09-18 4.3L Silverado 1500) $620.49 $729.99 Sound Level: Moderate Free Delivery Mon, Dec 14 - Tue, Dec 15 Arrives by Christmas"
+    },
+    {
+     "i": 10,
+     "url": "https://www.americantrucks.com/borla-silverado1500-touring-dual-exhaust-system-turn-down-141002.html",
+     "text": "Save (111) Borla Touring Dual Exhaust System; Turn Down (24-26 Silverado 1500 ZR2) $1559.99 Sound Level: Mild Free Delivery Thu, Dec 10 - Fri, Dec 11 Arrives by Christmas"
+    },
+    {
+     "i": 11,
+     "url": "https://www.americantrucks.com/borla-silverado1500-s-type-dual-exhaust-system-black-chrome-tips-rear-exit-140994bc.html",
+     "text": "Save (402) Borla S-Type Dual Exhaust System with Black Chrome Tips; Rear Exit (24-26 6.2L Silverado 1500 w/ Factory Dual Exhaust, Excluding ZR2) $1999.99 Sound Level: Moderate Free Delivery Thu, Dec 10 - Fri, Dec 11 Arrives by Christmas"
+    },
+    {
+     "i": 12,
+     "url": "https://www.americantrucks.com/dynomax-silverado1500-ultra-flo-welded-dual-exhaust-system-polished-tips-rear-exit-39499.html",
+     "text": "Save (1) Dynomax Ultra Flo Welded Dual Exhaust System with Polished Tips; Rear Exit (09-13 4.8L Silverado 1500) $682.21 Sound Level: Moderate"
+    },
+    {
+     "i": 13,
+     "url": "https://www.americantrucks.com/afe-silverado1500-vulcan-series-dual-exhaust-system-polished-tips-rear-exit-49-34104-p.html",
+     "text": "Save (1) AFE Vulcan Series 3 to 2.50-Inch Dual Exhaust System with Polished Tips; Rear Exit (19-26 4.3L Silverado 1500 w/o Factory Dual Exhaust) $1394.00 Sound Level: Moderate Free Delivery Sat, Dec 12 - Mon, Dec 14 Arrives by Christmas"
+    },
+    {
+     "i": 14,
+     "url": "https://www.americantrucks.com/afe-48silverado1500-apollo-gt-series-3-inch-single-exhaust-system-black-tip-side-exit-49-44136-b.html",
+     "text": "Save (1) AFE Apollo GT Series 3-Inch Single Exhaust System with Black Tip; Side Exit (09-18 4.8L Silverado 1500) $953.00 Sound Level: Aggressive Free Delivery Thu, Dec 10 - Fri, Dec 11 Arrives by Christmas"
+    },
+    {
+     "i": 15,
+     "url": "https://www.americantrucks.com/afe-silverado1500-rebel-series-3-to-250-inch-dual-exhaust-system-polished-tips-49-44070-p.html",
+     "text": "Save AFE Rebel Series 3 to 2.50-Inch Dual Exhaust System with Polished Tips; Middle Side Exit (09-18 4.3L Silverado 1500) $1049.00 Sound Level: Moderate Free Delivery Sat, Dec 12 - Mon, Dec 14 Arrives by Christmas"
+    },
+    {
+     "i": 16,
+     "url": "https://www.americantrucks.com/jba-silverado1500-single-exhaust-system-chrome-tips-side-exit-30-3055.html",
+     "text": "Save (11) JBA Single Exhaust System with Chrome Tips; Side Exit (19-26 5.3L Silverado 1500 w/o Factory Dual Exhaust) $874.11 Sound Level: Moderate Free Delivery Fri, Dec 11 - Sat, Dec 12 Arrives by Christmas"
+    },
+    {
+     "i": 17,
+     "url": "https://www.americantrucks.com/mrt-silverado1500-deep-mellow-single-exhaust-system-polished-tip-side-exit-92t110.html",
+     "text": "Save MRT Deep and Mellow Single Exhaust System with Polished Tip; Side Exit (07-18 5.3L Silverado 1500) $1319.99 Sound Level: Moderate Free Delivery Mon, Dec 14 - Wed, Dec 30"
+    },
+    {
+     "i": 18,
+     "url": "https://www.americantrucks.com/mpi-silverado1500-performance-plus-series-dual-exhaust-system-black-tips-g1052-ubpsblk-ss.html",
+     "text": "Save (5) MPI Exhaust Technologies Stainless Steel Performance Series Clamp-On Dual Exhaust System with Black Tips; Rear Exit (14-18 6.2L Silverado 1500) $995.00 Sound Level: Moderate Free Delivery Fri, Dec 18 - Sat, Dec 26"
+    },
+    {
+     "i": 19,
+     "url": "https://www.americantrucks.com/flowmaster-silverado1500-signature-series-dual-exhaust-system-rear-exit-738207.html",
+     "text": "Save Sale (10) Flowmaster Signature Series Dual Exhaust System; Rear Exit (24-26 6.2L Silverado 1500 w/ Factory Dual Exhaust) $1438.95 $1599.95 Sound Level: Moderate Free Delivery Fri, Dec 11 - Sat, Dec 12 Arrives by Christmas"
+    },
+    {
+     "i": 20,
+     "url": "https://www.americantrucks.com/borla-silverado1500-s-type-dual-exhaust-system-chrome-tips-rear-exit-141001.html",
+     "text": "Save (402) Borla S-Type Dual Exhaust System with Chrome Tips; Rear Exit (24-26 6.2L Silverado 1500 w/ Factory Dual Exhaust, Excluding ZR2) $2097.99 Sound Level: Moderate Free Delivery Thu, Dec 10 - Fri, Dec 11 Arrives by Christmas"
+    },
+    {
+     "i": 21,
+     "url": "https://www.americantrucks.com/48silverado1500-250-inch-stainless-dual-exhaust-system-hvs-welded-muffer-rear-exit-2405840.html",
+     "text": "Save 2.50-Inch Stainless Dual Exhaust System with HVS Welded Muffer; Rear Exit (09-18 4.8L Silverado 1500) $1049.99 Sound Level: Moderate Free Delivery Mon, Dec 14 - Thu, Dec 17"
+    },
+    {
+     "i": 22,
+     "url": "https://www.americantrucks.com/db-performance-by-corsa-3-sport-catback-exhaust-w-polished-tips-split-rear-exit-01.html",
+     "text": "Save (4) dB Performance by Corsa Sport Dual Exhaust System with Polished Tips; Rear Exit (07-13 6.2L Silverado 1500) $1025.99 Sound Level: Moderate"
+    },
+    {
+     "i": 23,
+     "url": "https://www.americantrucks.com/borla-43lsilverado1500-touring-single-exhaust-system-side-exit.html",
+     "text": "Save (7) Borla Touring Single Exhaust System with Polished Tip; Side Exit (99-06 4.3L Silverado 1500) $844.99 Sound Level: Mild Free Delivery Thu, Dec 10 - Fri, Dec 11 Arrives by Christmas"
+    },
+    {
+     "i": 24,
+     "url": "https://www.americantrucks.com/magnaflow-off-road-pro-series-cat-back-exhaust-turn-down-1417-43l-sil.html",
+     "text": "Save (46) Magnaflow Off Road Pro Series Single Exhaust System; Turn Down (14-18 4.3L Silverado 1500) $806.00 Sound Level: Aggressive Free Delivery Mon, Dec 14 - Tue, Dec 15 Arrives by Christmas"
+    },
+    {
+     "i": 25,
+     "url": "https://www.americantrucks.com/chv-borla-touring-catback-exhaust-dual-rear-1417-62l.html",
+     "text": "Save (111) Customer Photos (1) Borla Touring Dual Exhaust System with Polished Tips; Rear Exit (14-18 6.2L Silverado 1500) $1719.99 Sound Level: Mild Free Delivery Thu, Dec 10 - Fri, Dec 11 Arrives by Christmas"
+    },
+    {
+     "i": 26,
+     "url": "https://www.americantrucks.com/corsa-silverado1500-sport-dual-exhaust-system-rear-exit-21043.html",
+     "text": "Save (39) Corsa Performance Sport Dual Exhaust System; Rear Exit (19-26 5.3L Silverado 1500 w/ Factory Dual Exhaust) $1929.99 Sound Level: Moderate Free Delivery Mon, Dec 14 - Mon, Dec 21"
+    },
+    {
+     "i": 27,
+     "url": "https://www.americantrucks.com/cgs-motorsports-stainless-single-exhaust-system-side-exit-0206-48l-silverado-1500-chevy.html",
+     "text": "Save (16) CGS Motorsports Stainless Single Exhaust System; Side Exit (02-06 4.8L Silverado 1500) $499.99 Sound Level: Moderate Free Delivery Mon, Dec 14 - Thu, Dec 17"
+    },
+    {
+     "i": 28,
+     "url": "https://www.americantrucks.com/cgs-ss-catback-single-exit-53l-1417-chevy.html",
+     "text": "Save (16) CGS Motorsports Stainless Single Exhaust System; Side Exit (14-18 5.3L Silverado 1500) $629.99 Sound Level: Moderate Free Delivery Mon, Dec 14 - Thu, Dec 17"
+    },
+    {
+     "i": 29,
+     "url": "https://www.americantrucks.com/cgs-ss-catback-single-exit-48l-0913-chevy.html",
+     "text": "Save (16) Customer Photos (1) CGS Motorsports Stainless Single Exhaust System; Side Exit (09-13 4.8L Silverado 1500) $559.99 Sound Level: Moderate Free Delivery Mon, Dec 14 - Thu, Dec 17"
+    },
+    {
+     "i": 30,
+     "url": "https://www.americantrucks.com/afe-48silverado1500-gemini-xv-3-inch-dual-exhaust-system-black-tips-side-exit-49-34133-b.html",
+     "text": "Save (2) AFE Gemini XV 3-Inch Dual Exhaust System with Black Tips; Side Exit (09-18 4.8L Silverado 1500) $1852.00 Sound Level: Aggressive Free Delivery Sat, Dec 12 - Mon, Dec 14 Arrives by Christmas"
+    }
+   ]
+  }
+ }
+}
