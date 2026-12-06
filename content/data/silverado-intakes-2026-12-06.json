@@ -1,0 +1,1653 @@
+{
+ "captured": "2026-12-06",
+ "cards_on_page": 30,
+ "category": "silverado-cold-air-intakes-2019",
+ "category_url": "https://www.americantrucks.com/silverado-cold-air-intakes-2019.html",
+ "listing_text": "Showing 1-30 of 516 Cold Air Intakes",
+ "listing_total": 516,
+ "notes": {
+  "rejected_capture": "one capture (order 25) landed on a different URL and was discarded",
+  "spec_recapture": "orders 14, 18, 21 and 25 originally carried a different page's spec table verbatim (the AFE rows). Their spec rows were re-read from their own product pages on 2026-12-06 and replaced; spec Brand now agrees with JSON-LD brand on all 29 branded products.",
+  "widget_capture": "re-read the review summary widget on 25 of the 30 product pages"
+ },
+ "products": {
+  "afe-silverado1500-momentum-gt-cold-air-intake-pro-5r-oiled-filter-black-50-70042r.html": {
+   "brand": "AFE",
+   "fit": "19-26 2.7L Silverado 1500",
+   "name": "AFE Momentum GT Cold Air Intake with Pro 5R Oiled Filter; Black (19-26 2.7L Silverado 1500)",
+   "order": 10,
+   "photos": "34",
+   "price": 420.0,
+   "rating": 4.8,
+   "reviews": 456,
+   "reviews_heading": "456",
+   "spec": [
+    [
+     "Brand",
+     "AFE"
+    ],
+    [
+     "Cold Air Intake Type",
+     "Cold Air Intake"
+    ],
+    [
+     "Tuning Requirements",
+     "No Tune Required"
+    ],
+    [
+     "Cold Air Intake Tube Material",
+     "Plastic"
+    ],
+    [
+     "Cold Air Intake Filter Type",
+     "Oiled"
+    ]
+   ],
+   "spec_raw": "Brand AFE Cold Air Intake Type Cold Air Intake Tuning Requirements No Tune Required Cold Air Intake Tube Material Plastic Cold Air Intake Filter Type Oiled",
+   "url": "https://www.americantrucks.com/afe-silverado1500-momentum-gt-cold-air-intake-pro-5r-oiled-filter-black-50-70042r.html",
+   "widget": {
+    "count_shown": "456",
+    "dist": {
+     "1": 1,
+     "2": 0,
+     "3": 2,
+     "4": 11,
+     "5": 86
+    },
+    "dist_sum": 100,
+    "install": "Less than 1 Hour",
+    "rating_shown": "4.8",
+    "subscores": {
+     "Bang For Your Buck": 4.4,
+     "Fit": 4.8,
+     "Performance Gain": 4.2,
+     "Quality": 4.9
+    }
+   },
+   "widget_raw": "Review Summary4.8 out of 5456 customer ratingsWrite a Review5 Stars86%4 Stars11%3 Stars2%2 Stars0%1 Stars1%Performance Gain4.2Fit4.8Quality4.9Bang For Your Buck4.4Installation Time: Less than 1 Hour"
+  },
+  "afe-silverado1500-momentum-gt-cold-air-intake-pro-dry-s-filter-black-50-70042d.html": {
+   "brand": "AFE",
+   "fit": "19-26 2.7L Silverado 1500",
+   "name": "AFE Momentum GT Cold Air Intake with Pro DRY S Filter; Black (19-26 2.7L Silverado 1500)",
+   "order": 7,
+   "photos": "130",
+   "price": 435.0,
+   "rating": 4.8,
+   "reviews": 456,
+   "reviews_heading": "456",
+   "spec": [
+    [
+     "Brand",
+     "AFE"
+    ],
+    [
+     "Cold Air Intake Type",
+     "Cold Air Intake"
+    ],
+    [
+     "Tuning Requirements",
+     "No Tune Required"
+    ],
+    [
+     "Cold Air Intake Tube Material",
+     "Plastic"
+    ],
+    [
+     "Cold Air Intake Filter Type",
+     "Dry"
+    ]
+   ],
+   "spec_raw": "Brand AFE Cold Air Intake Type Cold Air Intake Tuning Requirements No Tune Required Cold Air Intake Tube Material Plastic Cold Air Intake Filter Type Dry",
+   "url": "https://www.americantrucks.com/afe-silverado1500-momentum-gt-cold-air-intake-pro-dry-s-filter-black-50-70042d.html",
+   "widget": {
+    "count_shown": "456",
+    "dist": {
+     "1": 1,
+     "2": 0,
+     "3": 2,
+     "4": 11,
+     "5": 86
+    },
+    "dist_sum": 100,
+    "install": "Less than 1 Hour",
+    "rating_shown": "4.8",
+    "subscores": {
+     "Bang For Your Buck": 4.4,
+     "Fit": 4.8,
+     "Performance Gain": 4.2,
+     "Quality": 4.9
+    }
+   },
+   "widget_raw": "Review Summary4.8 out of 5456 customer ratingsWrite a Review5 Stars86%4 Stars11%3 Stars2%2 Stars0%1 Stars1%Performance Gain4.2Fit4.8Quality4.9Bang For Your Buck4.4Installation Time: Less than 1 Hour"
+  },
+  "chevy-afe-momentum-gt-pro-dry-s-cold-air-intake-black-1417-53l.html": {
+   "brand": "AFE",
+   "fit": "14-18 5.3L Silverado 1500",
+   "name": "AFE Momentum GT Cold Air Intake with Pro DRY S Filter; Black (14-18 5.3L Silverado 1500)",
+   "order": 22,
+   "photos": "50",
+   "price": 435.0,
+   "rating": 4.8,
+   "reviews": 456,
+   "reviews_heading": "456",
+   "spec": [
+    [
+     "Brand",
+     "AFE"
+    ],
+    [
+     "Cold Air Intake Type",
+     "Cold Air Intake"
+    ],
+    [
+     "Tuning Requirements",
+     "No Tune Required"
+    ],
+    [
+     "Cold Air Intake Tube Material",
+     "Plastic"
+    ],
+    [
+     "Cold Air Intake Filter Type",
+     "Dry"
+    ]
+   ],
+   "spec_raw": "Brand AFE Cold Air Intake Type Cold Air Intake Tuning Requirements No Tune Required Cold Air Intake Tube Material Plastic Cold Air Intake Filter Type Dry",
+   "url": "https://www.americantrucks.com/chevy-afe-momentum-gt-pro-dry-s-cold-air-intake-black-1417-53l.html",
+   "widget": null,
+   "widget_raw": null
+  },
+  "corsa-performance-silverado1500-closed-box-cold-air-intake-drytech-3d-dry-filter-45553d-1.html": {
+   "brand": "Corsa Performance",
+   "fit": "14-18 5.3L Silverado 1500",
+   "name": "Corsa Performance Closed Box Cold Air Intake with DryTech 3D Dry Filter (14-18 5.3L Silverado 1500)",
+   "order": 4,
+   "photos": "25",
+   "price": 435.99,
+   "rating": 4.6,
+   "reviews": 232,
+   "reviews_heading": "232",
+   "spec": [
+    [
+     "Brand",
+     "Corsa Performance"
+    ],
+    [
+     "Cold Air Intake Type",
+     "Cold Air Intake"
+    ],
+    [
+     "Tuning Requirements",
+     "No Tune Required"
+    ],
+    [
+     "Cold Air Intake Tube Material",
+     "Plastic"
+    ],
+    [
+     "Cold Air Intake Filter Type",
+     "Dry"
+    ]
+   ],
+   "spec_raw": "Brand Corsa Performance Cold Air Intake Type Cold Air Intake Tuning Requirements No Tune Required Cold Air Intake Tube Material Plastic Cold Air Intake Filter Type Dry",
+   "url": "https://www.americantrucks.com/corsa-performance-silverado1500-closed-box-cold-air-intake-drytech-3d-dry-filter-45553d-1.html",
+   "widget": {
+    "count_shown": "232",
+    "dist": {
+     "1": 5,
+     "2": 1,
+     "3": 2,
+     "4": 13,
+     "5": 79
+    },
+    "dist_sum": 100,
+    "install": "Less than 1 Hour",
+    "rating_shown": "4.6",
+    "subscores": {
+     "Bang For Your Buck": 4.3,
+     "Fit": 4.5,
+     "Performance Gain": 4.1,
+     "Quality": 4.6
+    }
+   },
+   "widget_raw": "Review Summary4.6 out of 5232 customer ratingsWrite a Review5 Stars79%4 Stars13%3 Stars2%2 Stars1%1 Stars5%Performance Gain4.1Fit4.5Quality4.6Bang For Your Buck4.3Installation Time: Less than 1 Hour"
+  },
+  "corsa-performance-silverado1500-closed-box-cold-air-intake-powercore-dry-filter-455536-1.html": {
+   "brand": "Corsa Performance",
+   "fit": "14-18 5.3L Silverado 1500",
+   "name": "Corsa Performance Closed Box Cold Air Intake with PowerCore Dry Filter (14-18 5.3L Silverado 1500)",
+   "order": 12,
+   "photos": "13",
+   "price": 475.99,
+   "rating": 4.6,
+   "reviews": 232,
+   "reviews_heading": "232",
+   "spec": [
+    [
+     "Brand",
+     "Corsa Performance"
+    ],
+    [
+     "Cold Air Intake Type",
+     "Cold Air Intake"
+    ],
+    [
+     "Tuning Requirements",
+     "No Tune Required"
+    ],
+    [
+     "Cold Air Intake Tube Material",
+     "Plastic"
+    ],
+    [
+     "Cold Air Intake Filter Type",
+     "Dry"
+    ]
+   ],
+   "spec_raw": "Brand Corsa Performance Cold Air Intake Type Cold Air Intake Tuning Requirements No Tune Required Cold Air Intake Tube Material Plastic Cold Air Intake Filter Type Dry",
+   "url": "https://www.americantrucks.com/corsa-performance-silverado1500-closed-box-cold-air-intake-powercore-dry-filter-455536-1.html",
+   "widget": {
+    "count_shown": "232",
+    "dist": {
+     "1": 5,
+     "2": 1,
+     "3": 2,
+     "4": 13,
+     "5": 79
+    },
+    "dist_sum": 100,
+    "install": "Less than 1 Hour",
+    "rating_shown": "4.6",
+    "subscores": {
+     "Bang For Your Buck": 4.3,
+     "Fit": 4.5,
+     "Performance Gain": 4.1,
+     "Quality": 4.6
+    }
+   },
+   "widget_raw": "Review Summary4.6 out of 5232 customer ratingsWrite a Review5 Stars79%4 Stars13%3 Stars2%2 Stars1%1 Stars5%Performance Gain4.1Fit4.5Quality4.6Bang For Your Buck4.3Installation Time: Less than 1 Hour"
+  },
+  "corsa-silverado1500-drytech-3d-closed-box-cold-air-intake-45953d.html": {
+   "brand": "Corsa Performance",
+   "fit": "19-26 5.3L Silverado 1500",
+   "name": "Corsa Performance Closed Box Cold Air Intake with DryTech 3D Dry Filter (19-26 5.3L Silverado 1500)",
+   "order": 0,
+   "photos": "109",
+   "price": 435.99,
+   "rating": 4.6,
+   "reviews": 232,
+   "reviews_heading": "232",
+   "spec": [
+    [
+     "Brand",
+     "Corsa Performance"
+    ],
+    [
+     "Cold Air Intake Type",
+     "Cold Air Intake"
+    ],
+    [
+     "Tuning Requirements",
+     "No Tune Required"
+    ],
+    [
+     "Cold Air Intake Tube Material",
+     "Plastic"
+    ],
+    [
+     "Cold Air Intake Filter Type",
+     "Oiled"
+    ]
+   ],
+   "spec_raw": "Brand Corsa Performance Cold Air Intake Type Cold Air Intake Tuning Requirements No Tune Required Cold Air Intake Tube Material Plastic Cold Air Intake Filter Type Oiled",
+   "url": "https://www.americantrucks.com/corsa-silverado1500-drytech-3d-closed-box-cold-air-intake-45953d.html",
+   "widget": {
+    "count_shown": "232",
+    "dist": {
+     "1": 5,
+     "2": 1,
+     "3": 2,
+     "4": 13,
+     "5": 79
+    },
+    "dist_sum": 100,
+    "install": "Less than 1 Hour",
+    "rating_shown": "4.6",
+    "subscores": {
+     "Bang For Your Buck": 4.3,
+     "Fit": 4.5,
+     "Performance Gain": 4.1,
+     "Quality": 4.6
+    }
+   },
+   "widget_raw": "Review Summary4.6 out of 5232 customer ratingsWrite a Review5 Stars79%4 Stars13%3 Stars2%2 Stars1%1 Stars5%Performance Gain4.1Fit4.5Quality4.6Bang For Your Buck4.3Installation Time: Less than 1 Hour"
+  },
+  "corsa-silverado1500-drytech-3d-closed-box-cold-air-intake-45954d.html": {
+   "brand": "Corsa Performance",
+   "fit": "19-26 6.2L Silverado 1500",
+   "name": "Corsa Performance Closed Box Cold Air Intake with DryTech 3D Dry Filter (19-26 6.2L Silverado 1500)",
+   "order": 25,
+   "photos": "10",
+   "price": 435.99,
+   "rating": 4.6,
+   "reviews": 232,
+   "reviews_heading": "232",
+   "spec": [
+    [
+     "Brand",
+     "Corsa Performance"
+    ],
+    [
+     "Cold Air Intake Type",
+     "Cold Air Intake"
+    ],
+    [
+     "Tuning Requirements",
+     "No Tune Required"
+    ],
+    [
+     "Cold Air Intake Tube Material",
+     "Plastic"
+    ],
+    [
+     "Cold Air Intake Filter Type",
+     "Dry"
+    ]
+   ],
+   "spec_raw": "Brand Corsa Performance Cold Air Intake Type Cold Air Intake Tuning Requirements No Tune Required Cold Air Intake Tube Material Plastic Cold Air Intake Filter Type Dry",
+   "url": "https://www.americantrucks.com/corsa-silverado1500-drytech-3d-closed-box-cold-air-intake-45954d.html",
+   "widget": null,
+   "widget_raw": null
+  },
+  "corsa-silverado1500-maxflow-5-closed-box-cold-air-intake-45953.html": {
+   "brand": "Corsa Performance",
+   "fit": "19-26 5.3L Silverado 1500",
+   "name": "Corsa Performance Closed Box Cold Air Intake with MaxFlow 5 Oiled Filter (19-26 5.3L Silverado 1500)",
+   "order": 14,
+   "photos": "22",
+   "price": 435.99,
+   "rating": 4.6,
+   "reviews": 232,
+   "reviews_heading": "232",
+   "spec": [
+    [
+     "Brand",
+     "Corsa Performance"
+    ],
+    [
+     "Cold Air Intake Type",
+     "Cold Air Intake"
+    ],
+    [
+     "Tuning Requirements",
+     "No Tune Required"
+    ],
+    [
+     "Cold Air Intake Tube Material",
+     "Plastic"
+    ],
+    [
+     "Cold Air Intake Filter Type",
+     "Oiled"
+    ]
+   ],
+   "spec_raw": "Brand Corsa Performance Cold Air Intake Type Cold Air Intake Tuning Requirements No Tune Required Cold Air Intake Tube Material Plastic Cold Air Intake Filter Type Oiled",
+   "url": "https://www.americantrucks.com/corsa-silverado1500-maxflow-5-closed-box-cold-air-intake-45953.html",
+   "widget": null,
+   "widget_raw": null
+  },
+  "corsa-silverado1500-powercore-closed-box-cold-air-intake-459536.html": {
+   "brand": "Corsa Performance",
+   "fit": "19-26 5.3L Silverado 1500",
+   "name": "Corsa Performance Closed Box Cold Air Intake with Donaldson PowerCore Dry Filter (19-26 5.3L Silverado 1500)",
+   "order": 18,
+   "photos": "40",
+   "price": 475.99,
+   "rating": 4.6,
+   "reviews": 232,
+   "reviews_heading": "232",
+   "spec": [
+    [
+     "Brand",
+     "Corsa Performance"
+    ],
+    [
+     "Cold Air Intake Type",
+     "Cold Air Intake"
+    ],
+    [
+     "Tuning Requirements",
+     "No Tune Required"
+    ],
+    [
+     "Cold Air Intake Tube Material",
+     "Plastic"
+    ],
+    [
+     "Cold Air Intake Filter Type",
+     "Dry"
+    ]
+   ],
+   "spec_raw": "Brand Corsa Performance Cold Air Intake Type Cold Air Intake Tuning Requirements No Tune Required Cold Air Intake Tube Material Plastic Cold Air Intake Filter Type Dry",
+   "url": "https://www.americantrucks.com/corsa-silverado1500-powercore-closed-box-cold-air-intake-459536.html",
+   "widget": null,
+   "widget_raw": null
+  },
+  "corsa-silverado1500-powercore-closed-box-cold-air-intake-459546.html": {
+   "brand": "Corsa Performance",
+   "fit": "19-26 6.2L Silverado 1500",
+   "name": "Corsa Performance Closed Box Cold Air Intake with Donaldson PowerCore Dry Filter (19-26 6.2L Silverado 1500)",
+   "order": 11,
+   "photos": "29",
+   "price": 475.99,
+   "rating": 4.6,
+   "reviews": 232,
+   "reviews_heading": "232",
+   "spec": [
+    [
+     "Brand",
+     "Corsa Performance"
+    ],
+    [
+     "Cold Air Intake Type",
+     "Cold Air Intake"
+    ],
+    [
+     "Tuning Requirements",
+     "No Tune Required"
+    ],
+    [
+     "Cold Air Intake Tube Material",
+     "Plastic"
+    ],
+    [
+     "Cold Air Intake Filter Type",
+     "Dry"
+    ]
+   ],
+   "spec_raw": "Brand Corsa Performance Cold Air Intake Type Cold Air Intake Tuning Requirements No Tune Required Cold Air Intake Tube Material Plastic Cold Air Intake Filter Type Dry",
+   "url": "https://www.americantrucks.com/corsa-silverado1500-powercore-closed-box-cold-air-intake-459546.html",
+   "widget": {
+    "count_shown": "232",
+    "dist": {
+     "1": 5,
+     "2": 1,
+     "3": 2,
+     "4": 13,
+     "5": 79
+    },
+    "dist_sum": 100,
+    "install": "Less than 1 Hour",
+    "rating_shown": "4.6",
+    "subscores": {
+     "Bang For Your Buck": 4.3,
+     "Fit": 4.5,
+     "Performance Gain": 4.1,
+     "Quality": 4.6
+    }
+   },
+   "widget_raw": "Review Summary4.6 out of 5232 customer ratingsWrite a Review5 Stars79%4 Stars13%3 Stars2%2 Stars1%1 Stars5%Performance Gain4.1Fit4.5Quality4.6Bang For Your Buck4.3Installation Time: Less than 1 Hour"
+  },
+  "hps-silverado1500-shortram-cold-air-intake-red-827-603r.html": {
+   "brand": null,
+   "fit": "14-18 5.3L Silverado 1500",
+   "name": "Shortram Cold Air Intake; Red (14-18 5.3L Silverado 1500)",
+   "order": 15,
+   "photos": "41",
+   "price": 354.99,
+   "rating": 4.8,
+   "reviews": 20,
+   "reviews_heading": "20",
+   "spec": [
+    [
+     "Cold Air Intake Type",
+     "Cold Air Intake"
+    ],
+    [
+     "Tuning Requirements",
+     "No Tune Required"
+    ],
+    [
+     "Cold Air Intake Tube Material",
+     "Aluminum"
+    ],
+    [
+     "Cold Air Intake Filter Type",
+     "Oiled"
+    ]
+   ],
+   "spec_raw": "Cold Air Intake Type Cold Air Intake Tuning Requirements No Tune Required Cold Air Intake Tube Material Aluminum Cold Air Intake Filter Type Oiled",
+   "url": "https://www.americantrucks.com/hps-silverado1500-shortram-cold-air-intake-red-827-603r.html",
+   "widget": {
+    "count_shown": "20",
+    "dist": {
+     "1": 0,
+     "2": 0,
+     "3": 0,
+     "4": 20,
+     "5": 80
+    },
+    "dist_sum": 100,
+    "install": "Less than 1 Hour",
+    "rating_shown": "4.8",
+    "subscores": {
+     "Bang For Your Buck": 4.7,
+     "Fit": 4.7,
+     "Performance Gain": 4.0,
+     "Quality": 4.7
+    }
+   },
+   "widget_raw": "Review Summary4.8 out of 520 customer ratingsWrite a Review5 Stars80%4 Stars20%3 Stars0%2 Stars0%1 Stars0%Performance Gain4.0Fit4.7Quality4.7Bang For Your Buck4.7Installation Time: Less than 1 Hour"
+  },
+  "kn-53silverado1500-series-50-nextgen-cold-air-intake-50-3110.html": {
+   "brand": "K&N",
+   "fit": "19-26 5.3L Silverado 1500",
+   "name": "K&N Series 50 NextGen Cold Air Intake with High-Flow Oiled Air Filter (19-26 5.3L Silverado 1500)",
+   "order": 19,
+   "photos": "15",
+   "price": 425.99,
+   "rating": 4.6,
+   "reviews": 68,
+   "reviews_heading": "68",
+   "spec": [
+    [
+     "Brand",
+     "K&N"
+    ],
+    [
+     "Cold Air Intake Type",
+     "Cold Air Intake"
+    ],
+    [
+     "Tuning Requirements",
+     "No Tune Required"
+    ],
+    [
+     "Cold Air Intake Tube Material",
+     "Plastic"
+    ],
+    [
+     "Cold Air Intake Filter Type",
+     "Oiled"
+    ]
+   ],
+   "spec_raw": "Brand K&N Cold Air Intake Type Cold Air Intake Tuning Requirements No Tune Required Cold Air Intake Tube Material Plastic Cold Air Intake Filter Type Oiled",
+   "url": "https://www.americantrucks.com/kn-53silverado1500-series-50-nextgen-cold-air-intake-50-3110.html",
+   "widget": {
+    "count_shown": "68",
+    "dist": {
+     "1": 3,
+     "2": 1,
+     "3": 4,
+     "4": 13,
+     "5": 78
+    },
+    "dist_sum": 99,
+    "install": "Less than 1 Hour",
+    "rating_shown": "4.6",
+    "subscores": {
+     "Bang For Your Buck": 4.4,
+     "Fit": 4.6,
+     "Performance Gain": 4.4,
+     "Quality": 4.7
+    }
+   },
+   "widget_raw": "Review Summary4.6 out of 568 customer ratingsWrite a Review5 Stars78%4 Stars13%3 Stars4%2 Stars1%1 Stars3%Performance Gain4.4Fit4.6Quality4.7Bang For Your Buck4.4Installation Time: Less than 1 Hour"
+  },
+  "kn-series-77-high-flow-cai-1417-53.html": {
+   "brand": "K&N",
+   "fit": "14-18 5.3L Silverado 1500",
+   "name": "K&N Series 77 High Flow Performance Cold Air Intake (14-18 5.3L Silverado 1500)",
+   "order": 29,
+   "photos": "468",
+   "price": 472.99,
+   "rating": 4.7,
+   "reviews": 2158,
+   "reviews_heading": "500+",
+   "spec": [
+    [
+     "Brand",
+     "K&N"
+    ],
+    [
+     "Cold Air Intake Type",
+     "Cold Air Intake"
+    ],
+    [
+     "Tuning Requirements",
+     "No Tune Required"
+    ],
+    [
+     "Cold Air Intake Tube Material",
+     "Aluminum"
+    ],
+    [
+     "Cold Air Intake Filter Type",
+     "Oiled"
+    ]
+   ],
+   "spec_raw": "Brand K&N Cold Air Intake Type Cold Air Intake Tuning Requirements No Tune Required Cold Air Intake Tube Material Aluminum Cold Air Intake Filter Type Oiled",
+   "url": "https://www.americantrucks.com/kn-series-77-high-flow-cai-1417-53.html",
+   "widget": {
+    "count_shown": "500+",
+    "dist": {
+     "1": 1,
+     "2": 1,
+     "3": 3,
+     "4": 19,
+     "5": 77
+    },
+    "dist_sum": 101,
+    "install": "Less than 1 Hour",
+    "rating_shown": "4.7",
+    "subscores": {
+     "Bang For Your Buck": 4.5,
+     "Fit": 4.8,
+     "Performance Gain": 4.3,
+     "Quality": 4.8
+    }
+   },
+   "widget_raw": "Review Summary4.7 out of 5500+ customer ratingsWrite a Review5 Stars77%4 Stars19%3 Stars3%2 Stars1%1 Stars1%Performance Gain4.3Fit4.8Quality4.8Bang For Your Buck4.5Installation Time: Less than 1 Hour"
+  },
+  "redrock-4x4-silverado1500-cold-air-intake-black-s126727.html": {
+   "brand": "RedRock",
+   "fit": "19-26 5.3L, 6.2L Silverado 1500",
+   "name": "RedRock Cold Air Intake; Black (19-26 5.3L, 6.2L Silverado 1500)",
+   "order": 1,
+   "photos": "239",
+   "price": 189.99,
+   "rating": 4.5,
+   "reviews": 883,
+   "reviews_heading": "500+",
+   "spec": [
+    [
+     "Brand",
+     "RedRock"
+    ],
+    [
+     "Cold Air Intake Type",
+     "Cold Air Intake"
+    ],
+    [
+     "Tuning Requirements",
+     "No Tune Required"
+    ],
+    [
+     "Cold Air Intake Tube Material",
+     "Aluminum"
+    ],
+    [
+     "Cold Air Intake Filter Type",
+     "Oiled"
+    ]
+   ],
+   "spec_raw": "Brand RedRock Cold Air Intake Type Cold Air Intake Tuning Requirements No Tune Required Cold Air Intake Tube Material Aluminum Cold Air Intake Filter Type Oiled",
+   "url": "https://www.americantrucks.com/redrock-4x4-silverado1500-cold-air-intake-black-s126727.html",
+   "widget": {
+    "count_shown": "500+",
+    "dist": {
+     "1": 4,
+     "2": 2,
+     "3": 7,
+     "4": 20,
+     "5": 68
+    },
+    "dist_sum": 101,
+    "install": "Less than 1 Hour",
+    "rating_shown": "4.5",
+    "subscores": {
+     "Bang For Your Buck": 4.6,
+     "Fit": 4.2,
+     "Performance Gain": 3.8,
+     "Quality": 4.3
+    }
+   },
+   "widget_raw": "Review Summary4.5 out of 5500+ customer ratingsWrite a Review5 Stars68%4 Stars20%3 Stars7%2 Stars2%1 Stars4%Performance Gain3.8Fit4.2Quality4.3Bang For Your Buck4.6Installation Time: Less than 1 Hour"
+  },
+  "redrock-4x4-silverado1500-cold-air-intake-polished-s126726.html": {
+   "brand": "RedRock",
+   "fit": "19-26 5.3L, 6.2L Silverado 1500",
+   "name": "RedRock Cold Air Intake; Polished (19-26 5.3L, 6.2L Silverado 1500)",
+   "order": 5,
+   "photos": "145",
+   "price": 189.99,
+   "rating": 4.5,
+   "reviews": 883,
+   "reviews_heading": "500+",
+   "spec": [
+    [
+     "Brand",
+     "RedRock"
+    ],
+    [
+     "Cold Air Intake Type",
+     "Cold Air Intake"
+    ],
+    [
+     "Tuning Requirements",
+     "No Tune Required"
+    ],
+    [
+     "Cold Air Intake Tube Material",
+     "Aluminum"
+    ],
+    [
+     "Cold Air Intake Filter Type",
+     "Oiled"
+    ]
+   ],
+   "spec_raw": "Brand RedRock Cold Air Intake Type Cold Air Intake Tuning Requirements No Tune Required Cold Air Intake Tube Material Aluminum Cold Air Intake Filter Type Oiled",
+   "url": "https://www.americantrucks.com/redrock-4x4-silverado1500-cold-air-intake-polished-s126726.html",
+   "widget": {
+    "count_shown": "500+",
+    "dist": {
+     "1": 4,
+     "2": 2,
+     "3": 7,
+     "4": 20,
+     "5": 68
+    },
+    "dist_sum": 101,
+    "install": "Less than 1 Hour",
+    "rating_shown": "4.5",
+    "subscores": {
+     "Bang For Your Buck": 4.6,
+     "Fit": 4.2,
+     "Performance Gain": 3.8,
+     "Quality": 4.3
+    }
+   },
+   "widget_raw": "Review Summary4.5 out of 5500+ customer ratingsWrite a Review5 Stars68%4 Stars20%3 Stars7%2 Stars2%1 Stars4%Performance Gain3.8Fit4.2Quality4.3Bang For Your Buck4.6Installation Time: Less than 1 Hour"
+  },
+  "rough-country-53silverado1500-cold-air-intake-10551.html": {
+   "brand": "Rough Country",
+   "fit": "14-18 5.3L Silverado 1500",
+   "name": "Rough Country Cold Air Intake (14-18 5.3L Silverado 1500)",
+   "order": 27,
+   "photos": "236",
+   "price": 129.95,
+   "rating": 4.5,
+   "reviews": 277,
+   "reviews_heading": "277",
+   "spec": [
+    [
+     "Brand",
+     "Rough Country"
+    ],
+    [
+     "Cold Air Intake Type",
+     "Cold Air Intake"
+    ],
+    [
+     "Tuning Requirements",
+     "No Tune Required"
+    ],
+    [
+     "Cold Air Intake Tube Material",
+     "Plastic"
+    ],
+    [
+     "Cold Air Intake Filter Type",
+     "Dry"
+    ]
+   ],
+   "spec_raw": "Brand Rough Country Cold Air Intake Type Cold Air Intake Tuning Requirements No Tune Required Cold Air Intake Tube Material Plastic Cold Air Intake Filter Type Dry",
+   "url": "https://www.americantrucks.com/rough-country-53silverado1500-cold-air-intake-10551.html",
+   "widget": {
+    "count_shown": "277",
+    "dist": {
+     "1": 3,
+     "2": 1,
+     "3": 5,
+     "4": 22,
+     "5": 68
+    },
+    "dist_sum": 99,
+    "install": "Less than 1 Hour",
+    "rating_shown": "4.5",
+    "subscores": {
+     "Bang For Your Buck": 4.6,
+     "Fit": 4.2,
+     "Performance Gain": 3.8,
+     "Quality": 4.3
+    }
+   },
+   "widget_raw": "Review Summary4.5 out of 5277 customer ratingsWrite a Review5 Stars68%4 Stars22%3 Stars5%2 Stars1%1 Stars3%Performance Gain3.8Fit4.2Quality4.3Bang For Your Buck4.6Installation Time: Less than 1 Hour"
+  },
+  "s-b-cold-airtake-w-dry-extendable-filter-1417-53l-silverado-1500.html": {
+   "brand": "S&B",
+   "fit": "14-16 5.3L Silverado 1500",
+   "name": "S&B Cold Air Intake with Dry Extendable Filter (14-16 5.3L Silverado 1500)",
+   "order": 20,
+   "photos": "135",
+   "price": 399.0,
+   "rating": 4.8,
+   "reviews": 2820,
+   "reviews_heading": "500+",
+   "spec": [
+    [
+     "Brand",
+     "S&B"
+    ],
+    [
+     "Cold Air Intake Type",
+     "Cold Air Intake"
+    ],
+    [
+     "Tuning Requirements",
+     "No Tune Required"
+    ],
+    [
+     "Cold Air Intake Tube Material",
+     "Plastic"
+    ],
+    [
+     "Cold Air Intake Filter Type",
+     "Dry"
+    ]
+   ],
+   "spec_raw": "Brand S&B Cold Air Intake Type Cold Air Intake Tuning Requirements No Tune Required Cold Air Intake Tube Material Plastic Cold Air Intake Filter Type Dry",
+   "url": "https://www.americantrucks.com/s-b-cold-airtake-w-dry-extendable-filter-1417-53l-silverado-1500.html",
+   "widget": {
+    "count_shown": "500+",
+    "dist": {
+     "1": 1,
+     "2": 1,
+     "3": 2,
+     "4": 11,
+     "5": 86
+    },
+    "dist_sum": 101,
+    "install": "Less than 1 Hour",
+    "rating_shown": "4.8",
+    "subscores": {
+     "Bang For Your Buck": 4.6,
+     "Fit": 4.8,
+     "Performance Gain": 4.1,
+     "Quality": 4.8
+    }
+   },
+   "widget_raw": "Review Summary4.8 out of 5500+ customer ratingsWrite a Review5 Stars86%4 Stars11%3 Stars2%2 Stars1%1 Stars1%Performance Gain4.1Fit4.8Quality4.8Bang For Your Buck4.6Installation Time: Less than 1 Hour"
+  },
+  "s-b-cold-airtake-w-oiled-cleanable-cotton-filter-1417-53l-silverado-1500.html": {
+   "brand": "S&B",
+   "fit": "14-16 5.3L Silverado 1500",
+   "name": "S&B Cold Air Intake with Oiled Cleanable Cotton Filter (14-16 5.3L Silverado 1500)",
+   "order": 26,
+   "photos": null,
+   "price": 399.0,
+   "rating": 4.8,
+   "reviews": 2820,
+   "reviews_heading": "500+",
+   "spec": [
+    [
+     "Brand",
+     "S&B"
+    ],
+    [
+     "Cold Air Intake Type",
+     "Cold Air Intake"
+    ],
+    [
+     "Tuning Requirements",
+     "No Tune Required"
+    ],
+    [
+     "Cold Air Intake Tube Material",
+     "Plastic"
+    ],
+    [
+     "Cold Air Intake Filter Type",
+     "Oiled"
+    ]
+   ],
+   "spec_raw": "Brand S&B Cold Air Intake Type Cold Air Intake Tuning Requirements No Tune Required Cold Air Intake Tube Material Plastic Cold Air Intake Filter Type Oiled",
+   "url": "https://www.americantrucks.com/s-b-cold-airtake-w-oiled-cleanable-cotton-filter-1417-53l-silverado-1500.html",
+   "widget": {
+    "count_shown": "500+",
+    "dist": {
+     "1": 1,
+     "2": 1,
+     "3": 2,
+     "4": 11,
+     "5": 86
+    },
+    "dist_sum": 101,
+    "install": "Less than 1 Hour",
+    "rating_shown": "4.8",
+    "subscores": {
+     "Bang For Your Buck": 4.6,
+     "Fit": 4.8,
+     "Performance Gain": 4.1,
+     "Quality": 4.8
+    }
+   },
+   "widget_raw": "Review Summary4.8 out of 5500+ customer ratingsWrite a Review5 Stars86%4 Stars11%3 Stars2%2 Stars1%1 Stars1%Performance Gain4.1Fit4.8Quality4.8Bang For Your Buck4.6Installation Time: Less than 1 Hour"
+  },
+  "sb-53silverado1500-cold-air-intake-dry-extendable-filter-75-5116d.html": {
+   "brand": "S&B",
+   "fit": "17-18 5.3L Silverado 1500",
+   "name": "S&B Cold Air Intake with Dry Extendable Filter (17-18 5.3L Silverado 1500)",
+   "order": 8,
+   "photos": "169",
+   "price": 399.0,
+   "rating": 4.8,
+   "reviews": 2817,
+   "reviews_heading": "500+",
+   "spec": [
+    [
+     "Brand",
+     "S&B"
+    ],
+    [
+     "Cold Air Intake Type",
+     "Cold Air Intake"
+    ],
+    [
+     "Tuning Requirements",
+     "No Tune Required"
+    ],
+    [
+     "Cold Air Intake Tube Material",
+     "Plastic"
+    ],
+    [
+     "Cold Air Intake Filter Type",
+     "Dry"
+    ]
+   ],
+   "spec_raw": "Brand S&B Cold Air Intake Type Cold Air Intake Tuning Requirements No Tune Required Cold Air Intake Tube Material Plastic Cold Air Intake Filter Type Dry",
+   "url": "https://www.americantrucks.com/sb-53silverado1500-cold-air-intake-dry-extendable-filter-75-5116d.html",
+   "widget": {
+    "count_shown": "500+",
+    "dist": {
+     "1": 1,
+     "2": 1,
+     "3": 2,
+     "4": 11,
+     "5": 86
+    },
+    "dist_sum": 101,
+    "install": "Less than 1 Hour",
+    "rating_shown": "4.8",
+    "subscores": {
+     "Bang For Your Buck": 4.5,
+     "Fit": 4.8,
+     "Performance Gain": 4.1,
+     "Quality": 4.8
+    }
+   },
+   "widget_raw": "Review Summary4.8 out of 5500+ customer ratingsWrite a Review5 Stars86%4 Stars11%3 Stars2%2 Stars1%1 Stars1%Performance Gain4.1Fit4.8Quality4.8Bang For Your Buck4.5Installation Time: Less than 1 Hour"
+  },
+  "sb-53silverado1500-cold-air-intake-oiled-cleanable-cotton-filter-75-5116.html": {
+   "brand": "S&B",
+   "fit": "17-18 5.3L Silverado 1500",
+   "name": "S&B Cold Air Intake with Oiled Cleanable Cotton Filter (17-18 5.3L Silverado 1500)",
+   "order": 13,
+   "photos": "423",
+   "price": 399.0,
+   "rating": 4.8,
+   "reviews": 2817,
+   "reviews_heading": "500+",
+   "spec": [
+    [
+     "Brand",
+     "S&B"
+    ],
+    [
+     "Cold Air Intake Type",
+     "Cold Air Intake"
+    ],
+    [
+     "Tuning Requirements",
+     "No Tune Required"
+    ],
+    [
+     "Cold Air Intake Tube Material",
+     "Plastic"
+    ],
+    [
+     "Cold Air Intake Filter Type",
+     "Oiled"
+    ]
+   ],
+   "spec_raw": "Brand S&B Cold Air Intake Type Cold Air Intake Tuning Requirements No Tune Required Cold Air Intake Tube Material Plastic Cold Air Intake Filter Type Oiled",
+   "url": "https://www.americantrucks.com/sb-53silverado1500-cold-air-intake-oiled-cleanable-cotton-filter-75-5116.html",
+   "widget": {
+    "count_shown": "500+",
+    "dist": {
+     "1": 1,
+     "2": 1,
+     "3": 2,
+     "4": 11,
+     "5": 86
+    },
+    "dist_sum": 101,
+    "install": "Less than 1 Hour",
+    "rating_shown": "4.8",
+    "subscores": {
+     "Bang For Your Buck": 4.5,
+     "Fit": 4.8,
+     "Performance Gain": 4.1,
+     "Quality": 4.8
+    }
+   },
+   "widget_raw": "Review Summary4.8 out of 5500+ customer ratingsWrite a Review5 Stars86%4 Stars11%3 Stars2%2 Stars1%1 Stars1%Performance Gain4.1Fit4.8Quality4.8Bang For Your Buck4.5Installation Time: Less than 1 Hour"
+  },
+  "sb-53silverado1500-cold-air-intake-oiled-cleanable-cotton-filter-75-5128-1.html": {
+   "brand": "S&B",
+   "fit": "19-26 5.3L Silverado 1500",
+   "name": "S&B Cold Air Intake with Oiled Cleanable Cotton Filter (19-26 5.3L Silverado 1500)",
+   "order": 6,
+   "photos": "127",
+   "price": 399.0,
+   "rating": 4.8,
+   "reviews": 2817,
+   "reviews_heading": "500+",
+   "spec": [
+    [
+     "Brand",
+     "S&B"
+    ],
+    [
+     "Cold Air Intake Type",
+     "Cold Air Intake"
+    ],
+    [
+     "Tuning Requirements",
+     "No Tune Required"
+    ],
+    [
+     "Cold Air Intake Tube Material",
+     "Plastic"
+    ],
+    [
+     "Cold Air Intake Filter Type",
+     "Oiled"
+    ]
+   ],
+   "spec_raw": "Brand S&B Cold Air Intake Type Cold Air Intake Tuning Requirements No Tune Required Cold Air Intake Tube Material Plastic Cold Air Intake Filter Type Oiled",
+   "url": "https://www.americantrucks.com/sb-53silverado1500-cold-air-intake-oiled-cleanable-cotton-filter-75-5128-1.html",
+   "widget": {
+    "count_shown": "500+",
+    "dist": {
+     "1": 1,
+     "2": 1,
+     "3": 2,
+     "4": 11,
+     "5": 86
+    },
+    "dist_sum": 101,
+    "install": "Less than 1 Hour",
+    "rating_shown": "4.8",
+    "subscores": {
+     "Bang For Your Buck": 4.5,
+     "Fit": 4.8,
+     "Performance Gain": 4.1,
+     "Quality": 4.8
+    }
+   },
+   "widget_raw": "Review Summary4.8 out of 5500+ customer ratingsWrite a Review5 Stars86%4 Stars11%3 Stars2%2 Stars1%1 Stars1%Performance Gain4.1Fit4.8Quality4.8Bang For Your Buck4.5Installation Time: Less than 1 Hour"
+  },
+  "sb-silverado1500-cold-air-intake-dry-extendable-filter-75-5155d.html": {
+   "brand": "S&B",
+   "fit": "09-13 V8 Silverado 1500",
+   "name": "S&B Cold Air Intake with Dry Extendable Filter (09-13 V8 Silverado 1500)",
+   "order": 21,
+   "photos": "30",
+   "price": 399.0,
+   "rating": 4.8,
+   "reviews": 2817,
+   "reviews_heading": "500+",
+   "spec": [
+    [
+     "Brand",
+     "S&B"
+    ],
+    [
+     "Cold Air Intake Type",
+     "Cold Air Intake"
+    ],
+    [
+     "Tuning Requirements",
+     "No Tune Required"
+    ],
+    [
+     "Cold Air Intake Tube Material",
+     "Plastic"
+    ],
+    [
+     "Cold Air Intake Filter Type",
+     "Dry"
+    ]
+   ],
+   "spec_raw": "Brand S&B Cold Air Intake Type Cold Air Intake Tuning Requirements No Tune Required Cold Air Intake Tube Material Plastic Cold Air Intake Filter Type Dry",
+   "url": "https://www.americantrucks.com/sb-silverado1500-cold-air-intake-dry-extendable-filter-75-5155d.html",
+   "widget": null,
+   "widget_raw": null
+  },
+  "sb-silverado1500-cold-air-intake-oiled-cleanable-cotton-filter-75-5128-1.html": {
+   "brand": "S&B",
+   "fit": "19-26 6.2L Silverado 1500",
+   "name": "S&B Cold Air Intake with Oiled Cleanable Cotton Filter (19-26 6.2L Silverado 1500)",
+   "order": 17,
+   "photos": "127",
+   "price": 399.0,
+   "rating": 4.8,
+   "reviews": 2820,
+   "reviews_heading": "500+",
+   "spec": [
+    [
+     "Brand",
+     "S&B"
+    ],
+    [
+     "Cold Air Intake Type",
+     "Cold Air Intake"
+    ],
+    [
+     "Tuning Requirements",
+     "No Tune Required"
+    ],
+    [
+     "Cold Air Intake Tube Material",
+     "Plastic"
+    ],
+    [
+     "Cold Air Intake Filter Type",
+     "Oiled"
+    ]
+   ],
+   "spec_raw": "Brand S&B Cold Air Intake Type Cold Air Intake Tuning Requirements No Tune Required Cold Air Intake Tube Material Plastic Cold Air Intake Filter Type Oiled",
+   "url": "https://www.americantrucks.com/sb-silverado1500-cold-air-intake-oiled-cleanable-cotton-filter-75-5128-1.html",
+   "widget": {
+    "count_shown": "500+",
+    "dist": {
+     "1": 1,
+     "2": 1,
+     "3": 2,
+     "4": 11,
+     "5": 86
+    },
+    "dist_sum": 101,
+    "install": "Less than 1 Hour",
+    "rating_shown": "4.8",
+    "subscores": {
+     "Bang For Your Buck": 4.5,
+     "Fit": 4.8,
+     "Performance Gain": 4.1,
+     "Quality": 4.8
+    }
+   },
+   "widget_raw": "Review Summary4.8 out of 5500+ customer ratingsWrite a Review5 Stars86%4 Stars11%3 Stars2%2 Stars1%1 Stars1%Performance Gain4.1Fit4.8Quality4.8Bang For Your Buck4.5Installation Time: Less than 1 Hour"
+  },
+  "sb-silverado1500-cold-air-intake-oiled-cleanable-cotton-filter-75-5138.html": {
+   "brand": "S&B",
+   "fit": "19-26 2.7L Silverado 1500",
+   "name": "S&B Cold Air Intake with Oiled Cleanable Cotton Filter (19-26 2.7L Silverado 1500)",
+   "order": 16,
+   "photos": "4",
+   "price": 399.0,
+   "rating": 4.8,
+   "reviews": 2819,
+   "reviews_heading": "500+",
+   "spec": [
+    [
+     "Brand",
+     "S&B"
+    ],
+    [
+     "Cold Air Intake Type",
+     "Cold Air Intake"
+    ],
+    [
+     "Tuning Requirements",
+     "No Tune Required"
+    ],
+    [
+     "Cold Air Intake Tube Material",
+     "Plastic"
+    ],
+    [
+     "Cold Air Intake Filter Type",
+     "Oiled"
+    ]
+   ],
+   "spec_raw": "Brand S&B Cold Air Intake Type Cold Air Intake Tuning Requirements No Tune Required Cold Air Intake Tube Material Plastic Cold Air Intake Filter Type Oiled",
+   "url": "https://www.americantrucks.com/sb-silverado1500-cold-air-intake-oiled-cleanable-cotton-filter-75-5138.html",
+   "widget": {
+    "count_shown": "500+",
+    "dist": {
+     "1": 1,
+     "2": 1,
+     "3": 2,
+     "4": 11,
+     "5": 86
+    },
+    "dist_sum": 101,
+    "install": "Less than 1 Hour",
+    "rating_shown": "4.8",
+    "subscores": {
+     "Bang For Your Buck": 4.5,
+     "Fit": 4.8,
+     "Performance Gain": 4.1,
+     "Quality": 4.8
+    }
+   },
+   "widget_raw": "Review Summary4.8 out of 5500+ customer ratingsWrite a Review5 Stars86%4 Stars11%3 Stars2%2 Stars1%1 Stars1%Performance Gain4.1Fit4.8Quality4.8Bang For Your Buck4.5Installation Time: Less than 1 Hour"
+  },
+  "sb-silverado1500-cold-air-intake-oiled-cleanable-cotton-filter-75-5155.html": {
+   "brand": "S&B",
+   "fit": "09-13 V8 Silverado 1500",
+   "name": "S&B Cold Air Intake with Oiled Cleanable Cotton Filter (09-13 V8 Silverado 1500)",
+   "order": 28,
+   "photos": "102",
+   "price": 399.0,
+   "rating": 4.8,
+   "reviews": 2817,
+   "reviews_heading": "500+",
+   "spec": [
+    [
+     "Brand",
+     "S&B"
+    ],
+    [
+     "Cold Air Intake Type",
+     "Cold Air Intake"
+    ],
+    [
+     "Tuning Requirements",
+     "No Tune Required"
+    ],
+    [
+     "Cold Air Intake Tube Material",
+     "Plastic"
+    ],
+    [
+     "Cold Air Intake Filter Type",
+     "Oiled"
+    ]
+   ],
+   "spec_raw": "Brand S&B Cold Air Intake Type Cold Air Intake Tuning Requirements No Tune Required Cold Air Intake Tube Material Plastic Cold Air Intake Filter Type Oiled",
+   "url": "https://www.americantrucks.com/sb-silverado1500-cold-air-intake-oiled-cleanable-cotton-filter-75-5155.html",
+   "widget": {
+    "count_shown": "500+",
+    "dist": {
+     "1": 1,
+     "2": 1,
+     "3": 2,
+     "4": 11,
+     "5": 86
+    },
+    "dist_sum": 101,
+    "install": "Less than 1 Hour",
+    "rating_shown": "4.8",
+    "subscores": {
+     "Bang For Your Buck": 4.5,
+     "Fit": 4.8,
+     "Performance Gain": 4.1,
+     "Quality": 4.8
+    }
+   },
+   "widget_raw": "Review Summary4.8 out of 5500+ customer ratingsWrite a Review5 Stars86%4 Stars11%3 Stars2%2 Stars1%1 Stars1%Performance Gain4.1Fit4.8Quality4.8Bang For Your Buck4.5Installation Time: Less than 1 Hour"
+  },
+  "speedform-48l-silverado1500-cold-air-intake-s112851.html": {
+   "brand": "RedRock",
+   "fit": "99-06 4.8L Silverado 1500",
+   "name": "RedRock Cold Air Intake (99-06 4.8L Silverado 1500)",
+   "order": 23,
+   "photos": "275",
+   "price": 109.99,
+   "rating": 4.5,
+   "reviews": 882,
+   "reviews_heading": "500+",
+   "spec": [
+    [
+     "Brand",
+     "RedRock"
+    ],
+    [
+     "Cold Air Intake Type",
+     "Cold Air Intake"
+    ],
+    [
+     "Tuning Requirements",
+     "No Tune Required"
+    ],
+    [
+     "Cold Air Intake Tube Material",
+     "Aluminum"
+    ],
+    [
+     "Cold Air Intake Filter Type",
+     "Oiled"
+    ]
+   ],
+   "spec_raw": "Brand RedRock Cold Air Intake Type Cold Air Intake Tuning Requirements No Tune Required Cold Air Intake Tube Material Aluminum Cold Air Intake Filter Type Oiled",
+   "url": "https://www.americantrucks.com/speedform-48l-silverado1500-cold-air-intake-s112851.html",
+   "widget": {
+    "count_shown": "500+",
+    "dist": {
+     "1": 4,
+     "2": 2,
+     "3": 7,
+     "4": 20,
+     "5": 68
+    },
+    "dist_sum": 101,
+    "install": "Less than 1 Hour",
+    "rating_shown": "4.5",
+    "subscores": {
+     "Bang For Your Buck": 4.6,
+     "Fit": 4.2,
+     "Performance Gain": 3.8,
+     "Quality": 4.3
+    }
+   },
+   "widget_raw": "Review Summary4.5 out of 5500+ customer ratingsWrite a Review5 Stars68%4 Stars20%3 Stars7%2 Stars2%1 Stars4%Performance Gain3.8Fit4.2Quality4.3Bang For Your Buck4.6Installation Time: Less than 1 Hour"
+  },
+  "speedform-silverado1500-cold-air-intake-s112851.html": {
+   "brand": "RedRock",
+   "fit": "99-06 5.3L Silverado 1500",
+   "name": "RedRock Cold Air Intake (99-06 5.3L Silverado 1500)",
+   "order": 2,
+   "photos": "275",
+   "price": 109.99,
+   "rating": 4.5,
+   "reviews": 882,
+   "reviews_heading": "500+",
+   "spec": [
+    [
+     "Brand",
+     "RedRock"
+    ],
+    [
+     "Cold Air Intake Type",
+     "Cold Air Intake"
+    ],
+    [
+     "Tuning Requirements",
+     "No Tune Required"
+    ],
+    [
+     "Cold Air Intake Tube Material",
+     "Aluminum"
+    ],
+    [
+     "Cold Air Intake Filter Type",
+     "Oiled"
+    ]
+   ],
+   "spec_raw": "Brand RedRock Cold Air Intake Type Cold Air Intake Tuning Requirements No Tune Required Cold Air Intake Tube Material Aluminum Cold Air Intake Filter Type Oiled",
+   "url": "https://www.americantrucks.com/speedform-silverado1500-cold-air-intake-s112851.html",
+   "widget": {
+    "count_shown": "500+",
+    "dist": {
+     "1": 4,
+     "2": 2,
+     "3": 7,
+     "4": 20,
+     "5": 68
+    },
+    "dist_sum": 101,
+    "install": "Less than 1 Hour",
+    "rating_shown": "4.5",
+    "subscores": {
+     "Bang For Your Buck": 4.6,
+     "Fit": 4.2,
+     "Performance Gain": 3.8,
+     "Quality": 4.3
+    }
+   },
+   "widget_raw": "Review Summary4.5 out of 5500+ customer ratingsWrite a Review5 Stars68%4 Stars20%3 Stars7%2 Stars2%1 Stars4%Performance Gain3.8Fit4.2Quality4.3Bang For Your Buck4.6Installation Time: Less than 1 Hour"
+  },
+  "sr-performance-cold-airtake-0913-53l-silverado-1500.html": {
+   "brand": "RedRock",
+   "fit": "09-13 5.3L Silverado 1500",
+   "name": "RedRock Cold Air Intake (09-13 5.3L Silverado 1500)",
+   "order": 9,
+   "photos": "180",
+   "price": 139.99,
+   "rating": 4.5,
+   "reviews": 882,
+   "reviews_heading": "500+",
+   "spec": [
+    [
+     "Brand",
+     "RedRock"
+    ],
+    [
+     "Cold Air Intake Type",
+     "Cold Air Intake"
+    ],
+    [
+     "Tuning Requirements",
+     "No Tune Required"
+    ],
+    [
+     "Cold Air Intake Tube Material",
+     "Aluminum"
+    ],
+    [
+     "Cold Air Intake Filter Type",
+     "Oiled"
+    ]
+   ],
+   "spec_raw": "Brand RedRock Cold Air Intake Type Cold Air Intake Tuning Requirements No Tune Required Cold Air Intake Tube Material Aluminum Cold Air Intake Filter Type Oiled",
+   "url": "https://www.americantrucks.com/sr-performance-cold-airtake-0913-53l-silverado-1500.html",
+   "widget": {
+    "count_shown": "500+",
+    "dist": {
+     "1": 4,
+     "2": 2,
+     "3": 7,
+     "4": 20,
+     "5": 68
+    },
+    "dist_sum": 101,
+    "install": "Less than 1 Hour",
+    "rating_shown": "4.5",
+    "subscores": {
+     "Bang For Your Buck": 4.6,
+     "Fit": 4.2,
+     "Performance Gain": 3.8,
+     "Quality": 4.3
+    }
+   },
+   "widget_raw": "Review Summary4.5 out of 5500+ customer ratingsWrite a Review5 Stars68%4 Stars20%3 Stars7%2 Stars2%1 Stars4%Performance Gain3.8Fit4.2Quality4.3Bang For Your Buck4.6Installation Time: Less than 1 Hour"
+  },
+  "sr-performance-cold-airtake-1415-53l-silverado-1500.html": {
+   "brand": "RedRock",
+   "fit": "14-18 5.3L, 6.2L Silverado 1500",
+   "name": "RedRock Cold Air Intake (14-18 5.3L, 6.2L Silverado 1500)",
+   "order": 3,
+   "photos": "402",
+   "price": 149.99,
+   "rating": 4.5,
+   "reviews": 883,
+   "reviews_heading": "500+",
+   "spec": [
+    [
+     "Brand",
+     "RedRock"
+    ],
+    [
+     "Cold Air Intake Type",
+     "Cold Air Intake"
+    ],
+    [
+     "Tuning Requirements",
+     "No Tune Required"
+    ],
+    [
+     "Cold Air Intake Tube Material",
+     "Aluminum"
+    ],
+    [
+     "Cold Air Intake Filter Type",
+     "Oiled"
+    ]
+   ],
+   "spec_raw": "Brand RedRock Cold Air Intake Type Cold Air Intake Tuning Requirements No Tune Required Cold Air Intake Tube Material Aluminum Cold Air Intake Filter Type Oiled",
+   "url": "https://www.americantrucks.com/sr-performance-cold-airtake-1415-53l-silverado-1500.html",
+   "widget": {
+    "count_shown": "500+",
+    "dist": {
+     "1": 4,
+     "2": 2,
+     "3": 7,
+     "4": 20,
+     "5": 68
+    },
+    "dist_sum": 101,
+    "install": "Less than 1 Hour",
+    "rating_shown": "4.5",
+    "subscores": {
+     "Bang For Your Buck": 4.6,
+     "Fit": 4.2,
+     "Performance Gain": 3.8,
+     "Quality": 4.3
+    }
+   },
+   "widget_raw": "Review Summary4.5 out of 5500+ customer ratingsWrite a Review5 Stars68%4 Stars20%3 Stars7%2 Stars2%1 Stars4%Performance Gain3.8Fit4.2Quality4.3Bang For Your Buck4.6Installation Time: Less than 1 Hour"
+  },
+  "sr-performance-cold-airtake-2014-43l-silverado-1500.html": {
+   "brand": "RedRock",
+   "fit": "2014 4.3L Silverado 1500",
+   "name": "RedRock Cold Air Intake (2014 4.3L Silverado 1500)",
+   "order": 24,
+   "photos": "63",
+   "price": 134.99,
+   "rating": 4.5,
+   "reviews": 882,
+   "reviews_heading": "500+",
+   "spec": [
+    [
+     "Brand",
+     "RedRock"
+    ],
+    [
+     "Cold Air Intake Type",
+     "Cold Air Intake"
+    ],
+    [
+     "Tuning Requirements",
+     "No Tune Required"
+    ],
+    [
+     "Cold Air Intake Tube Material",
+     "Aluminum"
+    ],
+    [
+     "Cold Air Intake Filter Type",
+     "Oiled"
+    ]
+   ],
+   "spec_raw": "Brand RedRock Cold Air Intake Type Cold Air Intake Tuning Requirements No Tune Required Cold Air Intake Tube Material Aluminum Cold Air Intake Filter Type Oiled",
+   "url": "https://www.americantrucks.com/sr-performance-cold-airtake-2014-43l-silverado-1500.html",
+   "widget": {
+    "count_shown": "500+",
+    "dist": {
+     "1": 4,
+     "2": 2,
+     "3": 7,
+     "4": 20,
+     "5": 68
+    },
+    "dist_sum": 101,
+    "install": "Less than 1 Hour",
+    "rating_shown": "4.5",
+    "subscores": {
+     "Bang For Your Buck": 4.6,
+     "Fit": 4.2,
+     "Performance Gain": 3.8,
+     "Quality": 4.3
+    }
+   },
+   "widget_raw": "Review Summary4.5 out of 5500+ customer ratingsWrite a Review5 Stars68%4 Stars20%3 Stars7%2 Stars2%1 Stars4%Performance Gain3.8Fit4.2Quality4.3Bang For Your Buck4.6Installation Time: Less than 1 Hour"
+  }
+ },
+ "sister_site": {
+  "capture_file": "content/data/charger-intakes-2026-12-02.json",
+  "captured": "2026-12-02",
+  "category_url": "https://www.americanmuscle.com/charger-cold-air-intakes.html",
+  "listing_text": "Showing 1-30 of 688 Cold Air Intakes",
+  "listing_total": 688,
+  "source": "americanmuscle.com"
+ },
+ "source": "americantrucks.com",
+ "stability": {
+  "all_cards_identical": true,
+  "bfb_probe": {
+   "complete_runs": 3,
+   "method": "navigated to #customer_reviews and waited for the literal text \"out of 5\" on each run, because the widget is not in the DOM until the anchor opens",
+   "note": "All three pages returned the same value on every run. The 4.5 belongs to the 19-26 6.2L kit (order 17) and the 4.6 to its two 14-16 5.3L siblings, so the split follows the model-year and engine line and is stored data, not render noise.",
+   "orders": {
+    "17": "19-26 6.2L kit -> 4.5",
+    "20": "14-16 5.3L kit -> 4.6",
+    "26": "14-16 5.3L kit -> 4.6"
+   },
+   "per_page": {
+    "17": "4.5",
+    "20": "4.6",
+    "26": "4.6"
+   },
+   "question": "the three 2,820 kits split 4.5 / 4.6 on Bang For Your Buck — real per-page value, or a lazy-load race?",
+   "runs": 3,
+   "stable": true
+  },
+  "cards_compared": 30,
+  "checked": "2026-12-06",
+  "note": "Every one of the 30 cards returned the same reviewCount on all three reloads, so the 2817/2819/2820 split is stored data, not render noise.",
+  "reloads": 3,
+  "sb_kits_checked": 9,
+  "sb_values_per_kit": {
+   "S&B Cold Air Intake with Dry Extendable Filter (09-13 V8 Silverado 1500)": [
+    2817,
+    2817,
+    2817
+   ],
+   "S&B Cold Air Intake with Dry Extendable Filter (14-16 5.3L Silverado 1500)": [
+    2820,
+    2820,
+    2820
+   ],
+   "S&B Cold Air Intake with Dry Extendable Filter (17-18 5.3L Silverado 1500)": [
+    2817,
+    2817,
+    2817
+   ],
+   "S&B Cold Air Intake with Oiled Cleanable Cotton Filter (09-13 V8 Silverado 1500)": [
+    2817,
+    2817,
+    2817
+   ],
+   "S&B Cold Air Intake with Oiled Cleanable Cotton Filter (14-16 5.3L Silverado 1500)": [
+    2820,
+    2820,
+    2820
+   ],
+   "S&B Cold Air Intake with Oiled Cleanable Cotton Filter (17-18 5.3L Silverado 1500)": [
+    2817,
+    2817,
+    2817
+   ],
+   "S&B Cold Air Intake with Oiled Cleanable Cotton Filter (19-26 2.7L Silverado 1500)": [
+    2819,
+    2819,
+    2819
+   ],
+   "S&B Cold Air Intake with Oiled Cleanable Cotton Filter (19-26 5.3L Silverado 1500)": [
+    2817,
+    2817,
+    2817
+   ],
+   "S&B Cold Air Intake with Oiled Cleanable Cotton Filter (19-26 6.2L Silverado 1500)": [
+    2820,
+    2820,
+    2820
+   ]
+  }
+ }
+}
