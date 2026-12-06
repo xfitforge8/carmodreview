@@ -174,7 +174,7 @@ MUTATIONS = [
      'No figure in this article was supplied by a retailer.', 0,
      'We may earn a commission on these links.'),
     ('affiliate language is added', A,
-     'No price was invented; all are as\ndisplayed.', 0,
+     'No figure in this article was supplied by a retailer.', 0,
      'Prices are affiliate links and we are paid for them.'),
 ]
 

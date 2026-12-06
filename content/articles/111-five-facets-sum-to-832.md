@@ -224,6 +224,15 @@ something these reads can show.
 XP cat-backs and shows them in both. That they are priced at exactly $1,000.00 is
 inference from the band notation, not a price we read off any card.
 
+**The walked sets are samples, not censuses.** Every distinct-product figure here — 827
+in the loudness walk, 836 in the Price bands, the 830 the material walk reaches — was
+assembled by paging this listing once. That listing reshuffles products across page
+boundaries between loads, which article 112 measured directly: six of twelve repeat reads
+of the same URL served a different set, overlaps down to 25 of 30. The walk counts and
+every reconciliation built on them are unaffected, because each walk was gated on its own
+promised counter and the arithmetic holds over the cards that were actually served. What
+does not hold is the implication that a second walk would return the same products.
+
 **We are describing what the page does, not why.** Whether the groups are generated from
 one taxonomy or several is not something these reads can show, and we make no claim
 about it.

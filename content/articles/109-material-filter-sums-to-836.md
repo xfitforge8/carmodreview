@@ -213,6 +213,16 @@ checked against a specification.
 products are reachable by material and 832 exist. Whether a material value was never
 assigned to those two or was assigned and failed to render, these reads cannot tell.
 
+**The 830 is what one walk reached, and this listing does not hold still.** Every set
+figure here — 830 distinct products, the six overage, the 62 titles that name a material
+— comes from paging this listing once. That listing turns out to reshuffle products
+across page boundaries between loads, so a union assembled by paging is a sample of the
+832, not a census of them. Article 112 measured the movement directly and found six of
+twelve repeat reads of the same URL serving a different set. The arithmetic here is
+unaffected — the 836 really is the sum of the three option counts, and the overage really
+is four double-tagged plus two double-served — but the specific membership of that 830
+is a property of this walk on this day.
+
 **We are describing what the page does, not why.** Whether the classifications are
 entered by hand, inherited from a supplier feed, or generated is not something these
 reads can show, and we make no claim about it.

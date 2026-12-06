@@ -47,8 +47,8 @@ def parse_dump(path):
                         't': t})
     return out
 
-RAW = parse_tsv('/tmp/live_vw_0928.txt')
-DUMP = parse_dump('/tmp/z60_volkswagen.txt')
+RAW = parse_tsv('content/data/vw-0-60-index-2026-12-06.tsv')
+DUMP = parse_dump('content/data/vw-0-60-index-2026-12-06.dump.txt')
 
 # The two sources must agree row for row, or neither is trustworthy.
 # Compared as a multiset of (name, time): the index really does list two
