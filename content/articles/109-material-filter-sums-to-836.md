@@ -13,8 +13,8 @@ last_updated: 2026-12-06
 
 ## EN
 
-**On the 2007-2013 Silverado Exhaust Systems listing, seven exhaust facets each add up
-to 832. Exhaust Material adds up to 836.** Stainless Steel 652, Aluminized Steel 177,
+**On the 2007-2013 Silverado Exhaust Systems listing, five exhaust facet groups each add
+up to 832. Exhaust Material adds up to 836.** Stainless Steel 652, Aluminized Steel 177,
 Steel 7. Four products too many, against a subcategory that does not have them.
 
 The obvious reading is that one of these numbers is a bug. It is not. Walk all three
@@ -49,9 +49,9 @@ specification row can fall outside that.
 | **Sum** | **836** | **836** | **834** |
 
 Every option returns exactly the number of cards the rail promised it. Nothing is
-missing. The 836 is the true sum of the three counts, and the seven other exhaust
-facets — Exhaust System Type, Tip Finish, Tubing Diameter, Tip Outlet Style, Exit
-Location, and the rest — all say 832 because they describe a different thing: the
+missing. The 836 is the true sum of the three counts, and the five other exhaust
+facets — Exhaust System Type, Tip Finish, Tubing Diameter, Tip Outlet Style and Exit
+Location — all say 832 because they describe a different thing: the
 number of *products*, not the number of *product-to-option matches*.
 
 ### Where the six extra matches come from
@@ -186,7 +186,7 @@ usually not on the card cannot be checked that way at all.
 the rail, and its card gives you no way to check it.** Its 836 is the honest sum of
 three overlapping sets — 4 products tagged Steel *and* Aluminized Steel, 2 served twice
 at page boundaries — over a union of 830 distinct products. Those 830 plus 2 products
-that carry no material at all are the 832 the other seven exhaust facets report.
+that carry no material at all are the 832 the other five exhaust facet groups report.
 
 The measurements that matter: four Flowmaster American Thunder systems returned by both
 Steel and Aluminized Steel; two products duplicated across a page boundary inside
@@ -237,3 +237,15 @@ figure in this article is recomputed from those files by
 
 No figure in this article was supplied by a retailer. No product, count or material
 label was invented; all are as displayed on the pages.
+
+**Correction, 6 December 2026.** The opening paragraph of this article originally said
+"seven exhaust facets each add up to 832." That figure was carried over from an earlier
+reading rather than measured, and it is wrong. Article 111 walked the category's full
+filter rail — all 101 facet nodes across ten headings — and found that **five** facet
+groups partition the exhaust subcategory cleanly to 832: Exhaust System Type, Exhaust Tip
+Finish, Exhaust Tubing Diameter, Exhaust Tip Outlet Style and Exhaust Exit Location. The
+other facet groups do not, each for its own reason, and that rail read is stored in
+`content/data/silverado-exhaust-rail-2026-12-06.json`. The correction changes nothing
+else here: the Material group's 836, its 830 distinct products, the four double-tagged
+and two double-served products, and the two products carrying no material at all are all
+as measured, and article 111 re-confirms them.

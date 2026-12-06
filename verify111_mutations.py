@@ -38,7 +38,7 @@ D = 'content/data/silverado-exhaust-rail-2026-12-06.json'
 L = 'content/data/silverado-exhaust-loudness-2026-12-06.json'
 A109 = 'content/articles/109-material-filter-sums-to-836.md'
 
-FILES = {p: open(p, encoding='utf-8').read() for p in (A, D, L)}
+FILES = {p: open(p, encoding='utf-8').read() for p in (A, D, L, A109)}
 
 
 def T(*a):
@@ -188,7 +188,28 @@ MUTATIONS = [
      'We may earn a commission on these links.\n\n## Sources'),
     ('affiliate language is added', A, '## Sources', 0,
      'These are affiliate links.\n\n## Sources'),
+
+    # ---- 109 was corrected, so a regression there must fail this verifier too --
+    ('109 reverts to a seven-facet claim', A109,
+     'listing, five exhaust facet groups each add', 0,
+     'listing, seven exhaust facet groups each add'),
+    ('109 keeps seven facets in its verdict', A109,
+     'the other five exhaust facet groups report', 0,
+     'the other seven exhaust facet groups report'),
+    ('109 loses its correction note', A109,
+     '**Correction, 6 December 2026.**', 0, '**A note.**'),
+    ('109 stops citing the rail read', A109,
+     '`content/data/silverado-exhaust-rail-2026-12-06.json`', 0,
+     '`content/data/rail.json`'),
+    ('109 restores the seven-facet phrase outside the correction', A109,
+     '## Sources', 0,
+     'seven exhaust facets each add up to 832 in the rail.\n\n## Sources'),
 ]
+
+# The "survives only once" assertion in verify111.py is meaningless against a file that
+# never carried the phrase, so the count is proven here rather than assumed.
+assert FILES[A109].count('seven exhaust facets each add up to 832') == 1, \
+    'the seven-facet phrase must appear exactly once in 109, inside the correction note'
 
 
 def run():

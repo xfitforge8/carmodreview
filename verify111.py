@@ -419,8 +419,18 @@ check('eleven headings' not in FLAT, 'no stale eleven-heading claim survives')
 # ---- the correction to article 109 is real --------------------------------
 check(os.path.exists(A109), 'article 109 exists')
 A109T = re.sub(r'\s+', ' ', open(A109, encoding='utf-8').read())
-check('seven exhaust facets each add up to 832' in A109T,
-      'article 109 really does carry the seven-facet claim being corrected')
+# 109 must now state the measured figure, not the inherited one. The old phrase is
+# allowed to survive only inside the correction note that quotes it.
+check('five exhaust facet groups each add up to 832' in A109T,
+      'article 109 now states the measured five-facet figure')
+check('the other five exhaust facet groups report' in A109T,
+      'article 109 verdict now says five, not seven')
+check(A109T.count('seven exhaust facets each add up to 832') == 1,
+      'the seven-facet phrase survives only once, inside the correction note')
+check('Correction, 6 December 2026.' in A109T,
+      'article 109 carries the correction note')
+check('silverado-exhaust-rail-2026-12-06.json' in A109T,
+      'article 109 cites the rail read that corrected it')
 check('five exhaust facet groups sum to 832' in FLAT,
       'the correction states what the measurement found')
 check('## Correction to article 109' in BODY, 'the correction is a named section')

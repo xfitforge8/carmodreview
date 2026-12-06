@@ -24,7 +24,8 @@ that does not add up is only interesting if you know what it is counting instead
 A note on how this started: an earlier article in this series stated as background that
 "seven exhaust facets each add up to 832." That was inherited, not measured, and it is
 wrong. Five do. The other four are below, and the difference between the five and the
-four turns out to be the most useful thing on the page.
+four turns out to be the most useful thing on the page. That article has since been
+corrected to say five.
 
 ### What was read
 
@@ -172,13 +173,13 @@ $100-and-under exhaust systems, none of which exist in this category.
 
 ### How to use this
 
-1. **Do not check a facet total against the listing counter.** Five groups on this rail
-   sum to 832, two sum to 838 and one sums to 841. The number a facet sums to tells you
-   what population its options partition — not whether the rail is correct.
+1. **Do not check a facet total against the listing counter.** The ten groups on this
+   rail sum to 832, 836, 838, 841 and 1462. The number a facet sums to tells you what
+   population its options partition — not whether the rail is correct.
 2. **Treat a sum that matches as the suspicious case.** The loudness group's 838 matches
-   the listing exactly, and it is wrong twice in opposite directions: six extra from a
-   neighbouring subcategory, five missing exhaust products, eleven duplicate cards. The
-   agreement is coincidence.
+   the listing exactly, and it arrives there from the wrong products in both directions:
+   eleven duplicate cards inflate it, and five exhaust products are missing from it
+   entirely. 827 distinct plus eleven duplicates is 838. The agreement is coincidence.
 3. **Read the zero options.** `$100.00 & Under` is rendered with a count of 0, so the
    rail is telling you the band is empty before you click it. A facet can offer a filter
    that its own count says is pointless.
@@ -218,10 +219,10 @@ counting instead of 832. Whether the retailer intends any of those behaviours �
 neighbouring subcategory in the group, a zero-count band, a doubled block — is not
 something these reads can show.
 
-**The three Price slots are counted, not identified.** Seven bands hold 841 slots over
-838 products. Whether that is three products in two bands at a boundary, or three
-products outside every band, is not something this read resolves; the overlap would have
-to be found by intersecting the band results, which was not done here.
+**The three shared Price products are counted, not priced.** The intersection of the
+`$750.00 - $1,000.00` and `$1,000.00 - $1,500.00` band results names three AFE Mach Force
+XP cat-backs and shows them in both. That they are priced at exactly $1,000.00 is
+inference from the band notation, not a price we read off any card.
 
 **We are describing what the page does, not why.** Whether the groups are generated from
 one taxonomy or several is not something these reads can show, and we make no claim
@@ -248,6 +249,7 @@ was invented; all are as displayed on the pages.
 
 Article 109 opened by saying "seven exhaust facets each add up to 832." That figure was
 carried over from an earlier reading rather than measured, and the measurement above
-shows it is wrong: five exhaust facet groups sum to 832. The substance of 109 — the
-Material group's 836 reconciling to four double-tagged and two double-served products
-over a union of 830 — is unaffected and is re-confirmed here by the rail read.
+shows it is wrong: five exhaust facet groups sum to 832. Article 109's lede and its
+verdict now say five, and cite this read. The substance of 109 — the Material group's 836
+reconciling to four double-tagged and two double-served products over a union of 830 — is
+unaffected and is re-confirmed here by the rail read.
