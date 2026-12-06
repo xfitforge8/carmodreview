@@ -147,10 +147,14 @@ MUTATIONS = [
 
     # ---- the listing controls ---------------------------------------------
     ('the sort dropdown is denied', A, '**sort** dropdown', 0, '**filter** dropdown'),
-    ('a filter is claimed to exist', A,
-     'There is no displacement filter, no engine filter',
+    ('an engine filter is claimed to exist', A,
+     'There is no displacement filter in that rail, and no year filter either.',
      0,
-     'There is a displacement filter, and an engine filter'),
+     'There is a displacement filter in that rail, and a year filter too.'),
+    ('a group is dropped from the rail list', A,
+     'California Emissions, Brand, Price, Customer\nReviews.',
+     0,
+     'California Emissions, Brand, Customer\nReviews.'),
     ('the Engine link explanation is inverted', A,
      'as a link to the Engine *category*', 0, 'as an engine filter'),
 

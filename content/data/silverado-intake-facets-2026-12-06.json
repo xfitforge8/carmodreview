@@ -1,0 +1,453 @@
+{
+ "url": "https://www.americantrucks.com/silverado-cold-air-intakes-2019.html",
+ "h1": "2019-2026 Chevy Silverado Cold Air Intakes",
+ "showing": "Showing 1-30 of 516 Cold Air Intakes",
+ "rail_visible": true,
+ "rail_offset_parent": true,
+ "rail_rect": [
+  81,
+  935,
+  250,
+  1706
+ ],
+ "grid_rect": [
+  341,
+  687,
+  810
+ ],
+ "sort_options": [
+  "Featured",
+  "Bestselling",
+  "Price High to Low",
+  "Price Low to High",
+  "Newest"
+ ],
+ "grid_cards": 30,
+ "groups": [
+  {
+   "title": "Category",
+   "options": [
+    {
+     "name": "Cold Air Intakes",
+     "count": "510",
+     "target": "/silverado-cold-air-intakes-2019.html/f/?Subcategory=Cold%20Air%20Intakes",
+     "hidden": false
+    },
+    {
+     "name": "Power Packs",
+     "count": "6",
+     "target": "/silverado-cold-air-intakes-2019.html/f/?Subcategory=Power%20Packs",
+     "hidden": false
+    }
+   ]
+  },
+  {
+   "title": "Tuning Requirements",
+   "options": [
+    {
+     "name": "No Tune Required",
+     "count": "507",
+     "target": "/silverado-cold-air-intakes-2019.html/f/?ta$194=No%20Tune%20Required",
+     "hidden": false
+    },
+    {
+     "name": "Tune Required",
+     "count": "3",
+     "target": "/silverado-cold-air-intakes-2019.html/f/?ta$194=Tune%20Required",
+     "hidden": false
+    }
+   ]
+  },
+  {
+   "title": "Cold Air Intake Tube Material",
+   "options": [
+    {
+     "name": "Plastic",
+     "count": "297",
+     "target": "/silverado-cold-air-intakes-2019.html/f/?ta$195=Plastic",
+     "hidden": false
+    },
+    {
+     "name": "Aluminum",
+     "count": "193",
+     "target": "/silverado-cold-air-intakes-2019.html/f/?ta$195=Aluminum",
+     "hidden": false
+    },
+    {
+     "name": "Steel",
+     "count": "14",
+     "target": "/silverado-cold-air-intakes-2019.html/f/?ta$195=Steel",
+     "hidden": false
+    },
+    {
+     "name": "Carbon Fiber",
+     "count": "4",
+     "target": "/silverado-cold-air-intakes-2019.html/f/?ta$195=Carbon%20Fiber",
+     "hidden": false
+    },
+    {
+     "name": "Rubber/Silicon",
+     "count": "2",
+     "target": "/silverado-cold-air-intakes-2019.html/f/?ta$195=Rubber%2FSilicon",
+     "hidden": false
+    }
+   ]
+  },
+  {
+   "title": "Cold Air Intake Filter Type",
+   "options": [
+    {
+     "name": "Oiled",
+     "count": "317",
+     "target": "/silverado-cold-air-intakes-2019.html/f/?ta$196=Oiled",
+     "hidden": false
+    },
+    {
+     "name": "Dry",
+     "count": "180",
+     "target": "/silverado-cold-air-intakes-2019.html/f/?ta$196=Dry",
+     "hidden": false
+    },
+    {
+     "name": "No Filter",
+     "count": "13",
+     "target": "/silverado-cold-air-intakes-2019.html/f/?ta$196=No%20Filter",
+     "hidden": false
+    }
+   ]
+  },
+  {
+   "title": "California Emissions",
+   "options": [
+    {
+     "name": "CARB Approved",
+     "count": "98",
+     "target": "/silverado-cold-air-intakes-2019.html/f/?IsCarbApproved=CARB%20Approved",
+     "hidden": false
+    }
+   ]
+  },
+  {
+   "title": "Brand",
+   "options": [
+    {
+     "name": "AEM Induction",
+     "count": "3",
+     "target": "/silverado-cold-air-intakes-2019.html/f/?Brand=AEM%20Induction",
+     "hidden": false
+    },
+    {
+     "name": "AFE",
+     "count": "83",
+     "target": "/silverado-cold-air-intakes-2019.html/f/?Brand=AFE",
+     "hidden": false
+    },
+    {
+     "name": "Airaid",
+     "count": "50",
+     "target": "/silverado-cold-air-intakes-2019.html/f/?Brand=Airaid",
+     "hidden": false
+    },
+    {
+     "name": "BBK",
+     "count": "4",
+     "target": "/silverado-cold-air-intakes-2019.html/f/?Brand=BBK",
+     "hidden": false
+    },
+    {
+     "name": "BLOX Racing",
+     "count": "3",
+     "target": "/silverado-cold-air-intakes-2019.html/f/?Brand=BLOX%20Racing",
+     "hidden": false
+    },
+    {
+     "name": "C&L",
+     "count": "1",
+     "target": "/silverado-cold-air-intakes-2019.html/f/?Brand=C%26L",
+     "hidden": false
+    },
+    {
+     "name": "CGS Motorsports",
+     "count": "12",
+     "target": "/silverado-cold-air-intakes-2019.html/f/?Brand=CGS%20Motorsports",
+     "hidden": false
+    },
+    {
+     "name": "Cold Air Inductions",
+     "count": "11",
+     "target": "/silverado-cold-air-intakes-2019.html/f/?Brand=Cold%20Air%20Inductions",
+     "hidden": false
+    },
+    {
+     "name": "Corsa Performance",
+     "count": "19",
+     "target": "/silverado-cold-air-intakes-2019.html/f/?Brand=Corsa%20Performance",
+     "hidden": true
+    },
+    {
+     "name": "Flowmaster",
+     "count": "9",
+     "target": "/silverado-cold-air-intakes-2019.html/f/?Brand=Flowmaster",
+     "hidden": true
+    },
+    {
+     "name": "GM",
+     "count": "5",
+     "target": "/silverado-cold-air-intakes-2019.html/f/?Brand=GM",
+     "hidden": true
+    },
+    {
+     "name": "Holley",
+     "count": "2",
+     "target": "/silverado-cold-air-intakes-2019.html/f/?Brand=Holley",
+     "hidden": true
+    },
+    {
+     "name": "Injen",
+     "count": "19",
+     "target": "/silverado-cold-air-intakes-2019.html/f/?Brand=Injen",
+     "hidden": true
+    },
+    {
+     "name": "K&N",
+     "count": "75",
+     "target": "/silverado-cold-air-intakes-2019.html/f/?Brand=K%26N",
+     "hidden": true
+    },
+    {
+     "name": "RedRock",
+     "count": "11",
+     "target": "/silverado-cold-air-intakes-2019.html/f/?Brand=RedRock",
+     "hidden": true
+    },
+    {
+     "name": "Rough Country",
+     "count": "18",
+     "target": "/silverado-cold-air-intakes-2019.html/f/?Brand=Rough%20Country",
+     "hidden": true
+    },
+    {
+     "name": "S&B",
+     "count": "31",
+     "target": "/silverado-cold-air-intakes-2019.html/f/?Brand=S%26B",
+     "hidden": true
+    },
+    {
+     "name": "SLP",
+     "count": "2",
+     "target": "/silverado-cold-air-intakes-2019.html/f/?Brand=SLP",
+     "hidden": true
+    },
+    {
+     "name": "Spectre",
+     "count": "39",
+     "target": "/silverado-cold-air-intakes-2019.html/f/?Brand=Spectre",
+     "hidden": true
+    },
+    {
+     "name": "Volant",
+     "count": "45",
+     "target": "/silverado-cold-air-intakes-2019.html/f/?Brand=Volant",
+     "hidden": true
+    },
+    {
+     "name": "aFe",
+     "count": "1",
+     "target": "/silverado-cold-air-intakes-2019.html/f/?Brand=aFe",
+     "hidden": true
+    },
+    {
+     "name": "AEM Induction",
+     "count": "3",
+     "target": "/silverado-cold-air-intakes-2019.html/f/?Brand=AEM%20Induction",
+     "hidden": true
+    },
+    {
+     "name": "AFE",
+     "count": "83",
+     "target": "/silverado-cold-air-intakes-2019.html/f/?Brand=AFE",
+     "hidden": true
+    },
+    {
+     "name": "Airaid",
+     "count": "50",
+     "target": "/silverado-cold-air-intakes-2019.html/f/?Brand=Airaid",
+     "hidden": true
+    },
+    {
+     "name": "BBK",
+     "count": "4",
+     "target": "/silverado-cold-air-intakes-2019.html/f/?Brand=BBK",
+     "hidden": true
+    },
+    {
+     "name": "BLOX Racing",
+     "count": "3",
+     "target": "/silverado-cold-air-intakes-2019.html/f/?Brand=BLOX%20Racing",
+     "hidden": true
+    },
+    {
+     "name": "C&L",
+     "count": "1",
+     "target": "/silverado-cold-air-intakes-2019.html/f/?Brand=C%26L",
+     "hidden": true
+    },
+    {
+     "name": "CGS Motorsports",
+     "count": "12",
+     "target": "/silverado-cold-air-intakes-2019.html/f/?Brand=CGS%20Motorsports",
+     "hidden": true
+    },
+    {
+     "name": "Cold Air Inductions",
+     "count": "11",
+     "target": "/silverado-cold-air-intakes-2019.html/f/?Brand=Cold%20Air%20Inductions",
+     "hidden": true
+    },
+    {
+     "name": "Corsa Performance",
+     "count": "19",
+     "target": "/silverado-cold-air-intakes-2019.html/f/?Brand=Corsa%20Performance",
+     "hidden": true
+    },
+    {
+     "name": "Flowmaster",
+     "count": "9",
+     "target": "/silverado-cold-air-intakes-2019.html/f/?Brand=Flowmaster",
+     "hidden": true
+    },
+    {
+     "name": "GM",
+     "count": "5",
+     "target": "/silverado-cold-air-intakes-2019.html/f/?Brand=GM",
+     "hidden": true
+    },
+    {
+     "name": "Holley",
+     "count": "2",
+     "target": "/silverado-cold-air-intakes-2019.html/f/?Brand=Holley",
+     "hidden": true
+    },
+    {
+     "name": "Injen",
+     "count": "19",
+     "target": "/silverado-cold-air-intakes-2019.html/f/?Brand=Injen",
+     "hidden": true
+    },
+    {
+     "name": "K&N",
+     "count": "75",
+     "target": "/silverado-cold-air-intakes-2019.html/f/?Brand=K%26N",
+     "hidden": true
+    },
+    {
+     "name": "RedRock",
+     "count": "11",
+     "target": "/silverado-cold-air-intakes-2019.html/f/?Brand=RedRock",
+     "hidden": true
+    },
+    {
+     "name": "Rough Country",
+     "count": "18",
+     "target": "/silverado-cold-air-intakes-2019.html/f/?Brand=Rough%20Country",
+     "hidden": true
+    },
+    {
+     "name": "S&B",
+     "count": "31",
+     "target": "/silverado-cold-air-intakes-2019.html/f/?Brand=S%26B",
+     "hidden": true
+    },
+    {
+     "name": "SLP",
+     "count": "2",
+     "target": "/silverado-cold-air-intakes-2019.html/f/?Brand=SLP",
+     "hidden": true
+    },
+    {
+     "name": "Spectre",
+     "count": "39",
+     "target": "/silverado-cold-air-intakes-2019.html/f/?Brand=Spectre",
+     "hidden": true
+    },
+    {
+     "name": "Volant",
+     "count": "45",
+     "target": "/silverado-cold-air-intakes-2019.html/f/?Brand=Volant",
+     "hidden": true
+    },
+    {
+     "name": "aFe",
+     "count": "1",
+     "target": "/silverado-cold-air-intakes-2019.html/f/?Brand=aFe",
+     "hidden": true
+    }
+   ]
+  },
+  {
+   "title": "Price",
+   "options": [
+    {
+     "name": "$100.00 & Under",
+     "count": "6",
+     "target": "/silverado-cold-air-intakes-2019.html/f/?RetailPrice=%24100.00%20%26%20Under",
+     "hidden": false
+    },
+    {
+     "name": "$100.00 - $200.00",
+     "count": "68",
+     "target": "/silverado-cold-air-intakes-2019.html/f/?RetailPrice=%24100.00%20-%20%24200.00",
+     "hidden": false
+    },
+    {
+     "name": "$200.00 - $300.00",
+     "count": "71",
+     "target": "/silverado-cold-air-intakes-2019.html/f/?RetailPrice=%24200.00%20-%20%24300.00",
+     "hidden": false
+    },
+    {
+     "name": "$300.00 - $500.00",
+     "count": "339",
+     "target": "/silverado-cold-air-intakes-2019.html/f/?RetailPrice=%24300.00%20-%20%24500.00",
+     "hidden": false
+    },
+    {
+     "name": "$500.00 - $750.00",
+     "count": "28",
+     "target": "/silverado-cold-air-intakes-2019.html/f/?RetailPrice=%24500.00%20-%20%24750.00",
+     "hidden": false
+    },
+    {
+     "name": "$750.00 - $1,000.00",
+     "count": "8",
+     "target": "/silverado-cold-air-intakes-2019.html/f/?RetailPrice=%24750.00%20-%20%241%2C000.00",
+     "hidden": false
+    },
+    {
+     "name": "$1,000.00 - $1,500.00",
+     "count": "0",
+     "target": "/silverado-cold-air-intakes-2019.html/f/?RetailPrice=%241%2C000.00%20-%20%241%2C500.00",
+     "hidden": false
+    },
+    {
+     "name": "$1,500.00 & Up",
+     "count": "4",
+     "target": "/silverado-cold-air-intakes-2019.html/f/?RetailPrice=%241%2C500.00%20%26%20Up",
+     "hidden": false
+    }
+   ]
+  },
+  {
+   "title": "Customer Reviews",
+   "options": []
+  }
+ ],
+ "captured": "2026-12-06",
+ "source": "americantrucks.com",
+ "category": "Silverado 1500 Cold Air Intakes",
+ "method": "One load of the 2019-2026 cold air intake category, page 1, waiting for the counter \"Showing 1-30 of 516\". The rail is read from div.facets, one entry per .title heading and one per li.facet beneath it. Brand options render twice on these pages, the second copy hidden behind a \"see more\" control, so the option list is stored exactly as rendered rather than de-duplicated.",
+ "notes": {
+  "the_negative_claim": "The point of this file is the absence: no group in the rail is an engine, displacement or year filter. That is stored as a list of group titles so a verifier can test it rather than re-read the page.",
+  "brand_duplication": "The Brand group stores each option twice, the second copy with hidden=true. This is the page, not the capture."
+ }
+}

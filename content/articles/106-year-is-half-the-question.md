@@ -13,10 +13,10 @@ last_updated: 2026-12-06
 
 ## EN
 
-**These listings filter by year and nothing else. There is no engine filter on the page,
-and the engine is the other half of the question.** A 2025 Silverado 1500 is not one
-vehicle; it is a 2.7L turbo truck, a 5.3L truck or a 6.2L truck, and the intake that bolts
-to one does not bolt to the others.
+**These listings filter by year and nothing else that matters. There is no engine filter
+anywhere on the page, and the engine is the other half of the question.** A 2025 Silverado
+1500 is not one vehicle; it is a 2.7L turbo truck, a 5.3L truck or a 6.2L truck, and the
+intake that bolts to one does not bolt to the others.
 
 So a shopper who picks 2025 gets 98 cold air intakes, sees a grid of thirty, and has no
 control on the page that separates 33 of them from the other 65. The only thing that does
@@ -123,12 +123,17 @@ presents them as one undifferentiated block of 102.
 
 ### The page offers you no way to ask
 
-This is the part that is a design choice rather than a data accident. The listing page has
-exactly one control above the grid: a **sort** dropdown — Featured, Bestselling, Price High
-to Low, Price Low to High, Newest. There is no displacement filter, no engine filter, and
-no year filter on the listing itself.
+This is the part that is a design choice rather than a data accident. The page offers a
+**sort** dropdown — Featured, Bestselling, Price High to Low, Price Low to High, Newest —
+and a filter rail of **eight groups**: Category, Tuning Requirements, Cold Air Intake Tube
+Material, Cold Air Intake Filter Type, California Emissions, Brand, Price, Customer
+Reviews.
 
-The era tabs are the year control, and they live in the URL rather than on the page. The
+**There is no displacement filter in that rail, and no year filter either.** The intake
+category is filterable by tube material and filter oiling, and not by the single biggest
+variable that decides whether a part bolts on.
+
+The era tabs are the year control, and they live in the URL rather than in the rail. The
 engine has no equivalent. You cannot ask this category for "2025, 2.7L" and get twelve
 results; you can only ask for 2025 and get 98, then read thirty parentheticals and page
 through the rest.
@@ -223,8 +228,9 @@ category:
 [silverado-intake-2007.html](https://www.americantrucks.com/silverado-intake-2007.html) and
 [silverado-intake-1999.html](https://www.americantrucks.com/silverado-intake-1999.html).
 
-The listing controls — the sort dropdown and the absence of an engine filter — were read
-from the 2019-2026 cold air intake page on the same date.
+The listing controls — the sort dropdown, the eight filter groups and the absence of an
+engine or year option among them — were read from the 2019-2026 cold air intake page on
+the same date.
 
 The title-level capture is `content/data/silverado-fitment-2026-12-06.json`. The two-axis
 derivation is `content/data/silverado-two-axis-2026-12-06.json`, and every count in this

@@ -277,11 +277,34 @@ check(ERA['2019-2026']['products'] == 102, 'the 2019-2026 era holds 102 products
 
 # ---- the listing controls ---------------------------------------------------
 check('**sort** dropdown' in FLAT, 'article names the sort dropdown')
-check('There is no displacement filter, no engine filter, and no year filter on the listing itself.'
-      in FLAT, 'article states no engine filter exists')
+check('There is no displacement filter in that rail, and no year filter either.' in FLAT,
+      'article states the filter rail has no engine or year option')
 check('Featured, Bestselling, Price High to Low, Price Low to High, Newest' in FLAT,
       'article lists the sort options')
 check('as a link to the Engine *category*' in FLAT, 'article explains the Engine link')
+
+# the eight facet groups are read from the live page, not asserted from memory, so
+# the list in the article is checked against the rail it describes
+RAIL = 'content/data/silverado-intake-facets-2026-12-06.json'
+try:
+    F = json.load(open(RAIL, encoding='utf-8'))
+except FileNotFoundError:
+    raise SystemExit(f'missing filter-rail capture: {RAIL}')
+GROUPS = [g['title'] for g in F['groups']]
+check(len(GROUPS) == 8, f'eight filter groups were read, got {len(GROUPS)}: {GROUPS}')
+for g in GROUPS:
+    check(g in FLAT, f'article names the {g} filter group')
+check('Category, Tuning Requirements, Cold Air Intake Tube Material, Cold Air Intake '
+      'Filter Type, California Emissions, Brand, Price, Customer Reviews.' in FLAT,
+      'article lists the eight groups in the order the rail renders them')
+# the negative claim is the whole point, so it is checked against the rail itself
+check(not [g for g in GROUPS if re.search(r'engine|displacement|year', g, re.I)],
+      f'no filter group in the rail is an engine, displacement or year filter: {GROUPS}')
+check(F['sort_options'] == ['Featured', 'Bestselling', 'Price High to Low',
+                            'Price Low to High', 'Newest'],
+      'the sort dropdown holds the five options the article lists')
+check(F['rail_visible'] is True and F['rail_offset_parent'] is True,
+      'the filter rail is rendered and visible, not a hidden template')
 
 # ---- the era notes ----------------------------------------------------------
 era_src = 'content/data/silverado-era-fitment-2026-12-06.json'
