@@ -283,7 +283,7 @@ wen = len(re.findall(r"[A-Za-z0-9][A-Za-z0-9'\-\.]*", en))
 ck(f'EN in range ({wen})', 1100 <= wen <= 1900)
 
 # front matter sanity
-ck('status is draft', re.search(r'^status: draft$', art, re.M) is not None)
+ck('status is published', re.search(r'^status: published$', art, re.M) is not None)
 ck('has a slug', re.search(r'^slug: gti-0-60-every-year-1981-2025$', art, re.M) is not None)
 ck('has seo_title', re.search(r'^seo_title:', art, re.M) is not None)
 ck('category is Tuning', re.search(r'^category: Tuning$', art, re.M) is not None)

@@ -335,7 +335,7 @@ check(os.path.exists(S), 'the hybrid capture exists')
 check(os.path.exists(C), 'the count script exists')
 
 # ---- metadata -------------------------------------------------------------
-check('status: draft' in BODY, 'article is a draft')
+check('status: published' in BODY, 'article is published')
 check('slug: era-note-advertises-the-hybrid' in BODY, 'slug')
 check('category: Engine' in BODY, 'category is Engine')
 check('vehicle: truck' in BODY, 'vehicle is truck')

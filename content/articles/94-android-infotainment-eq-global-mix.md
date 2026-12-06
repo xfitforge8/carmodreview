@@ -19,7 +19,7 @@ category: Electrical
 # drive"), and it stays hidden as a vehicle page until a second guide joins it --
 # MIN_PAGES is 2.
 vehicle: general
-status: draft
+status: published
 published: 2026-11-30
 last_updated: 2026-11-30
 ---

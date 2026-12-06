@@ -12,7 +12,7 @@ fun_fact:
   en: "**The page offers four era tabs — 2019-2026, 2014-2018, 2007-2013, 1999-2006 — and every one of them returns the same 30 products and the same \"516\" total.** The tab changes the URL, the H1, the selected chip and the canonical link, and leaves the grid alone. Read three times per tab, waiting 8 and 16 seconds, the grid never moved. The same thing happens in the exhaust category, where three era URLs return the same 30 exhausts in the same order except for two swapped places."
 category: Engine
 vehicle: truck
-status: draft
+status: published
 published: 2026-12-06
 last_updated: 2026-12-06
 ---

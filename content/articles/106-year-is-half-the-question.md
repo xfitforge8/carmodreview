@@ -4,7 +4,7 @@ title:
 slug: year-is-half-the-question
 category: Engine
 vehicle: truck
-status: draft
+status: published
 published: 2026-12-06
 last_updated: 2026-12-06
 ---

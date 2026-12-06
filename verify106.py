@@ -95,7 +95,7 @@ derived_eng = {e: sum(1 for p, r in lab if e in r['engines']) for e in ENG}
 check(derived_eng == BY_ENG, f'the stored by_engine row reproduces: {derived_eng} != {BY_ENG}')
 
 # ---- metadata ---------------------------------------------------------------
-check('status: draft' in BODY, 'article is a draft')
+check('status: published' in BODY, 'article is published')
 check('slug: year-is-half-the-question' in BODY, 'slug')
 check('category: Engine' in BODY, 'category is Engine')
 check('vehicle: truck' in BODY, 'vehicle is truck')

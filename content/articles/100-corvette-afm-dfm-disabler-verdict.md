@@ -13,7 +13,7 @@ fun_fact:
 category: Engine
 vehicle: sports-car
 vehicle_also: [truck, suv]
-status: draft
+status: published
 published: 2026-12-02
 last_updated: 2026-12-02
 ---

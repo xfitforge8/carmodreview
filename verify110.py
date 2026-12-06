@@ -485,7 +485,7 @@ check(FLAT.count('6 December 2026') >= 3,
 check('5 December 2026' not in FLAT, 'no stale date survives in the prose')
 
 # ---- metadata --------------------------------------------------------------
-check('status: draft' in BODY, 'the article is a draft')
+check('status: published' in BODY, 'the article is published')
 check('slug: brand-filter-731-of-838' in BODY, 'the slug is fixed')
 check('vehicle: truck' in BODY, 'the vehicle axis is truck')
 check('category: Exhaust' in BODY, 'the category axis is Exhaust')

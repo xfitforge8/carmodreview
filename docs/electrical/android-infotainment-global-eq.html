@@ -1,0 +1,483 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Android Automotive EQ: How a Third-Party App Reaches the Global Audio Mix</title>
+<meta name="description" content="A session-0 audio effect needs one normal permission and reaches every app&#x27;s sound. Why it works, why it is deprecated-but-alive, and what the driving-restriction rules actually allow.">
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+<link rel="canonical" href="https://carmodreview.com/electrical/android-infotainment-global-eq.html">
+
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Car Mod Review">
+<meta property="og:locale" content="en_US">
+<meta property="og:title" content="Android Automotive EQ: How a Third-Party App Reaches the Global Audio Mix">
+<meta property="og:description" content="A session-0 audio effect needs one normal permission and reaches every app&#x27;s sound. Why it works, why it is deprecated-but-alive, and what the driving-restriction rules actually allow.">
+<meta property="og:url" content="https://carmodreview.com/electrical/android-infotainment-global-eq.html">
+<meta property="og:image" content="https://carmodreview.com/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Android Automotive EQ: How a Third-Party App Reaches the Global Audio Mix">
+<meta name="twitter:description" content="A session-0 audio effect needs one normal permission and reaches every app&#x27;s sound. Why it works, why it is deprecated-but-alive, and what the driving-restriction rules actually allow.">
+<meta name="twitter:image" content="https://carmodreview.com/og.png">
+<link rel="alternate" type="application/rss+xml" title="Car Mod Review" href="https://carmodreview.com/feed.xml">
+<!-- Icons are absolute paths on purpose. The retired /es/ and /kr/ stubs sit
+     two directories down, so a relative href there would resolve to
+     /es/favicon.ico and 404. The ?v= token is the content hash of the icon set;
+     see icon_version(). -->
+<link rel="icon" href="/favicon.ico?v=3a161d4f81" sizes="any">
+<link rel="icon" type="image/svg+xml" href="/favicon.svg?v=3a161d4f81">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png?v=3a161d4f81">
+<link rel="manifest" href="/site.webmanifest">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=PT+Sans:ital,wght@0,400;0,700;1,400&display=swap">
+<link rel="stylesheet" href="../style.css?v=a99adf10ca">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "Your Car's Speakers Are Held Back by a Three-Slider EQ. Android Infotainment Has an Escape Hatch Nobody Uses.",
+  "description": "A session-0 audio effect needs one normal permission and reaches every app's sound. Why it works, why it is deprecated-but-alive, and what the driving-restriction rules actually allow.",
+  "datePublished": "2026-11-30",
+  "dateModified": "2026-11-30",
+  "inLanguage": "en",
+  "articleSection": "Electrical",
+  "image": [
+    "https://carmodreview.com/og.png"
+  ],
+  "author": {
+    "@type": "Person",
+    "name": "Duffy Vance",
+    "url": "https://carmodreview.com/about.html"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "Car Mod Review",
+    "@id": "https://carmodreview.com/#org"
+  },
+  "isAccessibleForFree": true,
+  "mainEntityOfPage": {
+    "@type": "WebPage",
+    "@id": "https://carmodreview.com/electrical/android-infotainment-global-eq.html"
+  }
+}
+</script><script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Home",
+      "item": "https://carmodreview.com/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Electrical",
+      "item": "https://carmodreview.com/electrical/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "Your Car's Speakers Are Held Back by a Three-Slider EQ. Android Infotainment Has an Escape Hatch Nobody Uses.",
+      "item": "https://carmodreview.com/electrical/android-infotainment-global-eq.html"
+    }
+  ]
+}
+</script><script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://carmodreview.com/#org",
+      "name": "Car Mod Review",
+      "url": "https://carmodreview.com/",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://carmodreview.com/og.png",
+        "width": 1200,
+        "height": 630
+      },
+      "description": "Car and truck parts guides built from published specifications, with every source named.",
+      "foundingDate": "2026"
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://carmodreview.com/#site",
+      "url": "https://carmodreview.com/",
+      "name": "Car Mod Review",
+      "publisher": {
+        "@id": "https://carmodreview.com/#org"
+      },
+      "inLanguage": "en",
+      "potentialAction": {
+        "@type": "SearchAction",
+        "target": {
+          "@type": "EntryPoint",
+          "urlTemplate": "https://carmodreview.com/search.html?q={search_term_string}"
+        },
+        "query-input": "required name=search_term_string"
+      }
+    }
+  ]
+}
+</script>
+<script type="module" src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "a46f49fdad9f46a49898c4c3899110a0"}'></script>
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5923752113598101" crossorigin="anonymous"></script>
+</head>
+<body>
+
+<header class="masthead">
+  <div class="wrap masthead-inner">
+    <div>
+      <a class="brand" href="../index.html">Car Mod<span>.Review</span></a>
+      <span class="brand-sub">Checked against published specs</span>
+    </div>
+    <div class="masthead-right">
+      <nav class="nav">
+        <a href="../index.html">All posts</a>
+        <a href="../archive.html">All guides</a>
+        <a href="../methodology.html">How we pick</a>
+        <a href="../contact.html">Contact</a>
+      </nav>
+      <form class="nav-search" action="../search.html" method="get" role="search">
+        <label class="sr-only" for="navq">Search guides</label>
+        <input id="navq" type="search" name="q" placeholder="Search" autocomplete="off">
+        <button type="submit" aria-label="Search guides">&#8981;</button>
+      </form>
+    </div>
+  </div>
+</header>
+
+<main class="wrap">
+<div class="layout">
+<article>
+  <div class="kicker">Electrical</div>
+
+  <h1>Your Car&#x27;s Speakers Are Held Back by a Three-Slider EQ. Android Infotainment Has an Escape Hatch Nobody Uses.</h1>
+
+  <p class="dek">Modern cars ship with audio hardware that outclasses the software controlling it. A current pickup or SUV with a branded speaker package has more drivers, more amplifier channels and more DSP headroom than the head unit&#x27;s tone screen exposes, and the reason is not a technical limit — it is that the</p>
+
+  <div class="byline">
+    <span class="byline-author">By <a href="../about.html">Duffy Vance</a>, Editor</span>
+    <span>Published 2026-11-30</span>
+  </div>
+
+
+  <div class="keyfacts keyfacts--pair">
+    <div class="keyfact keyfact--key">
+      <div class="keyfact-label">The short answer</div>
+      <p class="keyfact-text"><strong>A third-party Android app can equalize sound from Spotify, YouTube and SiriusXM without root, without ADB and without a screen-capture permission.</strong> It attaches an <code>AudioEffect</code> to <strong>audio session 0</strong> — the device&rsquo;s global output mix — and the only permission required is <code>MODIFY_AUDIO_SETTINGS</code>, a normal permission granted at install. AudioFlinger enforces it, so removing it does not degrade to nothing, it refuses to attach.</p>
+    </div>
+    <div class="keyfact keyfact--fun">
+      <div class="keyfact-label">The detail worth repeating</div>
+      <p class="keyfact-text"><strong>The API that makes this possible is marked deprecated in Android&rsquo;s own documentation</strong> — and deprecated is not removed. That word is the entire risk: an OEM build that ignores the global effect still lets the app report <code>ACTIVE</code> while producing no audible change. Measured on an API 35 automotive image, <code>dumpsys media.audio_flinger</code> reports <code>1 effects for session 0</code> with a real effect ID.</p>
+    </div>
+  </div>
+
+<p><strong>Modern cars ship with audio hardware that outclasses the software controlling it.</strong> A
+current pickup or SUV with a branded speaker package has more drivers, more amplifier
+channels and more DSP headroom than the head unit&rsquo;s tone screen exposes, and the reason
+is not a technical limit — it is that the equalizer in your car&rsquo;s settings app is a
+closed system, and there has been no supported way to put a third-party one in front of
+it.</p>
+<p>On Android-based infotainment, that is no longer quite true, and the mechanism is
+worth understanding because it changes what is possible in a car you already own.</p>
+<h3>The thing I got wrong first</h3>
+<p><em>Disclosure: I built the app that put me onto this. Everything below is checkable
+against Android&rsquo;s own source and against <code>dumpsys</code> output on a live device, and the
+limits section at the end is not decoration.</em></p>
+<p>The obvious answer is that a third-party app cannot touch other apps&rsquo; audio. That is
+correct for <strong>recording</strong> and wrong for <strong>processing</strong>, and the difference is the whole
+subject.</p>
+<p>Recording another app&rsquo;s output requires <code>MediaProjection</code> (with a consent dialog every
+session) or <code>CAPTURE_AUDIO_OUTPUT</code>, which is signature-level and unavailable to any app
+you install. But nothing needs to be recorded. Android&rsquo;s <code>AudioEffect</code> attaches to an
+<strong>audio session</strong>, and session <strong>0</strong> is a special value meaning the device&rsquo;s global
+output mix. Whatever the source — Spotify, a podcast, satellite radio over IP, a
+Bluetooth stream — its samples pass through that mix before reaching the amplifier.</p>
+<p>So you attach a <code>DynamicsProcessing</code> effect to session 0, shape the curve, and every
+app is equalized at once. No per-app hooks, no audio routing interception, no capture.</p>
+<h3>The permission is one line, and it is actually enforced</h3>
+<p>This is the part that makes people skeptical, reasonably. A &ldquo;modify global audio&rdquo; power
+sounds like something that should require root.</p>
+<p>It requires <code>MODIFY_AUDIO_SETTINGS</code> — a <strong>normal</strong> permission, granted at install time
+with no dialog. And this is not permissions theatre: AudioFlinger checks it. A
+session-0 effect request goes through the audio-flinger permission path, and a caller
+without <code>MODIFY_AUDIO_SETTINGS</code> is refused rather than quietly served a no-op. Delete
+the declaration from the manifest and the effect does not silently do nothing — it
+fails to attach.</p>
+<p>That check is also the reason the approach survives Play review: you are asking for a
+power Android grants, gated by a check Android performs.</p>
+<h3>&ldquo;Deprecated&rdquo; is the honest caveat, and it is a real one</h3>
+<p>Google&rsquo;s own documentation for <code>AudioEffect</code> — the parent class of both
+<code>DynamicsProcessing</code> and <code>Equalizer</code> — says:</p>
+<blockquote>
+<p>&ldquo;attaching insert effects (equalizer, bass boost, virtualizer) to the global audio
+output mix by use of session 0 is deprecated&rdquo;</p>
+</blockquote>
+<p>Deprecated is not removed. The API works, it is still in the platform, and it still
+behaves on an API 35 automotive image — <code>dumpsys media.audio_flinger</code> shows
+<code>1 effects for session 0</code> against a live effect ID, with the state row reading <code>y</code> for
+enabled.</p>
+<p>But the word is doing real work, and anyone evaluating this should read it as a warning
+about a specific failure mode: <strong>a vendor build can ignore the global effect while
+letting the app believe it succeeded.</strong> In the app&rsquo;s own diagnostics that shows up as
+&ldquo;connected and applying&rdquo; over a global mix the HAL is not running. This is the single
+most likely cause of a one-star review that says &ldquo;did nothing in my car,&rdquo; and it is
+indistinguishable from a bug unless the app tells you which one happened.</p>
+<p>Which is why a competent implementation of this has to show its own state rather than
+assume it: read the effect&rsquo;s actual attachment, state and enabled flag from the
+framework and put that on screen. If the car&rsquo;s audio HAL is ignoring the request, the
+user should learn that from the app in the first minute, not from a month of thinking
+their hearing is failing.</p>
+<h3>Why a graphic EQ alone would not have been enough</h3>
+<p>Here is the part that separates a useful car equalizer from a slider panel, and it is
+audio engineering rather than Android.</p>
+<p>A dull factory stereo is usually dull for two reasons at once. The door speakers roll
+off below roughly 60 Hz, so the low end is thin and the amplifier has no headroom to fix
+it. And the mids are masked, so vocals sit back and the whole mix reads as muddy.
+Dragging the bass and treble sliders up makes it louder and harsher, not richer — and on
+a factory amplifier with a fixed gain structure, it clips.</p>
+<p>A curve that actually fixes this is four stages, not one:</p>
+<table>
+<thead>
+<tr>
+<th>stage</th>
+<th>what it does</th>
+<th>why it is there</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>pre-EQ gain</strong></td>
+<td>a broad tonal shape</td>
+<td>sets the character before anything dynamic happens</td>
+</tr>
+<tr>
+<td><strong>multiband compression</strong></td>
+<td>lifts quiet bands <em>toward</em> the loud ones</td>
+<td>fills in a thin low end by raising level only where there is signal to raise — this is what makes the change sound <em>fuller</em> rather than <em>louder</em></td>
+</tr>
+<tr>
+<td><strong>post-EQ trim</strong></td>
+<td>corrects the tonal shift the compression introduced</td>
+<td>keeps the result balanced instead of just denser</td>
+</tr>
+<tr>
+<td><strong>limiter</strong></td>
+<td>catches the peaks the first three created</td>
+<td>so the improvement does not arrive as clipping</td>
+</tr>
+</tbody>
+</table>
+<p><code>DynamicsProcessing</code> in Android does all four in one effect, per band, which is why it is
+the right primitive here and a plain <code>Equalizer</code> is not.</p>
+<p>The compressor also solves a practical problem: it is the only stage whose effect is
+audible within about a second. That matters if you want to demonstrate the difference
+immediately, and it is why a short preview is convincing at all — the difference is
+tone, not volume, so it does not read as someone quietly turning the volume up.</p>
+<h3>The rule that makes most car EQ apps frustrating, and how to actually satisfy it</h3>
+<p>Anyone who has used a car equalizer app knows the complaint: &ldquo;most of the presets
+disappear while you are moving.&rdquo; That is not the developer being lazy. Google&rsquo;s driver
+distraction rules restrict what a moving vehicle may display.</p>
+<p>The rule is Google&rsquo;s; the number is readable at runtime. <code>CarUxRestrictionsManager</code> is in
+<code>platforms/android-35/optional/android.car.jar</code> and is <strong>not</strong> <code>@SystemApi</code> — the
+<code>CarDrivingStateManager</code> next to it is, and that one you cannot use. The public one
+exposes:</p>
+<ul>
+<li><code>isRequiresDistractionOptimization()</code> — are restrictions in force right now</li>
+<li><code>getMaxCumulativeContentItems()</code> — how many list items may be shown</li>
+<li><code>getMaxContentDepth()</code> — how many levels deep</li>
+</ul>
+<p>Three design consequences follow, and they are the difference between an app that feels
+broken in motion and one that does not:</p>
+<ol>
+<li><strong>Flat, never nested.</strong> A <code>Sub-bass</code> group under <code>Bass</code> under <code>Music</code> spends the depth
+   budget and then the entire branch goes blank. One screen, no hierarchy.</li>
+<li><strong>Draw exactly the number the car reports.</strong> Do not hardcode four, do not hardcode
+   six. Ask, and fill that count — the experience becomes &ldquo;the allowed number of presets,
+   always full&rdquo; instead of &ldquo;some presets are missing.&rdquo;</li>
+<li><strong>Keep the active setting outside the list.</strong> This is the part people miss. The
+   restriction governs <em>UI items</em>. The currently applied curve is not a list item — it
+   can live in a fixed header that is always visible. And the audio effect itself has no
+   restriction whatsoever.</li>
+</ol>
+<p>That last point answers the question every driver asks first: <strong>the setting you chose
+never disappears while you are driving.</strong> What is limited is how much of the <em>menu</em> you
+can browse, nothing else.</p>
+<h3>What this changes about cars you already own</h3>
+<p>The interesting part is not that one app exists. It is that the gate everyone assumes is
+there — &ldquo;you cannot improve your car&rsquo;s sound without replacing hardware&rdquo; — is mostly an
+absence of effort, not a technical wall.</p>
+<p>Three things are true on Android-based infotainment:</p>
+<ul>
+<li><strong>The hardware is usually already good.</strong> Branded speaker packages in current trucks and
+  SUVs are genuinely capable. The bottleneck is the curve, and the curve is software —
+  which is why the money in this category goes to screens instead. Bentley will retrofit a
+  larger, faster display into a second-generation Continental GT at a price it has not
+  published, and <a href="../electrical/bentley-infotainment-upgrade.html">that upgrade deletes most of the climate buttons below
+  it</a>. A curve costs nothing and takes nothing away.</li>
+<li><strong>The audio path is reachable from a normal app.</strong> One normal permission, checked by the
+  framework, no root and no ADB.</li>
+<li><strong>The driving-restriction rules do not forbid this.</strong> They restrict a menu&rsquo;s size, not
+  whether an effect may run.</li>
+</ul>
+<p>Which means the ceiling on your car&rsquo;s sound is currently set by which apps exist, not by
+what the platform allows. That is a much better problem to have.</p>
+<h3>What to check before installing anything that claims this</h3>
+<p>Because the mechanism is legitimate, it also attracts apps that claim it and do not
+deliver. Four checks that separate them:</p>
+<p><strong>Does it tell you the effect is actually active?</strong> An app that cannot show you the
+framework&rsquo;s own state cannot distinguish &ldquo;working&rdquo; from &ldquo;this car ignores the global
+mix.&rdquo; Ask for the diagnostic, not a promise.</p>
+<p><strong>Does it need a PC?</strong> Some apps in this space attach per-app instead of to the global
+mix, by enumerating individual audio sessions. That is more reliable across vendor builds
+— but it requires <code>pm grant ... android.permission.DUMP</code> over a USB cable, because
+<code>DUMP</code> is a signature-level permission. That is a defensible engineering choice and a
+terrible consumer product. Know which one you are buying.</p>
+<p><strong>Does the listing name what it cannot do?</strong> The one shipped example in this category,
+<a href="../electrical/mcequal-equalizer-app.html">MCEqual for Google built-in vehicles</a>, states outright
+that AM/FM and satellite SiriusXM do not pass through the session it attaches to. It was
+listed at $3.99 one-time when we read it on 16 November 2026 — store figures move, and
+that is why the date is here. A developer who publishes the list of sources their app
+cannot reach has told you they understand the audio path. One who claims everything is a
+warning.</p>
+<p><strong>Does it respect the moving-vehicle rules, or just ignore them?</strong> An app that draws all
+of its presets while you are driving is either not using <code>CarUxRestrictionsManager</code> or
+not shipping to cars that enforce it. Either way, it will behave unpredictably on yours.</p>
+<h3>The honest limits</h3>
+<p>This is not a replacement for proper DSP, and it will not fix a blown speaker. Explicitly:</p>
+<ul>
+<li><strong>It cannot help if your head unit&rsquo;s HAL ignores the global mix.</strong> That is a vendor
+  build property, not something an app can work around. The only defence is a
+  diagnostic that says so plainly.</li>
+<li><strong>It has no access to per-channel control</strong> through the global mix — no individual
+  time alignment for each door, no per-seat tuning. That requires either a factory DSP or
+  a hardware DSP.</li>
+<li><strong>It cannot repair a source that is already damaged.</strong> Lossy Bluetooth codecs at low
+  bitrate stay lossy. A curve changes the balance, not the information.</li>
+<li><strong>A deprecated API is a risk term, not a guarantee.</strong> An Android release could remove
+  session-0 effect attachment. It has not, across the versions in service today, but
+  &ldquo;deprecated&rdquo; is the platform telling you the direction of travel.</li>
+<li><strong>Measured on emulators, not on every car.</strong> The behaviour that varies most between
+  vehicles — whether the global mix is honoured — is exactly the behaviour an emulator
+  cannot test. The framework state can be verified there; the sound cannot.</li>
+</ul>
+<p>The reasonable expectation is that a car with good speakers and a mediocre factory curve
+sounds noticeably better, immediately, through apps the driver already uses. Not that the
+speaker package you already paid for has been replaced with a better one.</p>
+<p>That is still a large return for a software setting — and it is one that has been sitting
+behind a locked menu in your dashboard for years.</p>
+
+  <div class="topics">
+    <h2 class="topics-title">Topics</h2>
+    <ul class="topics-list">
+      <li>Electrical</li>
+    </ul>
+  </div>
+
+
+  <div class="related">
+    <h2 class="related-title">Related guides</h2>
+    <ul class="side-list">
+        <li><a href="../electrical/auto-up-windows.html">Why Only One Window Goes Up By Itself, and What You Can Do</a><span class="side-cat">Electrical</span></li>
+        <li><a href="../electrical/mcequal-equalizer-app.html">MCEqual Puts a Real Equalizer Back in GM&#x27;s Google-Built Infotainment</a><span class="side-cat">Electrical</span></li>
+        <li><a href="../electrical/audi-buttons-return.html">Audi Says It Went Too Far on Screens. The Rollers Are the Tell.</a><span class="side-cat">Electrical</span></li>
+        <li><a href="../electrical/bentley-infotainment-upgrade.html">Bentley Will Sell You a Better Screen. It Costs Almost Every Button.</a><span class="side-cat">Electrical</span></li>
+        <li><a href="../electrical/led-headlights-street-legal-dot.html">LED Headlights: The Street Legal Field Is Published, the Lumens Are Not</a><span class="side-cat">Electrical</span></li>
+        <li><a href="../electrical/fuse-tap-add-a-circuit-guide.html">Nine Fuse Taps and Four Add-A-Circuit Holders, and Only Four Include a Wire</a><span class="side-cat">Electrical</span></li>
+        <li><a href="../engine/hitch-rattle-which-fix-silverado.html">A Loose Trailer Hitch and a Worn Hitch Pin Rattle Differently. Only One Costs $27.</a><span class="side-cat">Engine</span></li>
+        <li><a href="../engine/towing-listings-two-spec-fields.html">Thirty Towing Products, Two Spec Fields — and Neither Field Is a Number</a><span class="side-cat">Engine</span></li>
+        <li><a href="../engine/pinion-angle-shim-guide.html">Twenty-One Pinion Angle Shims, and the Brand That Charges $25 More for the Same Angle</a><span class="side-cat">Drivetrain</span></li>
+        <li><a href="../engine/regear-cost-gear-ratio.html">Six 3.73 Gear Sets for the Same Axle, and 18 Parts None of Them Include</a><span class="side-cat">Drivetrain</span></li>
+        <li><a href="../engine/u-joint-spec-two-axis-guide.html">Seven U-Joints, Two Axes, and a Millimetre Column That Doesn&#x27;t Agree With Its Own Inches</a><span class="side-cat">Drivetrain</span></li>
+        <li><a href="../wheels-tires/4x4-tire-buying-guide.html">Tires for a Mostly-Street 4x4: Load Range, Size, and the E-Rated Trap</a><span class="side-cat">Wheels &amp; Tires</span></li>
+    </ul>
+  </div>
+
+  <div class="share">
+    <span class="share-label">Share</span>
+    <ul class="share-list">
+      <li><a class="share-facebook" href="https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fcarmodreview.com%2Felectrical%2Fandroid-infotainment-global-eq.html" target="_blank" rel="noopener"><svg class="share-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M24 12.073C24 5.446 18.627 0 12 0S0 5.446 0 12.073C0 18.063 4.388 23.027 10.125 23.927v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.063 24 12.073z"/></svg><span>Facebook</span></a></li>
+      <li><a class="share-x" href="https://twitter.com/intent/tweet?url=https%3A%2F%2Fcarmodreview.com%2Felectrical%2Fandroid-infotainment-global-eq.html&amp;text=Your%20Car%27s%20Speakers%20Are%20Held%20Back%20by%20a%20Three-Slider%20EQ.%20Android%20Infotainment%20Has%20an%20Escape%20Hatch%20Nobody%20Uses." target="_blank" rel="noopener"><svg class="share-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M18.901 1.153h3.68l-8.04 9.19L24 22.846h-7.406l-5.8-7.584-6.638 7.584H.474l8.6-9.83L0 1.154h7.594l5.243 6.932ZM17.61 20.644h2.039L6.486 3.24H4.298Z"/></svg><span>X</span></a></li>
+      <li><a class="share-linkedin" href="https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fcarmodreview.com%2Felectrical%2Fandroid-infotainment-global-eq.html" target="_blank" rel="noopener"><svg class="share-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 1 1 0-4.125 2.062 2.062 0 0 1 0 4.125zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg><span>LinkedIn</span></a></li>
+      <li><a class="share-email" href="mailto:?subject=Your%20Car%27s%20Speakers%20Are%20Held%20Back%20by%20a%20Three-Slider%20EQ.%20Android%20Infotainment%20Has%20an%20Escape%20Hatch%20Nobody%20Uses.&amp;body=https%3A%2F%2Fcarmodreview.com%2Felectrical%2Fandroid-infotainment-global-eq.html"><svg class="share-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M2 4h20a1 1 0 0 1 1 1v14a1 1 0 0 1-1 1H2a1 1 0 0 1-1-1V5a1 1 0 0 1 1-1zm10 8.2 8.6-6.2H3.4l8.6 6.2zm0 2.4L2.6 8.4V18h18.8V8.4l-9.4 6.2z"/></svg><span>Email</span></a></li>
+    </ul>
+  </div>
+
+
+</article>
+<aside class="side">
+    <div class="side-block">
+      <h2 class="side-title">Recent posts</h2>
+      <ul class="side-list side-list--posts">
+        <li><a href="../engine/year-is-half-the-question.html">The Year Narrowed It to 98 Parts. Your Engine Narrows It to 33.</a><span class="side-cat">Engine &amp; Intake</span></li>
+        <li><a href="../engine/silverado-intake-500-plus-ceiling.html">500+&quot; Is Six Different Numbers: What the Review Count on a Silverado Intake Actually Says</a><span class="side-cat">Engine &amp; Intake</span></li>
+        <li><a href="../exhaust/same-url-different-products.html">The Same URL Returns Different Products Each Time You Load It</a><span class="side-cat">Exhaust</span></li>
+        <li><a href="../exhaust/material-filter-sums-to-836.html">The Material Filter Adds Up to 836 in a Category of 832. Both Numbers Are Right.</a><span class="side-cat">Exhaust</span></li>
+        <li><a href="../exhaust/loudness-filter-covers-838-six-have-none.html">The Loudness Filter Says It Covers All 838 Products. Six Have No Loudness.</a><span class="side-cat">Exhaust</span></li>
+        <li><a href="../engine/intake-fitment-coverage-2019-2026.html">The Category Says 2019-2026. Four Out of Five Parts in It Don&#x27;t Fit.</a><span class="side-cat">Engine &amp; Intake</span></li>
+      </ul>
+    </div>
+    <div class="side-block">
+      <h2 class="side-title">Categories</h2>
+      <ul class="side-list">
+        <li><a href="../suspension/">Suspension</a></li>
+        <li><a href="../wheels-tires/">Wheels &amp; Tires</a></li>
+        <li><a href="../engine/">Engine &amp; Intake</a></li>
+        <li><a href="../exhaust/">Exhaust</a></li>
+        <li><a href="../brakes/">Brakes</a></li>
+        <li><a href="../tonneau/">Tonneau &amp; Bed</a></li>
+        <li><a href="../electrical/">Electrical</a></li>
+        <li><a href="../tuning/">Tuning</a></li>
+      </ul>
+    </div>
+    <div class="side-block">
+      <h2 class="side-title">By vehicle</h2>
+      <ul class="side-list">
+        <li><a href="../truck/">Pickup Trucks</a></li>
+        <li><a href="../suv/">SUVs</a></li>
+        <li><a href="../sports-car/">Sports Cars</a></li>
+        <li><a href="../sedan/">Sedans</a></li>
+        <li><a href="../luxury/">Luxury Vehicles</a></li>
+      </ul>
+    </div>
+
+</aside>
+</div>
+</main>
+
+<footer>
+  <div class="wrap">
+    <p><strong>Car Mod Review</strong> &mdash; car parts coverage that states its sources and says when it doesn't know.</p>
+    <p>
+      <a href="../methodology.html">How we pick</a> &middot;
+      <a href="../data.html">Data</a> &middot;
+      <a href="../contact.html">Contact</a> &middot;
+      <a href="../about.html">About</a> &middot;
+      <a href="../legal/privacy-policy.html">Privacy</a> &middot;
+      <a href="../legal/terms-of-service.html">Terms</a>
+    </p>
+        <p class="foot-social">
+      <a class="foot-social-link" href="https://www.instagram.com/carmodreview/"
+         target="_blank" rel="noopener me" aria-label="Instagram">
+        <svg class="foot-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z"/></svg>
+        <span class="foot-social-label">Instagram</span>
+      </a>
+      <a class="foot-social-link" href="https://www.youtube.com/@CarModReview"
+         target="_blank" rel="noopener me" aria-label="YouTube">
+        <svg class="foot-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M23.498 6.186a3.016 3.016 0 00-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 00.502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 002.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 002.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg>
+        <span class="foot-social-label">YouTube</span>
+      </a>
+    </p>
+  </div>
+</footer>
+
+</body>
+</html>

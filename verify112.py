@@ -55,7 +55,7 @@ FLAT = re.sub(r'\s+', ' ', BODY)
 DD = json.load(open(D, encoding='utf-8'))
 
 # ---- metadata --------------------------------------------------------------
-check(re.search(r'^status: draft$', RAW, re.M), 'the article is a draft')
+check(re.search(r'^status: published$', RAW, re.M), 'the article is published')
 check(re.search(r'^vehicle: truck$', RAW, re.M), 'vehicle is truck')
 check(re.search(r'^category: Exhaust$', RAW, re.M), 'category is Exhaust')
 check(re.search(r'^slug: same-url-different-products$', RAW, re.M), 'slug is set')

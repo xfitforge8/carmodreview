@@ -12,7 +12,7 @@ fun_fact:
   en: "**All six Belltech listings on the page carry exactly 156 reviews**, from a single shock at **$71.95** to a four-shock set at **$399.51**. And the pattern is not universal: the seven unshared counts include both Bilstein front listings, at **63** and **834** — a 13× gap between two listings of the same shock for different truck generations."
 category: Suspension
 vehicle: truck
-status: draft
+status: published
 published: 2026-12-01
 last_updated: 2026-12-01
 ---

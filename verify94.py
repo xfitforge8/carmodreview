@@ -54,7 +54,7 @@ FLAT = re.sub(r'\s+', ' ', QUOTED)
 LOW = FLAT.lower()
 
 # ---------------------------------------------------------------- metadata ---
-ck('status is draft', re.search(r'^status: draft$', RAW, re.M) is not None)
+ck('status is published', re.search(r'^status: published$', RAW, re.M) is not None)
 ck('slug is set', re.search(r'^slug: android-infotainment-global-eq$', RAW, re.M)
    is not None)
 ck('category is Electrical',

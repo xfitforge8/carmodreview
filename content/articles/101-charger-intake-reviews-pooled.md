@@ -12,7 +12,7 @@ fun_fact:
   en: "**A part with 5,755 reviews and a part with 776 reviews both display \"500+\".** Eight products clear 500 true reviews, those eight hold four different values — 5,755, 970, 845 and 776 — and the page collapses all four into one string. The cap reaches the rating widget too: the highest-reviewed product in the category renders as \"4.4 out of 5, 500+ customer ratings.\""
 category: Engine
 vehicle: sedan
-status: draft
+status: published
 published: 2026-12-02
 last_updated: 2026-12-02
 ---

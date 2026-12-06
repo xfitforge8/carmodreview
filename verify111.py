@@ -458,7 +458,7 @@ check(FLAT.count('6 December 2026') >= 3,
       f'the read date is stated where it belongs, got {FLAT.count("6 December 2026")}')
 
 # ---- metadata --------------------------------------------------------------
-check('status: draft' in BODY, 'the article is a draft')
+check('status: published' in BODY, 'the article is published')
 check('slug: five-facets-sum-to-832' in BODY, 'the slug is fixed')
 check('vehicle: truck' in BODY, 'the vehicle axis is truck')
 check('category: Exhaust' in BODY, 'the category axis is Exhaust')

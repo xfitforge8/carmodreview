@@ -37,7 +37,7 @@ FILE = open(A, encoding='utf-8').read()
 
 MUTATIONS = [
     # ---- metadata ---------------------------------------------------------
-    ('status flipped to published', 'status: draft', 0, 'status: published'),
+    ('status reverted to draft', 'status: published', 0, 'status: draft'),
     ('slug changed', 'slug: android-infotainment-global-eq', 0,
      'slug: android-eq'),
     ('category changed', 'category: Electrical', 0, 'category: Audio'),

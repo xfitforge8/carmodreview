@@ -12,7 +12,7 @@ fun_fact:
   en: "**The spec block has exactly three fields on all thirty Silverado shock listings: Brand, Shock Lift Height and Shock Type. There is no field for monotube versus twin-tube at all.** Sixteen of the thirty pages state a construction somewhere in their description; fourteen state none. So on nearly half the listings you cannot tell what kind of damper you are buying, and on none of them can you filter or sort for it."
 category: Suspension
 vehicle: truck
-status: draft
+status: published
 published: 2026-12-01
 last_updated: 2026-12-01
 ---

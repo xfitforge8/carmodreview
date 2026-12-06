@@ -50,7 +50,7 @@ CR = chr_['products']
 # ---- file and metadata ------------------------------------------------------
 check(os.path.exists(SLV), 'the Silverado capture exists')
 check(slv['captured'] == '2026-12-06', f'silverado capture dated 6 Dec, got {slv["captured"]}')
-check('status: draft' in FRONT, 'the article is a draft')
+check('status: published' in FRONT, 'the article is published')
 check('vehicle: truck' in FRONT, 'the article is filed under truck')
 check('category: Engine' in FRONT, 'the article is filed under Engine')
 check('slug: silverado-intake-500-plus-ceiling' in FRONT, 'the slug is unchanged and stable')

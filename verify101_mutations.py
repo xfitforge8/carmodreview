@@ -27,8 +27,8 @@ FILES = {A: open(A, encoding='utf-8').read(),
 # (name, path, anchor, occurrence, replacement)
 MUTATIONS = [
     # ---- frontmatter and metadata ------------------------------------------
-    ('status flipped to published',
-     A, 'status: draft', 0, 'status: published'),
+    ('status reverted to draft',
+     A, 'status: published', 0, 'status: draft'),
     ('slug changed',
      A, 'slug: charger-intake-reviews-pooled', 0, 'slug: charger-intake-reviews'),
     ('vehicle moved off sedan',

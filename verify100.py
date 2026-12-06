@@ -40,8 +40,8 @@ except Exception as e:  # noqa: BLE001
     check(False, f'frontmatter is not valid YAML: {e}')
 check(ok_yaml, 'frontmatter parses to a mapping')
 
-check(meta.get('status') == 'draft',
-      f'drafts only: article 100 is not published by the owner, got {meta.get("status")!r}')
+check(meta.get('status') == 'published',
+      f'this article is published, got {meta.get("status")!r}')
 check(meta.get('slug') == 'corvette-afm-dfm-disabler-verdict',
       f'slug, got {meta.get("slug")!r}')
 check(str(meta.get('published')) == CAPTURED, 'published date is the capture date')

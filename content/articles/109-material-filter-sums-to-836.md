@@ -4,7 +4,7 @@ title:
 slug: material-filter-sums-to-836
 category: Exhaust
 vehicle: truck
-status: draft
+status: published
 published: 2026-12-06
 last_updated: 2026-12-06
 ---

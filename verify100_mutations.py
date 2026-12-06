@@ -81,7 +81,7 @@ MUTS = [
      'We may earn a commission. No figure in this article was supplied by a retailer'),
 
     # --- status / metadata ---
-    ('status flipped to published', 'status: draft', 'status: published'),
+    ('status reverted to draft', 'status: published', 'status: draft'),
     ('capture date drifted', 'published: 2026-12-02', 'published: 2026-12-01'),
     ('category changed', 'category: Engine', 'category: Tuning'),
     ('vehicle changed', 'vehicle: sports-car', 'vehicle: truck'),

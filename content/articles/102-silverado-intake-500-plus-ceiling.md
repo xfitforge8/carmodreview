@@ -12,7 +12,7 @@ fun_fact:
   en: "**Three S&B kits carry review counts of 2,817, 2,819 and 2,820, and all three render the same \"500+\", the same star bars and the same three of four sub-scores — except one.** The 19-26 6.2L kit scores 4.5 on Bang For Your Buck where its two 14-16 5.3L siblings score 4.6. That is the entire visible difference between three products whose review totals differ by three."
 category: Engine
 vehicle: truck
-status: draft
+status: published
 published: 2026-12-06
 last_updated: 2026-12-06
 ---

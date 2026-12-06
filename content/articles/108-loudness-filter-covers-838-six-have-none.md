@@ -4,7 +4,7 @@ title:
 slug: loudness-filter-covers-838-six-have-none
 category: Exhaust
 vehicle: truck
-status: draft
+status: published
 published: 2026-12-06
 last_updated: 2026-12-06
 ---

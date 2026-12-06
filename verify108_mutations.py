@@ -42,7 +42,7 @@ FILES = {A: open(A, encoding='utf-8').read(),
 
 MUTATIONS = [
     # ---- metadata ----------------------------------------------------------
-    ('status flipped to published', A, 'status: draft', 0, 'status: published'),
+    ('status reverted to draft', A, 'status: published', 0, 'status: draft'),
     ('slug changed', A, 'slug: loudness-filter-covers-838-six-have-none', 0,
      'slug: loudness-filter'),
     ('vehicle moved off truck', A, 'vehicle: truck', 0, 'vehicle: sedan'),

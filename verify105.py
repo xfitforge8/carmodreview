@@ -74,7 +74,7 @@ check(d['siblings_whose_h1_names_their_era'] == len([x for x in SIB if x['h1_men
       'capture sibling-H1 total matches the array')
 
 # ---- metadata ---------------------------------------------------------------
-check('status: draft' in BODY, 'article is a draft')
+check('status: published' in BODY, 'article is published')
 check('slug: era-tabs-change-the-note-not-the-parts' in BODY, 'slug')
 check('category: Engine' in BODY, 'category is Engine')
 check('vehicle: truck' in BODY, 'vehicle is truck')

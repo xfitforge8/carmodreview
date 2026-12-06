@@ -223,7 +223,7 @@ for gone in ('## KR', '## ES'):
 check('commission' not in src.lower(), 'commission language must not appear')
 check('may earn' not in src.lower(), 'affiliate disclosure must not appear')
 _m = re.search(r'^status:\s*(\S+)\s*$', src, re.M)
-check(_m and _m.group(1) == 'draft', 'status must be draft')
+check(_m and _m.group(1) == 'published', 'status must be published')
 check(re.search(r'^slug:\s*silverado-shock-spec-field-wrong\s*$', src, re.M) is not None,
       'slug missing or wrong')
 check(re.search(r'^vehicle:\s*truck\s*$', src, re.M) is not None, 'vehicle should be truck')

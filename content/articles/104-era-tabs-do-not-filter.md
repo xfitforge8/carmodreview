@@ -12,7 +12,7 @@ fun_fact:
   en: "**The era tabs are not derivable from the category URL, which is why this is easy to miss.** The intake category is `/silverado-cold-air-intakes-2019.html` and its 2014 tab is `/silverado-intake-2014.html` — a different slug. Twelve of the 51 sibling URLs do not share their category's slug at all. Five of the 51 do reorder the grid, which is what a working filter would look like if you only checked the first card."
 category: Engine
 vehicle: truck
-status: draft
+status: published
 published: 2026-12-06
 last_updated: 2026-12-06
 ---

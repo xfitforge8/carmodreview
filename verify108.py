@@ -595,7 +595,7 @@ check('`content/data/count-silverado-exhaust-loudness-2026-12-06.py`' in FLAT,
 check(os.path.exists(DATA), 'the cited capture file exists')
 check(os.path.exists(COUNT), 'the cited count script exists')
 
-check('status: draft' in BODY, 'the article is a draft')
+check('status: published' in BODY, 'the article is published')
 check('slug: loudness-filter-covers-838-six-have-none' in BODY, 'the slug is fixed')
 check('vehicle: truck' in BODY, 'the vehicle axis is truck')
 check('category: Exhaust' in BODY, 'the category axis is Exhaust')

@@ -47,7 +47,7 @@ def T(*a):
 
 MUTATIONS = [
     # ---- metadata ---------------------------------------------------------
-    ('status flipped to published', A, 'status: draft', 0, 'status: published'),
+    ('status reverted to draft', A, 'status: published', 0, 'status: draft'),
     ('slug changed', A, 'slug: five-facets-sum-to-832', 0, 'slug: five-facets'),
     ('vehicle moved off truck', A, 'vehicle: truck', 0, 'vehicle: sedan'),
     ('category changed', A, 'category: Exhaust', 0, 'category: Engine'),

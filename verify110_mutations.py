@@ -38,7 +38,7 @@ FILES = {p: open(p, encoding='utf-8').read() for p in (A, D)}
 
 MUTATIONS = [
     # ---- metadata ---------------------------------------------------------
-    ('status flipped to published', A, 'status: draft', 0, 'status: published'),
+    ('status reverted to draft', A, 'status: published', 0, 'status: draft'),
     ('slug changed', A, 'slug: brand-filter-731-of-838', 0, 'slug: brand-filter'),
     ('vehicle moved off truck', A, 'vehicle: truck', 0, 'vehicle: sedan'),
     ('category changed', A, 'category: Exhaust', 0, 'category: Engine'),

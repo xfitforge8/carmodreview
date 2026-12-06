@@ -12,7 +12,7 @@ fun_fact:
   en: "**Seven of the sixteen kits are discounted and nine are not, and the discount only appears on the product page.** The category tile shows **$909.95** for SKU S114109; that page's own structured offer says **$818.96**, a 10% cut. The cheapest kit, **$599.95**, is the one with no discount at all — which is why the ladder's real entry price has not moved while everything above it has."
 category: Suspension
 vehicle: truck
-status: draft
+status: published
 published: 2026-12-01
 last_updated: 2026-12-01
 ---

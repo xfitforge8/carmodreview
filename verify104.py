@@ -71,7 +71,7 @@ def sibs(r):
 
 # ---- metadata ---------------------------------------------------------------
 check('slug: era-tabs-do-not-filter' in FRONT, 'slug is the expected one')
-check('status: draft' in FRONT, 'status is draft')
+check('status: published' in FRONT, 'status is published')
 check('published: 2026-12-06' in FRONT, 'published date is the capture date')
 check('category: Engine' in FRONT, 'category is Engine')
 check('vehicle: truck' in FRONT, 'vehicle is truck')
