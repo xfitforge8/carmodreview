@@ -22,16 +22,21 @@ last_updated: 2026-12-02
 ## EN
 
 **If you are choosing a cold air intake for a Charger, the star rating is the first thing
-you will look at and the least useful thing on the page.** We read all 30 products in the
-AmericanMuscle Charger cold air intake category on **2 December 2026** — the category
-listing and all 30 individual product pages — and then opened 14 of those pages twice to
-re-read the review summary widget itself rather than trusting the number in the listing.
+you will look at and the least useful thing on the page.** We read the first page of the
+AmericanMuscle Charger cold air intake category on **2 December 2026** — the 30 products
+it displays, and all 30 of their individual product pages — and then opened 14 of those
+pages twice to re-read the review summary widget itself rather than trusting the number in
+the listing.
+
+The category holds more than one page. The listing states **"Showing 1-30 of 688 Cold Air
+Intakes"**, so the 30 products described here are the first 30 of 688. That is a real limit
+on what follows and it is stated again at the end.
 
 What that turned up is not a complaint about the parts. It is a description of what the
 number on the page is counting, and the number is not counting what you think.
 
-**Thirty products carry only twelve distinct rating-and-count combinations.** Six of those
-twelve are each shared by more than one part number, and between them those six pools
+**Those thirty products carry only twelve distinct rating-and-count combinations.** Six of
+those twelve are each shared by more than one part number, and between them those six pools
 account for **24 of the 30 products**. The largest is nine part numbers deep.
 
 ### The six pools
@@ -212,6 +217,11 @@ why, and a shared score is not evidence that any individual review is inauthenti
 page in four of the six, and three of nine and two of six in the two largest. The 16 pages
 we did not re-open are described only by the JSON-LD captured from the category listing.
 
+**Those 30 products are the first page of 688, not the whole category.** The listing says
+"Showing 1-30 of 688 Cold Air Intakes" and paginates to page 5 of a longer set. Every count
+in this article — twelve combinations, six shared pools, 24 products covered — describes
+that first page. We have not read the other 658, and we make no claim about them.
+
 **The 6.3× price spread is not a performance comparison.** Nothing published in these
 listings states a horsepower gain, a flow figure or a filtration efficiency, so price
 cannot be read against performance here — only against the four spec fields.
@@ -225,8 +235,8 @@ page's HTML entities and not a finding about the store.
 Every price, rating, review count, spec row and fitment title above was read from
 AmericanMuscle's own pages on **2 December 2026**:
 
-- The Charger cold air intake category — [americanmuscle.com/cold-air-intakes.html](https://www.americanmuscle.com/cold-air-intakes.html), scoped to Charger, 30 products
-- The 30 individual product pages, including the review summary widget re-read on 14 of them
+- The Charger cold air intake category — [americanmuscle.com/charger-cold-air-intakes.html](https://www.americanmuscle.com/charger-cold-air-intakes.html), first page only, stated as "Showing 1-30 of 688 Cold Air Intakes"
+- The 30 individual product pages behind those cards, including the review summary widget re-read on 14 of them
 
 The category capture — every product's JSON-LD fields, spec rows, price, rating and
 review count — is in `content/data/charger-intakes-2026-12-02.json`. The review widget text

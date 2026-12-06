@@ -77,6 +77,22 @@ P = cat['products']
 for p in P.values():
     p['brand'] = html.unescape(p['brand'])   # the page escapes one ampersand
 check(len(P) == 30, f'30 products in the category, got {len(P)}')
+# 30 is one page, NOT the category. The article states "Showing 1-30 of 688" and must
+# never describe the sample as the whole category.
+check(cat.get('listing_total') == 688,
+      f'the capture records the category total of 688, got {cat.get("listing_total")}')
+# The 688 figure appears three times: the lede, the honesty section and the Sources line.
+# Asserting presence alone would survive a mutation of any single copy, so assert the count.
+check(FLAT.count('Showing 1-30 of 688') == 3,
+      f'the article states the 688 total three times, found {FLAT.count("Showing 1-30 of 688")}')
+check('We read the first page of the' in FLAT,
+      'the lede describes the sample as the first page')
+check('the first page of 688, not the whole category' in FLAT,
+      'the honesty section says the 30 are the first page of 688')
+check('those 30 products are the first page of 688' in FLAT.lower(),
+      'the article says the 30 are the first page of 688')
+check('all 30 products in the' not in FLAT,
+      'the article does not claim to have read all 30 products in the category')
 # Each capture key is the product URL's basename. Asserting this catches a record that
 # was renamed or mis-keyed, which otherwise looks like a perfectly valid 30-product set.
 _BAD_KEYS = [k for k, p2 in P.items() if k not in (p2.get('url') or '')]
@@ -115,8 +131,8 @@ check(all(len(v) == 1 for v in _rating_spread.values()),
 check(len({_p['rating'] for _p in P.values()}) == 5,
       f'the category holds 5 distinct ratings, got '
       f'{sorted({_p["rating"] for _p in P.values()})}')
-check('Thirty products carry only twelve distinct rating-and-count combinations' in FLAT,
-      'the article states 30 products carry 12 combinations')
+check('Those thirty products carry only twelve distinct rating-and-count combinations' in FLAT,
+      'the article states the 30 first-page products carry 12 combinations')
 
 # the one-to-one sentence: no count carries two ratings
 by_count = collections.defaultdict(set)
