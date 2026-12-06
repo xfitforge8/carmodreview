@@ -495,9 +495,50 @@ LEGACY_LINKS = {
     ],
 }
 
+# The same carried-forward pages, filed again on the vehicle page they are about.
+#
+# LEGACY_LINKS above fixes a link-graph hole: a hand-written page that no build
+# step knows about gets zero inbound internal links. Filing it on the Engine hub
+# fixes that for a reader browsing by part. It does not fix it for a reader
+# browsing by vehicle -- someone on /truck/ looking for intake material for their
+# F-150 will not guess that intake guides are indexed under Engine, so the page
+# that matches their truck never shows them the guide that matches their truck.
+#
+# Keyed by vehicle slug, then by the category section on that page the row
+# belongs in. The category name has to match a key of CATEGORIES, or the row
+# lands in its own section at the end of the page.
+#
+# These rows are counted in the page's guide total and its meta description --
+# see build_vehicle_pages -- so a page never lists more guides than it claims.
+VEHICLE_LEGACY_LINKS = {
+    'truck': [
+        ('Engine',
+         'cold-air-intakes/best-cold-air-intake-f150-50l.html',
+         'Best cold air intake for a 5.0L F-150',
+         'F-150 5.0L buying guide'),
+    ],
+}
+
 # Kept as a mapping because the pattern is still right for a category that has
 # guides but has not earned a hub yet: add it back the day that is true.
 HUBLESS = {}
+
+
+def veh_count(slug, buckets):
+    """How many guides a vehicle page actually lists.
+
+    A vehicle page lists its parsed articles plus its carried-forward rows from
+    VEHICLE_LEGACY_LINKS, so every place that prints that number has to agree --
+    the page's own dek, its meta description, the "Other vehicle types" list on
+    the sibling pages, and the homepage's By-vehicle block. Four independent
+    len() calls drifting apart is how a site ends up claiming 100 guides in one
+    place and 101 in another about the same page.
+
+    Gating is not this function's job: a type only earns a page once
+    vehicles.live() clears MIN_PAGES, and a carried-forward row must not be able
+    to promote a hidden type. This only counts what a live page will show.
+    """
+    return len(buckets.get(slug, ())) + len(VEHICLE_LEGACY_LINKS.get(slug, ()))
 
 # Every published guide's slug mapped to its built path, filled in by build()
 # before any page is rendered, so prose can link to a specific article with
@@ -1923,9 +1964,9 @@ def build():
     v_live = vehicles.live(v_buckets)
     # Set before any page renders: the sidebar on every page reads it.
     global VEHICLE_LIVE
-    VEHICLE_LIVE = {v: len(v_buckets[v]) for v in v_live}
+    VEHICLE_LIVE = {v: veh_count(v, v_buckets) for v in v_live}
     print('  vehicle types: ' + ', '.join(
-        f'{v}({len(v_buckets[v])})' for v in v_live)
+        f'{v}({veh_count(v, v_buckets)})' for v in v_live)
         + ' | hidden: ' + (', '.join(
             f'{v}({len(v_buckets[v])})' for v in vehicles.ORDER
             if v not in v_live) or 'none'))
@@ -3483,6 +3524,17 @@ def build_vehicle_pages(arts, sidebar_entries=None):
         label, blurb = vehicles.VEHICLES[vslug]
         rel = '../'
 
+        # Carried-forward pages that belong on this vehicle page. `vehicles.group()`
+        # only ever sees parsed articles, so the section loop below cannot emit
+        # these; see VEHICLE_LEGACY_LINKS for why the vehicle page needs them and
+        # the Engine hub alone is not enough. Keyed by category so they render
+        # inside the section they belong to rather than in a block at the end.
+        legacy_here = VEHICLE_LEGACY_LINKS.get(vslug, ())
+        legacy_by_cat = {}
+        for cat, href, t_legacy, d_legacy in legacy_here:
+            legacy_by_cat.setdefault(cat, []).append((href, t_legacy, d_legacy))
+        n_items = veh_count(vslug, buckets)
+
         # Grouped by category inside the vehicle page. A flat list of 18 truck
         # guides is a wall; grouped, it reads as the same six sections the
         # sidebar uses, which is the mental model the reader already has.
@@ -3520,10 +3572,30 @@ def build_vehicle_pages(arts, sidebar_entries=None):
                 rows.append(f'    <li><a href="{rel}{cs}/{slug}.html">'
                             f'{html.escape(t)}</a>'
                             f'<div class="meta">{d}</div></li>\n')
+            # Carried-forward pages filed into this section by VEHICLE_LEGACY_LINKS.
+            # They are already-built HTML with their own path, so they take the
+            # row shape but not the article-slug path the rows above use.
+            for href, t_legacy, d_legacy in legacy_by_cat.pop(cat, ()):
+                rows.append(f'    <li><a href="{rel}{href}">'
+                            f'{html.escape(t_legacy)}</a>'
+                            f'<div class="meta">{html.escape(d_legacy)}</div></li>\n')
             sections_html.append(
                 f'  <h2 class="veh-cat"><a href="{rel}{HUBLESS.get(cs, cs + "/")}">'
                 f'{html.escape(cl)}</a></h2>\n'
                 f'  <ul class="post-list">\n{"".join(rows)}  </ul>\n')
+        # A legacy row whose category section never rendered -- no parsed article
+        # in that category for this vehicle, so the loop above never visited it.
+        # Emitted as its own section rather than dropped: the whole point of the
+        # entry is that the page links it, so losing it silently is worse than a
+        # one-row section.
+        for cat, entries in legacy_by_cat.items():
+            rows = ''.join(
+                f'    <li><a href="{rel}{href}">{html.escape(t_legacy)}</a>'
+                f'<div class="meta">{html.escape(d_legacy)}</div></li>\n'
+                for href, t_legacy, d_legacy in entries)
+            sections_html.append(f'  <h2 class="veh-cat">{html.escape(cat)}</h2>\n'
+                                 f'  <ul class="post-list">\n{rows}  </ul>\n')
+
         # Any category not in CATEGORIES still has to be reachable.
         for cat, lst in by_cat.items():
             if cat in CATEGORIES:
@@ -3559,25 +3631,31 @@ def build_vehicle_pages(arts, sidebar_entries=None):
         others = [v for v in live if v != vslug]
         more = ''
         if others:
+            # Counted the same way the target page counts itself, including its
+            # carried-forward rows. Using len(buckets[v]) here made /suv/ say the
+            # truck page holds 100 guides while the truck page said 101 -- the
+            # link and the destination disagreeing about the same number, which
+            # is the kind of small tell a reader notices and a reviewer reads as
+            # carelessness.
             more = ('  <h2>Other vehicle types</h2>\n'
                     '  <ul class="veh-links">\n'
                     + ''.join(
                         f'    <li><a href="{rel}{v}/">{html.escape(vehicles.VEHICLES[v][0])}</a>'
-                        f'<span class="veh-n">{len(buckets[v])} guides</span></li>\n'
+                        f'<span class="veh-n">{veh_count(v, buckets)} guides</span></li>\n'
                         for v in others)
                     + '  </ul>\n')
 
-        plural = 'guide' if len(items) == 1 else 'guides'
+        plural = 'guide' if n_items == 1 else 'guides'
         inner = (f'  <div class="kicker">Vehicle type</div>\n'
                  f'  <h1>{html.escape(label)}</h1>\n'
                  + fig
                  + f'  <p class="dek">{html.escape(vehicles.VEHICLE_INTRO.get(vslug, blurb))} '
-                 f'{len(items)} {plural}.</p>\n'
+                 f'{n_items} {plural}.</p>\n'
                  + ''.join(sections_html) + more)
 
         url = f'{DOMAIN}/{vslug}/'
         title = f'{label} Guides and Fitment | Car Mod Review'
-        desc = (f'{len(items)} guides for {"pickup trucks" if vslug == "truck" else label.lower()}: '
+        desc = (f'{n_items} guides for {"pickup trucks" if vslug == "truck" else label.lower()}: '
                 'fitment, prices and what the listings do not tell you.')
         # Kept honest about lastmod: the newest guide in the group, which is
         # what the sitemap reports for category hubs too.
