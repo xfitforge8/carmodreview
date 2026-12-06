@@ -1,0 +1,835 @@
+{
+ "captured": "2026-12-06",
+ "best_engine_share_by_year": {
+  "1999": {
+   "products": 49,
+   "best_engine": "5.3L",
+   "best_count": 21,
+   "best_pct": 43,
+   "by_engine_nonzero": {
+    "4.3L": 7,
+    "4.8L": 18,
+    "5.3L": 21,
+    "6.0L": 5,
+    "V8": 6
+   }
+  },
+  "2000": {
+   "products": 49,
+   "best_engine": "5.3L",
+   "best_count": 21,
+   "best_pct": 43,
+   "by_engine_nonzero": {
+    "4.3L": 7,
+    "4.8L": 18,
+    "5.3L": 21,
+    "6.0L": 5,
+    "V8": 6
+   }
+  },
+  "2001": {
+   "products": 49,
+   "best_engine": "5.3L",
+   "best_count": 21,
+   "best_pct": 43,
+   "by_engine_nonzero": {
+    "4.3L": 7,
+    "4.8L": 18,
+    "5.3L": 21,
+    "6.0L": 5,
+    "V8": 6
+   }
+  },
+  "2002": {
+   "products": 49,
+   "best_engine": "5.3L",
+   "best_count": 21,
+   "best_pct": 43,
+   "by_engine_nonzero": {
+    "4.3L": 7,
+    "4.8L": 18,
+    "5.3L": 21,
+    "6.0L": 5,
+    "V8": 6
+   }
+  },
+  "2003": {
+   "products": 55,
+   "best_engine": "5.3L",
+   "best_count": 21,
+   "best_pct": 38,
+   "by_engine_nonzero": {
+    "4.3L": 7,
+    "4.8L": 18,
+    "5.3L": 21,
+    "6.0L": 11,
+    "V8": 6
+   }
+  },
+  "2004": {
+   "products": 63,
+   "best_engine": "5.3L",
+   "best_count": 21,
+   "best_pct": 33,
+   "by_engine_nonzero": {
+    "4.3L": 7,
+    "4.8L": 18,
+    "5.3L": 21,
+    "6.0L": 19,
+    "V8": 6
+   }
+  },
+  "2005": {
+   "products": 63,
+   "best_engine": "5.3L",
+   "best_count": 21,
+   "best_pct": 33,
+   "by_engine_nonzero": {
+    "4.3L": 7,
+    "4.8L": 18,
+    "5.3L": 21,
+    "6.0L": 17,
+    "V8": 7
+   }
+  },
+  "2006": {
+   "products": 64,
+   "best_engine": "5.3L",
+   "best_count": 21,
+   "best_pct": 33,
+   "by_engine_nonzero": {
+    "4.3L": 7,
+    "4.8L": 18,
+    "5.3L": 21,
+    "6.0L": 18,
+    "V8": 7
+   }
+  },
+  "2007": {
+   "products": 78,
+   "best_engine": "4.8L",
+   "best_count": 25,
+   "best_pct": 32,
+   "by_engine_nonzero": {
+    "4.8L": 25,
+    "5.3L": 25,
+    "6.0L": 25,
+    "6.2L": 1,
+    "V8": 5
+   }
+  },
+  "2008": {
+   "products": 78,
+   "best_engine": "4.8L",
+   "best_count": 25,
+   "best_pct": 32,
+   "by_engine_nonzero": {
+    "4.8L": 25,
+    "5.3L": 25,
+    "6.0L": 25,
+    "6.2L": 1,
+    "V8": 5
+   }
+  },
+  "2009": {
+   "products": 134,
+   "best_engine": "4.8L",
+   "best_count": 31,
+   "best_pct": 23,
+   "by_engine_nonzero": {
+    "4.3L": 3,
+    "4.8L": 31,
+    "5.3L": 31,
+    "6.0L": 28,
+    "6.2L": 30,
+    "V8": 11
+   }
+  },
+  "2010": {
+   "products": 120,
+   "best_engine": "4.8L",
+   "best_count": 31,
+   "best_pct": 26,
+   "by_engine_nonzero": {
+    "4.3L": 3,
+    "4.8L": 31,
+    "5.3L": 31,
+    "6.0L": 14,
+    "6.2L": 30,
+    "V8": 11
+   }
+  },
+  "2011": {
+   "products": 119,
+   "best_engine": "4.8L",
+   "best_count": 31,
+   "best_pct": 26,
+   "by_engine_nonzero": {
+    "4.3L": 3,
+    "4.8L": 31,
+    "5.3L": 31,
+    "6.0L": 13,
+    "6.2L": 30,
+    "V8": 11
+   }
+  },
+  "2012": {
+   "products": 119,
+   "best_engine": "4.8L",
+   "best_count": 31,
+   "best_pct": 26,
+   "by_engine_nonzero": {
+    "4.3L": 3,
+    "4.8L": 31,
+    "5.3L": 31,
+    "6.0L": 13,
+    "6.2L": 30,
+    "V8": 11
+   }
+  },
+  "2013": {
+   "products": 119,
+   "best_engine": "4.8L",
+   "best_count": 31,
+   "best_pct": 26,
+   "by_engine_nonzero": {
+    "4.3L": 3,
+    "4.8L": 31,
+    "5.3L": 31,
+    "6.0L": 13,
+    "6.2L": 30,
+    "V8": 11
+   }
+  },
+  "2014": {
+   "products": 126,
+   "best_engine": "6.2L",
+   "best_count": 55,
+   "best_pct": 44,
+   "by_engine_nonzero": {
+    "4.3L": 11,
+    "5.3L": 54,
+    "6.2L": 55,
+    "V8": 8
+   }
+  },
+  "2015": {
+   "products": 121,
+   "best_engine": "6.2L",
+   "best_count": 54,
+   "best_pct": 45,
+   "by_engine_nonzero": {
+    "4.3L": 8,
+    "5.3L": 53,
+    "6.2L": 54,
+    "V8": 8
+   }
+  },
+  "2016": {
+   "products": 118,
+   "best_engine": "5.3L",
+   "best_count": 52,
+   "best_pct": 44,
+   "by_engine_nonzero": {
+    "4.3L": 8,
+    "5.3L": 52,
+    "6.2L": 52,
+    "V8": 8
+   }
+  },
+  "2017": {
+   "products": 120,
+   "best_engine": "6.2L",
+   "best_count": 54,
+   "best_pct": 45,
+   "by_engine_nonzero": {
+    "4.3L": 8,
+    "5.3L": 52,
+    "6.2L": 54,
+    "V8": 8
+   }
+  },
+  "2018": {
+   "products": 120,
+   "best_engine": "6.2L",
+   "best_count": 54,
+   "best_pct": 45,
+   "by_engine_nonzero": {
+    "4.3L": 8,
+    "5.3L": 52,
+    "6.2L": 54,
+    "V8": 8
+   }
+  },
+  "2019": {
+   "products": 90,
+   "best_engine": "6.2L",
+   "best_count": 33,
+   "best_pct": 37,
+   "by_engine_nonzero": {
+    "2.7L": 12,
+    "4.3L": 7,
+    "5.3L": 32,
+    "6.2L": 33,
+    "V8": 8
+   }
+  },
+  "2020": {
+   "products": 100,
+   "best_engine": "5.3L",
+   "best_count": 33,
+   "best_pct": 33,
+   "by_engine_nonzero": {
+    "2.7L": 12,
+    "3.0L": 9,
+    "4.3L": 7,
+    "5.3L": 33,
+    "6.2L": 33,
+    "V8": 8
+   }
+  },
+  "2021": {
+   "products": 97,
+   "best_engine": "5.3L",
+   "best_count": 32,
+   "best_pct": 33,
+   "by_engine_nonzero": {
+    "2.7L": 12,
+    "3.0L": 9,
+    "4.3L": 6,
+    "5.3L": 32,
+    "6.2L": 32,
+    "V8": 8
+   }
+  },
+  "2022": {
+   "products": 98,
+   "best_engine": "5.3L",
+   "best_count": 33,
+   "best_pct": 34,
+   "by_engine_nonzero": {
+    "2.7L": 12,
+    "3.0L": 9,
+    "4.3L": 6,
+    "5.3L": 33,
+    "6.2L": 32,
+    "V8": 8
+   }
+  },
+  "2023": {
+   "products": 98,
+   "best_engine": "5.3L",
+   "best_count": 33,
+   "best_pct": 34,
+   "by_engine_nonzero": {
+    "2.7L": 12,
+    "3.0L": 9,
+    "4.3L": 6,
+    "5.3L": 33,
+    "6.2L": 32,
+    "V8": 8
+   }
+  },
+  "2024": {
+   "products": 98,
+   "best_engine": "5.3L",
+   "best_count": 33,
+   "best_pct": 34,
+   "by_engine_nonzero": {
+    "2.7L": 12,
+    "3.0L": 9,
+    "4.3L": 6,
+    "5.3L": 33,
+    "6.2L": 32,
+    "V8": 8
+   }
+  },
+  "2025": {
+   "products": 98,
+   "best_engine": "5.3L",
+   "best_count": 33,
+   "best_pct": 34,
+   "by_engine_nonzero": {
+    "2.7L": 12,
+    "3.0L": 9,
+    "4.3L": 6,
+    "5.3L": 33,
+    "6.2L": 32,
+    "V8": 8
+   }
+  },
+  "2026": {
+   "products": 96,
+   "best_engine": "5.3L",
+   "best_count": 32,
+   "best_pct": 33,
+   "by_engine_nonzero": {
+    "2.7L": 12,
+    "3.0L": 9,
+    "4.3L": 6,
+    "5.3L": 32,
+    "6.2L": 31,
+    "V8": 8
+   }
+  }
+ },
+ "max_best_engine_share": 45,
+ "source": "americantrucks.com",
+ "category": "Silverado 1500 Cold Air Intakes",
+ "category_url": "https://www.americantrucks.com/silverado-cold-air-intakes-2019.html",
+ "method": "All 18 listing pages of the cold air intake category were read, giving 516 products. Each product place in this file is parsed from the parenthetical at the end of its own title, e.g. \"19-26 5.3L, 6.2L Silverado 1500\" -> years 2019-2026 and engines 5.3L, 6.2L. A product is counted for a year if its window contains that year, and for an engine if the engine is named in the same parenthetical. Both axes come from one string, so a two-axis count is exact, not a floor: all 512 fitment-labelled products name at least one engine, and none is ambiguous.",
+ "products_total": 516,
+ "products_with_a_year_window": 512,
+ "products_without_a_year_window": [
+  {
+   "name": "AEM Induction Universal Cold Air Intake; 4-Inch Diameter (Universal; Some Adaptation May B",
+   "url": "https://www.americantrucks.com/aem-silverado1500-universal-cold-air-intake-4-inch-diameter-21-5011.html"
+  },
+  {
+   "name": "BLOX Racing 2.50-Inch Aluminum Velocity Stack; Gold (Universal; Some Adaptation May Be Req",
+   "url": "https://www.americantrucks.com/blox-racing-uat-250-inch-aluminum-velocity-stack-gold-bxim-00304-gd.html"
+  },
+  {
+   "name": "BLOX Racing 3-Inch Aluminum Velocity Stack; Purple (Universal; Some Adaptation May Be Requ",
+   "url": "https://www.americantrucks.com/blox-racing-uat-3-inch-aluminum-velocity-stack-purple-bxim-00301-pr.html"
+  },
+  {
+   "name": "BLOX Racing 3-Inch Aluminum Velocity Stack; Silver (Universal; Some Adaptation May Be Requ",
+   "url": "https://www.americantrucks.com/blox-racing-uat-3-inch-aluminum-velocity-stack-silver-bxim-00301-si.html"
+  }
+ ],
+ "engines_named": [
+  "2.7L",
+  "3.0L",
+  "4.3L",
+  "4.8L",
+  "5.3L",
+  "6.0L",
+  "6.2L",
+  "V8"
+ ],
+ "years_covered": [
+  1999,
+  2000,
+  2001,
+  2002,
+  2003,
+  2004,
+  2005,
+  2006,
+  2007,
+  2008,
+  2009,
+  2010,
+  2011,
+  2012,
+  2013,
+  2014,
+  2015,
+  2016,
+  2017,
+  2018,
+  2019,
+  2020,
+  2021,
+  2022,
+  2023,
+  2024,
+  2025,
+  2026
+ ],
+ "by_year": {
+  "1999": 49,
+  "2000": 49,
+  "2001": 49,
+  "2002": 49,
+  "2003": 55,
+  "2004": 63,
+  "2005": 63,
+  "2006": 64,
+  "2007": 78,
+  "2008": 78,
+  "2009": 134,
+  "2010": 120,
+  "2011": 119,
+  "2012": 119,
+  "2013": 119,
+  "2014": 126,
+  "2015": 121,
+  "2016": 118,
+  "2017": 120,
+  "2018": 120,
+  "2019": 90,
+  "2020": 100,
+  "2021": 97,
+  "2022": 98,
+  "2023": 98,
+  "2024": 98,
+  "2025": 98,
+  "2026": 96
+ },
+ "by_engine": {
+  "2.7L": 12,
+  "3.0L": 9,
+  "4.3L": 28,
+  "4.8L": 76,
+  "5.3L": 170,
+  "6.0L": 72,
+  "6.2L": 124,
+  "V8": 39
+ },
+ "by_year_and_engine": {
+  "2.7L": {
+   "1999": 0,
+   "2000": 0,
+   "2001": 0,
+   "2002": 0,
+   "2003": 0,
+   "2004": 0,
+   "2005": 0,
+   "2006": 0,
+   "2007": 0,
+   "2008": 0,
+   "2009": 0,
+   "2010": 0,
+   "2011": 0,
+   "2012": 0,
+   "2013": 0,
+   "2014": 0,
+   "2015": 0,
+   "2016": 0,
+   "2017": 0,
+   "2018": 0,
+   "2019": 12,
+   "2020": 12,
+   "2021": 12,
+   "2022": 12,
+   "2023": 12,
+   "2024": 12,
+   "2025": 12,
+   "2026": 12
+  },
+  "3.0L": {
+   "1999": 0,
+   "2000": 0,
+   "2001": 0,
+   "2002": 0,
+   "2003": 0,
+   "2004": 0,
+   "2005": 0,
+   "2006": 0,
+   "2007": 0,
+   "2008": 0,
+   "2009": 0,
+   "2010": 0,
+   "2011": 0,
+   "2012": 0,
+   "2013": 0,
+   "2014": 0,
+   "2015": 0,
+   "2016": 0,
+   "2017": 0,
+   "2018": 0,
+   "2019": 0,
+   "2020": 9,
+   "2021": 9,
+   "2022": 9,
+   "2023": 9,
+   "2024": 9,
+   "2025": 9,
+   "2026": 9
+  },
+  "4.3L": {
+   "1999": 7,
+   "2000": 7,
+   "2001": 7,
+   "2002": 7,
+   "2003": 7,
+   "2004": 7,
+   "2005": 7,
+   "2006": 7,
+   "2007": 0,
+   "2008": 0,
+   "2009": 3,
+   "2010": 3,
+   "2011": 3,
+   "2012": 3,
+   "2013": 3,
+   "2014": 11,
+   "2015": 8,
+   "2016": 8,
+   "2017": 8,
+   "2018": 8,
+   "2019": 7,
+   "2020": 7,
+   "2021": 6,
+   "2022": 6,
+   "2023": 6,
+   "2024": 6,
+   "2025": 6,
+   "2026": 6
+  },
+  "4.8L": {
+   "1999": 18,
+   "2000": 18,
+   "2001": 18,
+   "2002": 18,
+   "2003": 18,
+   "2004": 18,
+   "2005": 18,
+   "2006": 18,
+   "2007": 25,
+   "2008": 25,
+   "2009": 31,
+   "2010": 31,
+   "2011": 31,
+   "2012": 31,
+   "2013": 31,
+   "2014": 0,
+   "2015": 0,
+   "2016": 0,
+   "2017": 0,
+   "2018": 0,
+   "2019": 0,
+   "2020": 0,
+   "2021": 0,
+   "2022": 0,
+   "2023": 0,
+   "2024": 0,
+   "2025": 0,
+   "2026": 0
+  },
+  "5.3L": {
+   "1999": 21,
+   "2000": 21,
+   "2001": 21,
+   "2002": 21,
+   "2003": 21,
+   "2004": 21,
+   "2005": 21,
+   "2006": 21,
+   "2007": 25,
+   "2008": 25,
+   "2009": 31,
+   "2010": 31,
+   "2011": 31,
+   "2012": 31,
+   "2013": 31,
+   "2014": 54,
+   "2015": 53,
+   "2016": 52,
+   "2017": 52,
+   "2018": 52,
+   "2019": 32,
+   "2020": 33,
+   "2021": 32,
+   "2022": 33,
+   "2023": 33,
+   "2024": 33,
+   "2025": 33,
+   "2026": 32
+  },
+  "6.0L": {
+   "1999": 5,
+   "2000": 5,
+   "2001": 5,
+   "2002": 5,
+   "2003": 11,
+   "2004": 19,
+   "2005": 17,
+   "2006": 18,
+   "2007": 25,
+   "2008": 25,
+   "2009": 28,
+   "2010": 14,
+   "2011": 13,
+   "2012": 13,
+   "2013": 13,
+   "2014": 0,
+   "2015": 0,
+   "2016": 0,
+   "2017": 0,
+   "2018": 0,
+   "2019": 0,
+   "2020": 0,
+   "2021": 0,
+   "2022": 0,
+   "2023": 0,
+   "2024": 0,
+   "2025": 0,
+   "2026": 0
+  },
+  "6.2L": {
+   "1999": 0,
+   "2000": 0,
+   "2001": 0,
+   "2002": 0,
+   "2003": 0,
+   "2004": 0,
+   "2005": 0,
+   "2006": 0,
+   "2007": 1,
+   "2008": 1,
+   "2009": 30,
+   "2010": 30,
+   "2011": 30,
+   "2012": 30,
+   "2013": 30,
+   "2014": 55,
+   "2015": 54,
+   "2016": 52,
+   "2017": 54,
+   "2018": 54,
+   "2019": 33,
+   "2020": 33,
+   "2021": 32,
+   "2022": 32,
+   "2023": 32,
+   "2024": 32,
+   "2025": 32,
+   "2026": 31
+  },
+  "V8": {
+   "1999": 6,
+   "2000": 6,
+   "2001": 6,
+   "2002": 6,
+   "2003": 6,
+   "2004": 6,
+   "2005": 7,
+   "2006": 7,
+   "2007": 5,
+   "2008": 5,
+   "2009": 11,
+   "2010": 11,
+   "2011": 11,
+   "2012": 11,
+   "2013": 11,
+   "2014": 8,
+   "2015": 8,
+   "2016": 8,
+   "2017": 8,
+   "2018": 8,
+   "2019": 8,
+   "2020": 8,
+   "2021": 8,
+   "2022": 8,
+   "2023": 8,
+   "2024": 8,
+   "2025": 8,
+   "2026": 8
+  }
+ },
+ "by_era": {
+  "1999-2006": {
+   "products": 74,
+   "engines": {
+    "2.7L": 0,
+    "3.0L": 0,
+    "4.3L": 7,
+    "4.8L": 23,
+    "5.3L": 26,
+    "6.0L": 22,
+    "6.2L": 0,
+    "V8": 7
+   }
+  },
+  "2007-2013": {
+   "products": 203,
+   "engines": {
+    "2.7L": 0,
+    "3.0L": 0,
+    "4.3L": 3,
+    "4.8L": 53,
+    "5.3L": 53,
+    "6.0L": 50,
+    "6.2L": 31,
+    "V8": 16
+   }
+  },
+  "2014-2018": {
+   "products": 133,
+   "engines": {
+    "2.7L": 0,
+    "3.0L": 0,
+    "4.3L": 11,
+    "4.8L": 0,
+    "5.3L": 57,
+    "6.0L": 0,
+    "6.2L": 59,
+    "V8": 8
+   }
+  },
+  "2019-2026": {
+   "products": 102,
+   "engines": {
+    "2.7L": 12,
+    "3.0L": 9,
+    "4.3L": 7,
+    "4.8L": 0,
+    "5.3L": 34,
+    "6.0L": 0,
+    "6.2L": 34,
+    "V8": 8
+   }
+  }
+ },
+ "configs": [
+  {
+   "where": "2019-2026",
+   "engine": "5.3L",
+   "count": 34
+  },
+  {
+   "where": "2025",
+   "engine": "5.3L",
+   "count": 33
+  },
+  {
+   "where": "2026",
+   "engine": "5.3L",
+   "count": 32
+  },
+  {
+   "where": "2019-2026",
+   "engine": "6.2L",
+   "count": 34
+  },
+  {
+   "where": "2019-2026",
+   "engine": "2.7L",
+   "count": 12
+  },
+  {
+   "where": "2019-2026",
+   "engine": "4.3L",
+   "count": 7
+  },
+  {
+   "where": "2025",
+   "engine": "6.2L",
+   "count": 32
+  },
+  {
+   "where": "2025",
+   "engine": "2.7L",
+   "count": 12
+  }
+ ],
+ "qualifiers": {
+  "w/ Electric Fan": 1,
+  "w/ Electric Cooling Fan": 37,
+  "w/ Mechanical Cooling Fan": 3,
+  "SS": 6,
+  "w/o eAssist": 1,
+  "w/ Electric Cooling Fan, Excluding Hybrid": 3,
+  ", Excluding Hybrid": 8,
+  "w/ Factory Dual Exhaust": 3,
+  "Double Cab, Crew Cab": 1
+ },
+ "notes": {
+  "the_v8_tag": "Some products are tagged \"V8\" instead of a displacement, e.g. \"09-13 V8 Silverado 1500\". V8 is kept as its own engine value rather than merged into the displacement counts, because a \"V8\" product may cover an engine a displacement-tagged one does not, and merging would double-count.",
+  "four_universal_parts": "Four of the 516 products carry no year window at all - they are universal parts (AEM and three BLOX Racing spacers). They are listed here rather than silently dropped, and no count in this file includes them.",
+  "one_category": "This is the cold air intake category only, all 18 of its pages. It is not the whole site and not every Silverado part category."
+ }
+}
