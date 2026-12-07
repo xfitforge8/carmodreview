@@ -38,6 +38,16 @@ PRODUCTS = {
     'sb-75-5138d': 'S&B',
 }
 
+# The same capture covers the leveling kit guide's three picks, which were
+# re-read on the same day. Asserted from here because one capture proves both
+# pages, and two verifiers reading the same JSON would drift apart.
+ART_LEV = 'content/articles/01-leveling-kit-guide.md'
+LEVELING = {
+    'supreme-chsl07fl1500': '$49.95',
+    'readylift-150-66-39150': '$149.95',
+    'readylift-175-66-3921': '$529.95',
+}
+
 FAIL = []
 
 
@@ -150,6 +160,46 @@ def main():
        'Absence\n  of an EO number is not proof of illegality' in src)
     ck('no commission language', not re.search(r'commission|affiliate', src, re.I))
     ck('no /posts/ URL', '/posts/' not in src)
+
+    # ---- the leveling kit guide, re-read on the same day ------------------
+    lev = open(ART_LEV, encoding='utf-8').read()
+    for k, price in LEVELING.items():
+        rec = (D.get(k) or {}).get('ld') or {}
+        ck(f'leveling capture {k} passed its gate',
+           (D.get(k) or {}).get('gate_ok') is True)
+        ck(f'{k} price still matches the capture', rec.get('price') is not None
+           and f"${float(rec['price']):,.2f}" in lev)
+        ck(f'{k} price spec row matches', rec.get('price') is not None
+           and f"<dt>Price</dt><dd>${float(rec['price']):,.2f}</dd>" in lev)
+        # Two picks carry an "Owner reviews" spec row and the 1.75-inch kit
+        # does not, so the count is asserted wherever it actually appears
+        # rather than against a row that only two of the three have.
+        n = rec.get('rev')
+        if n is None:
+            ck(f'{k} review count matches', False)
+        else:
+            # How often a count is stated differs by pick: the two cheaper
+            # kits state it in the pick-price line and again in the spec row,
+            # the 1.75-inch kit states it once in prose. The requirement is
+            # therefore "as many times as this pick actually states it", which
+            # is what makes a single drifted occurrence fail rather than hide
+            # behind a second copy of the old value.
+            want = {'readylift-175-66-3921': 1,
+                    'readylift-150-66-39150': 3,
+                    'supreme-chsl07fl1500': 2}[k]
+            occ = (lev.count(f'{n} reviews')
+                   + lev.count(f'{int(n):,} ratings')
+                   + lev.count(f'<dd>{n}</dd>'))
+            ck(f'{k} review count appears {want}x ({n})', occ == want)
+    ck('the leveling guide quotes no more precision than the listing shows',
+       '4.94' not in lev and '4.88' not in lev)
+    ck('the leveling guide labels the 88% share as an earlier reading',
+       'When we last read the distribution, 88%' in lev
+       and 'now reports only the average' in lev)
+    ck('the leveling guide carries the same read date',
+       '7 December 2026' in lev and '27 November 2026' not in lev
+       and '27 Nov 2026' not in lev)
+    ck('the open-box figure is still stated', 'open box from $317.97' in lev)
 
     print()
     if FAIL:

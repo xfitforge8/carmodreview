@@ -31,10 +31,12 @@ import sys
 from mutate_helper import apply, locate
 
 ART = 'content/articles/09-cold-air-intake-guide.md'
+ART_LEV = 'content/articles/01-leveling-kit-guide.md'
 DATA = 'content/data/flagship-prices-2026-12-07.json'
 
 ART_SRC = open(ART, encoding='utf-8').read()
 DATA_SRC = open(DATA, encoding='utf-8').read()
+ART_LEV_SRC = open(ART_LEV, encoding='utf-8').read()
 
 MUTATIONS = [
     # ---- the counts that actually drifted ---------------------------------
@@ -112,6 +114,29 @@ MUTATIONS = [
     ('a /posts/ URL is added',
      ART, '## Sources', 0, 'See /posts/air-intakes.\n\n## Sources'),
 
+    # ---- the leveling kit guide, same capture, same day -------------------
+    ('leveling: the Supreme spacer price drifts',
+     ART_LEV, '<dt>Price</dt><dd>$49.95</dd>', 0,
+     '<dt>Price</dt><dd>$45.95</dd>'),
+    ('leveling: the ReadyLIFT 1.50 price drifts',
+     ART_LEV, '<dt>Price</dt><dd>$149.95</dd>', 0,
+     '<dt>Price</dt><dd>$145.95</dd>'),
+    ('leveling: the ReadyLIFT 1.75 price drifts',
+     ART_LEV, '<dt>Price</dt><dd>$529.95</dd>', 0,
+     '<dt>Price</dt><dd>$525.95</dd>'),
+    ('leveling: a review count drifts',
+     ART_LEV, '<dt>Owner reviews</dt><dd>17</dd>', 0,
+     '<dt>Owner reviews</dt><dd>16</dd>'),
+    ('leveling: unsupported two-decimal precision returns',
+     ART_LEV, '17 reviews at 4.9,', 0, '17 reviews at 4.94,'),
+    ('leveling: the 88% share loses its earlier-reading label',
+     ART_LEV, 'When we last read the distribution, 88% were five stars',
+     0, '88% are five stars'),
+    ('leveling: a stale November date survives',
+     ART_LEV, '7 December 2026', 0, '27 November 2026'),
+    ('leveling: the open-box figure is dropped',
+     ART_LEV, 'open box from $317.97', 0, 'open box available'),
+
     # ---- the capture is the thing being trusted ---------------------------
     # Anchored to the aFe record, not the first gate_ok in the file -- that one
     # belongs to a leveling-kit product this verifier does not read, so flipping
@@ -138,6 +163,7 @@ def run():
 def restore():
     open(ART, 'w', encoding='utf-8').write(ART_SRC)
     open(DATA, 'w', encoding='utf-8').write(DATA_SRC)
+    open(ART_LEV, 'w', encoding='utf-8').write(ART_LEV_SRC)
 
 
 def main():
@@ -151,7 +177,7 @@ def main():
     caught = missed = skipped = 0
     misses = []
     for label, path, anchor, occ, repl in MUTATIONS:
-        src = ART_SRC if path == ART else DATA_SRC
+        src = {ART: ART_SRC, DATA: DATA_SRC, ART_LEV: ART_LEV_SRC}[path]
         if locate(src, anchor) <= occ:
             skipped += 1
             misses.append((label, 'ANCHOR ABSENT'))
