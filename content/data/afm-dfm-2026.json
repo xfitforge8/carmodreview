@@ -1,0 +1,180 @@
+{
+ "gma_2026_silverado": {
+  "url": "https://gmauthority.com/blog/gm/chevrolet/silverado/2026-chevrolet-silverado/2026-chevrolet-silverado-1500/",
+  "readyState": "complete",
+  "ld": null,
+  "emit": {
+   "emission_code_1": false,
+   "emission_code_7": false,
+   "eo_d115_35": false,
+   "not_legal_ca": false,
+   "mpg_2_to_3": false,
+   "zero_cyl_caveat": false,
+   "fit_2023_2026": false,
+   "fit_53_and_62": false,
+   "l84": true,
+   "hp_355": true,
+   "tq_383": true,
+   "ten_speed_mhs": true,
+   "dfm_unchanged": false,
+   "emission_code_1_label": false
+  },
+  "ctx": {
+   "emission": null,
+   "eo": null,
+   "mpg": null,
+   "not_legal": null,
+   "engine": "t-Engined, Longitudinal Engines Turbo 2.7L L3B I4 Gasoline, 5.3L L84 EcoTec3 V8 Gasoline, 6.2L L87 EcoTec3 V8 Gasoline, Turbo 3.0L LZ0 Duramax I6 Diesel Transmissions 8-Speed Auto, 10-Speed Auto Drive Wheels Rear-Wheel-Drive, Fo",
+   "dfm": null
+  },
+  "attempt": 2,
+  "gate_ok": true,
+  "needs": "L84 / 5.3L / 355 hp / 383 lb-ft / 10-speed MHS"
+ },
+ "gma_dfm_unchanged": {
+  "url": "https://gmauthority.com/blog/2026/03/no-gm-hasnt-removed-dfm-in-2026-chevy-silverado-gmc-sierra-ai-slop-report/",
+  "readyState": "complete",
+  "ld": null,
+  "emit": {
+   "emission_code_1": false,
+   "emission_code_7": false,
+   "eo_d115_35": false,
+   "not_legal_ca": false,
+   "mpg_2_to_3": false,
+   "zero_cyl_caveat": false,
+   "fit_2023_2026": false,
+   "fit_53_and_62": false,
+   "l84": true,
+   "hp_355": false,
+   "tq_383": false,
+   "ten_speed_mhs": false,
+   "dfm_unchanged": true,
+   "emission_code_1_label": false
+  },
+  "ctx": {
+   "emission": null,
+   "eo": null,
+   "mpg": null,
+   "not_legal": null,
+   "engine": null,
+   "dfm": "o Muted Let us state the facts plainly. DFM still equips GM\u2019s Gen 5 V8 engines. No changes have been made for the 2026 model year. The rumor suggesting otherwise holds no merit. Regarding the forthcoming Gen 6 truck V8s, the situation remains unclear; we do no"
+  },
+  "attempt": 2,
+  "gate_ok": true,
+  "needs": "DFM still on 2026; no change made for the model year"
+ },
+ "range_ra007": {
+  "url": "https://www.rangetechnology.com/products/afm-dfm_disabler/parts/RA007",
+  "readyState": "complete",
+  "ld": {
+   "name": "DFM Module",
+   "price": "264.95",
+   "avail": null,
+   "rat": null,
+   "rev": null
+  },
+  "emit": {
+   "emission_code_1": true,
+   "emission_code_7": false,
+   "eo_d115_35": true,
+   "not_legal_ca": false,
+   "mpg_2_to_3": true,
+   "zero_cyl_caveat": true,
+   "fit_2023_2026": true,
+   "fit_53_and_62": true,
+   "l84": false,
+   "hp_355": false,
+   "tq_383": false,
+   "ten_speed_mhs": false,
+   "dfm_unchanged": false,
+   "emission_code_1_label": false
+  },
+  "ctx": {
+   "emission": "mmers Color Black Connector Gender Male Connector Quantity 2 Connector Type OEM Emission Code 1 Finish Flat Fuel Type Gas Grade Type Performance Product Type Module Terminal Gender Male UPC 810065218636 Part Number ",
+   "eo": " or SUV\u2019s true potential. 50-State Carb Compliant with EO # D-115-35 *Some vehicles may still engage 0-cylinder mode while coasting with this produc",
+   "mpg": "ty concerns. Disabling 0-cylinder mode while coasting resulted in a notable decrease in fuel efficiency, with a loss of 2-3 MPG, as the engine continues to fuel and fire the injectors even during coasting. This fueling also creates an unsettling sensation duri",
+   "not_legal": null,
+   "engine": null,
+   "dfm": null
+  },
+  "attempt": 1,
+  "gate_ok": true,
+  "needs": "EO D-115-35 / Emission Code 1 / 2-3 MPG coasting / 2023-2026 fitment"
+ },
+ "range_ra010": {
+  "url": "https://www.rangetechnology.com/products/dfm_module/parts/RA010",
+  "readyState": "complete",
+  "ld": {
+   "name": "DFM Pro",
+   "price": "399.95",
+   "avail": null,
+   "rat": null,
+   "rev": null
+  },
+  "emit": {
+   "emission_code_1": false,
+   "emission_code_7": true,
+   "eo_d115_35": false,
+   "not_legal_ca": true,
+   "mpg_2_to_3": false,
+   "zero_cyl_caveat": true,
+   "fit_2023_2026": true,
+   "fit_53_and_62": true,
+   "l84": false,
+   "hp_355": false,
+   "tq_383": false,
+   "ten_speed_mhs": false,
+   "dfm_unchanged": false,
+   "emission_code_1_label": false
+  },
+  "ctx": {
+   "emission": "mmers Color Black Connector Gender Male Connector Quantity 2 Connector Type OEM Emission Code 7 Finish Flat Fuel Type Gas Grade Type Performance Product Type Module Terminal Gender Male UPC 090127987995 Part Number ",
+   "eo": null,
+   "mpg": null,
+   "not_legal": "l provisions of the Clean Air Act and the EPA Tampering Policy. This product is NOT LEGAL FOR SALE OR USE IN THE STATE OF CALIFORNIA. Testing with the California Air Resources Board, in order to achieve 50-state compliance, is pending with CARB. Once testing",
+   "engine": null,
+   "dfm": null
+  },
+  "attempt": 2,
+  "gate_ok": true,
+  "needs": "Emission Code 7 / NOT LEGAL in CA / $399.95 / 0-cylinder caveat"
+ },
+ "at_ra007": {
+  "url": "https://www.americantrucks.com/range-silverado1500-dfm-module-ra007.html",
+  "readyState": "complete",
+  "ld": {
+   "name": "Range DFM Module (22-26 V8 Silverado 1500)",
+   "price": "264.95",
+   "avail": "http://schema.org/InStock",
+   "rat": "4.7",
+   "rev": "142"
+  },
+  "emit": {
+   "emission_code_1": false,
+   "emission_code_7": false,
+   "eo_d115_35": false,
+   "not_legal_ca": false,
+   "mpg_2_to_3": false,
+   "zero_cyl_caveat": false,
+   "fit_2023_2026": false,
+   "fit_53_and_62": false,
+   "l84": false,
+   "hp_355": false,
+   "tq_383": false,
+   "ten_speed_mhs": false,
+   "dfm_unchanged": false,
+   "emission_code_1_label": false
+  },
+  "ctx": {
+   "emission": null,
+   "eo": "stallation Completed In Minutes 50-State CARB Compliant EO# D-115-32 For 2021-2024 Model Years, Pending For 2025-2026 Fits 2022-2026 V8 Silverado 15",
+   "mpg": null,
+   "not_legal": null,
+   "engine": null,
+   "dfm": null
+  },
+  "attempt": 1,
+  "gate_ok": true,
+  "needs": "$264.95 / 4.7 / 142 reviews"
+ }
+}

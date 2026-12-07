@@ -15,7 +15,7 @@ vehicle: truck
 vehicle_also: [suv]
 status: published
 published: 2026-11-16
-last_updated: 2026-11-17
+last_updated: 2026-12-06
 ---
 
 # AFM and DFM Disablers: Which Ones Are Actually CARB Legal
@@ -34,7 +34,7 @@ that the thing you are about to buy will fail a smog visual inspection in the
 state you live in.
 
 That is the whole reason this article exists. Every price, review count and
-emissions statement below was read live on 16 November 2026, and the emissions
+emissions statement below was read live on 6 December 2026, and the emissions
 statements come from the manufacturer, not the store.
 
 ### AFM and DFM are different systems, and the parts are not interchangeable
@@ -54,7 +54,7 @@ year on the door.
 | Part | Price | Fits | Rating | California |
 |---|---|---|---|---|
 | Range AFM/DFM Disabler **RA003B** | **$280.95** | 07–21 Silverado 1500, 2022 LTD | 4.8 · **466** | **Not legal** — no EO |
-| Range DFM Module **RA007** | **$264.95** | 22–26 V8 Silverado 1500 | 4.7 · 131 | **Legal** — EO D-115-35 |
+| Range DFM Module **RA007** | **$264.95** | 22–26 V8 Silverado 1500 | 4.7 · 142 | **Legal** — EO D-115-35 |
 | Diablosport Sprint **S1000** | **$242.95** (from $270.95) | 06–16 5.3L, 14–16 4.3L, 07–13 6.0L, 10–16 6.2L | 4.7 · 15 | **No EO stated** |
 | Range Pulsar LT | **$554.95** (from $616.95) | 15–18 5.3L Silverado 1500 | 4.3 · 18 | No EO stated on listing |
 
@@ -70,6 +70,12 @@ running on all eight cylinders needs a California Air Resources Board Executive
 Order number to be sold or installed on a registered vehicle in the state, and
 without one it fails the visual inspection portion of a smog check regardless of
 what comes out of the tailpipe.
+
+Range has since added a fifth part that fits the same 2023&ndash;2026 5.3 and
+6.2 — the **DFM Pro, RA010** — at $399.95. It carries **Emission Code 7** and
+the same California prohibition as the RA003B, so it is not on this list of
+legal modules. It is covered in detail in
+[the two-disabler guide](article:silverado-53-dfm-two-modules-one-legal).
 
 Here is what each manufacturer actually publishes.
 
@@ -213,7 +219,7 @@ in means the technician cannot use it.
 <div class="pick">
   <div class="pick-label">The only one with a CARB number</div>
   <h3>Range DFM Module (22&ndash;26 V8 Silverado 1500)</h3>
-  <div class="pick-price">$264.95 &middot; 4.7 stars &middot; 131 reviews</div>
+  <div class="pick-price">$264.95 &middot; 4.7 stars &middot; 142 reviews</div>
   <p>Disables Dynamic Fuel Management and engine auto start/stop on the refreshed
   V8 trucks. Plug-in, does not reprogram the ECM, returns to stock when removed.
   Range states <strong>50-state CARB compliance under EO D-115-35</strong> and
@@ -221,11 +227,11 @@ in means the technician cannot use it.
   <dl class="spec">
     <div><dt>Price</dt><dd>$264.95</dd></div>
     <div><dt>Fitment</dt><dd>2022&ndash;2026 V8 Silverado 1500</dd></div>
-    <div><dt>Rating</dt><dd>4.7 from 131 reviews</dd></div>
+    <div><dt>Rating</dt><dd>4.7 from 142 reviews</dd></div>
     <div><dt>CARB</dt><dd>EO D-115-35, 50-state</dd></div>
     <div><dt>Install</dt><dd>Plug-in, no tools</dd></div>
   </dl>
-  <p class="buyrow"><a class="buy" href="https://www.americantrucks.com/range-silverado1500-dfm-module-ra007.html" rel="nofollow noopener" target="_blank">See the Range DFM module&nbsp;&rarr;</a> <span class="buy-note">$264.95, checked 27 Nov 2026</span></p>
+  <p class="buyrow"><a class="buy" href="https://www.americantrucks.com/range-silverado1500-dfm-module-ra007.html" rel="nofollow noopener" target="_blank">See the Range DFM module&nbsp;&rarr;</a> <span class="buy-note">$264.95, checked 6 Dec 2026</span></p>
 </div>
 
 <div class="pick">
@@ -251,7 +257,7 @@ in means the technician cannot use it.
 
 Figures in this guide are sourced as follows. Where a number is ours rather than a source's, the block below says so.
 
-Prices, ratings, review counts and the spec fields quoted above were read from the 2 americantrucks.com product listings linked in this guide, each on the date stamped beside it — most recently 27 November 2026. A listing can change price or stock without notice, so treat the figures here as a snapshot of that day rather than a standing offer.
+Prices, ratings, review counts and the spec fields quoted above were read from the 2 americantrucks.com product listings linked in this guide, each on the date stamped beside it — most recently 6 December 2026. A listing can change price or stock without notice, so treat the figures here as a snapshot of that day rather than a standing offer.
 
-- Range DFM module — $264.95, read 27 November 2026: <https://www.americantrucks.com/range-silverado1500-dfm-module-ra007.html>
-- Range AFM/DFM disabler — $280.95, read 27 November 2026: <https://www.americantrucks.com/range-silverado1500-activedynamic-fuel-management-disabler-blue-ra003b.html>
+- Range DFM module — $264.95, read 6 December 2026: <https://www.americantrucks.com/range-silverado1500-dfm-module-ra007.html>
+- Range AFM/DFM disabler — $280.95, read 6 December 2026: <https://www.americantrucks.com/range-silverado1500-activedynamic-fuel-management-disabler-blue-ra003b.html>
