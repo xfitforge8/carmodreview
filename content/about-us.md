@@ -25,7 +25,7 @@ inspection rules, noise limits, and whether a job needs equipment you do not own
 
 ### Why this site exists
 
-Shopping for car parts is a research problem that most of the internet has made worse. A search for almost any modification returns a stack of pages that repeat the manufacturer's marketing copy, quote the same unverified horsepower figure, and rank products by commission rate rather than by whether they work.
+Shopping for car parts is a research problem that most of the internet has made worse. A search for almost any modification returns a stack of pages that repeat the manufacturer's marketing copy, quote the same unverified horsepower figure, and rank products by how well they sell rather than by whether they work.
 
 CarModReview is an attempt to do the boring part properly: read the actual documentation, compare the published numbers, and write down where each figure came from. When something cannot be verified, that is what the page says.
 

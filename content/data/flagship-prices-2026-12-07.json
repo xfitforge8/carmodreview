@@ -1,0 +1,110 @@
+{
+ "readylift-175-66-3921": {
+  "url": "https://www.americantrucks.com/readylift-silverado1500-175-inch-front-leveling-kit-tubular-control-arms-66-3921.html",
+  "readyState": "complete",
+  "ld": {
+   "name": "ReadyLIFT 1.75-Inch Front Leveling Kit with Tubular Control Arms (19-26 Silverado 1500 Trail Boss)",
+   "price": "529.95",
+   "avail": "http://schema.org/InStock",
+   "rat": "4.9",
+   "rev": "50"
+  },
+  "our_price": "529.95",
+  "stars": null,
+  "reviews": "50",
+  "attempt": 2,
+  "gate_ok": true,
+  "guide": "leveling-kit-guide",
+  "read": "2026-12-07"
+ },
+ "readylift-150-66-39150": {
+  "url": "https://www.americantrucks.com/readylift-silverado1500-150-inch-front-leveling-kit-66-39150.html",
+  "readyState": "complete",
+  "ld": {
+   "name": "ReadyLIFT 1.50-Inch Front Leveling Kit (19-26 Silverado 1500, Excluding Trail Boss &amp; ZR2)",
+   "price": "149.95",
+   "avail": "http://schema.org/InStock",
+   "rat": "4.9",
+   "rev": "17"
+  },
+  "our_price": "149.95",
+  "stars": null,
+  "reviews": "17",
+  "attempt": 2,
+  "gate_ok": true,
+  "guide": "leveling-kit-guide",
+  "read": "2026-12-07"
+ },
+ "supreme-chsl07fl1500": {
+  "url": "https://www.americantrucks.com/supreme-suspensions-silverado1500-150-inch-pro-billet-lower-strut-spacer-leveling-kit-chsl07fl1500.html",
+  "readyState": "complete",
+  "ld": {
+   "name": "Supreme Suspensions 1.50-Inch Pro Billet Lower Strut Spacer Leveling Kit (19-26 Silverado 1500)",
+   "price": "49.95",
+   "avail": "http://schema.org/InStock",
+   "rat": "4.8",
+   "rev": "12"
+  },
+  "our_price": "49.95",
+  "stars": null,
+  "reviews": "12",
+  "attempt": 2,
+  "gate_ok": true,
+  "guide": "leveling-kit-guide",
+  "read": "2026-12-07"
+ },
+ "afe-50-70042d": {
+  "url": "https://www.americantrucks.com/afe-silverado1500-momentum-gt-cold-air-intake-pro-dry-s-filter-black-50-70042d.html",
+  "readyState": "complete",
+  "ld": {
+   "name": "AFE Momentum GT Cold Air Intake with Pro DRY S Filter; Black (19-26 2.7L Silverado 1500)",
+   "price": "435.00",
+   "avail": "http://schema.org/InStock",
+   "rat": "4.8",
+   "rev": "456"
+  },
+  "our_price": "435.00",
+  "stars": null,
+  "reviews": "456",
+  "attempt": 2,
+  "gate_ok": true,
+  "guide": "cold-air-intake-guide",
+  "read": "2026-12-07"
+ },
+ "airaid-205-394": {
+  "url": "https://www.americantrucks.com/airaid-silverado1500-performance-cold-air-intake-yellow-synthamax-dry-filter-205-394.html",
+  "readyState": "complete",
+  "ld": {
+   "name": "Airaid Performance Cold Air Intake with Yellow SynthaMax Dry Filter (19-26 2.7L Silverado 1500)",
+   "price": "318.00",
+   "avail": "http://schema.org/InStock",
+   "rat": "4.5",
+   "rev": "36"
+  },
+  "our_price": null,
+  "stars": null,
+  "reviews": "36",
+  "attempt": 2,
+  "gate_ok": true,
+  "guide": "cold-air-intake-guide",
+  "read": "2026-12-07"
+ },
+ "sb-75-5138d": {
+  "url": "https://www.americantrucks.com/sb-silverado1500-cold-air-intake-dry-extendable-filter-75-5138d.html",
+  "readyState": "complete",
+  "ld": {
+   "name": "S&amp;B Cold Air Intake with Dry Extendable Filter (19-26 2.7L Silverado 1500)",
+   "price": "399.00",
+   "avail": "http://schema.org/OutOfStock",
+   "rat": "4.8",
+   "rev": "2817"
+  },
+  "our_price": "399.00",
+  "stars": null,
+  "reviews": "",
+  "attempt": 2,
+  "gate_ok": true,
+  "guide": "cold-air-intake-guide",
+  "read": "2026-12-07"
+ }
+}
