@@ -1,0 +1,1 @@
+An infotainment display showing its audio screen. The settings on this screen belong to the head unit; an effect attached at the session level does not appear here.

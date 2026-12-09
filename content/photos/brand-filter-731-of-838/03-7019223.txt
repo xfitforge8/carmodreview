@@ -1,0 +1,1 @@
+A worker with a cart moving through a stocked warehouse. Every product in a category has a brand, and the filter's coverage is a claim about how many of them it can name.

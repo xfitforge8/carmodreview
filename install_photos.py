@@ -28,20 +28,40 @@ STAGE = os.path.join(ROOT, 'out', 'pexels')
 PHOTOS = os.path.join(ROOT, 'content', 'photos')
 
 
-def install(slug, items):
-    """items: [(position, pexels_id, caption)]"""
+def install(slug, items, viewed=None):
+    """items: [(position, pexels_id, caption)]
+
+    `viewed` is the set of ids that have actually been looked at. It exists
+    because of a real failure: four photographs were installed for the Android
+    EQ article with captions written from the Pexels description rather than
+    from the frame, and two of them described something the picture does not
+    contain -- a "stereo control panel" that is a climate panel, and a "knob and
+    its surround" that is a bare knob on white. The Pexels description is the
+    photographer's caption for a stock library, not a description of the crop
+    the article gets, and it is written to be searchable rather than accurate.
+
+    So an id must be declared viewed before its caption is accepted. This is not
+    proof -- nothing here can check that a human looked -- but it makes the
+    omission a thing you have to type rather than a thing you can forget.
+    """
     d = os.path.join(PHOTOS, slug)
     os.makedirs(d, exist_ok=True)
     cand_path = os.path.join(STAGE, slug, 'candidates.json')
     cand = {}
     if os.path.exists(cand_path):
         cand = {c['id']: c for c in json.load(open(cand_path, encoding='utf-8'))}
+    viewed = viewed or set()
     for pos, pid, caption in items:
         src = os.path.join(STAGE, slug, 'preview', f'{pid}.jpg')
         if not os.path.exists(src):
             raise SystemExit(f'missing preview for {pid}; fetch it first')
         if not caption.strip():
             raise SystemExit(f'{pid}: refusing to install with an empty caption')
+        if pid not in viewed:
+            raise SystemExit(
+                f'{pid}: caption written but image not declared viewed.\n'
+                f'  Open out/pexels/{slug}/preview/{pid}.jpg first, then pass\n'
+                f'  --viewed {pid} to confirm the frame matches the caption.')
         name = f'{int(pos):02d}-{pid}'
         dst = os.path.join(d, name + '.jpg')
         shutil.copy(src, dst)
@@ -58,6 +78,7 @@ def main():
     slug = sys.argv[sys.argv.index('--slug') + 1]
     frames = []
     caps = {}
+    viewed = set()
     args = sys.argv[1:]
     i = 0
     while i < len(args):
@@ -65,6 +86,9 @@ def main():
             for spec in args[i + 1].split(','):
                 pos, pid = spec.split(':')
                 frames.append((pos, pid))
+            i += 2
+        elif args[i] == '--viewed':
+            viewed |= set(args[i + 1].split())
             i += 2
         elif args[i] == '--caption':
             j = i + 1
@@ -78,7 +102,7 @@ def main():
     missing = [p for p, _ in frames if p not in caps]
     if missing:
         raise SystemExit(f'no caption for position(s) {missing}')
-    install(slug, [(p, pid, caps[p]) for p, pid in frames])
+    install(slug, [(p, pid, caps[p]) for p, pid in frames], viewed=viewed)
     return 0
 
 

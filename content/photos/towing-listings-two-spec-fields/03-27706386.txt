@@ -1,0 +1,1 @@
+A vehicle towing a boat at a lakeside ramp. Towing capacity and tongue weight are two different limits, and a category filter that shows neither cannot sort by either.
