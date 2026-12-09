@@ -1,0 +1,485 @@
+<title>CarModReview Content Audit</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<style>
+/* Layout: a measured audit sheet. One column of findings, a data table that
+   scrolls inside its own frame, and a severity strip on the left of each item.
+   Palette is printer's ink and a rusted-orange accent, not a dashboard blue. */
+:root {
+  --bg: #f7f4ef;
+  --surface: #fffdfa;
+  --fg: #221f1c;
+  --fg-soft: #5c554d;
+  --rule: #ddd5c9;
+  --accent: #a4461c;
+  --accent-soft: #f0e2d6;
+  --good: #3f6b41;
+  --warn: #8a5a06;
+  --bad: #9c2d1e;
+  --mono: ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+  --serif: "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, serif;
+  --sans: ui-sans-serif, -apple-system, "Segoe UI", Helvetica, Arial, sans-serif;
+  color-scheme: light;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --bg: #1a1816;
+    --surface: #221f1c;
+    --fg: #ece7e0;
+    --fg-soft: #a89f94;
+    --rule: #3a3530;
+    --accent: #e08a5c;
+    --accent-soft: #3a2a20;
+    --good: #7fb383;
+    --warn: #d5a548;
+    --bad: #e0745f;
+    color-scheme: dark;
+  }
+}
+:root[data-theme="dark"] {
+  --bg: #1a1816;
+  --surface: #221f1c;
+  --fg: #ece7e0;
+  --fg-soft: #a89f94;
+  --rule: #3a3530;
+  --accent: #e08a5c;
+  --accent-soft: #3a2a20;
+  --good: #7fb383;
+  --warn: #d5a548;
+  --bad: #e0745f;
+  color-scheme: dark;
+}
+
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--fg);
+  font-family: var(--sans);
+  font-size: 16px;
+  line-height: 1.62;
+  padding-left: max(16px, env(safe-area-inset-left, 0px));
+  padding-right: max(16px, env(safe-area-inset-right, 0px));
+  padding-block: 0 64px;
+}
+.sheet { max-width: 860px; margin: 0 auto; }
+
+/* ---- header ---- */
+header.masthead {
+  border-bottom: 2px solid var(--fg);
+  padding-block: 40px 18px;
+  margin-bottom: 32px;
+}
+.kicker {
+  font-family: var(--mono);
+  font-size: 11.5px;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--accent);
+  margin: 0 0 14px;
+}
+h1 {
+  font-family: var(--serif);
+  font-size: clamp(30px, 6vw, 46px);
+  line-height: 1.12;
+  letter-spacing: -0.015em;
+  margin: 0 0 16px;
+  text-wrap: balance;
+  font-weight: 600;
+}
+.standfirst {
+  font-size: 18px;
+  color: var(--fg-soft);
+  margin: 0;
+  max-width: 62ch;
+}
+
+/* ---- section headings ---- */
+h2 {
+  font-family: var(--serif);
+  font-size: clamp(21px, 3.6vw, 26px);
+  line-height: 1.24;
+  margin: 52px 0 6px;
+  text-wrap: balance;
+  font-weight: 600;
+}
+h2 .num {
+  font-family: var(--mono);
+  font-size: 12px;
+  color: var(--accent);
+  display: block;
+  letter-spacing: 0.1em;
+  margin-bottom: 8px;
+  font-weight: 400;
+}
+h3 {
+  font-size: 15.5px;
+  margin: 26px 0 8px;
+  letter-spacing: 0.01em;
+}
+p { margin: 0 0 14px; max-width: 68ch; }
+ul, ol { margin: 0 0 14px; padding-left: 22px; max-width: 66ch; }
+li { margin-bottom: 7px; }
+li::marker { color: var(--fg-soft); }
+strong { font-weight: 650; }
+code {
+  font-family: var(--mono);
+  font-size: 0.88em;
+  background: var(--accent-soft);
+  padding: 1.5px 5px;
+  border-radius: 3px;
+}
+a { color: var(--accent); }
+
+/* ---- the verdict strip ---- */
+.strip {
+  display: flex;
+  gap: 0;
+  flex-wrap: wrap;
+  border: 1px solid var(--rule);
+  background: var(--surface);
+  margin: 28px 0 8px;
+}
+.strip div {
+  flex: 1 1 120px;
+  min-width: 0;
+  padding: 14px 16px;
+  border-right: 1px solid var(--rule);
+}
+.strip div:last-child { border-right: 0; }
+.strip .v {
+  font-family: var(--mono);
+  font-size: 22px;
+  font-weight: 600;
+  font-variant-numeric: tabular-nums;
+  display: block;
+  line-height: 1.2;
+}
+.strip .l {
+  font-size: 11px;
+  letter-spacing: 0.09em;
+  text-transform: uppercase;
+  color: var(--fg-soft);
+  display: block;
+  margin-top: 4px;
+}
+.ok { color: var(--good); }
+.mid { color: var(--warn); }
+.bad { color: var(--bad); }
+
+/* ---- callout ---- */
+.callout {
+  border-left: 3px solid var(--accent);
+  background: var(--accent-soft);
+  padding: 18px 20px;
+  margin: 26px 0;
+}
+.callout p:last-child { margin-bottom: 0; }
+.callout .tag {
+  font-family: var(--mono);
+  font-size: 10.5px;
+  letter-spacing: 0.13em;
+  text-transform: uppercase;
+  color: var(--accent);
+  display: block;
+  margin-bottom: 8px;
+  font-weight: 600;
+}
+
+/* ---- tables ---- */
+.tablewrap {
+  overflow-x: auto;
+  margin: 20px 0 10px;
+  border: 1px solid var(--rule);
+  background: var(--surface);
+}
+table { border-collapse: collapse; width: 100%; font-size: 13.5px; }
+th, td {
+  text-align: left;
+  padding: 9px 12px;
+  border-bottom: 1px solid var(--rule);
+  vertical-align: top;
+  white-space: nowrap;
+}
+th {
+  font-family: var(--mono);
+  font-size: 10.5px;
+  letter-spacing: 0.07em;
+  text-transform: uppercase;
+  color: var(--fg-soft);
+  font-weight: 600;
+  border-bottom: 1.5px solid var(--fg-soft);
+}
+td.n { text-align: right; font-variant-numeric: tabular-nums; font-family: var(--mono); }
+td.u { white-space: normal; font-family: var(--mono); font-size: 12.5px; min-width: 260px; }
+tr:last-child td { border-bottom: 0; }
+tbody tr:hover { background: var(--accent-soft); }
+
+/* ---- findings list ---- */
+.find {
+  display: grid;
+  grid-template-columns: 84px 1fr;
+  gap: 0 18px;
+  padding: 18px 0;
+  border-bottom: 1px solid var(--rule);
+}
+.find:first-of-type { border-top: 1px solid var(--rule); }
+.find .sev {
+  font-family: var(--mono);
+  font-size: 10.5px;
+  letter-spacing: 0.09em;
+  text-transform: uppercase;
+  font-weight: 600;
+  padding-top: 3px;
+}
+.find h3 { margin: 0 0 6px; font-size: 16px; }
+.find p { margin: 0 0 8px; font-size: 14.5px; }
+.find p:last-child { margin-bottom: 0; }
+
+/* ---- do-not list ---- */
+.donot { list-style: none; padding: 0; }
+.donot li {
+  padding-left: 26px;
+  position: relative;
+}
+.donot li::before {
+  content: "✕";
+  position: absolute;
+  left: 0;
+  color: var(--bad);
+  font-weight: 700;
+  font-size: 13px;
+}
+
+footer {
+  margin-top: 56px;
+  padding-top: 20px;
+  border-top: 1px solid var(--rule);
+  font-size: 13px;
+  color: var(--fg-soft);
+}
+footer p { max-width: none; }
+
+@media (max-width: 560px) {
+  .find { grid-template-columns: 1fr; gap: 4px; }
+  .find .sev { padding-top: 0; }
+  .strip div { flex: 1 1 100%; border-right: 0; border-bottom: 1px solid var(--rule); }
+  .strip div:last-child { border-bottom: 0; }
+}
+</style>
+
+<div class="sheet">
+
+<header class="masthead">
+  <p class="kicker">AdSense re-review · Phase 1 audit · 28 Nov 2026</p>
+  <h1>The thin-content problem is not where the plan says it is</h1>
+  <p class="standfirst">Every guide page measured from the built HTML. There is no page
+  under 300 words, the median page carries 1,879 words of prose, and the most similar
+  two pages on the site share 7% of their phrasing. The plan's premise does not survive
+  the measurement — but three real problems do.</p>
+</header>
+
+<div class="strip">
+  <div><span class="v ok">90</span><span class="l">guide pages</span></div>
+  <div><span class="v ok">1,879</span><span class="l">median prose words</span></div>
+  <div><span class="v ok">0</span><span class="l">pages under 300</span></div>
+  <div><span class="v ok">0.074</span><span class="l">worst duplication</span></div>
+  <div><span class="v mid">13</span><span class="l">stale prices</span></div>
+</div>
+
+<div class="callout">
+  <span class="tag">Recommendation</span>
+  <p>Do not run Phase 2 as written. There is no thin tail to deepen or noindex — that
+  work would mean rewriting pages that are already 1,500–3,200 words of original prose,
+  which risks the strongest asset the site has. Fix the three findings below instead
+  (institutional attribution, stale prices, first-hand material), then request the
+  re-review.</p>
+</div>
+
+<h2><span class="num">Finding 01</span>No page on the site is thin</h2>
+
+<p>I stripped product cards, tables, nav, sidebar, header and footer from all 96 built
+HTML guide pages, then counted remaining prose. Four are 9-word redirect stubs and two
+are legal pages; the 90 real guides are:</p>
+
+<div class="tablewrap">
+<table>
+  <thead><tr><th>Prose words</th><th class="n">Pages</th></tr></thead>
+  <tbody>
+    <tr><td>under 300</td><td class="n">0</td></tr>
+    <tr><td>1,200 – 1,499</td><td class="n">11</td></tr>
+    <tr><td>1,500 – 1,799</td><td class="n">23</td></tr>
+    <tr><td>1,800 – 2,099</td><td class="n">23</td></tr>
+    <tr><td>2,100 – 2,399</td><td class="n">15</td></tr>
+    <tr><td>2,400 – 2,699</td><td class="n">10</td></tr>
+    <tr><td>2,700 +</td><td class="n">8</td></tr>
+  </tbody>
+</table>
+</div>
+
+<p>The thinnest real guide is <code>/electrical/bentley-infotainment-upgrade.html</code>
+at 1,244 words, and it has a "what we did not verify" section. The four 9-word pages are
+not thin content — they are <code>noindex</code> redirect stubs with correct canonicals,
+absent from the sitemap by design. Google is not counting them as thin pages; they are
+correctly excluded.</p>
+
+<h3>Template duplication is not the problem either</h3>
+
+<p>The plan's theory is that the Nov 20–25 data-table batch "reads as template-driven
+tables." I checked that directly. Using 8-word shingles and Jaccard similarity across all
+92 pages with real prose, the <strong>highest</strong> similarity between any two pages on
+the entire site is <strong>0.074</strong> — between the loaded-strut guide and the
+sway-bar-diameter guide, two pages that genuinely share vocabulary. No page shares more
+than 10% of its phrasing with two or more others. A template-generated family would show
+0.4–0.8.</p>
+
+<p>The load-bearing claim in the plan — "a Nov 20–25 batch that reads as template-driven
+tables with thin prose — and that batch already carries the known errors" — is false on
+both counts. The prose is not thin, and the errors are not present.</p>
+
+<div class="callout">
+  <span class="tag">Correction on the known errors</span>
+  <p>I searched the live HTML for all five fingerprints the plan names. Every one is a
+  false positive: "valving" is used correctly about damper internals (never sway bars),
+  "1.73" is <code>81.73&nbsp;mm</code> in a unit-conversion table and <code>$201.73</code>
+  in a price column, and "three&nbsp;MR" is a correct count of lug-nut sets. The Nov 23
+  error drafts the plan lists are <strong>not on the live site</strong>.</p>
+</div>
+
+<h2><span class="num">Finding 02</span>Half the site has no verdict and no limitations section</h2>
+
+<p>This is the real depth finding, and it is not about word count. A page can be 2,000
+words of analysis and still read as a catalog entry if it never tells the reader what to
+do or what it could not check. Across the 90 guides:</p>
+
+<div class="tablewrap">
+<table>
+  <thead><tr><th>Has a verdict</th><th>Has a limitations section</th><th class="n">Pages</th></tr></thead>
+  <tbody>
+    <tr><td>yes</td><td>yes</td><td class="n">5</td></tr>
+    <tr><td>yes</td><td>no</td><td class="n">26</td></tr>
+    <tr><td>no</td><td>yes</td><td class="n">9</td></tr>
+    <tr><td><strong>no</strong></td><td><strong>no</strong></td><td class="n"><strong>50</strong></td></tr>
+  </tbody>
+</table>
+</div>
+
+<p><strong>Fifty of ninety guides have neither.</strong> That is the closest thing to a
+"low value content" signal I found, and it fits Google's complaint better than word count
+does: a reviewer sampling a dozen pages sees spec tables with no conclusion. Note that the
+New articles I published this week are in this group, which supports the plan's Phase 5
+instinct — though for a different reason than the plan gives.</p>
+
+<p>The cheapest honest fix is not rewrites. Add a two-paragraph verdict and a named
+limitations line to the fifty, starting with the 23 pages under 1,800 words. That is a
+text-append job, not a structural one.</p>
+
+<h2><span class="num">Finding 03</span>Thirteen pages carry a stale price-check date</h2>
+
+<p>Prices on these pages were last checked on 4 November 2026 — 24 days before the
+re-review. The flagship guides are among them, so this is not a long-tail problem:</p>
+
+<div class="tablewrap">
+<table>
+  <thead><tr><th>Page</th><th class="n">Prose words</th></tr></thead>
+  <tbody>
+    <tr><td class="u">/engine/intake-options-budget-guide.html</td><td class="n">3,215</td></tr>
+    <tr><td class="u">/engine/ecu-tuning-explained.html</td><td class="n">2,930</td></tr>
+    <tr><td class="u">/engine/cold-air-intake-guide.html</td><td class="n">2,945</td></tr>
+    <tr><td class="u">/exhaust/exhaust-systems-explained.html</td><td class="n">2,773</td></tr>
+    <tr><td class="u">/suspension/leveling-kit-guide.html</td><td class="n">2,202</td></tr>
+    <tr><td class="u">/brakes/brake-pads-rotors-guide.html</td><td class="n">2,470</td></tr>
+    <tr><td class="u">/exhaust/spintech-muffler-review.html</td><td class="n">2,125</td></tr>
+    <tr><td class="u">/engine/listing-install-time-vs-owner-reports.html</td><td class="n">1,853</td></tr>
+    <tr><td class="u">/wheels-tires/wheels-buying-guide.html</td><td class="n">2,066</td></tr>
+    <tr><td class="u">/wheels-tires/4x4-tire-buying-guide.html</td><td class="n">2,233</td></tr>
+    <tr><td class="u">/suspension/suspension-upgrades-guide.html</td><td class="n">2,356</td></tr>
+    <tr><td class="u">/engine/turbo-four-cold-air-intake.html</td><td class="n">2,381</td></tr>
+    <tr><td class="u">/exhaust/exhaust-clamp-types-guide.html</td><td class="n">2,074</td></tr>
+  </tbody>
+</table>
+</div>
+
+<h2><span class="num">Hygiene</span>Four items the plan lists are already done or not real</h2>
+
+<div class="find">
+  <span class="sev ok">Done</span>
+  <div>
+    <h3>About page is substantive and already discloses the pen name</h3>
+    <p>The plan calls this a trust gap. <code>/about.html</code> is 735 words and says
+    outright: "Duffy Vance edits CarModReview and writes the guides on it. The name is a
+    pen name, and that is the only thing on this page you are asked to take on faith."
+    It goes on to state the credentials honestly — no trade certificate, no lift, no
+    shop. There is nothing to fix here, and changing it would remove an honest disclosure.</p>
+  </div>
+</div>
+
+<div class="find">
+  <span class="sev ok">Done</span>
+  <div>
+    <h3>Zero internal links point at the old leveling-kit URL</h3>
+    <p>The plan asks for a sweep. It is unnecessary: 0 pages link to
+    <code>/suspension/silverado-leveling-kit.html</code> or the RST variant. The stubs
+    are <code>noindex</code>, canonicalised, and out of the sitemap. Request indexing for
+    <code>/suspension/leveling-kit-guide.html</code>, as the plan says — that part is
+    right, but there is no link sweep to do first.</p>
+  </div>
+</div>
+
+<div class="find">
+  <span class="sev mid">Not real</span>
+  <div>
+    <h3>The two /kr/ 404s are stale Search Console entries</h3>
+    <p><code>/kr/exhaust/exhaust-systems-explained.html</code> and
+    <code>/kr/tonneau/tonneau-covers-explained.html</code> do return 404 live. But
+    <strong>no page links to either</strong>, and neither is in the sitemap. Only four
+    <code>/kr/</code> files exist at all, and all four are redirect stubs. There is no
+    broken link to fix; the 404s are background noise from a retired language path.</p>
+  </div>
+</div>
+
+<div class="find">
+  <span class="sev mid">Open</span>
+  <div>
+    <h3>The F-150 intake guide is a legacy carry-forward, not a misplaced article</h3>
+    <p><code>/cold-air-intakes/best-cold-air-intake-f150-50l.html</code> has no markdown
+    source — it is hand-written and carried forward by the build. It has no
+    <code>vehicle:</code> front matter, which is why <code>/truck/</code> does not list it.
+    Adding it means giving the carry-forward mechanism a vehicle field, which is a build
+    change rather than a one-line edit.</p>
+  </div>
+</div>
+
+<h2><span class="num">Sequencing</span>What to do, in order</h2>
+
+<ol>
+  <li><strong>Fix the 13 stale prices.</strong> Re-check each live, update the date. This
+  is the item a reviewer would most plausibly catch, and it is the plan's own trust
+  concern.</li>
+  <li><strong>Add verdict + limitations to the 50.</strong> Start with the 23 pages under
+  1,800 words. Two paragraphs each, no restructuring.</li>
+  <li><strong>Add one first-hand install note</strong> to the four Silverado guides that
+  already rank, with your own photos and real measurements. This is the only
+  differentiator no competitor can copy, and the plan is right to prioritise it.</li>
+  <li><strong>Then request the re-review.</strong> Not before.</li>
+</ol>
+
+<h3>Do not</h3>
+<ul class="donot">
+  <li>Rewrite or noindex any of the 90 guides on the theory that they are thin — they are
+  not, and the flagship explainers are the site's strongest pages.</li>
+  <li>Tease apart a "Nov 20–25 template batch" — no such family exists at 0.074 max
+  similarity, and its named errors are not on the live site.</li>
+  <li>Add new pages to fix this. Fewer, more decisive pages is the right direction, and
+  that part of the plan is correct.</li>
+  <li>Touch AdSense code, ads.txt, or any URL slug.</li>
+</ul>
+
+<footer>
+  <p>Method: <code>audit_thin.py</code> parses the built HTML in <code>docs/</code> — what
+  Google actually serves — with an HTML parser that skips cards, tables, nav, header and
+  footer before counting words. Similarity is 8-word shingle Jaccard over the same
+  extracted prose. Every error fingerprint was re-checked in context and reported as a
+  false positive rather than counted. Dates read 28 November 2026.</p>
+</footer>
+
+</div>

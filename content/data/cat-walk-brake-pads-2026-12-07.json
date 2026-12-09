@@ -1,0 +1,1381 @@
+{
+ "captured": "2026-12-07",
+ "source": "americantrucks.com",
+ "base": "https://www.americantrucks.com/",
+ "walks": {
+  "brake-pads": {
+   "target": "https://www.americantrucks.com/silverado-brake-pads-2007.html",
+   "why": "which spec rows a brake pad listing publishes",
+   "pages": [
+    {
+     "url": "https://www.americantrucks.com/silverado-brake-pads-2007.html",
+     "ready": "complete",
+     "h1": "2007-2013 Chevy Silverado Brake Pads",
+     "showing": [
+      "1",
+      "30",
+      "294"
+     ],
+     "cards": [
+      {
+       "url": "https://www.americantrucks.com/power-stop-z36-extreme-truck-tow-carbon-ceramic-brake-pads-front-pair-07117-sil.html",
+       "txt": "Save (171) Customer Photos (3) PowerStop Z36 Evolution Pro Truck and SUV Carbon-Fiber Ceramic Brake Pads with Hardware Kit; Front Pair (07-18 Silverado 1500) $76.90 Get it by Sun, Dec 13 Arrives by Christmas"
+      },
+      {
+       "url": "https://www.americantrucks.com/power-stop-silverado1500-z36-extreme-truck-tow-carbon-fiber-ceramic-brake-pads-front-pair-z36-2173.html",
+       "txt": "Save (171) Customer Photos (3) PowerStop Z36 Evolution Pro Truck and SUV Carbon-Fiber Ceramic Brake Pads with Hardware Kit; Front Pair (19-26 Silverado 1500) $81.47 Get it by Mon, Dec 14 Arrives by Christmas"
+      },
+      {
+       "url": "https://www.americantrucks.com/cl-silverado1500-proven-ground-series-super-sport-ceramic-brake-pads-front-pair-s158214.html",
+       "txt": "Save (13) Customer Photos (1) C&L Super Sport Ceramic Brake Pads with Hardware Kit; Front Pair (19-26 Silverado 1500) $49.99 Get it by Sun, Dec 13 Arrives by Christmas"
+      },
+      {
+       "url": "https://www.americantrucks.com/proven-ground-silverado1500-cnl-series-super-sport-hd-ceramic-brake-pads-front-s123634.html",
+       "txt": "Save (22) C&L Super Sport HD Ceramic Brake Pads with Hardware Kit; Front Pair (07-18 Silverado 1500) $64.99 Get it by Mon, Dec 14 Arrives by Christmas"
+      },
+      {
+       "url": "https://www.americantrucks.com/power-stop-z36-extreme-truck-tow-carbon-ceramic-brake-pads-rear-pair-14117-sil.html",
+       "txt": "Save (171) Customer Photos (3) PowerStop Z36 Evolution Pro Truck and SUV Carbon-Fiber Ceramic Brake Pads with Hardware Kit; Rear Pair (14-18 Silverado 1500) $59.82 Get it by Mon, Dec 14 Arrives by Christmas"
+      },
+      {
+       "url": "https://www.americantrucks.com/silverado1500-ceramic-brake-pads-front-and-rear-bfa15240.html",
+       "txt": "Save (8) Customer Photos (8) Ceramic Brake Pads; Front and Rear (14-18 Silverado 1500) $124.99 Get it by Mon, Dec 14 Arrives by Christmas"
+      },
+      {
+       "url": "https://www.americantrucks.com/silverado1500-ceramic-brake-pads-apbpd504.html",
+       "txt": "Save (2) Ceramic Brake Pads; Front and Rear (19-26 Silverado 1500) $109.99 Mon, Dec 14 - Tue, Dec 15 Arrives by Christmas"
+      },
+      {
+       "url": "https://www.americantrucks.com/powerstop-silverado1500-z36-extreme-truck-tow-carbon-ceramic-brake-pads-rear-pair-z36-2174.html",
+       "txt": "Save (171) Customer Photos (11) PowerStop Z36 Evolution Pro Truck and SUV Carbon-Fiber Ceramic Brake Pads with Hardware Kit; Rear Pair (19-26 Silverado 1500) $47.89 Get it by Sun, Dec 13 Arrives by Christmas"
+      },
+      {
+       "url": "https://www.americantrucks.com/proven-ground-silverado1500-cnl-series-super-sport-hd-ceramic-brake-pads-rear-s123637.html",
+       "txt": "Save Sale (22) C&L Super Sport HD Ceramic Brake Pads with Hardware Kit; Rear Pair (14-18 Silverado 1500) $31.99 $39.99 Get it by Mon, Dec 14 Arrives by Christmas"
+      },
+      {
+       "url": "https://www.americantrucks.com/power-stop-silverado1500-z23-evolution-sport-carbon-fiber-ceramic-brake-pads-front-pair-z23-2173.html",
+       "txt": "Save (38) Customer Photos (11) PowerStop Evolution Pro Z23 Stop and Go Traffic Carbon-Fiber Ceramic Brake Pads with Hardware Kit; Front Pair (19-26 Silverado 1500) $67.99 Wed, Dec 16 - Thu, Dec 17 Arrives by Christmas"
+      },
+      {
+       "url": "https://www.americantrucks.com/cl-silverado1500-proven-ground-series-super-sport-ceramic-brake-pads-rear-pair-s158215.html",
+       "txt": "Save Sale (13) C&L Super Sport Ceramic Brake Pads with Hardware Kit; Rear Pair (19-26 Silverado 1500) $25.99 $40.99 Get it by Sun, Dec 13 Arrives by Christmas"
+      },
+      {
+       "url": "https://www.americantrucks.com/power-stop-z23-evolution-sport-ceramic-brake-pads-front-pair-07117-sil-1.html",
+       "txt": "Save (38) PowerStop Evolution Pro Z23 Stop and Go Traffic Carbon-Fiber Ceramic Brake Pads with Hardware Kit; Front Pair (07-18 Silverado 1500) $66.99 Get it by Sun, Dec 13 Arrives by Christmas"
+      },
+      {
+       "url": "https://www.americantrucks.com/powerstop-silverado1500-z17-evolution-plus-clean-ride-ceramic-brake-pads-front-pair-17-1363.html",
+       "txt": "Save (17) PowerStop Z17 Low-Dust Ceramic Brake Pads with Hardware Kit; Front Pair (07-18 Silverado 1500) $52.93 Get it by Sun, Dec 13 Arrives by Christmas"
+      },
+      {
+       "url": "https://www.americantrucks.com/silverado1500-rear-drum-brake-shoe-drum-kit-bka19966.html",
+       "txt": "Save Rear Drum Brake Shoe and Drum Kit (09-13 Silverado 1500) $349.99 Free Delivery Sat, Dec 12 - Tue, Dec 15 Arrives by Christmas"
+      },
+      {
+       "url": "https://www.americantrucks.com/power-stop-z36-extreme-truck-tow-carbonceramic-brake-pads-front-pair-9906-silverado-chevy.html",
+       "txt": "Save (171) Customer Photos (2) PowerStop Z36 Evolution Pro Truck and SUV Carbon-Fiber Ceramic Brake Pads with Hardware Kit; Front Pair (99-06 Silverado 1500) Starting at $74.36 Get it by Sun, Dec 13 Arrives by Christmas"
+      },
+      {
+       "url": "https://www.americantrucks.com/powerstop-silverado1500-autospecialty-drum-brake-shoes-hardware-rear-ssh960.html",
+       "txt": "Save (3) PowerStop Autospecialty Brake Shoes with Hardware Kit; Rear (09-13 Silverado 1500 w/ Rear Drum Brakes) $57.99 Get it by Sun, Dec 13 Arrives by Christmas"
+      },
+      {
+       "url": "https://www.americantrucks.com/powerstop-silverado1500-z17-evolution-plus-clean-ride-ceramic-brake-pads-rear-pair-17-1707.html",
+       "txt": "Save (17) PowerStop Z17 Low-Dust Ceramic Brake Pads with Hardware Kit; Rear Pair (14-18 Silverado 1500) $36.34 Get it by Mon, Dec 14 Arrives by Christmas"
+      },
+      {
+       "url": "https://www.americantrucks.com/ebc-brakes-silverado1500-orangestuff-extra-duty-carbon-granular-brake-pads-front-pair-ed93097.html",
+       "txt": "Save (6) EBC Brakes Orangestuff Extra Duty Carbon Granular Brake Pads; Front Pair (19-26 Silverado 1500) $172.65 Free Delivery Tue, Dec 15 - Thu, Dec 17 Arrives by Christmas"
+      },
+      {
+       "url": "https://www.americantrucks.com/powerstop-silverado1500-z23-evolution-sport-ceramic-brake-pads-rear-pair-z23-2174.html",
+       "txt": "Save (38) Customer Photos (1) PowerStop Evolution Pro Z23 Stop and Go Traffic Carbon-Fiber Ceramic Brake Pads with Hardware Kit; Rear Pair (19-26 Silverado 1500) $46.04 Get it by Wed, Dec 16 Arrives by Christmas"
+      },
+      {
+       "url": "https://www.americantrucks.com/power-stop-z23-evolution-sport-ceramic-brake-pads-rear-pair-14117-sil.html",
+       "txt": "Save (38) PowerStop Evolution Pro Z23 Stop and Go Traffic Carbon-Fiber Ceramic Brake Pads with Hardware Kit; Rear Pair (14-18 Silverado 1500) $51.99 Wed, Dec 16 - Thu, Dec 17 Arrives by Christmas"
+      },
+      {
+       "url": "https://www.americantrucks.com/baer-silverado1500-claw-ceramic-brake-pads-rear-pair-d2174.html",
+       "txt": "Save Sale (4) Baer Claw Ceramic Brake Pads; Rear Pair (19-26 Silverado 1500) $76.73 $85.25 Sat, Dec 12 - Tue, Dec 15 Arrives by Christmas"
+      },
+      {
+       "url": "https://www.americantrucks.com/powerstop-silverado1500-autospecialty-drum-brake-shoes-hardware-rear-ssh855.html",
+       "txt": "Save (3) PowerStop Autospecialty Brake Shoes with Hardware Kit; Rear (05-08 Silverado 1500 w/ Rear Drum Brakes) $69.99 Wed, Dec 16 - Thu, Dec 17 Arrives by Christmas"
+      },
+      {
+       "url": "https://www.americantrucks.com/power-stop-silverado1500-autospecialty-parking-brake-shoes-b855.html",
+       "txt": "Save (3) Customer Photos (1) PowerStop Autospecialty Brake Shoes; Rear (05-08 Silverado 1500 w/ Rear Drum Brakes) $46.61 Get it by Sun, Dec 13 Arrives by Christmas"
+      },
+      {
+       "url": "https://www.americantrucks.com/silverado1500-parking-brake-shoe-drum-kit-rear-bka19943.html",
+       "txt": "Save (1) Parking Brake Shoe and Drum Kit; Rear (09-13 Silverado 1500 w/ Rear Drum Brakes) $299.99 Free Delivery Sat, Dec 12 - Tue, Dec 15 Arrives by Christmas"
+      },
+      {
+       "url": "https://www.americantrucks.com/ebc-brakes-silverado1500-orangestuff-extra-duty-carbon-granular-brake-pads-rear-pair-ed93098.html",
+       "txt": "Save (6) EBC Brakes Orangestuff Extra Duty Carbon Granular Brake Pads; Rear Pair (19-26 Silverado 1500) $160.78 Free Delivery Tue, Dec 15 - Thu, Dec 17 Arrives by Christmas"
+      },
+      {
+       "url": "https://www.americantrucks.com/silverado1500-rear-drum-brake-shoe-drum-kit-bfs04812.html",
+       "txt": "Save Rear Drum Brake Shoe and Drum Kit (05-08 Silverado 1500 w/ Rear Drum Brakes) $289.99 Free Delivery Sat, Dec 12 - Tue, Dec 15 Arrives by Christmas"
+      },
+      {
+       "url": "https://www.americantrucks.com/silverado1500-brake-shoe-drum-kit-rear-bfs00100.html",
+       "txt": "Save Brake Shoe and Drum Kit; Rear (05-08 Silverado 1500 w/ Rear Drum Brakes) $279.99 Free Delivery Sat, Dec 12 - Tue, Dec 15 Arrives by Christmas"
+      },
+      {
+       "url": "https://www.americantrucks.com/ebc-brakes-silverado1500-greenstuff-6000-street-sport-organic-brake-pads-front-pair-dp63097.html",
+       "txt": "Save (4) EBC Brakes Greenstuff 6000 Street Sport Organic Brake Pads; Front Pair (19-26 Silverado 1500) $136.90 Tue, Dec 15 - Thu, Dec 17 Arrives by Christmas"
+      },
+      {
+       "url": "https://www.americantrucks.com/ebc-brakes-silverado1500-greenstuff-6000-street-sport-organic-brake-pads-rear-pair-dp63022.html",
+       "txt": "Save (4) EBC Brakes Greenstuff 6000 Street Sport Organic Brake Pads; Rear Pair (14-18 Silverado 1500) $106.13 Tue, Dec 15 - Thu, Dec 17 Arrives by Christmas"
+      },
+      {
+       "url": "https://www.americantrucks.com/ebc-brakes-silverado1500-greenstuff-6000-street-sport-organic-brake-pads-front-pair-dp61830.html",
+       "txt": "Save (4) EBC Brakes Greenstuff 6000 Street Sport Organic Brake Pads; Front Pair (07-18 Silverado 1500) $142.09 Tue, Dec 15 - Thu, Dec 17 Arrives by Christmas"
+      }
+     ],
+     "pending": 0,
+     "grid_parent": "products_container|",
+     "grid_size": 30,
+     "attempt": 1,
+     "expected": 30,
+     "ok": true,
+     "n": 1
+    },
+    {
+     "url": "https://www.americantrucks.com/silverado-brake-pads-2007.html?page=2",
+     "ready": "complete",
+     "h1": "2007-2013 Chevy Silverado Brake Pads",
+     "showing": [
+      "31",
+      "60",
+      "294"
+     ],
+     "cards": [
+      {
+       "url": "https://www.americantrucks.com/silverado1500-brake-shoe-drum-kit-rear-apbds0128.html",
+       "txt": "Save Brake Shoe and Drum Kit; Rear (09-13 Silverado 1500 w/ Rear Drum Brakes) $334.99 Free Delivery Mon, Dec 14 - Tue, Dec 15 Arrives by Christmas"
+      },
+      {
+       "url": "https://www.americantrucks.com/power-stop-silverado1500-autospecialty-parking-brake-shoes-b1051.html",
+       "txt": "Save (6) PowerStop Autospecialty Parking Brake Shoes; Rear (14-26 Silverado 1500) $32.59 Wed, Dec 16 - Thu, Dec 17 Arrives by Christmas"
+      },
+      {
+       "url": "https://www.americantrucks.com/power-stop-z23-evolution-sport-ceramic-brake-pads-front-pair-9906-silverado-1500-chevy.html",
+       "txt": "Save (38) PowerStop Evolution Pro Z23 Stop and Go Traffic Carbon-Fiber Ceramic Brake Pads with Hardware Kit; Front Pair (99-06 Silverado 1500) Starting at $60.32 Get it by Sun, Dec 13 Arrives by Christmas"
+      },
+      {
+       "url": "https://www.americantrucks.com/powerstop-silverado1500-z17-evolution-plus-clean-ride-ceramic-brake-pads-front-pair-17-2173.html",
+       "txt": "Save (17) PowerStop Z17 Low-Dust Ceramic Brake Pads with Hardware Kit; Front Pair (19-26 Silverado 1500) $56.78 Wed, Dec 16 - Thu, Dec 17 Arrives by Christmas"
+      },
+      {
+       "url": "https://www.americantrucks.com/silverado1500-ceramic-brake-pads-front-and-rear-bfa13062.html",
+       "txt": "Save (8) Ceramic Brake Pads; Front and Rear (14-18 Silverado 1500) $104.99 Get it by Sun, Dec 13 Arrives by Christmas"
+      },
+      {
+       "url": "https://www.americantrucks.com/baer-silverado1500-claw-ceramic-brake-pads-front-pair-d2173.html",
+       "txt": "Save Sale (4) Baer Claw Ceramic Brake Pads; Front Pair (19-26 Silverado 1500) $95.35 $105.95 Sat, Dec 12 - Tue, Dec 15 Arrives by Christmas"
+      },
+      {
+       "url": "https://www.americantrucks.com/silverado1500-ceramic-brake-pads-front-rear-apbpd172.html",
+       "txt": "Save (2) Ceramic Brake Pads; Front and Rear (14-18 Silverado 1500) $114.99 Mon, Dec 14 - Tue, Dec 15 Arrives by Christmas"
+      },
+      {
+       "url": "https://www.americantrucks.com/hawk-performance-silverado1500-lts-brake-pads-front-pair-hb920y706.html",
+       "txt": "Save (6) Hawk Performance LTS Brake Pads; Front Pair (19-26 Silverado 1500) $160.99 Free Delivery Mon, Dec 14 - Thu, Dec 17 Arrives by Christmas"
+      },
+      {
+       "url": "https://www.americantrucks.com/power-stop-z36-extreme-truck-tow-carbon-ceramic-brake-pads-rear-pair-0713-w-rear-disc-brakes-sil.html",
+       "txt": "Save (171) Customer Photos (2) PowerStop Z36 Evolution Pro Truck and SUV Carbon-Fiber Ceramic Brake Pads with Hardware Kit; Rear Pair (07-13 Silverado 1500 w/ Rear Disc Brakes) $85.46 Wed, Dec 16 - Thu, Dec 17 Arrives by Christmas"
+      },
+      {
+       "url": "https://www.americantrucks.com/ebc-brakes-silverado1500-orangestuff-extra-duty-carbon-granular-brake-pads-front-pair-ed91830.html",
+       "txt": "Save (6) Customer Photos (1) EBC Brakes Orangestuff Extra Duty Carbon Granular Brake Pads; Front Pair (07-18 Silverado 1500) $157.33 Free Delivery Tue, Dec 15 - Thu, Dec 17 Arrives by Christmas"
+      },
+      {
+       "url": "https://www.americantrucks.com/ebc-brakes-silverado1500-yellowstuff-racing-aramid-fiber-brake-pads-front-pair-dp41830r.html",
+       "txt": "Save (3) EBC Brakes Yellowstuff Racing Aramid Fiber Brake Pads; Front Pair (07-18 Silverado 1500) $183.64 Free Delivery Tue, Dec 15 - Thu, Dec 17 Arrives by Christmas"
+      },
+      {
+       "url": "https://www.americantrucks.com/power-stop-silverado1500-autospecialty-parking-brake-shoes-b781.html",
+       "txt": "Save (6) PowerStop Autospecialty Parking Brake Shoes; Rear (99-13 Silverado 1500) $51.65 Get it by Wed, Dec 16 Arrives by Christmas"
+      },
+      {
+       "url": "https://www.americantrucks.com/powerstop-silverado1500-z17-evolution-plus-clean-ride-ceramic-brake-pads-rear-pair-17-2174.html",
+       "txt": "Save (17) PowerStop Z17 Low-Dust Ceramic Brake Pads with Hardware Kit; Rear Pair (19-26 Silverado 1500) $39.99 Get it by Mon, Dec 14 Arrives by Christmas"
+      },
+      {
+       "url": "https://www.americantrucks.com/ebc-brakes-silverado1500-orangestuff-extra-duty-carbon-granular-brake-pads-rear-pair-ed93022.html",
+       "txt": "Save (6) EBC Brakes Orangestuff Extra Duty Carbon Granular Brake Pads; Rear Pair (14-18 Silverado 1500) $136.90 Tue, Dec 15 - Thu, Dec 17 Arrives by Christmas"
+      },
+      {
+       "url": "https://www.americantrucks.com/hawk-performance-silverado1500-superduty-brake-pads-front-pair-hb323p724.html",
+       "txt": "Save (4) Hawk Performance SuperDuty Brake Pads; Front Pair (99-06 Silverado 1500) $176.99 Free Delivery Mon, Dec 14 - Thu, Dec 17 Arrives by Christmas"
+      },
+      {
+       "url": "https://www.americantrucks.com/ebc-brakes-silverado1500-yellowstuff-racing-aramid-fiber-brake-pads-rear-pair-dp43022r.html",
+       "txt": "Save (3) EBC Brakes Yellowstuff Racing Aramid Fiber Brake Pads; Rear Pair (14-18 Silverado 1500) $130.80 Tue, Dec 15 - Thu, Dec 17 Arrives by Christmas"
+      },
+      {
+       "url": "https://www.americantrucks.com/silverado1500-ceramic-brake-pads-front-and-rear-bfa18548.html",
+       "txt": "Save (8) Ceramic Brake Pads; Front and Rear (09-13 Silverado 1500) $109.99 Sat, Dec 12 - Tue, Dec 15 Arrives by Christmas"
+      },
+      {
+       "url": "https://www.americantrucks.com/power-stop-z36-extreme-truck-tow-carbonceramic-brake-pads-rear-pair-9906-silverado-chevy.html",
+       "txt": "Save (171) PowerStop Z36 Evolution Pro Truck and SUV Carbon-Fiber Ceramic Brake Pads with Hardware Kit; Rear Pair (99-06 Silverado 1500 w/o Rear Drum Brakes) Starting at $61.69 Wed, Dec 16 - Thu, Dec 17 Arrives by Christmas"
+      },
+      {
+       "url": "https://www.americantrucks.com/power-stop-z23-evolution-sport-ceramic-brake-pads-rear-pair-9906-silverado-1500-w-o-re-chevy.html",
+       "txt": "Save (38) PowerStop Evolution Pro Z23 Stop and Go Traffic Carbon-Fiber Ceramic Brake Pads with Hardware Kit; Rear Pair (99-06 Silverado 1500 w/o Rear Drum Brakes) Starting at $56.31 Wed, Dec 16 - Thu, Dec 17 Arrives by Christmas"
+      },
+      {
+       "url": "https://www.americantrucks.com/ebc-brakes-silverado1500-greenstuff-6000-street-sport-organic-brake-pads-rear-pair-dp63098.html",
+       "txt": "Save (4) EBC Brakes Greenstuff 6000 Street Sport Organic Brake Pads; Rear Pair (19-26 Silverado 1500) $96.04 3 Day Get it by Fri, Dec 11 Arrives by Christmas"
+      },
+      {
+       "url": "https://www.americantrucks.com/hawk-performance-silverado1500-lts-brake-pads-rear-pair-hb919y670.html",
+       "txt": "Save (6) Hawk Performance LTS Brake Pads; Rear Pair (14-18 Silverado 1500) $128.99 Mon, Dec 14 - Thu, Dec 17 Arrives by Christmas"
+      },
+      {
+       "url": "https://www.americantrucks.com/silverado1500-ceramic-brake-pads-apbpd227.html",
+       "txt": "Save (2) Ceramic Brake Pads; Front and Rear (07-13 Silverado 1500 w/ Rear Disc Brakes) $119.99 Mon, Dec 14 - Tue, Dec 15 Arrives by Christmas"
+      },
+      {
+       "url": "https://www.americantrucks.com/silverado1500-semi-metallic-brake-pads-front-and-rear-bfa14328.html",
+       "txt": "Save Semi-Metallic Brake Pads; Front and Rear (99-06 Silverado 1500) $104.99 Sat, Dec 12 - Tue, Dec 15 Arrives by Christmas"
+      },
+      {
+       "url": "https://www.americantrucks.com/silverado1500-brake-shoes-rear-bfa73869.html",
+       "txt": "Save Brake Shoes; Rear (09-13 Silverado 1500) $64.99 Sat, Dec 12 - Tue, Dec 15 Arrives by Christmas"
+      },
+      {
+       "url": "https://www.americantrucks.com/silverado1500-rear-parking-brake-shoe-set-bfa73639.html",
+       "txt": "Save Rear Parking Brake Shoe Set (99-13 Silverado 1500) $69.99 Sat, Dec 12 - Tue, Dec 15 Arrives by Christmas"
+      },
+      {
+       "url": "https://www.americantrucks.com/silverado1500-ceramic-brake-pads-rear-pair-apbpd077.html",
+       "txt": "Save (2) Ceramic Brake Pads; Rear Pair (14-18 Silverado 1500) $74.99 Mon, Dec 14 - Tue, Dec 15 Arrives by Christmas"
+      },
+      {
+       "url": "https://www.americantrucks.com/power-stop-silverado1500-z16-evolution-clean-ride-ceramic-brake-pads-front-pair-16-2173.html",
+       "txt": "Save (19) PowerStop Z16 Low-Dust Ceramic Brake Pads; Front Pair (19-26 Silverado 1500) $52.19 Wed, Dec 16 - Thu, Dec 17 Arrives by Christmas"
+      },
+      {
+       "url": "https://www.americantrucks.com/silverado1500-rear-brake-shoes-sh-960.html",
+       "txt": "Save Rear Brake Shoes (08-13 Silverado 1500 w/ Rear Drum Brakes) $59.99 Sat, Dec 12 - Mon, Dec 14 Arrives by Christmas"
+      },
+      {
+       "url": "https://www.americantrucks.com/silverado1500-ceramic-brake-pads-front-pair-p-2173.html",
+       "txt": "Save (6) Ceramic Brake Pads; Front Pair (19-26 Silverado 1500) $64.99 Sat, Dec 12 - Mon, Dec 14 Arrives by Christmas"
+      },
+      {
+       "url": "https://www.americantrucks.com/bendix-silverado1500-priority-one-ceramic-brake-pads-front-pair-cfc2173.html",
+       "txt": "Save Bendix Priority One Ceramic Brake Pads; Front Pair (19-26 Silverado 1500) $48.99 Mon, Dec 14 - Tue, Dec 15 Arrives by Christmas"
+      }
+     ],
+     "pending": 0,
+     "grid_parent": "products_container|",
+     "grid_size": 30,
+     "attempt": 1,
+     "expected": 30,
+     "ok": true,
+     "n": 2
+    },
+    {
+     "url": "https://www.americantrucks.com/silverado-brake-pads-2007.html?page=3",
+     "ready": "complete",
+     "h1": "2007-2013 Chevy Silverado Brake Pads",
+     "showing": [
+      "61",
+      "90",
+      "294"
+     ],
+     "cards": [
+      {
+       "url": "https://www.americantrucks.com/bendix-silverado1500-priority-one-ceramic-brake-pads-rear-pair-cfc2174.html",
+       "txt": "Save Bendix Priority One Ceramic Brake Pads; Rear Pair (19-26 Silverado 1500) $40.99 Mon, Dec 14 - Tue, Dec 15 Arrives by Christmas"
+      },
+      {
+       "url": "https://www.americantrucks.com/silverado1500-ceramic-brake-pads-rear-pair-bfa73293.html",
+       "txt": "Save (8) Ceramic Brake Pads; Rear Pair (99-06 Silverado 1500) $54.99 Sat, Dec 12 - Tue, Dec 15 Arrives by Christmas"
+      },
+      {
+       "url": "https://www.americantrucks.com/brembo-silverado1500-ceramic-brake-pads-front-pair-p09015n.html",
+       "txt": "Save (14) Customer Photos (1) Brembo NAO Ceramic Brake Pads; Front Pair (07-18 Silverado 1500) $80.95 Sat, Dec 12 - Mon, Dec 14 Arrives by Christmas"
+      },
+      {
+       "url": "https://www.americantrucks.com/brembo-silverado1500-ceramic-brake-pads-rear-pair-p10068n.html",
+       "txt": "Save (14) Brembo NAO Ceramic Brake Pads; Rear Pair (14-18 Silverado 1500) $49.99 Sat, Dec 12 - Mon, Dec 14 Arrives by Christmas"
+      },
+      {
+       "url": "https://www.americantrucks.com/magma-brakes-silverado1500-premium-parking-brake-shoes-rear-pmb855b.html",
+       "txt": "Save Magma Brakes Premium Parking Brake Shoes; Rear (05-08 Silverado 1500 w/ Rear Drum Brakes) $59.99 Wed, Dec 16 - Sat, Dec 19"
+      },
+      {
+       "url": "https://www.americantrucks.com/power-stop-z16-evolution-clean-ride-ceramic-brake-pads-rear-pair-14117-sil.html",
+       "txt": "Save (19) PowerStop Z16 Low-Dust Ceramic Brake Pads; Rear Pair (14-18 Silverado 1500) $30.07 Wed, Dec 16 - Thu, Dec 17 Arrives by Christmas"
+      },
+      {
+       "url": "https://www.americantrucks.com/magma-brakes-silverado1500-premium-parking-brake-shoes-rear-pmb960b.html",
+       "txt": "Save Magma Brakes Premium Parking Brake Shoes; Rear (09-13 Silverado 1500 w/ Rear Drum Brakes) $38.17 Wed, Dec 16 - Sat, Dec 19"
+      },
+      {
+       "url": "https://www.americantrucks.com/dynamic-friction-silverado1500-5000-advanced-ceramic-brake-pads-1551-1194-12.html",
+       "txt": "Save Dynamic Friction 5000 Advanced Ceramic Brake Pads with Hardware Kit; Rear Pair (07-18 Silverado 1500 w/ Rear Disc Brakes) $57.70 Wed, Dec 16 - Thu, Dec 17 Arrives by Christmas"
+      },
+      {
+       "url": "https://www.americantrucks.com/aaa-frictions-silverado1500-type-03-hydroadaptive-all-weather-ceramic-brake-pads-t03-2173-3.html",
+       "txt": "Save AAA Frictions Type 03 HydroAdaptive All Weather Ceramic Brake Pads; Front Pair (19-26 Silverado 1500) $45.99 Wed, Dec 16 - Sat, Dec 19"
+      },
+      {
+       "url": "https://www.americantrucks.com/aaa-frictions-silverado1500-type-03-hydroadaptive-all-weather-ceramic-brake-pads-t03-785-8.html",
+       "txt": "Save AAA Frictions Type 03 HydroAdaptive All Weather Ceramic Brake Pads; Front Pair (99-06 Silverado 1500 w/ Rear Disc Brakes) $44.99 Wed, Dec 16 - Sat, Dec 19"
+      },
+      {
+       "url": "https://www.americantrucks.com/aaa-frictions-silverado1500-type-03-hydroadaptive-all-weather-ceramic-brake-pads-t03-1194-5.html",
+       "txt": "Save AAA Frictions Type 03 HydroAdaptive All Weather Ceramic Brake Pads; Rear Pair (07-18 Silverado 1500 w/ Rear Disc Brakes) $39.99 Wed, Dec 16 - Sat, Dec 19"
+      },
+      {
+       "url": "https://www.americantrucks.com/aaa-frictions-silverado1500-type-03-hydroadaptive-all-weather-ceramic-brake-pads-t03-785-20.html",
+       "txt": "Save AAA Frictions Type 03 HydroAdaptive All Weather Ceramic Brake Pads; Rear Pair (99-06 Silverado 1500 w/ Rear Disc Brakes) $44.99 Wed, Dec 16 - Sat, Dec 19"
+      },
+      {
+       "url": "https://www.americantrucks.com/aaa-frictions-silverado1500-type-07-hydroadaptive-winter-ready-all-season-brake-pads-t07-2173-3.html",
+       "txt": "Save AAA Frictions Type 07 HydroAdaptive+ Winter Ready All Season Brake Pads; Front Pair (19-26 Silverado 1500) $59.99 Wed, Dec 16 - Sat, Dec 19"
+      },
+      {
+       "url": "https://www.americantrucks.com/aaa-frictions-silverado1500-type-07-hydroadaptive-winter-ready-all-season-brake-pads-t07-785-8.html",
+       "txt": "Save AAA Frictions Type 07 HydroAdaptive+ Winter Ready All Season Brake Pads; Front Pair (99-06 Silverado 1500 w/ Rear Disc Brakes) $57.99 Wed, Dec 16 - Sat, Dec 19"
+      },
+      {
+       "url": "https://www.americantrucks.com/aaa-frictions-silverado1500-type-07-hydroadaptive-winter-ready-all-season-brake-pads-t07-785-20.html",
+       "txt": "Save AAA Frictions Type 07 HydroAdaptive+ Winter Ready All Season Brake Pads; Rear Pair (99-06 Silverado 1500 w/ Rear Disc Brakes) $57.99 Wed, Dec 16 - Sat, Dec 19"
+      },
+      {
+       "url": "https://www.americantrucks.com/aaa-frictions-silverado1500-type-07-hydroadaptive-winter-ready-all-season-brake-pads-t07-1194-5.html",
+       "txt": "Save AAA Frictions Type 07 HydroAdaptive+ Winter Ready All Season Brake Pads; Rear Pair (07-18 Silverado 1500 w/ Rear Disc Brakes) $53.99 Wed, Dec 16 - Sat, Dec 19"
+      },
+      {
+       "url": "https://www.americantrucks.com/aaa-frictions-silverado1500-type-03-hydroadaptive-all-weather-ceramic-brake-pads-t03-834-5.html",
+       "txt": "Save New AAA Frictions Type 03 HydroAdaptive All Weather Ceramic Brake Pads; Rear Pair (01-06 Silverado 1500 w/ Dual Piston Rear Calipers) $43.99 Wed, Dec 16 - Sat, Dec 19"
+      },
+      {
+       "url": "https://www.americantrucks.com/aaa-frictions-silverado1500-type-07-hydroadaptive-winter-ready-all-season-brake-pads-t07-834-5.html",
+       "txt": "Save New AAA Frictions Type 07 HydroAdaptive+ Winter Ready All Season Brake Pads; Rear Pair (01-06 Silverado 1500 w/ Dual Piston Rear Calipers) $56.99 Wed, Dec 16 - Sat, Dec 19"
+      },
+      {
+       "url": "https://www.americantrucks.com/aaa-frictions-silverado1500-type-03-hydroadaptive-all-weather-ceramic-brake-pads-t03-1363-7.html",
+       "txt": "Save New AAA Frictions Type 03 HydroAdaptive All Weather Ceramic Brake Pads; Front Pair (05-06 Silverado 1500 w/ Rear Disc Brakes; 07-18 Silverado 1500) $44.99 Wed, Dec 16 - Sat, Dec 19"
+      },
+      {
+       "url": "https://www.americantrucks.com/aaa-frictions-silverado1500-type-07-hydroadaptive-winter-ready-all-season-brake-pads-t07-1092-5.html",
+       "txt": "Save New AAA Frictions Type 07 HydroAdaptive+ Winter Ready All Season Brake Pads; Front Pair (2005 Silverado 1500 w/ Rear Drum Brakes) $58.99 Wed, Dec 16 - Sat, Dec 19"
+      },
+      {
+       "url": "https://www.americantrucks.com/aaa-frictions-silverado1500-type-07-hydroadaptive-winter-ready-all-season-brake-pads-t07-1363-7.html",
+       "txt": "Save New AAA Frictions Type 07 HydroAdaptive+ Winter Ready All Season Brake Pads; Front Pair (05-06 Silverado 1500 w/ Rear Disc Brakes; 07-18 Silverado 1500) $57.99 Wed, Dec 16 - Sat, Dec 19"
+      },
+      {
+       "url": "https://www.americantrucks.com/bendix-silverado1500-priority-one-ceramic-brake-pads-rear-pair-cfc834.html",
+       "txt": "Save Bendix Priority One Ceramic Brake Pads; Rear Pair (01-06 Silverado 1500 w/ Dual Piston Rear Calipers) $43.99 Mon, Dec 14 - Tue, Dec 15 Arrives by Christmas"
+      },
+      {
+       "url": "https://www.americantrucks.com/bendix-silverado1500-priority-one-ceramic-brake-pads-rear-pair-cfc792hd.html",
+       "txt": "Save Bendix Priority One Ceramic Brake Pads; Rear Pair (99-06 Silverado 1500 w/ Single Piston Rear Calipers & Heavy Duty Brakes) $36.99 Mon, Dec 14 - Tue, Dec 15 Arrives by Christmas"
+      },
+      {
+       "url": "https://www.americantrucks.com/bendix-silverado1500-fleet-metlok-semi-metallic-brake-pads-front-pair-mkd1092fm.html",
+       "txt": "Save Bendix Fleet Metlok Semi-Metallic Brake Pads; Front Pair (05-06 Silverado 1500 w/ Rear Drum Brakes) $39.99 Mon, Dec 14 - Tue, Dec 15 Arrives by Christmas"
+      },
+      {
+       "url": "https://www.americantrucks.com/bendix-silverado1500-fleet-metlok-semi-metallic-brake-pads-front-pair-mkd1363fm.html",
+       "txt": "Save Bendix Fleet Metlok Semi-Metallic Brake Pads; Front Pair (07-18 Silverado 1500) $48.99 Mon, Dec 14 - Tue, Dec 15 Arrives by Christmas"
+      },
+      {
+       "url": "https://www.americantrucks.com/bendix-silverado1500-fleet-metlok-semi-metallic-brake-pads-front-pair-mkd2173fm.html",
+       "txt": "Save Bendix Fleet Metlok Semi-Metallic Brake Pads; Front Pair (19-26 Silverado 1500) $54.99 Mon, Dec 14 - Tue, Dec 15 Arrives by Christmas"
+      },
+      {
+       "url": "https://www.americantrucks.com/bendix-silverado1500-fleet-metlok-semi-metallic-brake-pads-rear-pair-mkd1707fm.html",
+       "txt": "Save Bendix Fleet Metlok Semi-Metallic Brake Pads; Rear Pair (14-18 Silverado 1500) $34.99 Mon, Dec 14 - Tue, Dec 15 Arrives by Christmas"
+      },
+      {
+       "url": "https://www.americantrucks.com/bendix-silverado1500-fleet-metlok-semi-metallic-brake-pads-rear-pair-mkd1194fm.html",
+       "txt": "Save Bendix Fleet Metlok Semi-Metallic Brake Pads; Rear Pair (07-13 Silverado 1500 w/ Rear Disc Brakes) $36.99 Mon, Dec 14 - Tue, Dec 15 Arrives by Christmas"
+      },
+      {
+       "url": "https://www.americantrucks.com/bendix-silverado1500-police-semi-metallic-brake-pads-front-pair-pbd1092.html",
+       "txt": "Save Bendix Police Semi-Metallic Brake Pads; Front Pair (05-06 Silverado 1500 w/ Rear Drum Brakes) $41.99 Mon, Dec 14 - Tue, Dec 15 Arrives by Christmas"
+      },
+      {
+       "url": "https://www.americantrucks.com/bendix-silverado1500-police-semi-metallic-brake-pads-front-pair-pbd1363.html",
+       "txt": "Save Bendix Police Semi-Metallic Brake Pads; Front Pair (07-18 Silverado 1500) $49.99 Mon, Dec 14 - Tue, Dec 15 Arrives by Christmas"
+      }
+     ],
+     "pending": 0,
+     "grid_parent": "products_container|",
+     "grid_size": 30,
+     "attempt": 1,
+     "expected": 30,
+     "ok": true,
+     "n": 3
+    },
+    {
+     "url": "https://www.americantrucks.com/silverado-brake-pads-2007.html?page=4",
+     "ready": "complete",
+     "h1": "2007-2013 Chevy Silverado Brake Pads",
+     "showing": [
+      "91",
+      "120",
+      "294"
+     ],
+     "cards": [
+      {
+       "url": "https://www.americantrucks.com/bendix-silverado1500-police-semi-metallic-brake-pads-rear-pair-pbd1707.html",
+       "txt": "Save Bendix Police Semi-Metallic Brake Pads; Rear Pair (14-18 Silverado 1500) $44.99 Mon, Dec 14 - Tue, Dec 15 Arrives by Christmas"
+      },
+      {
+       "url": "https://www.americantrucks.com/bendix-silverado1500-police-semi-metallic-brake-pads-rear-pair-pbd1194.html",
+       "txt": "Save Bendix Police Semi-Metallic Brake Pads; Rear Pair (07-13 Silverado 1500 w/ Rear Disc Brakes) $36.99 Mon, Dec 14 - Tue, Dec 15 Arrives by Christmas"
+      },
+      {
+       "url": "https://www.americantrucks.com/bendix-silverado1500-premium-ceramic-brake-pads-front-pair-sbc1092.html",
+       "txt": "Save Bendix Premium Ceramic Brake Pads; Front Pair (05-06 Silverado 1500 w/ Rear Drum Brakes) $35.99 Mon, Dec 14 - Tue, Dec 15 Arrives by Christmas"
+      },
+      {
+       "url": "https://www.americantrucks.com/bendix-silverado1500-premium-ceramic-brake-pads-front-pair-sbc1363.html",
+       "txt": "Save Bendix Premium Ceramic Brake Pads; Front Pair (07-18 Silverado 1500) $37.99 Mon, Dec 14 - Tue, Dec 15 Arrives by Christmas"
+      },
+      {
+       "url": "https://www.americantrucks.com/bendix-silverado1500-premium-ceramic-brake-pads-front-pair-sbc2173.html",
+       "txt": "Save Bendix Premium Ceramic Brake Pads; Front Pair (19-26 Silverado 1500) $40.99 Mon, Dec 14 - Tue, Dec 15 Arrives by Christmas"
+      },
+      {
+       "url": "https://www.americantrucks.com/bendix-silverado1500-premium-ceramic-brake-pads-rear-pair-sbc1707.html",
+       "txt": "Save Bendix Premium Ceramic Brake Pads; Rear Pair (14-18 Silverado 1500) $31.99 Mon, Dec 14 - Tue, Dec 15 Arrives by Christmas"
+      },
+      {
+       "url": "https://www.americantrucks.com/bendix-silverado1500-premium-ceramic-brake-pads-rear-pair-sbc1194.html",
+       "txt": "Save Bendix Premium Ceramic Brake Pads; Rear Pair (07-13 Silverado 1500 w/ Rear Disc Brakes) $29.99 Mon, Dec 14 - Tue, Dec 15 Arrives by Christmas"
+      },
+      {
+       "url": "https://www.americantrucks.com/bendix-silverado1500-priority-one-ceramic-brake-pads-front-pair-cfc1092.html",
+       "txt": "Save Bendix Priority One Ceramic Brake Pads; Front Pair (05-06 Silverado 1500 w/ Rear Drum Brakes) $45.99 Mon, Dec 14 - Tue, Dec 15 Arrives by Christmas"
+      },
+      {
+       "url": "https://www.americantrucks.com/bendix-silverado1500-priority-one-ceramic-brake-pads-front-pair-cfc1363.html",
+       "txt": "Save Bendix Priority One Ceramic Brake Pads; Front Pair (07-18 Silverado 1500) $49.99 Mon, Dec 14 - Tue, Dec 15 Arrives by Christmas"
+      },
+      {
+       "url": "https://www.americantrucks.com/bendix-silverado1500-priority-one-ceramic-brake-pads-rear-pair-cfc1707.html",
+       "txt": "Save Bendix Priority One Ceramic Brake Pads; Rear Pair (14-18 Silverado 1500) $40.99 Mon, Dec 14 - Tue, Dec 15 Arrives by Christmas"
+      },
+      {
+       "url": "https://www.americantrucks.com/bendix-silverado1500-priority-one-ceramic-brake-pads-rear-pair-cfc1194.html",
+       "txt": "Save Bendix Priority One Ceramic Brake Pads; Rear Pair (07-13 Silverado 1500 w/ Rear Disc Brakes) $39.99 Mon, Dec 14 - Tue, Dec 15 Arrives by Christmas"
+      },
+      {
+       "url": "https://www.americantrucks.com/bendix-silverado1500-fleet-metlok-semi-metallic-brake-pads-rear-pair-mkd2174fm.html",
+       "txt": "Save Bendix Fleet Metlok Semi-Metallic Brake Pads; Rear Pair (19-26 Silverado 1500) $42.99 Mon, Dec 14 - Tue, Dec 15 Arrives by Christmas"
+      },
+      {
+       "url": "https://www.americantrucks.com/bendix-silverado1500-police-semi-metallic-brake-pads-rear-pair-pbd2174.html",
+       "txt": "Save Bendix Police Semi-Metallic Brake Pads; Rear Pair (19-26 Silverado 1500) $45.99 Mon, Dec 14 - Tue, Dec 15 Arrives by Christmas"
+      },
+      {
+       "url": "https://www.americantrucks.com/bendix-silverado1500-premium-ceramic-brake-pads-rear-pair-sbc2174.html",
+       "txt": "Save Bendix Premium Ceramic Brake Pads; Rear Pair (19-26 Silverado 1500) $33.99 Mon, Dec 14 - Tue, Dec 15 Arrives by Christmas"
+      },
+      {
+       "url": "https://www.americantrucks.com/bendix-silverado1500-fleet-metlok-semi-metallic-brake-pads-front-pair-mkd785fm.html",
+       "txt": "Save Bendix Fleet Metlok Semi-Metallic Brake Pads; Front Pair (99-06 Silverado 1500 w/o Rear Drum Brakes) $39.99 Mon, Dec 14 - Tue, Dec 15 Arrives by Christmas"
+      },
+      {
+       "url": "https://www.americantrucks.com/bendix-silverado1500-premium-ceramic-brake-pads-front-pair-sbc785.html",
+       "txt": "Save Bendix Premium Ceramic Brake Pads; Front Pair (99-06 Silverado 1500 w/o Rear Drum Brakes) $35.99 Mon, Dec 14 - Tue, Dec 15 Arrives by Christmas"
+      },
+      {
+       "url": "https://www.americantrucks.com/bendix-silverado1500-premium-semi-metallic-brake-pads-front-pair-sbm785.html",
+       "txt": "Save Bendix Premium Semi-Metallic Brake Pads; Front Pair (99-06 Silverado 1500 w/o Rear Drum Brakes) $30.99 Mon, Dec 14 - Tue, Dec 15 Arrives by Christmas"
+      },
+      {
+       "url": "https://www.americantrucks.com/bendix-silverado1500-priority-one-ceramic-brake-pads-front-pair-cfc785.html",
+       "txt": "Save Bendix Priority One Ceramic Brake Pads; Front Pair (99-06 Silverado 1500 w/o Rear Drum Brakes) $42.99 Mon, Dec 14 - Tue, Dec 15 Arrives by Christmas"
+      },
+      {
+       "url": "https://www.americantrucks.com/bendix-silverado1500-premium-drum-brake-shoes-rear-960.html",
+       "txt": "Save Bendix Premium Drum Brake Shoes; Rear (09-13 Silverado 1500 w/ Rear Drum Brakes) $54.99 Mon, Dec 14 - Tue, Dec 15 Arrives by Christmas"
+      },
+      {
+       "url": "https://www.americantrucks.com/bendix-silverado1500-premium-parking-brake-shoes-rear-781.html",
+       "txt": "Save Bendix Premium Parking Brake Shoes; Rear (99-13 Silverado 1500) $54.99 Mon, Dec 14 - Tue, Dec 15 Arrives by Christmas"
+      },
+      {
+       "url": "https://www.americantrucks.com/power-stop-z16-evolution-clean-ride-ceramic-brake-pads-rear-pair-9906-silverado-1500-w-chevy.html",
+       "txt": "Save (19) PowerStop Z16 Low-Dust Ceramic Brake Pads; Rear Pair (99-06 Silverado 1500 w/o Rear Drum Brakes) Starting at $30.87 Wed, Dec 16 - Thu, Dec 17 Arrives by Christmas"
+      },
+      {
+       "url": "https://www.americantrucks.com/bendix-silverado1500-fleet-metlok-semi-metallic-brake-pads-rear-pair-mkd834fm.html",
+       "txt": "Save Bendix Fleet Metlok Semi-Metallic Brake Pads; Rear Pair (01-06 Silverado 1500 w/ Dual Piston Rear Calipers) $37.99 Mon, Dec 14 - Tue, Dec 15 Arrives by Christmas"
+      },
+      {
+       "url": "https://www.americantrucks.com/bendix-silverado1500-fleet-metlok-semi-metallic-brake-pads-rear-pair-mkd792hdfm.html",
+       "txt": "Save Bendix Fleet Metlok Semi-Metallic Brake Pads; Rear Pair (99-06 Silverado 1500 w/ Single Piston Rear Calipers & Heavy Duty Brakes) $34.99 Mon, Dec 14 - Tue, Dec 15 Arrives by Christmas"
+      },
+      {
+       "url": "https://www.americantrucks.com/brembo-silverado1500-ceramic-brake-pads-front-pair-p10058n.html",
+       "txt": "Save (14) Brembo NAO Ceramic Brake Pads; Front Pair (07-18 Silverado 1500) $80.95 Sat, Dec 12 - Mon, Dec 14 Arrives by Christmas"
+      },
+      {
+       "url": "https://www.americantrucks.com/hawk-performance-silverado1500-superduty-brake-pads-front-pair-hb920p706.html",
+       "txt": "Save (4) Hawk Performance SuperDuty Brake Pads; Front Pair (19-26 Silverado 1500) $163.99 Free Delivery Mon, Dec 14 - Thu, Dec 17 Arrives by Christmas"
+      },
+      {
+       "url": "https://www.americantrucks.com/hawk-performance-silverado1500-superduty-brake-pads-hb912p710.html",
+       "txt": "Save (4) Hawk Performance SuperDuty Brake Pads; Front Pair (07-18 Silverado 1500) $204.99 Free Delivery Mon, Dec 14 - Thu, Dec 17 Arrives by Christmas"
+      },
+      {
+       "url": "https://www.americantrucks.com/ebc-brakes-silverado1500-yellowstuff-racing-aramid-fiber-brake-pads-front-pair-dp43097r.html",
+       "txt": "Save (3) EBC Brakes Yellowstuff Racing Aramid Fiber Brake Pads; Front Pair (19-26 Silverado 1500) $160.09 Free Delivery Tue, Dec 15 - Thu, Dec 17 Arrives by Christmas"
+      },
+      {
+       "url": "https://www.americantrucks.com/hawk-performance-silverado1500-superduty-brake-pads-rear-pair-hb921p670.html",
+       "txt": "Save (4) Hawk Performance SuperDuty Brake Pads; Rear Pair (19-26 Silverado 1500) $132.99 Mon, Dec 14 - Thu, Dec 17 Arrives by Christmas"
+      },
+      {
+       "url": "https://www.americantrucks.com/brembo-silverado1500-ceramic-brake-pads-front-p10027n.html",
+       "txt": "Save (14) Brembo NAO Ceramic Brake Pads; Front (99-06 Silverado 1500 w/o Rear Drum Brakes) $81.95 Sat, Dec 12 - Mon, Dec 14 Arrives by Christmas"
+      },
+      {
+       "url": "https://www.americantrucks.com/hawk-performance-silverado1500-superduty-brake-pads-rear-pair-hb919p670.html",
+       "txt": "Save Sale (4) Hawk Performance SuperDuty Brake Pads; Rear Pair (14-18 Silverado 1500) $22.38 $131.99 Get it by Mon, Dec 14 Arrives by Christmas"
+      }
+     ],
+     "pending": 0,
+     "grid_parent": "products_container|",
+     "grid_size": 30,
+     "attempt": 1,
+     "expected": 30,
+     "ok": true,
+     "n": 4
+    },
+    {
+     "url": "https://www.americantrucks.com/silverado-brake-pads-2007.html?page=5",
+     "ready": "complete",
+     "h1": "2007-2013 Chevy Silverado Brake Pads",
+     "showing": [
+      "121",
+      "150",
+      "294"
+     ],
+     "cards": [
+      {
+       "url": "https://www.americantrucks.com/baer-silverado1500-claw-ceramic-brake-pads-front-pair-d1363.html",
+       "txt": "Save (4) Baer Claw Ceramic Brake Pads; Front Pair (07-18 Silverado 1500) $136.95 Get it by Sun, Dec 13 Arrives by Christmas"
+      },
+      {
+       "url": "https://www.americantrucks.com/power-stop-z16-evolution-clean-ride-ceramic-brake-pads-front-pair-07117-sil.html",
+       "txt": "Save (19) Customer Photos (5) PowerStop Z16 Low-Dust Ceramic Brake Pads; Front Pair (07-18 Silverado 1500) $46.43 Get it by Sun, Dec 13 Arrives by Christmas"
+      },
+      {
+       "url": "https://www.americantrucks.com/brembo-silverado1500-ceramic-brake-pads-rear-pair-p10028n.html",
+       "txt": "Save (14) Brembo NAO Ceramic Brake Pads; Rear Pair (99-06 Silverado 1500 w/ Single Piston Rear Calipers) $67.95 Sat, Dec 12 - Mon, Dec 14 Arrives by Christmas"
+      },
+      {
+       "url": "https://www.americantrucks.com/ebc-brakes-silverado1500-yellowstuff-racing-aramid-fiber-brake-pads-rear-pair-dp43098r.html",
+       "txt": "Save (3) EBC Brakes Yellowstuff Racing Aramid Fiber Brake Pads; Rear Pair (19-26 Silverado 1500) $160.09 Free Delivery Tue, Dec 15 - Thu, Dec 17 Arrives by Christmas"
+      },
+      {
+       "url": "https://www.americantrucks.com/silverado1500-ceramic-brake-pads-front-rear-6p3400008.html",
+       "txt": "Save (6) Ceramic Brake Pads; Front and Rear (07-13 Silverado 1500) $99.99 Sat, Dec 12 - Mon, Dec 14 Arrives by Christmas"
+      },
+      {
+       "url": "https://www.americantrucks.com/power-stop-silverado1500-autospecialty-parking-brake-shoes-b960.html",
+       "txt": "Save (3) PowerStop Autospecialty Brake Shoes; Rear (09-13 Silverado 1500 w/ Rear Drum Brakes) $50.55 Wed, Dec 16 - Thu, Dec 17 Arrives by Christmas"
+      },
+      {
+       "url": "https://www.americantrucks.com/brembo-silverado1500-ceramic-brake-pads-rear-pair-p10040n.html",
+       "txt": "Save (14) Brembo NAO Ceramic Brake Pads; Rear Pair (01-06 Silverado 1500 w/ Dual Piston Rear Calipers) $76.95 Sat, Dec 12 - Mon, Dec 14 Arrives by Christmas"
+      },
+      {
+       "url": "https://www.americantrucks.com/silverado1500-semi-metallic-brake-pads-front-pair-bfa73589.html",
+       "txt": "Save Semi-Metallic Brake Pads; Front Pair (99-06 Silverado 1500) $79.99 Sat, Dec 12 - Tue, Dec 15 Arrives by Christmas"
+      },
+      {
+       "url": "https://www.americantrucks.com/hawk-performance-ceramic-brake-pads-front-pair-0715-excluding-hybrid-sil.html",
+       "txt": "Save (3) Hawk Performance Ceramic Brake Pads; Front Pair (07-15 Silverado 1500, Excluding Hybrid) $224.99 Free Delivery Mon, Dec 14 - Thu, Dec 17 Arrives by Christmas"
+      },
+      {
+       "url": "https://www.americantrucks.com/ebc-brakes-silverado1500-greenstuff-6000-street-sport-organic-brake-pads-front-pair-dp63067.html",
+       "txt": "Save (4) EBC Brakes Greenstuff 6000 Street Sport Organic Brake Pads; Front Pair (19-26 Silverado 1500 w/ Brembo Brakes) $197.21 Free Delivery Tue, Dec 15 - Thu, Dec 17 Arrives by Christmas"
+      },
+      {
+       "url": "https://www.americantrucks.com/silverado1500-ceramic-brake-pads-apbpd193.html",
+       "txt": "Save (2) Ceramic Brake Pads; Front and Rear (01-06 Silverado 1500 w/ Dual Piston Rear Calipers) $114.99 Mon, Dec 14 - Tue, Dec 15 Arrives by Christmas"
+      },
+      {
+       "url": "https://www.americantrucks.com/silverado1500-ceramic-brake-pads-front-and-rear-bfa15312.html",
+       "txt": "Save (8) Ceramic Brake Pads; Front and Rear (07-13 Silverado 1500) $129.99 Sat, Dec 12 - Tue, Dec 15 Arrives by Christmas"
+      },
+      {
+       "url": "https://www.americantrucks.com/silverado1500-ceramic-brake-pads-front-pair-bfa19014.html",
+       "txt": "Save (8) Ceramic Brake Pads; Front Pair (19-26 Silverado 1500) $84.99 Sat, Dec 12 - Tue, Dec 15 Arrives by Christmas"
+      },
+      {
+       "url": "https://www.americantrucks.com/hawk-performance-lts-brake-pads-front-pair-9906-silverado-1500-chevy.html",
+       "txt": "Save (6) Hawk Performance LTS Brake Pads; Front Pair (99-06 Silverado 1500) $168.99 Free Delivery Mon, Dec 14 - Thu, Dec 17 Arrives by Christmas"
+      },
+      {
+       "url": "https://www.americantrucks.com/ebc-brakes-silverado1500-ultimax-oem-plus-organic-brake-pads-front-pair-ud2173.html",
+       "txt": "Save (4) EBC Brakes Ultimax OEM Plus Organic Brake Pads; Front Pair (19-26 Silverado 1500) $105.06 Tue, Dec 15 - Thu, Dec 17 Arrives by Christmas"
+      },
+      {
+       "url": "https://www.americantrucks.com/ebc-brakes-silverado1500-yellowstuff-racing-aramid-fiber-brake-pads-front-pair-dp43067r.html",
+       "txt": "Save (3) EBC Brakes Yellowstuff Racing Aramid Fiber Brake Pads; Front Pair (19-26 Silverado 1500 w/ Brembo Brakes) $160.09 Free Delivery Tue, Dec 15 - Thu, Dec 17 Arrives by Christmas"
+      },
+      {
+       "url": "https://www.americantrucks.com/baer-silverado1500-claw-ceramic-brake-pads-rear-pair-d1707.html",
+       "txt": "Save (4) Customer Photos (1) Baer Claw Ceramic Brake Pads; Rear Pair (14-18 Silverado 1500) $110.95 Sat, Dec 12 - Tue, Dec 15 Arrives by Christmas"
+      },
+      {
+       "url": "https://www.americantrucks.com/silverado1500-ceramic-brake-pads-front-pair-bfa73066.html",
+       "txt": "Save (8) Ceramic Brake Pads; Front Pair (99-06 Silverado 1500) $74.99 Sat, Dec 12 - Tue, Dec 15 Arrives by Christmas"
+      },
+      {
+       "url": "https://www.americantrucks.com/silverado1500-rear-brake-shoes-sh-855.html",
+       "txt": "Save Rear Brake Shoes (05-08 Silverado 1500 w/ Rear Drum Brakes) $74.99 Sat, Dec 12 - Mon, Dec 14 Arrives by Christmas"
+      },
+      {
+       "url": "https://www.americantrucks.com/silverado1500-ceramic-brake-pads-front-pair-p-1363.html",
+       "txt": "Save (6) Ceramic Brake Pads; Front Pair (07-18 Silverado 1500) $64.99 Sat, Dec 12 - Mon, Dec 14 Arrives by Christmas"
+      },
+      {
+       "url": "https://www.americantrucks.com/ebc-brakes-silverado1500-ultimax-oem-plus-organic-brake-pads-rear-pair-ud2174.html",
+       "txt": "Save (4) EBC Brakes Ultimax OEM Plus Organic Brake Pads; Rear Pair (19-26 Silverado 1500) $105.06 Tue, Dec 15 - Thu, Dec 17 Arrives by Christmas"
+      },
+      {
+       "url": "https://www.americantrucks.com/silverado1500-ceramic-brake-pads-front-and-rear-bfa13034.html",
+       "txt": "Save (8) Ceramic Brake Pads; Front and Rear (99-06 Silverado 1500) $109.99 Sat, Dec 12 - Tue, Dec 15 Arrives by Christmas"
+      },
+      {
+       "url": "https://www.americantrucks.com/power-stop-silverado1500-z16-evolution-clean-ride-ceramic-brake-pads-rear-pair-16-2174.html",
+       "txt": "Save (19) PowerStop Z16 Low-Dust Ceramic Brake Pads; Rear Pair (19-26 Silverado 1500) $34.99 Wed, Dec 16 - Thu, Dec 17 Arrives by Christmas"
+      },
+      {
+       "url": "https://www.americantrucks.com/power-stop-z16-evolution-clean-ride-ceramic-brake-pads-front-pair-9906-silverado-1500-chevy.html",
+       "txt": "Save (19) Customer Photos (1) PowerStop Z16 Low-Dust Ceramic Brake Pads; Front Pair (99-06 Silverado 1500) Starting at $37.58 Wed, Dec 16 - Thu, Dec 17 Arrives by Christmas"
+      },
+      {
+       "url": "https://www.americantrucks.com/silverado1500-ceramic-brake-pads-front-rear-4p2600003.html",
+       "txt": "Save (6) Ceramic Brake Pads; Front and Rear (07-13 Silverado 1500 w/ Rear Disc Brakes) $89.99 Sat, Dec 12 - Mon, Dec 14 Arrives by Christmas"
+      },
+      {
+       "url": "https://www.americantrucks.com/silverado1500-ceramic-brake-pads-rear-pair-p-1707.html",
+       "txt": "Save (6) Ceramic Brake Pads; Rear Pair (14-18 Silverado 1500) $54.99 Sat, Dec 12 - Mon, Dec 14 Arrives by Christmas"
+      },
+      {
+       "url": "https://www.americantrucks.com/ebc-brakes-silverado1500-ultimax-oem-plus-organic-brake-pads-front-pair-ud1910.html",
+       "txt": "Save (4) EBC Brakes Ultimax OEM Plus Organic Brake Pads; Front Pair (19-26 Silverado 1500 w/ Brembo Brakes) $105.06 Tue, Dec 15 - Thu, Dec 17 Arrives by Christmas"
+      },
+      {
+       "url": "https://www.americantrucks.com/hawk-performance-silverado1500-hp-50-brake-pads-front-pair-hb561b710.html",
+       "txt": "Save (1) Hawk Performance HPS 5.0 Brake Pads; Front Pair (05-06 Silverado 1500 w/ Rear Drum Brake; 07-15 Silverado 1500) $221.99 Free Delivery Mon, Dec 14 - Thu, Dec 17 Arrives by Christmas"
+      },
+      {
+       "url": "https://www.americantrucks.com/ebc-brakes-silverado1500-ultimax-oem-plus-organic-brake-pads-rear-pair-ud1707.html",
+       "txt": "Save (4) EBC Brakes Ultimax OEM Plus Organic Brake Pads; Rear Pair (14-18 Silverado 1500) $71.97 Tue, Dec 15 - Thu, Dec 17 Arrives by Christmas"
+      },
+      {
+       "url": "https://www.americantrucks.com/dba-silverado1500-street-series-ceramic-brake-pads-front-pair-db2080ss.html",
+       "txt": "Save DBA Street Series Ceramic Brake Pads; Front Pair (99-06 Silverado 1500 w/o Rear Drum Brakes) $58.30 Sat, Dec 12 - Mon, Dec 14 Arrives by Christmas"
+      }
+     ],
+     "pending": 0,
+     "grid_parent": "products_container|",
+     "grid_size": 30,
+     "attempt": 1,
+     "expected": 30,
+     "ok": true,
+     "n": 5
+    },
+    {
+     "url": "https://www.americantrucks.com/silverado-brake-pads-2007.html?page=6",
+     "ready": "complete",
+     "h1": "2007-2013 Chevy Silverado Brake Pads",
+     "showing": [
+      "151",
+      "180",
+      "294"
+     ],
+     "cards": [
+      {
+       "url": "https://www.americantrucks.com/hawk-performance-silverado1500-hp-50-brake-pads-front-pair-hb561b710.html",
+       "txt": "Save (1) Hawk Performance HPS 5.0 Brake Pads; Front Pair (05-06 Silverado 1500 w/ Rear Drum Brake; 07-15 Silverado 1500) $221.99 Free Delivery Mon, Dec 14 - Thu, Dec 17 Arrives by Christmas"
+      },
+      {
+       "url": "https://www.americantrucks.com/baer-silverado1500-claw-ceramic-brake-pads-rear-pair-d0792.html",
+       "txt": "Save Sale (4) Baer Claw Ceramic Brake Pads; Rear Pair (99-06 Silverado 1500 w/ Single Piston Rear Calipers) $51.74 $57.49 Sat, Dec 12 - Tue, Dec 15 Arrives by Christmas"
+      },
+      {
+       "url": "https://www.americantrucks.com/ebc-brakes-silverado1500-orangestuff-extra-duty-carbon-granular-brake-pads-rear-pair-ed91780.html",
+       "txt": "Save (6) EBC Brakes Orangestuff Extra Duty Carbon Granular Brake Pads; Rear Pair (07-13 Silverado 1500 w/ Rear Disc Brakes) $136.90 Tue, Dec 15 - Thu, Dec 17 Arrives by Christmas"
+      },
+      {
+       "url": "https://www.americantrucks.com/hawk-performance-hps-50-brake-pads-front-pair-9906-silverado-1500-chevy.html",
+       "txt": "Save (1) Hawk Performance HPS 5.0 Brake Pads; Front Pair (99-06 Silverado 1500) $139.49 Get it by Sun, Dec 13 Arrives by Christmas"
+      },
+      {
+       "url": "https://www.americantrucks.com/power-stop-z16-evolution-clean-ride-ceramic-brake-pads-rear-pair-0713-w-rear-disc-brakes-sil.html",
+       "txt": "Save (19) PowerStop Z16 Low-Dust Ceramic Brake Pads; Rear Pair (07-13 Silverado 1500 w/ Rear Disc Brakes) $40.24 Wed, Dec 16 - Thu, Dec 17 Arrives by Christmas"
+      },
+      {
+       "url": "https://www.americantrucks.com/power-stop-z23-evolution-sport-ceramic-brake-pads-rear-pair-0713-w-rear-disc-brakes-sil.html",
+       "txt": "Save (38) PowerStop Evolution Pro Z23 Stop and Go Traffic Carbon-Fiber Ceramic Brake Pads with Hardware Kit; Rear Pair (07-13 Silverado 1500 w/ Rear Disc Brakes) $65.57 Wed, Dec 16 - Thu, Dec 17 Arrives by Christmas"
+      },
+      {
+       "url": "https://www.americantrucks.com/silverado1500-ceramic-brake-pads-brake-fluid-cleaner-rear-pair-p-1707-bcbf.html",
+       "txt": "Save Ceramic Brake Pads with Brake Fluid and Cleaner; Rear Pair (14-18 Silverado 1500) $64.99 Sat, Dec 12 - Mon, Dec 14 Arrives by Christmas"
+      },
+      {
+       "url": "https://www.americantrucks.com/ebc-brakes-silverado1500-orangestuff-extra-duty-carbon-granular-brake-pads-rear-pair-ed91630.html",
+       "txt": "Save (6) EBC Brakes Orangestuff Extra Duty Carbon Granular Brake Pads; Rear Pair (99-06 Silverado 1500 w/ Single Piston Rear Calipers) $157.33 Free Delivery Tue, Dec 15 - Thu, Dec 17 Arrives by Christmas"
+      },
+      {
+       "url": "https://www.americantrucks.com/powerstop-silverado1500-z17-evolution-plus-clean-ride-ceramic-brake-pads-front-pair-17-1092.html",
+       "txt": "Save (17) PowerStop Z17 Low-Dust Ceramic Brake Pads with Hardware Kit; Front Pair (2005 Silverado 1500 w/ Rear Drum Brakes; 2006 Silverado 1500) $45.75 Wed, Dec 16 - Thu, Dec 17 Arrives by Christmas"
+      },
+      {
+       "url": "https://www.americantrucks.com/powerstop-silverado1500-z17-evolution-plus-clean-ride-ceramic-brake-pads-rear-pair-17-1194.html",
+       "txt": "Save (17) PowerStop Z17 Low-Dust Ceramic Brake Pads with Hardware Kit; Rear Pair (07-13 Silverado 1500 w/ Rear Disc Brakes) $46.66 Wed, Dec 16 - Thu, Dec 17 Arrives by Christmas"
+      },
+      {
+       "url": "https://www.americantrucks.com/powerstop-silverado1500-z17-evolution-plus-clean-ride-ceramic-brake-pads-rear-pair-17-785.html",
+       "txt": "Save (17) PowerStop Z17 Low-Dust Ceramic Brake Pads with Hardware Kit; Front Pair (99-06 Silverado 1500 w/o Rear Drum Brakes) $43.99 Wed, Dec 16 - Thu, Dec 17 Arrives by Christmas"
+      },
+      {
+       "url": "https://www.americantrucks.com/powerstop-silverado1500-z17-evolution-plus-clean-ride-ceramic-brake-pads-rear-pair-17-792.html",
+       "txt": "Save (17) PowerStop Z17 Low-Dust Ceramic Brake Pads with Hardware Kit; Rear Pair (99-06 Silverado 1500 w/ Single Piston Rear Calipers) $36.34 Wed, Dec 16 - Thu, Dec 17 Arrives by Christmas"
+      },
+      {
+       "url": "https://www.americantrucks.com/brembo-silverado1500-nao-ceramic-brake-pads-front-pair-p10034n.html",
+       "txt": "Save (14) Brembo NAO Ceramic Brake Pads; Front Pair (05-06 Silverado 1500 w/ Rear Drum Brakes) $81.95 Sat, Dec 12 - Mon, Dec 14 Arrives by Christmas"
+      },
+      {
+       "url": "https://www.americantrucks.com/silverado1500-ceramic-brake-pads-front-pair-4p3400128.html",
+       "txt": "Save (6) Ceramic Brake Pads; Front Pair (05-06 Silverado 1500 w/ Rear Drum Brakes; 07-18 Silverado 1500) $74.99 Sat, Dec 12 - Mon, Dec 14 Arrives by Christmas"
+      },
+      {
+       "url": "https://www.americantrucks.com/silverado1500-ceramic-brake-pads-with-brake-fluid-cleaner-p-785-p-834-bcbf.html",
+       "txt": "Save Ceramic Brake Pads with Brake Fluid and Cleaner; Front and Rear (01-06 Silverado 1500 w/ Dual Piston Rear Calipers) $104.99 Sat, Dec 12 - Mon, Dec 14 Arrives by Christmas"
+      },
+      {
+       "url": "https://www.americantrucks.com/brembo-silverado1500-brake-shoes-rear-s61528n.html",
+       "txt": "Save Brembo Brake Shoes; Rear (05-08 Silverado 1500 w/ Rear Drum Brakes) $69.99 Sat, Dec 12 - Mon, Dec 14 Arrives by Christmas"
+      },
+      {
+       "url": "https://www.americantrucks.com/brembo-silverado1500-ceramic-brake-pads-rear-pair-p10045n.html",
+       "txt": "Save (14) Brembo NAO Ceramic Brake Pads; Rear Pair (07-13 Silverado 1500 w/ Rear Disc Brakes) $70.95 Get it by Sun, Dec 13 Arrives by Christmas"
+      },
+      {
+       "url": "https://www.americantrucks.com/ebc-brakes-silverado1500-ultimax-oem-plus-organic-brake-pads-rear-pair-ud834.html",
+       "txt": "Save (4) EBC Brakes Ultimax OEM Plus Organic Brake Pads; Rear Pair (01-06 Silverado 1500 w/ Dual Piston Rear Calipers) $92.71 Tue, Dec 15 - Thu, Dec 17 Arrives by Christmas"
+      },
+      {
+       "url": "https://www.americantrucks.com/ebc-brakes-silverado1500-ultimax-oem-plus-organic-brake-pads-ud785.html",
+       "txt": "Save (4) EBC Brakes Ultimax OEM Plus Organic Brake Pads; Front Pair (99-06 Silverado 1500) $96.58 Tue, Dec 15 - Thu, Dec 17 Arrives by Christmas"
+      },
+      {
+       "url": "https://www.americantrucks.com/silverado1500-semi-metallic-brake-pads-front-pair-bfa73793.html",
+       "txt": "Save Semi-Metallic Brake Pads; Front Pair (07-18 Silverado 1500) $74.99 Sat, Dec 12 - Tue, Dec 15 Arrives by Christmas"
+      },
+      {
+       "url": "https://www.americantrucks.com/ebc-brakes-silverado1500-ultimax-oem-plus-organic-brake-pads-front-pair-ud1363.html",
+       "txt": "Save (4) EBC Brakes Ultimax OEM Plus Organic Brake Pads; Front Pair (07-18 Silverado 1500) $99.74 Tue, Dec 15 - Thu, Dec 17 Arrives by Christmas"
+      },
+      {
+       "url": "https://www.americantrucks.com/hawk-performance-superduty-brake-pads-front-pair-0715-silverado-1500.html",
+       "txt": "Save (4) Hawk Performance SuperDuty Brake Pads; Front Pair (07-15 Silverado 1500) $208.99 Free Delivery Mon, Dec 14 - Thu, Dec 17 Arrives by Christmas"
+      },
+      {
+       "url": "https://www.americantrucks.com/baer-silverado1500-claw-ceramic-brake-pads-rear-pair-d0834.html",
+       "txt": "Save Sale (4) Baer Claw Ceramic Brake Pads; Rear Pair (01-06 Silverado 1500 w/ Dual Piston Rear Calipers) $93.55 $103.95 Sat, Dec 12 - Tue, Dec 15 Arrives by Christmas"
+      },
+      {
+       "url": "https://www.americantrucks.com/baer-silverado1500-claw-ceramic-brake-pads-front-pair-d0785.html",
+       "txt": "Save Sale (4) Baer Claw Ceramic Brake Pads; Front Pair (99-06 Silverado 1500 w/o Rear Drum Brakes) $77.72 $86.35 Sat, Dec 12 - Tue, Dec 15 Arrives by Christmas"
+      },
+      {
+       "url": "https://www.americantrucks.com/silverado1500-rear-brake-shoes-sh-781.html",
+       "txt": "Save Rear Brake Shoes (99-13 Silverado 1500 w/ Rear Drum Brakes) $64.99 Sat, Dec 12 - Mon, Dec 14 Arrives by Christmas"
+      },
+      {
+       "url": "https://www.americantrucks.com/ebc-brakes-silverado1500-greenstuff-6000-street-sport-organic-brake-pads-rear-pair-dp61780.html",
+       "txt": "Save (4) EBC Brakes Greenstuff 6000 Street Sport Organic Brake Pads; Rear Pair (07-13 Silverado 1500 w/ Rear Disc Brakes) $116.86 Tue, Dec 15 - Thu, Dec 17 Arrives by Christmas"
+      },
+      {
+       "url": "https://www.americantrucks.com/ebc-brakes-silverado1500-ultimax-oem-plus-organic-brake-pads-rear-pair-ud1194.html",
+       "txt": "Save (4) EBC Brakes Ultimax OEM Plus Organic Brake Pads; Rear Pair (07-13 Silverado 1500 w/ Rear Disc Brakes) $71.44 Tue, Dec 15 - Thu, Dec 17 Arrives by Christmas"
+      },
+      {
+       "url": "https://www.americantrucks.com/ebc-brakes-silverado1500-yellowstuff-racing-aramid-fiber-brake-pads-rear-pair-dp41780r.html",
+       "txt": "Save (3) EBC Brakes Yellowstuff Racing Aramid Fiber Brake Pads; Rear Pair (07-13 Silverado 1500 w/ Rear Disc Brakes) $144.01 Tue, Dec 15 - Thu, Dec 17 Arrives by Christmas"
+      },
+      {
+       "url": "https://www.americantrucks.com/alcon-silverado1500-cir15-av1-brake-pads-for-alcon-big-brake-kits-front-pair-pns4415x5044.html",
+       "txt": "Save Alcon CIR15 AV1 Brake Pads for Alcon Big Brake Kits; Front Pair (19-26 Silverado 1500) $407.00 Free Delivery Wed, Dec 16 - Sat, Dec 19"
+      },
+      {
+       "url": "https://www.americantrucks.com/alcon-silverado1500-cir15-av1-brake-pads-for-alcon-big-brake-kits-front-pair-pns4415x5204.html",
+       "txt": "Save Alcon CIR15 AV1 Brake Pads for Alcon Big Brake Kits; Front Pair (19-26 Silverado 1500) $380.00 Free Delivery Wed, Dec 16 - Sat, Dec 19"
+      }
+     ],
+     "pending": 0,
+     "grid_parent": "products_container|",
+     "grid_size": 30,
+     "attempt": 1,
+     "expected": 30,
+     "ok": true,
+     "n": 6
+    },
+    {
+     "url": "https://www.americantrucks.com/silverado-brake-pads-2007.html?page=7",
+     "ready": "complete",
+     "h1": "2007-2013 Chevy Silverado Brake Pads",
+     "showing": [
+      "181",
+      "210",
+      "294"
+     ],
+     "cards": [
+      {
+       "url": "https://www.americantrucks.com/hawk-performance-hps-brake-pads-front-pair-0715-excluding-hybrid-sil.html",
+       "txt": "Save Hawk Performance HPS Brake Pads; Front Pair (07-15 Silverado 1500, Excluding Hybrid) $213.99 Free Delivery Mon, Dec 14 - Thu, Dec 17 Arrives by Christmas"
+      },
+      {
+       "url": "https://www.americantrucks.com/silverado1500-ceramic-brake-pads-shoes-apbpd509.html",
+       "txt": "Save Ceramic Brake Pads and Shoes; Front and Rear (08-13 Silverado 1500 w/ Rear Drum Brakes) $154.99 Free Delivery Mon, Dec 14 - Tue, Dec 15 Arrives by Christmas"
+      },
+      {
+       "url": "https://www.americantrucks.com/silverado1500-ceramic-brake-shoes-rear-apbsh010.html",
+       "txt": "Save Ceramic Brake Shoes; Rear (05-08 Silverado 1500 w/ Rear Drum Brakes) $109.99 Mon, Dec 14 - Tue, Dec 15 Arrives by Christmas"
+      },
+      {
+       "url": "https://www.americantrucks.com/advics-silverado1500-ultra-premium-ceramic-brake-pads-front-pair-ad1363.html",
+       "txt": "Save Ultra-Premium Ceramic Brake Pads; Front Pair (07-18 Silverado 1500) $84.99 Mon, Dec 14 - Wed, Dec 16 Arrives by Christmas"
+      },
+      {
+       "url": "https://www.americantrucks.com/advics-silverado1500-ultra-premium-ceramic-brake-pads-rear-pair-ad1707.html",
+       "txt": "Save Ultra-Premium Ceramic Brake Pads; Rear Pair (14-18 Silverado 1500) $59.99 Mon, Dec 14 - Wed, Dec 16 Arrives by Christmas"
+      },
+      {
+       "url": "https://www.americantrucks.com/advics-silverado1500-ultra-premium-ceramic-brake-pads-rear-pair-ad1194.html",
+       "txt": "Save Ultra-Premium Ceramic Brake Pads; Rear Pair (07-13 Silverado 1500 w/ Rear Disc Brakes) $36.99 Mon, Dec 14 - Wed, Dec 16 Arrives by Christmas"
+      },
+      {
+       "url": "https://www.americantrucks.com/silverado1500-ceramic-brake-pads-front-rear-p-785-p-834.html",
+       "txt": "Save (6) Ceramic Brake Pads; Front and Rear (01-06 Silverado 1500 w/ Dual Piston Rear Calipers) $89.99 Sat, Dec 12 - Mon, Dec 14 Arrives by Christmas"
+      },
+      {
+       "url": "https://www.americantrucks.com/silverado1500-ceramic-brake-pads-front-pair-p-785.html",
+       "txt": "Save (6) Ceramic Brake Pads; Front Pair (99-06 Silverado 1500) $64.99 Sat, Dec 12 - Mon, Dec 14 Arrives by Christmas"
+      },
+      {
+       "url": "https://www.americantrucks.com/silverado1500-ceramic-brake-pads-front-pair-apbpd253.html",
+       "txt": "Save (2) Ceramic Brake Pads; Front Pair (99-06 Silverado 1500 w/ Rear Disc Brakes) $79.99 Mon, Dec 14 - Tue, Dec 15 Arrives by Christmas"
+      },
+      {
+       "url": "https://www.americantrucks.com/stryke-silverado1500-ceramic-brake-pads-front-pair-tl-688808.html",
+       "txt": "Save Coupon Added Stryke Ceramic Brake Pads with Hardware Kit; Front Pair (07-18 Silverado 1500) $84.99 40% Off with Coupon Get it by Mon, Dec 14 Arrives by Christmas"
+      },
+      {
+       "url": "https://www.americantrucks.com/stryke-silverado1500-ceramic-brake-pads-rear-pair-tl-688809.html",
+       "txt": "Save Coupon Added Stryke Ceramic Brake Pads with Hardware Kit; Rear Pair (14-18 Silverado 1500) $69.99 40% Off with Coupon Get it by Mon, Dec 14 Arrives by Christmas"
+      },
+      {
+       "url": "https://www.americantrucks.com/silverado1500-ceramic-brake-pads-rear-pair-p-2174.html",
+       "txt": "Save (6) Ceramic Brake Pads; Rear Pair (19-26 Silverado 1500) $54.99 Sat, Dec 12 - Mon, Dec 14 Arrives by Christmas"
+      },
+      {
+       "url": "https://www.americantrucks.com/silverado1500-ceramic-brake-pads-brake-shoes-4p1700094.html",
+       "txt": "Save Ceramic Brake Pads with Brake Shoes; Front and Rear (08-13 Silverado 1500 w/ Rear Drum Brakes) $94.99 Sat, Dec 12 - Mon, Dec 14 Arrives by Christmas"
+      },
+      {
+       "url": "https://www.americantrucks.com/silverado1500-ceramic-brake-pads-rear-pair-apbpd087.html",
+       "txt": "Save (2) Ceramic Brake Pads; Rear Pair (01-06 Silverado 1500 w/ Dual Piston Rear Calipers) $79.99 Mon, Dec 14 - Tue, Dec 15 Arrives by Christmas"
+      },
+      {
+       "url": "https://www.americantrucks.com/silverado1500-ceramic-brake-pads-rear-pair-apbpd044.html",
+       "txt": "Save (2) Ceramic Brake Pads; Rear Pair (99-06 Silverado 1500 w/ Single Piston Rear Calipers) $64.99 Mon, Dec 14 - Tue, Dec 15 Arrives by Christmas"
+      },
+      {
+       "url": "https://www.americantrucks.com/silverado1500-ceramic-brake-pads-front-apbpd242.html",
+       "txt": "Save (2) Ceramic Brake Pads; Front (05-06 Silverado 1500 w/ Rear Drum Brakes; 07-18 Silverado 1500) $84.99 Mon, Dec 14 - Tue, Dec 15 Arrives by Christmas"
+      },
+      {
+       "url": "https://www.americantrucks.com/silverado1500-ceramic-brake-pads-rear-pair-apbpd015.html",
+       "txt": "Save (2) Ceramic Brake Pads; Rear Pair (07-13 Silverado 1500 w/ Rear Disc Brakes) $74.99 Mon, Dec 14 - Tue, Dec 15 Arrives by Christmas"
+      },
+      {
+       "url": "https://www.americantrucks.com/bendix-silverado1500-premium-ceramic-brake-pads-rear-pair-sbc792sd.html",
+       "txt": "Save Bendix Premium Ceramic Brake Pads; Rear Pair (99-06 Silverado 1500 w/ Single Piston Rear Calipers & w/o Heavy Duty Brakes) $29.99 Mon, Dec 14 - Tue, Dec 15 Arrives by Christmas"
+      },
+      {
+       "url": "https://www.americantrucks.com/nrs-brakes-silverado1500-premium-galvanized-semi-metallic-brake-pads-rear-pair-ns2174.html",
+       "txt": "Save NRS Brakes Premium Galvanized Semi-Metallic Brake Pads; Rear Pair (19-26 Silverado 1500) $136.99 Wed, Dec 16 - Sat, Dec 19"
+      },
+      {
+       "url": "https://www.americantrucks.com/nrs-brakes-silverado1500-premium-galvanized-semi-metallic-brake-pads-front-pair-ns1363.html",
+       "txt": "Save NRS Brakes Premium Galvanized Semi-Metallic Brake Pads; Front Pair (07-18 Silverado 1500) $111.99 Wed, Dec 16 - Sat, Dec 19"
+      },
+      {
+       "url": "https://www.americantrucks.com/nrs-brakes-silverado1500-premium-galvanized-semi-metallic-brake-pads-front-pair-ns1910.html",
+       "txt": "Save NRS Brakes Premium Galvanized Semi-Metallic Brake Pads; Front Pair (19-26 Silverado 1500 w/ Brembo 6-Piston Calipers) $149.99 Free Delivery Wed, Dec 16 - Sat, Dec 19"
+      },
+      {
+       "url": "https://www.americantrucks.com/nrs-brakes-silverado1500-premium-galvanized-semi-metallic-brake-pads-front-pair-ns2173.html",
+       "txt": "Save NRS Brakes Premium Galvanized Semi-Metallic Brake Pads; Front Pair (19-26 Silverado 1500) $149.99 Free Delivery Wed, Dec 16 - Sat, Dec 19"
+      },
+      {
+       "url": "https://www.americantrucks.com/nrs-brakes-silverado1500-premium-galvanized-semi-metallic-brake-pads-rear-pair-ns1707.html",
+       "txt": "Save NRS Brakes Premium Galvanized Semi-Metallic Brake Pads; Rear Pair (14-18 Silverado 1500) $111.99 Wed, Dec 16 - Sat, Dec 19"
+      },
+      {
+       "url": "https://www.americantrucks.com/timbren-silverado1500-bes-onyxbite-severe-duty-high-friction-towing-pads-brake-pads-tim-d1363sd.html",
+       "txt": "Save Timbren BES OnyxBite Severe-Duty High-Friction Towing Pads Brake Pads; Front Pair (07-18 Silverado 1500) $86.17 Mon, Dec 14 - Fri, Dec 18 Arrives by Christmas"
+      },
+      {
+       "url": "https://www.americantrucks.com/timbren-silverado1500-bes-onyxbite-severe-duty-high-friction-towing-pads-brake-pads-tim-d1910sd.html",
+       "txt": "Save Timbren BES OnyxBite Severe-Duty High-Friction Towing Pads Brake Pads; Front Pair (14-26 Silverado 1500 w/ 6-Piston Front Calipers) $110.63 Mon, Dec 14 - Fri, Dec 18 Arrives by Christmas"
+      },
+      {
+       "url": "https://www.americantrucks.com/timbren-silverado1500-bes-onyxbite-severe-duty-high-friction-towing-pads-brake-pads-tim-d2173sd.html",
+       "txt": "Save Timbren BES OnyxBite Severe-Duty High-Friction Towing Pads Brake Pads; Front Pair (19-26 Silverado 1500) $93.67 Mon, Dec 14 - Fri, Dec 18 Arrives by Christmas"
+      },
+      {
+       "url": "https://www.americantrucks.com/timbren-silverado1500-bes-onyxbite-severe-duty-high-friction-towing-pads-brake-pads-tim-d1707sd.html",
+       "txt": "Save Timbren BES OnyxBite Severe-Duty High-Friction Towing Pads Brake Pads; Rear Pair (14-18 Silverado 1500) $66.85 Mon, Dec 14 - Fri, Dec 18 Arrives by Christmas"
+      },
+      {
+       "url": "https://www.americantrucks.com/timbren-silverado1500-bes-onyxbite-severe-duty-high-friction-towing-pads-brake-pads-tim-d2174sd.html",
+       "txt": "Save Timbren BES OnyxBite Severe-Duty High-Friction Towing Pads Brake Pads; Rear Pair (19-26 Silverado 1500) $67.39 Mon, Dec 14 - Fri, Dec 18 Arrives by Christmas"
+      },
+      {
+       "url": "https://www.americantrucks.com/dynamic-friction-silverado1500-heavy-duty-semi-metallic-brake-pads-1214-0792-01.html",
+       "txt": "Save Dynamic Friction Heavy Duty Semi-Metallic Brake Pads with Hardware Kit; Rear Pair (99-06 Silverado 1500 w/ Single Piston Rear Calipers) $58.10 Wed, Dec 16 - Thu, Dec 17 Arrives by Christmas"
+      },
+      {
+       "url": "https://www.americantrucks.com/dynamic-friction-silverado1500-4000-hybridynamic-hybrid-brake-pads-4000-1363-01.html",
+       "txt": "Save Dynamic Friction 4000 HybriDynamic Hybrid Ceramic/Semi-Metallic Brake Pads with Hardware Kit; Front Pair (07-18 Silverado 1500) $55.25 Wed, Dec 16 - Thu, Dec 17 Arrives by Christmas"
+      }
+     ],
+     "pending": 0,
+     "grid_parent": "products_container|",
+     "grid_size": 30,
+     "attempt": 1,
+     "expected": 30,
+     "ok": true,
+     "n": 7
+    },
+    {
+     "url": "https://www.americantrucks.com/silverado-brake-pads-2007.html?page=8",
+     "ready": "complete",
+     "h1": "2007-2013 Chevy Silverado Brake Pads",
+     "showing": [
+      "211",
+      "240",
+      "294"
+     ],
+     "cards": [
+      {
+       "url": "https://www.americantrucks.com/dynamic-friction-silverado1500-4000-hybridynamic-hybrid-brake-pads-4000-1910-01.html",
+       "txt": "Save Dynamic Friction 4000 HybriDynamic Hybrid Ceramic/Semi-Metallic Brake Pads with Hardware Kit; Front Pair (19-26 Silverado 1500 w/ Brembo 6-Piston Calipers) $82.15 Wed, Dec 16 - Thu, Dec 17 Arrives by Christmas"
+      },
+      {
+       "url": "https://www.americantrucks.com/dynamic-friction-silverado1500-4000-hybridynamic-hybrid-brake-pads-4000-2173-01.html",
+       "txt": "Save Dynamic Friction 4000 HybriDynamic Hybrid Ceramic/Semi-Metallic Brake Pads with Hardware Kit; Front Pair (19-26 Silverado 1500) $77.85 Wed, Dec 16 - Thu, Dec 17 Arrives by Christmas"
+      },
+      {
+       "url": "https://www.americantrucks.com/dynamic-friction-silverado1500-4000-hybridynamic-hybrid-brake-pads-4000-1194-12.html",
+       "txt": "Save Dynamic Friction 4000 HybriDynamic Hybrid Ceramic/Semi-Metallic Brake Pads with Hardware Kit; Rear Pair (07-18 Silverado 1500 w/ Rear Disc Brakes) $41.00 Wed, Dec 16 - Thu, Dec 17 Arrives by Christmas"
+      },
+      {
+       "url": "https://www.americantrucks.com/dynamic-friction-silverado1500-4000-hybridynamic-hybrid-brake-pads-4000-2174-01.html",
+       "txt": "Save Dynamic Friction 4000 HybriDynamic Hybrid Ceramic/Semi-Metallic Brake Pads with Hardware Kit; Rear Pair (19-26 Silverado 1500) $43.75 Wed, Dec 16 - Thu, Dec 17 Arrives by Christmas"
+      },
+      {
+       "url": "https://www.americantrucks.com/dynamic-friction-silverado1500-5000-advanced-ceramic-brake-pads-1551-1092-01.html",
+       "txt": "Save Dynamic Friction 5000 Advanced Ceramic Brake Pads with Hardware Kit; Front Pair (05-06 Silverado 1500 w/ Rear Drum Brakes) $80.50 Wed, Dec 16 - Thu, Dec 17 Arrives by Christmas"
+      },
+      {
+       "url": "https://www.americantrucks.com/dynamic-friction-silverado1500-5000-advanced-ceramic-brake-pads-1551-1363-01.html",
+       "txt": "Save Dynamic Friction 5000 Advanced Ceramic Brake Pads with Hardware Kit; Front Pair (07-18 Silverado 1500) $77.20 Wed, Dec 16 - Thu, Dec 17 Arrives by Christmas"
+      },
+      {
+       "url": "https://www.americantrucks.com/dynamic-friction-silverado1500-5000-advanced-ceramic-brake-pads-1551-2173-01.html",
+       "txt": "Save Dynamic Friction 5000 Advanced Ceramic Brake Pads with Hardware Kit; Front Pair (19-26 Silverado 1500) $109.20 Wed, Dec 16 - Thu, Dec 17 Arrives by Christmas"
+      },
+      {
+       "url": "https://www.americantrucks.com/dynamic-friction-silverado1500-5000-advanced-ceramic-brake-pads-1551-2174-01.html",
+       "txt": "Save Dynamic Friction 5000 Advanced Ceramic Brake Pads with Hardware Kit; Rear Pair (19-26 Silverado 1500) $66.10 Wed, Dec 16 - Thu, Dec 17 Arrives by Christmas"
+      },
+      {
+       "url": "https://www.americantrucks.com/dynamic-friction-silverado1500-5000-advanced-semi-metallic-brake-pads-1551-1910-01.html",
+       "txt": "Save Dynamic Friction 5000 Advanced Low Metallic Brake Pads with Hardware Kit; Front Pair (19-26 Silverado 1500 w/ Brembo 6-Piston Calipers) $135.30 Wed, Dec 16 - Thu, Dec 17 Arrives by Christmas"
+      },
+      {
+       "url": "https://www.americantrucks.com/dynamic-friction-silverado1500-5000-advanced-semi-metallic-brake-pads-1552-2174-01.html",
+       "txt": "Save Dynamic Friction 5000 Advanced Low Metallic Brake Pads with Hardware Kit; Rear Pair (19-26 Silverado 1500) $63.10 Wed, Dec 16 - Thu, Dec 17 Arrives by Christmas"
+      },
+      {
+       "url": "https://www.americantrucks.com/dynamic-friction-silverado1500-heavy-duty-semi-metallic-brake-pads-1214-1092-01.html",
+       "txt": "Save Dynamic Friction Heavy Duty Semi-Metallic Brake Pads with Hardware Kit; Front Pair (05-06 Silverado 1500 w/ Rear Drum Brakes) $70.10 Wed, Dec 16 - Thu, Dec 17 Arrives by Christmas"
+      },
+      {
+       "url": "https://www.americantrucks.com/dynamic-friction-silverado1500-heavy-duty-semi-metallic-brake-pads-1214-1363-01.html",
+       "txt": "Save Dynamic Friction Heavy Duty Semi-Metallic Brake Pads with Hardware Kit; Front Pair (07-18 Silverado 1500) $71.40 Wed, Dec 16 - Thu, Dec 17 Arrives by Christmas"
+      },
+      {
+       "url": "https://www.americantrucks.com/dynamic-friction-silverado1500-heavy-duty-semi-metallic-brake-pads-1214-1194-12.html",
+       "txt": "Save Dynamic Friction Heavy Duty Semi-Metallic Brake Pads with Hardware Kit; Rear Pair (07-18 Silverado 1500 w/ Rear Disc Brakes) $52.00 Wed, Dec 16 - Thu, Dec 17 Arrives by Christmas"
+      },
+      {
+       "url": "https://www.americantrucks.com/dynamic-friction-silverado1500-ultimate-duty-performance-semi-metallic-brake-pads-1400-1092-01.html",
+       "txt": "Save Dynamic Friction Ultimate Duty Performance Semi-Metallic Brake Pads with Hardware Kit; Front Pair (05-06 Silverado 1500 w/ Rear Drum Brakes) $126.70 Wed, Dec 16 - Thu, Dec 17 Arrives by Christmas"
+      },
+      {
+       "url": "https://www.americantrucks.com/dynamic-friction-silverado1500-ultimate-duty-performance-semi-metallic-brake-pads-1400-1363-01.html",
+       "txt": "Save Dynamic Friction Ultimate Duty Performance Semi-Metallic Brake Pads with Hardware Kit; Front Pair (07-18 Silverado 1500) $134.90 Wed, Dec 16 - Thu, Dec 17 Arrives by Christmas"
+      },
+      {
+       "url": "https://www.americantrucks.com/dynamic-friction-silverado1500-ultimate-duty-performance-semi-metallic-brake-pads-1400-2173-01.html",
+       "txt": "Save Dynamic Friction Ultimate Duty Performance Semi-Metallic Brake Pads with Hardware Kit; Front Pair (19-26 Silverado 1500) $157.30 Free Delivery Wed, Dec 16 - Thu, Dec 17 Arrives by Christmas"
+      },
+      {
+       "url": "https://www.americantrucks.com/dynamic-friction-silverado1500-ultimate-duty-performance-semi-metallic-brake-pads-1400-1194-12.html",
+       "txt": "Save Dynamic Friction Ultimate Duty Performance Semi-Metallic Brake Pads with Hardware Kit; Rear Pair (07-18 Silverado 1500 w/ Rear Disc Brakes) $87.70 Wed, Dec 16 - Thu, Dec 17 Arrives by Christmas"
+      },
+      {
+       "url": "https://www.americantrucks.com/dynamic-friction-silverado1500-ultimate-duty-performance-semi-metallic-brake-pads-1400-2174-01.html",
+       "txt": "Save Dynamic Friction Ultimate Duty Performance Semi-Metallic Brake Pads with Hardware Kit; Rear Pair (19-26 Silverado 1500) $105.90 Wed, Dec 16 - Thu, Dec 17 Arrives by Christmas"
+      },
+      {
+       "url": "https://www.americantrucks.com/bendix-silverado1500-premium-semi-metallic-brake-pads-rear-pair-sbm792sd.html",
+       "txt": "Save Bendix Premium Semi-Metallic Brake Pads; Rear Pair (99-06 Silverado 1500 w/ Single Piston Rear Calipers & w/o Heavy Duty Brakes) $27.99 Mon, Dec 14 - Tue, Dec 15 Arrives by Christmas"
+      },
+      {
+       "url": "https://www.americantrucks.com/silverado1500-ceramic-brake-pads-front-pair-apbpd591.html",
+       "txt": "Save (2) Ceramic Brake Pads; Front Pair (05-06 Silverado 1500 w/ Rear Drum Brakes; 07-18 Silverado 1500) $94.99 Mon, Dec 14 - Tue, Dec 15 Arrives by Christmas"
+      },
+      {
+       "url": "https://www.americantrucks.com/silverado1500-ceramic-brake-pads-front-pair-p-1092.html",
+       "txt": "Save (6) Ceramic Brake Pads; Front Pair (05-06 Silverado 1500 w/ Rear Drum Brakes) $59.99 Sat, Dec 12 - Mon, Dec 14 Arrives by Christmas"
+      },
+      {
+       "url": "https://www.americantrucks.com/silverado1500-ceramic-brake-pads-rear-pair-p-1194.html",
+       "txt": "Save (6) Ceramic Brake Pads; Rear Pair (07-13 Silverado 1500 w/ Rear Disc Brakes) $54.99 Sat, Dec 12 - Mon, Dec 14 Arrives by Christmas"
+      },
+      {
+       "url": "https://www.americantrucks.com/ebc-brakes-silverado1500-greenstuff-6000-elite-truck-and-suv-organic-brake-pads-rear-pair-dp61630.html",
+       "txt": "Save (3) EBC Brakes Greenstuff 6000 Elite Truck and SUV Organic Brake Pads; Rear Pair (99-06 Silverado 1500 w/ Single Piston Rear Calipers) $138.29 Tue, Dec 15 - Thu, Dec 17 Arrives by Christmas"
+      },
+      {
+       "url": "https://www.americantrucks.com/ebc-brakes-silverado1500-greenstuff-6000-elite-truck-and-suv-organic-brake-pads-rear-pair-dp61635.html",
+       "txt": "Save (3) EBC Brakes Greenstuff 6000 Elite Truck and SUV Organic Brake Pads; Rear Pair (01-06 Silverado 1500 w/ Dual Piston Rear Calipers) $139.86 Tue, Dec 15 - Thu, Dec 17 Arrives by Christmas"
+      },
+      {
+       "url": "https://www.americantrucks.com/ebc-brakes-silverado1500-yellowstuff-racing-aramid-fiber-brake-pads-front-pair-dp41742r.html",
+       "txt": "Save (3) EBC Brakes Yellowstuff Racing Aramid Fiber Brake Pads; Front Pair (2005 Silverado 1500 w/ Rear Drum Brakes; 2006 Silverado 1500) $249.70 Free Delivery Tue, Dec 15 - Thu, Dec 17 Arrives by Christmas"
+      },
+      {
+       "url": "https://www.americantrucks.com/powerstop-silverado1500-z17-evolution-plus-clean-ride-ceramic-brake-pads-rear-pair-17-834.html",
+       "txt": "Save (17) PowerStop Z17 Low-Dust Ceramic Brake Pads with Hardware Kit; Rear Pair (01-06 Silverado 1500 w/ Dual Piston Rear Calipers) $44.19 Wed, Dec 16 - Thu, Dec 17 Arrives by Christmas"
+      },
+      {
+       "url": "https://www.americantrucks.com/silverado1500-ceramic-brake-pads-rear-pair-4p3400107.html",
+       "txt": "Save (6) Ceramic Brake Pads; Rear Pair (07-13 Silverado 1500 w/ Rear Disc Brakes) $64.99 Sat, Dec 12 - Mon, Dec 14 Arrives by Christmas"
+      },
+      {
+       "url": "https://www.americantrucks.com/ebc-brakes-silverado1500-orangestuff-extra-duty-carbon-granular-brake-pads-rear-pair-ed91635.html",
+       "txt": "Save (6) EBC Brakes Orangestuff Extra Duty Carbon Granular Brake Pads; Rear Pair (01-06 Silverado 1500 w/ Dual Piston Rear Calipers) $157.33 Free Delivery Tue, Dec 15 - Thu, Dec 17 Arrives by Christmas"
+      },
+      {
+       "url": "https://www.americantrucks.com/ebc-brakes-silverado1500-ultimax-oem-plus-organic-brake-pads-rear-pair-ud792.html",
+       "txt": "Save (4) EBC Brakes Ultimax OEM Plus Organic Brake Pads; Rear Pair (99-06 Silverado 1500 w/ Single Piston Rear Calipers) $82.82 Tue, Dec 15 - Thu, Dec 17 Arrives by Christmas"
+      },
+      {
+       "url": "https://www.americantrucks.com/ebc-brakes-silverado1500-yellowstuff-racing-aramid-fiber-brake-pads-rear-pair-dp41630r.html",
+       "txt": "Save (3) EBC Brakes Yellowstuff Racing Aramid Fiber Brake Pads; Rear Pair (99-06 Silverado 1500 w/ Single Piston Rear Calipers) $170.42 Free Delivery Tue, Dec 15 - Thu, Dec 17 Arrives by Christmas"
+      }
+     ],
+     "pending": 0,
+     "grid_parent": "products_container|",
+     "grid_size": 30,
+     "attempt": 1,
+     "expected": 30,
+     "ok": true,
+     "n": 8
+    },
+    {
+     "url": "https://www.americantrucks.com/silverado-brake-pads-2007.html?page=9",
+     "ready": "complete",
+     "h1": "2007-2013 Chevy Silverado Brake Pads",
+     "showing": [
+      "241",
+      "270",
+      "294"
+     ],
+     "cards": [
+      {
+       "url": "https://www.americantrucks.com/dynamic-friction-silverado1500-5000-advanced-ceramic-brake-pads-1551-1363-01.html",
+       "txt": "Save Dynamic Friction 5000 Advanced Ceramic Brake Pads with Hardware Kit; Front Pair (07-18 Silverado 1500) $77.20 Wed, Dec 16 - Thu, Dec 17 Arrives by Christmas"
+      },
+      {
+       "url": "https://www.americantrucks.com/dynamic-friction-silverado1500-5000-advanced-ceramic-brake-pads-1551-2173-01.html",
+       "txt": "Save Dynamic Friction 5000 Advanced Ceramic Brake Pads with Hardware Kit; Front Pair (19-26 Silverado 1500) $109.20 Wed, Dec 16 - Thu, Dec 17 Arrives by Christmas"
+      },
+      {
+       "url": "https://www.americantrucks.com/dynamic-friction-silverado1500-5000-advanced-ceramic-brake-pads-1551-2174-01.html",
+       "txt": "Save Dynamic Friction 5000 Advanced Ceramic Brake Pads with Hardware Kit; Rear Pair (19-26 Silverado 1500) $66.10 Wed, Dec 16 - Thu, Dec 17 Arrives by Christmas"
+      },
+      {
+       "url": "https://www.americantrucks.com/dynamic-friction-silverado1500-5000-advanced-semi-metallic-brake-pads-1551-1910-01.html",
+       "txt": "Save Dynamic Friction 5000 Advanced Low Metallic Brake Pads with Hardware Kit; Front Pair (19-26 Silverado 1500 w/ Brembo 6-Piston Calipers) $135.30 Wed, Dec 16 - Thu, Dec 17 Arrives by Christmas"
+      },
+      {
+       "url": "https://www.americantrucks.com/dynamic-friction-silverado1500-5000-advanced-semi-metallic-brake-pads-1552-2174-01.html",
+       "txt": "Save Dynamic Friction 5000 Advanced Low Metallic Brake Pads with Hardware Kit; Rear Pair (19-26 Silverado 1500) $63.10 Wed, Dec 16 - Thu, Dec 17 Arrives by Christmas"
+      },
+      {
+       "url": "https://www.americantrucks.com/dynamic-friction-silverado1500-ultimate-duty-performance-semi-metallic-brake-pads-1400-1092-01.html",
+       "txt": "Save Dynamic Friction Ultimate Duty Performance Semi-Metallic Brake Pads with Hardware Kit; Front Pair (05-06 Silverado 1500 w/ Rear Drum Brakes) $126.70 Wed, Dec 16 - Thu, Dec 17 Arrives by Christmas"
+      },
+      {
+       "url": "https://www.americantrucks.com/dynamic-friction-silverado1500-ultimate-duty-performance-semi-metallic-brake-pads-1400-1363-01.html",
+       "txt": "Save Dynamic Friction Ultimate Duty Performance Semi-Metallic Brake Pads with Hardware Kit; Front Pair (07-18 Silverado 1500) $134.90 Wed, Dec 16 - Thu, Dec 17 Arrives by Christmas"
+      },
+      {
+       "url": "https://www.americantrucks.com/dynamic-friction-silverado1500-ultimate-duty-performance-semi-metallic-brake-pads-1400-2173-01.html",
+       "txt": "Save Dynamic Friction Ultimate Duty Performance Semi-Metallic Brake Pads with Hardware Kit; Front Pair (19-26 Silverado 1500) $157.30 Free Delivery Wed, Dec 16 - Thu, Dec 17 Arrives by Christmas"
+      },
+      {
+       "url": "https://www.americantrucks.com/dynamic-friction-silverado1500-ultimate-duty-performance-semi-metallic-brake-pads-1400-1194-12.html",
+       "txt": "Save Dynamic Friction Ultimate Duty Performance Semi-Metallic Brake Pads with Hardware Kit; Rear Pair (07-18 Silverado 1500 w/ Rear Disc Brakes) $87.70 Wed, Dec 16 - Thu, Dec 17 Arrives by Christmas"
+      },
+      {
+       "url": "https://www.americantrucks.com/silverado1500-ceramic-brake-pads-rear-pair-4p3400107.html",
+       "txt": "Save (6) Ceramic Brake Pads; Rear Pair (07-13 Silverado 1500 w/ Rear Disc Brakes) $64.99 Sat, Dec 12 - Mon, Dec 14 Arrives by Christmas"
+      },
+      {
+       "url": "https://www.americantrucks.com/ebc-brakes-silverado1500-greenstuff-6000-elite-truck-and-suv-organic-brake-pads-rear-pair-dp61630.html",
+       "txt": "Save (3) EBC Brakes Greenstuff 6000 Elite Truck and SUV Organic Brake Pads; Rear Pair (99-06 Silverado 1500 w/ Single Piston Rear Calipers) $138.29 Tue, Dec 15 - Thu, Dec 17 Arrives by Christmas"
+      },
+      {
+       "url": "https://www.americantrucks.com/ebc-brakes-silverado1500-greenstuff-6000-elite-truck-and-suv-organic-brake-pads-rear-pair-dp61635.html",
+       "txt": "Save (3) EBC Brakes Greenstuff 6000 Elite Truck and SUV Organic Brake Pads; Rear Pair (01-06 Silverado 1500 w/ Dual Piston Rear Calipers) $139.86 Tue, Dec 15 - Thu, Dec 17 Arrives by Christmas"
+      },
+      {
+       "url": "https://www.americantrucks.com/ebc-brakes-silverado1500-yellowstuff-racing-aramid-fiber-brake-pads-rear-pair-dp41630r.html",
+       "txt": "Save (3) EBC Brakes Yellowstuff Racing Aramid Fiber Brake Pads; Rear Pair (99-06 Silverado 1500 w/ Single Piston Rear Calipers) $170.42 Free Delivery Tue, Dec 15 - Thu, Dec 17 Arrives by Christmas"
+      },
+      {
+       "url": "https://www.americantrucks.com/ebc-brakes-silverado1500-yellowstuff-racing-aramid-fiber-brake-pads-rear-pair-dp41635r.html",
+       "txt": "Save (3) EBC Brakes Yellowstuff Racing Aramid Fiber Brake Pads; Rear Pair (01-06 Silverado 1500 w/ Dual Piston Rear Calipers) $172.36 Free Delivery Tue, Dec 15 - Thu, Dec 17 Arrives by Christmas"
+      },
+      {
+       "url": "https://www.americantrucks.com/ebc-brakes-silverado1500-greenstuff-6000-elite-truck-and-suv-organic-brake-pads-front-pair-dp61742.html",
+       "txt": "Save (3) EBC Brakes Greenstuff 6000 Elite Truck and SUV Organic Brake Pads; Front Pair (2005 Silverado 1500 w/ Rear Drum Brakes; 2006 Silverado 1500) $142.09 Tue, Dec 15 - Thu, Dec 17 Arrives by Christmas"
+      },
+      {
+       "url": "https://www.americantrucks.com/ebc-brakes-silverado1500-orangestuff-extra-duty-carbon-granular-brake-pads-front-pair-ed91742.html",
+       "txt": "Save (6) EBC Brakes Orangestuff Extra Duty Carbon Granular Brake Pads; Front Pair (2005 Silverado 1500 w/ Rear Drum Brakes; 2006 Silverado 1500) $157.33 Free Delivery Tue, Dec 15 - Thu, Dec 17 Arrives by Christmas"
+      },
+      {
+       "url": "https://www.americantrucks.com/silverado1500-ceramic-brake-pads-rear-pair-p-834.html",
+       "txt": "Save (6) Ceramic Brake Pads; Rear Pair (01-06 Silverado 1500 w/ Dual Piston Rear Calipers) $59.99 Sat, Dec 12 - Mon, Dec 14 Arrives by Christmas"
+      },
+      {
+       "url": "https://www.americantrucks.com/silverado1500-ceramic-brake-pads-rear-pair-apbpd044.html",
+       "txt": "Save (2) Ceramic Brake Pads; Rear Pair (99-06 Silverado 1500 w/ Single Piston Rear Calipers) $64.99 Mon, Dec 14 - Tue, Dec 15 Arrives by Christmas"
+      },
+      {
+       "url": "https://www.americantrucks.com/baer-silverado1500-claw-ceramic-brake-pads-front-pair-d1092.html",
+       "txt": "Save Sale (4) Baer Claw Ceramic Brake Pads; Front Pair (05-06 Silverado 1500 w/ Rear Drum Brakes) $123.25 $136.95 Sat, Dec 12 - Tue, Dec 15 Arrives by Christmas"
+      },
+      {
+       "url": "https://www.americantrucks.com/baer-silverado1500-claw-ceramic-brake-pads-rear-pair-d1194.html",
+       "txt": "Save (4) Baer Claw Ceramic Brake Pads; Rear Pair (07-13 Silverado 1500 w/ Rear Disc Brakes) $103.95 Get it by Mon, Dec 14 Arrives by Christmas"
+      },
+      {
+       "url": "https://www.americantrucks.com/powerstop-silverado1500-z17-evolution-plus-clean-ride-ceramic-brake-pads-rear-pair-17-834.html",
+       "txt": "Save (17) PowerStop Z17 Low-Dust Ceramic Brake Pads with Hardware Kit; Rear Pair (01-06 Silverado 1500 w/ Dual Piston Rear Calipers) $44.19 Wed, Dec 16 - Thu, Dec 17 Arrives by Christmas"
+      },
+      {
+       "url": "https://www.americantrucks.com/ebc-brakes-silverado1500-ultimax-oem-plus-organic-brake-pads-ud1092.html",
+       "txt": "Save (4) EBC Brakes Ultimax OEM Plus Organic Brake Pads; Front Pair (05-06 Silverado 1500 w/ Rear Drum Brakes) $93.80 Tue, Dec 15 - Thu, Dec 17 Arrives by Christmas"
+      },
+      {
+       "url": "https://www.americantrucks.com/silverado1500-ceramic-brake-pads-front-and-rear-bfa12918.html",
+       "txt": "Save (8) Ceramic Brake Pads; Front and Rear (02-06 Silverado 1500 w/ Quadrasteer) $119.99 Sat, Dec 12 - Tue, Dec 15 Arrives by Christmas"
+      },
+      {
+       "url": "https://www.americantrucks.com/silverado1500-ceramic-brake-pads-front-and-rear-bfa12978.html",
+       "txt": "Save (8) Ceramic Brake Pads; Front and Rear (07-13 Silverado 1500) $119.99 Sat, Dec 12 - Tue, Dec 15 Arrives by Christmas"
+      },
+      {
+       "url": "https://www.americantrucks.com/silverado1500-semi-metallic-brake-pads-front-and-rear-bfa12988.html",
+       "txt": "Save Semi-Metallic Brake Pads; Front and Rear (02-06 Silverado 1500 w/ Quadrasteer) $119.99 Sat, Dec 12 - Tue, Dec 15 Arrives by Christmas"
+      },
+      {
+       "url": "https://www.americantrucks.com/silverado1500-semi-metallic-brake-pads-front-and-rear-bfa15138.html",
+       "txt": "Save Semi-Metallic Brake Pads; Front and Rear (02-06 Silverado 1500 w/ Quadrasteer) $119.99 Sat, Dec 12 - Tue, Dec 15 Arrives by Christmas"
+      },
+      {
+       "url": "https://www.americantrucks.com/silverado1500-semi-metallic-brake-pads-front-and-rear-bfa15202.html",
+       "txt": "Save Semi-Metallic Brake Pads; Front and Rear (99-06 Silverado 1500) $119.99 Sat, Dec 12 - Tue, Dec 15 Arrives by Christmas"
+      },
+      {
+       "url": "https://www.americantrucks.com/silverado1500-ceramic-brake-pads-front-and-rear-bfa15217.html",
+       "txt": "Save (8) Ceramic Brake Pads; Front and Rear (99-06 Silverado 1500) $124.99 Sat, Dec 12 - Tue, Dec 15 Arrives by Christmas"
+      },
+      {
+       "url": "https://www.americantrucks.com/silverado1500-ceramic-brake-pads-front-and-rear-bfa15258.html",
+       "txt": "Save (8) Ceramic Brake Pads; Front and Rear (02-06 Silverado 1500 w/ Quadrasteer) $139.99 Sat, Dec 12 - Tue, Dec 15 Arrives by Christmas"
+      },
+      {
+       "url": "https://www.americantrucks.com/silverado1500-ceramic-brake-pads-rear-pair-bfa73067.html",
+       "txt": "Save (8) Ceramic Brake Pads; Rear Pair (02-06 Silverado 1500 w/ Quadrasteer) $79.99 Sat, Dec 12 - Tue, Dec 15 Arrives by Christmas"
+      }
+     ],
+     "pending": 0,
+     "grid_parent": "products_container|",
+     "grid_size": 30,
+     "attempt": 1,
+     "expected": 30,
+     "ok": true,
+     "n": 9
+    },
+    {
+     "url": "https://www.americantrucks.com/silverado-brake-pads-2007.html?page=10",
+     "ready": "complete",
+     "h1": "2007-2013 Chevy Silverado Brake Pads",
+     "showing": [
+      "271",
+      "294",
+      "294"
+     ],
+     "cards": [
+      {
+       "url": "https://www.americantrucks.com/silverado1500-ceramic-brake-pads-front-pair-bfa73068.html",
+       "txt": "Save (8) Ceramic Brake Pads; Front Pair (05-06 Silverado 1500 w/ Rear Drum Brakes) $79.99 Sat, Dec 12 - Tue, Dec 15 Arrives by Christmas"
+      },
+      {
+       "url": "https://www.americantrucks.com/silverado1500-ceramic-brake-pads-rear-pair-bfa73127.html",
+       "txt": "Save (8) Ceramic Brake Pads; Rear Pair (07-13 Silverado 1500) $69.99 Sat, Dec 12 - Tue, Dec 15 Arrives by Christmas"
+      },
+      {
+       "url": "https://www.americantrucks.com/silverado1500-ceramic-brake-pads-front-pair-bfa73303.html",
+       "txt": "Save (8) Ceramic Brake Pads; Front Pair (07-18 Silverado 1500) $74.99 Sat, Dec 12 - Tue, Dec 15 Arrives by Christmas"
+      },
+      {
+       "url": "https://www.americantrucks.com/silverado1500-ceramic-brake-pads-rear-pair-bfa73442.html",
+       "txt": "Save (8) Ceramic Brake Pads; Rear Pair (14-18 Silverado 1500) $74.99 Sat, Dec 12 - Tue, Dec 15 Arrives by Christmas"
+      },
+      {
+       "url": "https://www.americantrucks.com/silverado1500-semi-metallic-brake-pads-rear-pair-bfa73605.html",
+       "txt": "Save Semi-Metallic Brake Pads; Rear Pair (99-06 Silverado 1500) $69.99 Sat, Dec 12 - Tue, Dec 15 Arrives by Christmas"
+      },
+      {
+       "url": "https://www.americantrucks.com/silverado1500-semi-metallic-brake-pads-front-pair-bfa73789.html",
+       "txt": "Save Semi-Metallic Brake Pads; Front Pair (05-06 Silverado 1500 w/ Rear Drum Brakes) $74.99 Sat, Dec 12 - Tue, Dec 15 Arrives by Christmas"
+      },
+      {
+       "url": "https://www.americantrucks.com/silverado1500-semi-metallic-brake-pads-rear-pair-bfa73790.html",
+       "txt": "Save Semi-Metallic Brake Pads; Rear Pair (07-13 Silverado 1500) $69.99 Sat, Dec 12 - Tue, Dec 15 Arrives by Christmas"
+      },
+      {
+       "url": "https://www.americantrucks.com/silverado1500-brake-shoes-rear-bfa73799.html",
+       "txt": "Save Brake Shoes; Rear (05-08 Silverado 1500) $104.99 Sat, Dec 12 - Tue, Dec 15 Arrives by Christmas"
+      },
+      {
+       "url": "https://www.americantrucks.com/silverado1500-semi-metallic-brake-pads-rear-pair-bfa73810.html",
+       "txt": "Save Semi-Metallic Brake Pads; Rear Pair (02-06 Silverado 1500 w/ Quadrasteer) $79.99 Sat, Dec 12 - Tue, Dec 15 Arrives by Christmas"
+      },
+      {
+       "url": "https://www.americantrucks.com/hawk-performance-hps-brake-pads-rear-pair-0715-w-rear-disc-brakes-sil.html",
+       "txt": "Save Hawk Performance HPS Brake Pads; Rear Pair (07-15 Silverado 1500 w/ Rear Disc Brakes) $171.99 Free Delivery Mon, Dec 14 - Thu, Dec 17 Arrives by Christmas"
+      },
+      {
+       "url": "https://www.americantrucks.com/hawk-performance-lts-brake-pads-front-0506-chevy.html",
+       "txt": "Save (6) Hawk Performance LTS Brake Pads; Front Pair (05-06 Silverado 1500 w/ Rear Drum Brake; 07-15 Silverado 1500) $206.99 Free Delivery Mon, Dec 14 - Thu, Dec 17 Arrives by Christmas"
+      },
+      {
+       "url": "https://www.americantrucks.com/silverado1500-brake-shoes-rear-bfa16995.html",
+       "txt": "Save Brake Shoes; Rear (14-18 Silverado 1500) $64.99 Sat, Dec 12 - Tue, Dec 15 Arrives by Christmas"
+      },
+      {
+       "url": "https://www.americantrucks.com/hawk-performance-silverado1500-lts-brake-pads-rear-pair-hb921y670.html",
+       "txt": "Save (6) Hawk Performance LTS Brake Pads; Rear Pair (19-26 Silverado 1500) $126.99"
+      },
+      {
+       "url": "https://www.americantrucks.com/sp-performance-silverado1500-street-plus-semi-metallic-brake-pads-front-md1363.html",
+       "txt": "Save SP Performance Street Plus Semi-Metallic Brake Pads; Front Pair (08-18 Silverado 1500) $93.31"
+      },
+      {
+       "url": "https://www.americantrucks.com/silverado1500-ceramic-brake-pads-front-rear-apbpd656.html",
+       "txt": "Save (2) Ceramic Brake Pads; Front and Rear (07-13 Silverado 1500 w/ Rear Disc Brakes) $134.99"
+      },
+      {
+       "url": "https://www.americantrucks.com/silverado1500-ceramic-brake-pads-front-apbpd548.html",
+       "txt": "Save (2) Ceramic Brake Pads; Front (19-26 Silverado 1500) $84.99"
+      },
+      {
+       "url": "https://www.americantrucks.com/hawk-performance-silverado1500-hp-50-brake-pads-rear-pair-hb568b666.html",
+       "txt": "Save (1) Hawk Performance HPS 5.0 Brake Pads; Rear Pair (07-15 Silverado 1500 w/ Rear Disc Brakes) $182.99"
+      },
+      {
+       "url": "https://www.americantrucks.com/silverado1500-ceramic-brake-pads-rear-pair-apbpd549.html",
+       "txt": "Save (2) Ceramic Brake Pads; Rear Pair (19-26 Silverado 1500) $69.99"
+      },
+      {
+       "url": "https://www.americantrucks.com/sp-performance-silverado1500-street-plus-semi-metallic-brake-pads-front-md1092.html",
+       "txt": "Save SP Performance Street Plus Semi-Metallic Brake Pads; Front Pair (2007 Silverado 1500 w/ Vacuum Power Brake Booster) $86.67"
+      },
+      {
+       "url": "https://www.americantrucks.com/sp-performance-silverado1500-street-plus-semi-metallic-brake-pads-rear-md1194.html",
+       "txt": "Save SP Performance Street Plus Semi-Metallic Brake Pads; Rear Pair (08-13 Silverado 1500) $70.69"
+      },
+      {
+       "url": "https://www.americantrucks.com/sp-performance-silverado1500-street-plus-semi-metallic-brake-pads-rear-md1707.html",
+       "txt": "Save SP Performance Street Plus Semi-Metallic Brake Pads; Rear Pair (14-18 Silverado 1500) $75.15"
+      },
+      {
+       "url": "https://www.americantrucks.com/sp-performance-silverado1500-street-plus-semi-metallic-brake-pads-front-md785.html",
+       "txt": "Save SP Performance Street Plus Semi-Metallic Brake Pads; Front Pair (2007 Silverado 1500 w/ Hydraulic Power Brake Booster) $78.44"
+      },
+      {
+       "url": "https://www.americantrucks.com/hawk-performance-lts-brake-pads-rear-pair-0715-w-rear-disc-brakes-sil.html",
+       "txt": "Save (6) Hawk Performance LTS Brake Pads; Rear Pair (07-15 Silverado 1500 w/ Rear Disc Brakes) $149.99"
+      },
+      {
+       "url": "https://www.americantrucks.com/hawk-performance-ceramic-brake-pads-rear-pair-0715-w-rear-disc-brakes-sil.html",
+       "txt": "Save (3) Hawk Performance Ceramic Brake Pads; Rear Pair (07-15 Silverado 1500 w/ Rear Disc Brakes) $186.99"
+      }
+     ],
+     "pending": 0,
+     "grid_parent": "products_container|",
+     "grid_size": 24,
+     "attempt": 1,
+     "expected": 24,
+     "ok": true,
+     "n": 10
+    }
+   ],
+   "listing_total": 294
+  }
+ },
+ "fails": []
+}
