@@ -12,7 +12,7 @@ fun_fact:
   en: "**Almost every car turns a faster skidpad lap counterclockwise.** C/D's explanation: the driver sits on the inside of the circle, so less load shifts to the stressed outside tires."
 category: Engine
 vehicle: truck
-vehicle_also: [suv, sports-car, sedan]
+vehicle_also: [suv, coupe, mid-size, any]
 status: published
 published: 2026-11-22
 last_updated: 2026-11-22

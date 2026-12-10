@@ -11,8 +11,8 @@ key_fact:
 fun_fact:
   en: "**The F-150 makes the opposite point in the same dataset. Ford's 2021 truck has eight listings spanning 5.2 to 6.2 seconds — a spread of 1.0 — despite those rows covering a Raptor, a Tremor, a PowerBoost hybrid and a 2.7-litre EcoBoost.** The Golf badge wanders 6.3 seconds. The F-150 badge, in its widest product line, holds to one."
 category: Tuning
-vehicle: sports-car
-vehicle_also: [sedan, truck]
+vehicle: coupe
+vehicle_also: [compact]
 status: published
 published: 2026-11-28
 last_updated: 2026-11-28

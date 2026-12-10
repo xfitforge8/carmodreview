@@ -45,7 +45,7 @@ MUTATIONS = [
     # ---- metadata ---------------------------------------------------------
     ('status reverted to draft', A, 'status: published', 0, 'status: draft'),
     ('slug changed', A, 'slug: same-url-different-products', 0, 'slug: same-url'),
-    ('vehicle moved off truck', A, 'vehicle: truck', 0, 'vehicle: sedan'),
+    ('vehicle moved off truck', A, 'vehicle: truck', 0, 'vehicle: mid-size'),
     ('category changed', A, 'category: Exhaust', 0, 'category: Engine'),
     ('the read date drifts', A, '**6 December 2026**', 0, '**5 December 2026**'),
 

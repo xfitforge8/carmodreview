@@ -33,7 +33,7 @@ MUTATIONS = [
     ('status reverted to draft', A, 'status: published', 0, 'status: draft'),
     ('slug changed', A, 'slug: intake-fitment-coverage-2019-2026', 0,
      'slug: intake-fitment-coverage'),
-    ('vehicle moved off truck', A, 'vehicle: truck', 0, 'vehicle: sedan'),
+    ('vehicle moved off truck', A, 'vehicle: truck', 0, 'vehicle: mid-size'),
     ('category changed', A, 'category: Engine', 0, 'category: Exhaust'),
     ('published date drifts', A, 'published: 2026-12-06', 0, 'published: 2026-12-05'),
 

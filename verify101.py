@@ -50,7 +50,7 @@ check(meta.get('slug') == 'charger-intake-reviews-pooled', f'slug, got {meta.get
 check(str(meta.get('published')) == CAPTURED, 'published is the capture date')
 check(str(meta.get('last_updated')) == CAPTURED, 'last_updated is the capture date')
 check(meta.get('category') == 'Engine', f'category Engine, got {meta.get("category")!r}')
-check(meta.get('vehicle') == 'sedan', f'vehicle sedan, got {meta.get("vehicle")!r}')
+check(meta.get('vehicle') == 'full-size', f'vehicle full-size, got {meta.get("vehicle")!r}')
 for key in ('title', 'seo_title', 'seo_desc', 'key_fact', 'fun_fact'):
     v = meta.get(key)
     check(isinstance(v, dict) and isinstance(v.get('en'), str) and v['en'].strip(),

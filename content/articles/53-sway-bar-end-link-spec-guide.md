@@ -12,7 +12,7 @@ fun_fact:
   en: "**Hellwig's 7962 states its length nowhere in the spec fields.** It appears only in the Notes: *\"Adjustable from 11 in. to 14 in. eyelet to eyelet.\"* That is a third definition again — a range, measured eyelet to eyelet, in prose rather than a number field."
 category: Suspension
 vehicle: truck
-vehicle_also: [suv]
+vehicle_also: [suv, any]
 status: published
 published: 2026-11-19
 last_updated: 2026-11-19

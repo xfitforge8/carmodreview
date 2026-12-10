@@ -29,7 +29,7 @@ MUTATIONS = [
     ('status reverted to draft', A, 'status: published', 0, 'status: draft'),
     ('slug changed', A, 'slug: silverado-intake-500-plus-ceiling', 0,
      'slug: silverado-intake-reviews'),
-    ('vehicle moved off truck', A, 'vehicle: truck', 0, 'vehicle: sedan'),
+    ('vehicle moved off truck', A, 'vehicle: truck', 0, 'vehicle: mid-size'),
     ('category changed', A, 'category: Engine', 0, 'category: Exhaust'),
 
     # ---- claim 1: the sample is one page of 516 ----------------------------

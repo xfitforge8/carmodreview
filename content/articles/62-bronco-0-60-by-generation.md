@@ -11,8 +11,8 @@ key_fact:
 fun_fact:
   en: "**The 1996 Bronco XL at 11.3 seconds is slower than the 1988 Bronco XLT at 10.0.** The last of the old body-on-frame Bronco was 1.3 seconds slower than one built eight years before it, two years before the nameplate disappeared for twenty-five years."
 category: Engine
-vehicle: truck
-vehicle_also: [suv, sports-car]
+vehicle: suv
+vehicle_also: [truck]
 status: published
 published: 2026-11-21
 last_updated: 2026-11-21

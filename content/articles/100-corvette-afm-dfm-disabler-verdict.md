@@ -11,7 +11,7 @@ key_fact:
 fun_fact:
   en: "**The 2-3 MPG cost that Range discloses is attached to the wrong Corvette product.** The disclosure sits on RA007, the module a Corvette cannot use. So the Corvette owner's only fitment option is RA003B, which does not carry that disclosure — and the coasting trade-off Range spent 8,000 hours engineering around is described on a page for a different vehicle."
 category: Engine
-vehicle: sports-car
+vehicle: coupe
 vehicle_also: [truck, suv]
 status: published
 published: 2026-12-02

@@ -11,8 +11,8 @@ key_fact:
 fun_fact:
   en: "**The quickest Taurus of 1993 was a wagon.** The SHO Boss V Wagon ran 7.3 seconds, which beats the 1994 SHO sedan's 7.6 and the 1996 SHO sedan's 7.4. Adding a wagon body made that one car faster than the sedans either side of it."
 category: Engine
-vehicle: sedan
-vehicle_also: [sports-car, truck]
+vehicle: mid-size
+vehicle_also: [full-size]
 status: published
 published: 2026-11-22
 last_updated: 2026-11-22

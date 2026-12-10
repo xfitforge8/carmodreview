@@ -12,7 +12,7 @@ fun_fact:
   en: "The Summit Racing fluid at $14.99 and the Motul 600 at $23.99 hold **the same 500 ml**. The $9 buys 22°F more dry boiling point and **16°F more wet** — and the wet number is the one that matters."
 category: Brakes
 vehicle: truck
-vehicle_also: [suv, sedan]
+vehicle_also: [suv, mid-size, any]
 status: published
 published: 2026-11-18
 last_updated: 2026-11-18

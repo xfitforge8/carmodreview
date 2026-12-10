@@ -18,9 +18,24 @@ Two sources, in this order:
      never ship unfiled, not so that it can be filed accurately -- it cannot
      tell a Tundra teardown that mentions a Lexus from a luxury-car guide.
 
-A guide the scorer is not confident about lands in `general`, which is a real
-page and not a dumping ground: some guides genuinely apply to anything with
-four wheels, and saying so is more honest than guessing.
+A guide the scorer is not confident about lands in `any`, which is a real page
+and not a dumping ground: some guides genuinely apply to anything with four
+wheels, and saying so is more honest than guessing.
+
+## The size ladder
+
+The first taxonomy here split cars into `sports-car` and `sedan`, which is a
+split by *intent* rather than by *vehicle*. It reads well on a spec sheet and
+badly on a site: a reader who owns a Camry and a reader who owns an M3 were
+both told the site had nothing for them unless they thought of themselves as
+driving a "sedan" or a "sports car" first. Most people know what size car they
+drive and would describe it that way.
+
+So cars are filed by body size -- full-size, mid-size, compact -- with coupes
+kept separate because that is the one size class shoppers actually search by,
+and because a coupe buyer is buying a shape rather than a footprint. Trucks and
+SUVs stay as they were: they are already how those owners describe their own
+vehicles, and splitting a Silverado by "full-size car" would be actively wrong.
 
 ## Why the thresholds are asymmetric
 
@@ -29,6 +44,15 @@ live with a single guide, because an author saying "this is a truck guide" is a
 claim about the guide rather than a guess about it. A type reached by scoring
 needs `MIN_AUTO` guides before it gets a page, because a scorer that is wrong
 once should not be able to mint a URL on its own.
+
+## Retired slugs
+
+`sports-car`, `sedan` and `general` are gone. Their guides were re-filed by hand
+and `RETIRED` maps each one to where it went, so the build can emit a redirect
+rather than leaving a 404 on a URL that has been live since the axis shipped.
+The mapping is one slug to one replacement because each retired bucket was a
+clean split: `sedan` was mostly compact and mid-size cars, `sports-car` was
+mostly coupes.
 """
 
 # slug -> (label, blurb). The blurb is what the page says under its H1; it is
@@ -44,19 +68,27 @@ VEHICLES = {
         'Body-on-frame and crossover, including the full-size SUVs that are a '
         'truck underneath.',
     ),
-    'sports-car': (
-        'Sports Cars',
-        'Hot hatches, coupes and anything bought for the drive rather than the bed.',
+    'full-size': (
+        'Full-Size Cars',
+        'Large sedans and the big saloons that share their parts.',
     ),
-    'sedan': (
-        'Sedans',
-        'Family four-doors and the sport compacts built on the same platforms.',
+    'mid-size': (
+        'Mid-Size Cars',
+        'Family four-doors: Camry, Accord and the sport compacts near them.',
+    ),
+    'compact': (
+        'Compact Cars',
+        'Small four-doors and the hot hatches built on the same platform.',
+    ),
+    'coupe': (
+        'Coupes and Sports Cars',
+        'Two-doors and anything bought for the drive rather than the seats.',
     ),
     'luxury': (
         'Luxury Vehicles',
         'Cars whose infotainment, cabin and service costs are the subject.',
     ),
-    'general': (
+    'any': (
         'Any Vehicle',
         'Guides that apply regardless of what you drive.',
     ),
@@ -84,21 +116,35 @@ VEHICLE_INTRO = {
         'apart, then cover what each actually changes -- ride height and '
         'geometry, tire load range, brake capacity, and the electrical '
         'behaviour that differs between the two groups.'),
-    'sports-car': (
-        'Sports car parts are bought for a measurable change, which makes them '
-        'the easiest category to oversell: a number on a box is not a number at '
-        'the wheels. These guides cover the order to buy parts in so the '
-        'calibration matches the hardware, what a tune actually changes versus '
-        'what it claims, and which bolt-ons need supporting parts before they '
-        'are worth fitting. Where a figure came from a manufacturer or a '
+    'full-size': (
+        'A full-size sedan is a long wheelbase and a heavy curb weight, and '
+        'almost every aftermarket decision follows from those two numbers: the '
+        'spring rate that holds the body up, the brake disc that can absorb the '
+        'mass, the tire load rating that is not optional. These guides treat '
+        'size as the specification it is rather than as a trim level, and where '
+        'a part number only exists for the large platform they say so.'),
+    'mid-size': (
+        'Mid-size cars are where most aftermarket money is spent and where the '
+        'published numbers are least comparable, because the same part is sold '
+        'across three or four model years with one fitment line covering all of '
+        'them. These guides work from the listing text and the manufacturer data '
+        'together: what actually bolts on, what the tune is worth in isolation, '
+        'and the order to buy parts in so the calibration matches the hardware.'),
+    'compact': (
+        'Compact cars and the hot hatches built on them share a platform and '
+        'not much else. A base model and a performance trim can be two seconds '
+        'apart to 60 and use different brakes, different spring rates and a '
+        'different gearbox, while sharing a listing category and a parts '
+        'catalog. These guides separate the trim from the platform before '
+        'recommending anything, and name the figure they are working from.'),
+    'coupe': (
+        'Coupes and sports cars are bought for a measurable change, which makes '
+        'them the easiest category to oversell: a number on a box is not a '
+        'number at the wheels. These guides cover the order to buy parts in so '
+        'the calibration matches the hardware, what a tune actually changes '
+        'versus what it claims, and which bolt-ons need supporting parts before '
+        'they are worth fitting. Where a figure came from a manufacturer or a '
         'published test, it is named.'),
-    'sedan': (
-        'Sedans and the sport compacts built on the same platforms are where '
-        'most people start, and where the cheapest gains are the ones nobody '
-        'sells you. These guides cover the parts that are worth fitting on the '
-        'platform you already own, what each one changes, and the maintenance '
-        'items that behave like modifications because the car was never quite '
-        'right from the factory.'),
     'luxury': (
         'Luxury vehicles are the category where the interesting question is '
         'rarely performance. The parts people search for are the ones that fix '
@@ -107,15 +153,27 @@ VEHICLE_INTRO = {
         'discourage you from doing it yourself. These guides take those '
         'questions on their own terms: what the part does, what it costs, and '
         'what the car does differently once it is fitted.'),
-    'general': (
+    'any': (
         'Guides that apply whatever you drive: tooling, methods and the parts '
         'that behave the same way on any platform.'),
 }
 
 # Order matters: it is the order the vehicle strip renders in, and the order
 # the sitemap lists the pages. Trucks first because that is the bulk of the
-# catalog and the reader most likely to be here.
-ORDER = ['truck', 'suv', 'sports-car', 'sedan', 'luxury', 'general']
+# catalog and the reader most likely to be here, then the size ladder from
+# largest to smallest, which is the order a shopper would think in.
+ORDER = ['truck', 'suv', 'full-size', 'mid-size', 'compact', 'coupe',
+         'luxury', 'any']
+
+# Where the retired slugs went. One target each, because each retired bucket
+# split cleanly enough that a redirect to its majority replacement is honest --
+# and because a 301 to a page that lists most of the same guides is better for
+# a reader than either a 404 or a page that no longer exists.
+RETIRED = {
+    'sports-car': 'coupe',
+    'sedan': 'mid-size',
+    'general': 'any',
+}
 
 # Words that identify a vehicle class when they appear in a guide's body. Only
 # used when front matter is silent. Multi-word entries are matched as
@@ -132,24 +190,31 @@ SIGNALS = {
         'Tahoe', 'Suburban', 'Escalade', 'Yukon', '4Runner', 'Bronco',
         'Explorer', 'Durango', 'Wagoneer', 'Expedition', 'Sequoia', 'SUV',
     ],
-    'sports-car': [
-        'GTI', 'Golf R', 'WRX', 'STI', 'Miata', 'Mustang', 'Camaro',
-        'Corvette', 'Porsche', 'Cayman', 'Boxster', 'BRZ', 'GR86',
-        'hot hatch', 'sports car', 'cat-back',
+    'full-size': [
+        'Taurus', 'Impala', 'Charger', 'Challenger', '300C', 'Crown Victoria',
+        'full-size sedan', 'Caprice', 'SS Sedan',
     ],
-    'sedan': [
-        'Accord', 'Civic', 'Camry', 'Corolla', 'Altima', 'Sonata', 'Elantra',
-        'Jetta', 'sedan', 'sport compact',
+    'mid-size': [
+        'Accord', 'Camry', 'Altima', 'Sonata', 'Malibu', 'Fusion', 'Legacy',
+        'Outback', 'mid-size',
+    ],
+    'compact': [
+        'Civic', 'Corolla', 'Elantra', 'Jetta', 'Golf', 'GTI', 'WRX',
+        'Focus', 'Fiesta', 'Mazda3', 'Impreza', 'hot hatch', 'sport compact',
+    ],
+    'coupe': [
+        'Mustang', 'Camaro', 'Corvette', 'BRZ', 'GR86', 'Miata', 'Porsche',
+        'Cayman', 'Boxster', 'Supra', 'coupe', 'sports car', 'two-door',
     ],
     'luxury': [
-        'Audi', 'Bentley', 'BMW', 'Mercedes', 'Lexus', 'Porsche', 'Genesis',
-        'Cadillac', 'Land Rover', 'Jaguar', 'infotainment',
+        'Audi', 'Bentley', 'BMW', 'Mercedes', 'Lexus', 'Genesis', 'Cadillac',
+        'Land Rover', 'Jaguar', 'infotainment',
     ],
 }
 
 # How many scored mentions a type needs to be confidently the primary one, and
 # how far ahead of the runner-up. Both have to hold. A guide that mentions a
-# truck twice and a sedan twice is not confidently either.
+# truck twice and a coupe twice is not confidently either.
 CONFIDENT = 3
 MARGIN = 2
 
@@ -199,7 +264,7 @@ def classify(meta, body_text):
 
     counts = score(body_text)
     if not counts:
-        return 'general', []
+        return 'any', []
     ranked = sorted(counts.items(), key=lambda kv: (-kv[1], ORDER.index(kv[0])
                                                     if kv[0] in ORDER else 99))
     top, n = ranked[0]
@@ -209,7 +274,7 @@ def classify(meta, body_text):
         # truck guide that spends a section on SUVs is findable from both.
         extra = [v for v, c in ranked[1:] if c >= CONFIDENT]
         return top, extra
-    return 'general', []
+    return 'any', []
 
 
 def group(arts):

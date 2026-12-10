@@ -1,0 +1,33 @@
+{
+ "frames": [
+  [
+   "01",
+   "27258913"
+  ],
+  [
+   "02",
+   "10827691"
+  ],
+  [
+   "03",
+   "3798037"
+  ],
+  [
+   "04",
+   "32662276"
+  ]
+ ],
+ "viewed": [
+  "27258913",
+  "10827691",
+  "3798037",
+  "40206134",
+  "32662276"
+ ],
+ "captions": {
+  "01": "Two exhaust tips under a rear bumper, condensation beaded along the lower lip. Reload page 19 of this listing and between three and five of the thirty products on it are replaced by three to five others, with the address unchanged.",
+  "02": "A pair of chrome tailpipes set into a rear valance, the inner pipe visible inside the outer one. Each load of the page is internally clean — thirty cards, thirty distinct products, no repeats — and still does not agree with the load before it.",
+  "03": "A car's rear bumper and exhaust outlets seen from below, the pipe running back under the body. The products that move are specific ones: the same three leave pages 18 and 19 and the same three arrive, together, in a single read.",
+  "04": "A stainless exhaust box and pipe photographed against black. One product, one card — and the card's position in the thirty on a given page is decided at load time, not by the URL."
+ }
+}

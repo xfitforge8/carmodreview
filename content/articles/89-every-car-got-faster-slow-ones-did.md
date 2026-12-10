@@ -11,8 +11,8 @@ key_fact:
 fun_fact:
   en: "**A 2022 Toyota Aygo X — a 1.0-litre city car — is quicker to 60 than 26 of the 91 cars this index lists from the 1970s.** Among the cars it beats: a 1973 Super Beetle convertible at 23.7 seconds, a 1971 Honda N600 at 20.8, and a 1974 Ford Mustang II at 15.5. The slowest new car on sale is faster than more than a quarter of an entire decade."
 category: Tuning
-vehicle: sports-car
-vehicle_also: [sedan, truck]
+vehicle: mid-size
+vehicle_also: [compact, coupe, full-size]
 status: published
 published: 2026-11-27
 last_updated: 2026-11-27

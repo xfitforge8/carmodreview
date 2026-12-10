@@ -31,8 +31,8 @@ MUTATIONS = [
      A, 'status: published', 0, 'status: draft'),
     ('slug changed',
      A, 'slug: charger-intake-reviews-pooled', 0, 'slug: charger-intake-reviews'),
-    ('vehicle moved off sedan',
-     A, 'vehicle: sedan', 0, 'vehicle: sports-car'),
+    ('vehicle moved off full-size',
+     A, 'vehicle: full-size', 0, 'vehicle: coupe'),
     ('category changed',
      A, 'category: Engine', 0, 'category: Tuning'),
 

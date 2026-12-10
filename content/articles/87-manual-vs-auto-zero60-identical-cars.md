@@ -11,8 +11,8 @@ key_fact:
 fun_fact:
   en: "**The 2024 Mustang Dark Horse is 0.5 seconds slower with the manual, and the 2018 Mustang GT Performance Pack is 0.6 slower** — yet the 2013 Mustang GT is 0.7 faster as a manual. Same nameplate, same index, and the stick shift flipped from winning to losing in a single redesign. The 2022 Golf R makes it look gentle: 5.0 manual, 4.0 automatic, a full second for the pedal."
 category: Tuning
-vehicle: sports-car
-vehicle_also: [sedan, truck]
+vehicle: mid-size
+vehicle_also: [compact, coupe]
 status: published
 published: 2026-11-27
 last_updated: 2026-11-27

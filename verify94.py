@@ -59,8 +59,8 @@ ck('slug is set', re.search(r'^slug: android-infotainment-global-eq$', RAW, re.M
    is not None)
 ck('category is Electrical',
    re.search(r'^category: Electrical$', RAW, re.M) is not None)
-ck('vehicle is general',
-   re.search(r'^vehicle: general$', RAW, re.M) is not None)
+ck('vehicle is any',
+   re.search(r'^vehicle: any$', RAW, re.M) is not None)
 ck('published date is stated', re.search(r'^published: 2026-11-30$', RAW, re.M)
    is not None)
 ck('has an EN section', '## EN' in BODY)

@@ -12,7 +12,7 @@ fun_fact:
   en: "**Two Dorman sensors in the same product line, with identical description text, disagree on both fields.** 974-009 reads Activation Type: Pressure drop and 315 MHz. 974-043 reads Activation Type: Frequency and 433 MHz. Same brand, same copy, different answers."
 category: Wheels & Tires
 vehicle: truck
-vehicle_also: [suv]
+vehicle_also: [suv, any]
 status: published
 published: 2026-11-19
 last_updated: 2026-11-19

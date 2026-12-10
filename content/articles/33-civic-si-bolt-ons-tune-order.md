@@ -11,7 +11,8 @@ key_fact:
 fun_fact:
   en: "KTuner lists **seven boost levels** for one car — factory, 19.5, 21.5, 23 PSI, plus dual-mode maps that split them across the Normal and Sport buttons. The Sport button stops being a throttle map and becomes a **boost switch**."
 category: Tuning
-vehicle: sedan
+vehicle: compact
+vehicle_also: [mid-size]
 status: published
 published: 2026-11-17
 last_updated: 2026-11-17

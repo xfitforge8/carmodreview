@@ -12,7 +12,7 @@ fun_fact:
   en: "The site that sells all three publishes a **CAPA Certified** and an **NSF Certified** field on every headlight — and the DOT-approved pair reads **No** on both. Certified-by-a-body and approved-under-a-standard are different questions, and both are printed in the same spec block."
 category: Electrical
 vehicle: truck
-vehicle_also: [suv]
+vehicle_also: [suv, any]
 status: published
 published: 2026-11-19
 last_updated: 2026-11-19

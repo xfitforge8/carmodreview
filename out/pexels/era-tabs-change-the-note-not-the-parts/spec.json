@@ -1,0 +1,10 @@
+{
+  "frames": [["01", "4116192"], ["02", "4483610"], ["03", "7018662"], ["04", "7019219"]],
+  "viewed": ["4116192", "4483610", "7018662", "7019219"],
+  "captions": {
+    "01": "A workshop wall of hand tools hung on a pegboard in size order, with an engine hanging from a hoist at the right. Every tool has one place and the wall reads correctly; the era note on this catalog reads just as correctly and describes a different set of years than the grid below it.",
+    "02": "A warehouse aisle of builders' merchants stock, boxes stacked to the ceiling on both sides. The organising principle here is visible in the shelving. On the catalog it is a set of era tabs, and the tabs leave the stock alone.",
+    "03": "A red steel parts counter with eight numbered drawers and a label on each. The labels are specific, plausible and era-appropriate — which is exactly what makes the fitment note easy to believe when it names a year the products below it do not cover.",
+    "04": "Shrink-wrapped bales on a pallet rack beside a full aisle. The rack does not restock itself when you walk to a different aisle, and neither does the grid when you click a different era tab."
+  }
+}

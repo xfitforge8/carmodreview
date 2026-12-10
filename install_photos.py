@@ -15,6 +15,16 @@ Files land as NN-<pexelsid>.jpg, which is the naming content/photos/README.md
 specifies so the file stays traceable to its source page.
 
 Run: python3 install_photos.py --slug brake-pad-shelf-scope-guide --frame 01:833320 --caption 01:"text"
+
+Prefer --spec <file.json> over --caption. A caption containing a dollar amount
+was passed as 01:"...$599.95 to $2,375.95..." and the shell expanded $599 and
+$2,375 to nothing, so the installed file read "span .95 to ,375.95". Nothing in
+the pipeline objected: the caption was non-empty, it was the right length, and
+it described the right photograph. It was just missing the numbers.
+
+A caption is prose the article's own figures rest on, so it is data, not a
+command-line argument. The spec file holds:
+    {"frames": [["01", "833320"]], "captions": {"01": "..."}, "viewed": ["833320"]}
 """
 import json
 import os
@@ -79,6 +89,17 @@ def main():
     frames = []
     caps = {}
     viewed = set()
+    if '--spec' in sys.argv:
+        spec = json.load(open(sys.argv[sys.argv.index('--spec') + 1],
+                              encoding='utf-8'))
+        frames = [(p, pid) for p, pid in spec['frames']]
+        caps = spec['captions']
+        viewed = set(spec.get('viewed', []))
+        missing = [p for p, _ in frames if p not in caps]
+        if missing:
+            raise SystemExit(f'no caption for position(s) {missing}')
+        install(slug, [(p, pid, caps[p]) for p, pid in frames], viewed=viewed)
+        return 0
     args = sys.argv[1:]
     i = 0
     while i < len(args):

@@ -11,7 +11,8 @@ key_fact:
 fun_fact:
   en: "The 2.0T died with the 10th generation. The 11th-gen Accord's only 2.0-litre is a **hybrid**, so every listing that says \"2022+ Accord 2.0T\" is selling you a fitment that does not exist."
 category: Exhaust
-vehicle: sedan
+vehicle: mid-size
+vehicle_also: [full-size]
 status: published
 published: 2026-11-16
 last_updated: 2026-11-17

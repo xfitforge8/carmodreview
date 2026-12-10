@@ -12,7 +12,7 @@ fun_fact:
   en: "**Not one of the 159 listings publishes a torque figure.** Not in ft-lbs, not in newton-metres, not anywhere. You are buying a fastener whose entire job is to be tightened to a specific value, and the number appears on none of the pages."
 category: Exhaust
 vehicle: truck
-vehicle_also: [suv, sedan, sports-car]
+vehicle_also: [suv, compact, mid-size, any]
 status: published
 published: 2026-11-24
 last_updated: 2026-11-24

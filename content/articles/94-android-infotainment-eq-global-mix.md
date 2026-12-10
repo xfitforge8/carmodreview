@@ -18,7 +18,7 @@ category: Electrical
 # and it says so in the body. `general` is the honest filing ("applies whatever you
 # drive"), and it stays hidden as a vehicle page until a second guide joins it --
 # MIN_PAGES is 2.
-vehicle: general
+vehicle: any
 status: published
 published: 2026-11-30
 last_updated: 2026-11-30

@@ -11,7 +11,7 @@ key_fact:
 fun_fact:
   en: "**A 2025 F-150 hybrid pickup at 5.0 seconds is quicker than the 1970 Mustang Boss 429 at 5.3** — and dead level with the 2008 Bullitt and the 2010 Mustang GT, both 5.0. The truck that tows the race car now matches the car people bought to race."
 category: Tuning
-vehicle: sports-car
+vehicle: coupe
 vehicle_also: [truck, sedan]
 status: published
 published: 2026-11-21

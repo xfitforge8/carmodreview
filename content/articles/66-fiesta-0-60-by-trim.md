@@ -11,7 +11,7 @@ key_fact:
 fun_fact:
   en: "**The Fiesta got slower to sixty over the period it was marketed on efficiency.** The 2005 Fiesta Diesel ran 10.8 seconds; the 2009 Fiesta Diesel ran 14.4. Four model years, **3.6 seconds lost**, in the same car line that spent those years advertising fuel economy."
 category: Engine
-vehicle: sports-car
+vehicle: compact
 vehicle_also: [sedan, truck]
 status: published
 published: 2026-11-22

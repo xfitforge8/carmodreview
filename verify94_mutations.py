@@ -41,7 +41,7 @@ MUTATIONS = [
     ('slug changed', 'slug: android-infotainment-global-eq', 0,
      'slug: android-eq'),
     ('category changed', 'category: Electrical', 0, 'category: Audio'),
-    ('vehicle moved off general', 'vehicle: general', 0, 'vehicle: truck'),
+    ('vehicle moved off any', 'vehicle: any', 0, 'vehicle: truck'),
 
     # ---- the quote: verbatim, and attributed to the right page -----------
     ('the quote is paraphrased', 'attaching insert effects (equalizer', 0,

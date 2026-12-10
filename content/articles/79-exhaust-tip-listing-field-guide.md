@@ -12,7 +12,7 @@ fun_fact:
   en: "**Two identical 4-inch quad tips from one brand, both named `Fits 3-Inch Tailpipe`, are $54.00 apart — and one of them says in its own feature list that it fits a 2.50-inch tailpipe instead.** The name and the specs on the same page disagree about which pipe the thing goes on."
 category: Exhaust
 vehicle: truck
-vehicle_also: [suv, sedan, sports-car]
+vehicle_also: [suv, compact, mid-size, any]
 status: published
 published: 2026-11-23
 last_updated: 2026-11-23

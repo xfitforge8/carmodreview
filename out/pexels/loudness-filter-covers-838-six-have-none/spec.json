@@ -1,0 +1,10 @@
+{
+  "frames": [["01", "34133277"], ["02", "28641471"], ["03", "27258913"], ["04", "10827691"]],
+  "viewed": ["34133277", "28641471", "27258913", "10827691"],
+  "captions": {
+    "01": "A wall of exhaust tips and mufflers racked on a grid in a parts shop, each one tagged with a handwritten price. The rail this article reads claims a loudness value for all 838 products in its category; six of the parts on a wall like this one carry none.",
+    "02": "Rows of used catalytic converters lined up along shelves in a workshop, one of them marked in red paint. The category's own arithmetic splits at 832 exhaust systems plus 6 power packs, and loudness is the only filter group that counts all 838.",
+    "03": "Two polished exhaust tips under the rear bumper of a parked car, condensation beaded on the lower lip. Loudness is a property of an assembly like this one. A bundle that ships an intake and a cat-back together has no single sound to label.",
+    "04": "A pair of chrome tailpipes emerging from the rear valance of a car, close enough that the inner pipe is visible inside the outer one. Filtering the category by Mild, Aggressive or Moderate returns this kind of product and silently drops the six that have no loudness chip."
+  }
+}

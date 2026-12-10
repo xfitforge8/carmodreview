@@ -11,8 +11,8 @@ key_fact:
 fun_fact:
   en: "**The gap between a Civic Si and a Civic Type R in the same model year has widened, not narrowed.** In 2017 the Si sedan ran 6.4 against the Type R's 5.0 — 1.4 apart. By 2020 it was 6.6 against 4.9, a 1.7-second gap. The Si is not the fast Civic, and it is further from the fast Civic than it used to be."
 category: Tuning
-vehicle: sedan
-vehicle_also: [sports-car]
+vehicle: compact
+vehicle_also: [mid-size]
 status: published
 published: 2026-11-27
 last_updated: 2026-11-27

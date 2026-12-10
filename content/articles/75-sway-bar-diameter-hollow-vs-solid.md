@@ -12,7 +12,7 @@ fun_fact:
   en: "**The cheapest hollow bar is $214.99 and the dearest is $845.99 — and both publish exactly the same field set, the same 1.250 in. diameter, the same 4130 chromoly, and the same fixed valving.** The only number that differs between two listings built that similarly is the price, by $631.00."
 category: Suspension
 vehicle: truck
-vehicle_also: [suv, sports-car, sedan]
+vehicle_also: [suv, coupe, mid-size, any]
 status: published
 published: 2026-11-22
 last_updated: 2026-11-22

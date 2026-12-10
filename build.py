@@ -2324,13 +2324,32 @@ REDIRECTS = {
 }
 
 
+def retired_vehicle_redirects():
+    """Stubs for vehicle hubs whose slug no longer exists.
+
+    vehicles.py replaced `sports-car`, `sedan` and `general` with a size ladder.
+    Those three URLs were live, in the sitemap and internally linked for as long
+    as the axis has shipped, so deleting them would 404 a reader and hand a
+    crawler three dead hub URLs at once. Each gets a stub to its successor.
+
+    Generated from vehicles.RETIRED rather than added to REDIRECTS by hand,
+    because a hand-written entry is a thing the next person has to remember:
+    the mapping already has to exist for the taxonomy to make sense, so it is
+    the right place for the redirect to come from.
+    """
+    return {f'{old}/index.html': f'{new}/index.html'
+            for old, new in vehicles.RETIRED.items()}
+
+
 def build_redirects():
     """Emit meta-refresh stubs for URLs that have moved.
 
-    Two sources, both resolved to a path relative to the site root before
+    Three sources, all resolved to a path relative to the site root before
     anything is written:
 
       * REDIRECTS            -- slugs that were renamed, same directory
+      * retired_vehicle_redirects -- vehicle hubs from the old taxonomy, one
+                                 stub each, to whichever size class absorbed them
       * retired_lang_redirects -- every URL the previous build published under a
                                  retired language prefix, mapped to its English
                                  twin. Generated, so retiring a language cannot
@@ -2347,6 +2366,7 @@ def build_redirects():
     # old site path -> new site path, both relative to the output root
     moves = {old: os.path.join(os.path.dirname(old), new)
              for old, new in REDIRECTS.items()}
+    moves.update(retired_vehicle_redirects())
     moves.update(retired_lang_redirects)
 
     for old, new in moves.items():

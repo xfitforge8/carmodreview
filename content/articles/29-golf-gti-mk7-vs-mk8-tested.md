@@ -11,7 +11,7 @@ key_fact:
 fun_fact:
   en: "APR's own notice removes Stage 2 for everyone, which makes the MK7 the better-supported platform for anyone planning beyond a basic tune."
 category: Engine
-vehicle: sports-car
+vehicle: compact
 status: published
 published: 2026-11-16
 last_updated: 2026-11-17

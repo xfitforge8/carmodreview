@@ -12,7 +12,7 @@ fun_fact:
   en: "**Two pads here publish the same FMSI shape number `D2173` and sit $39.99 apart.** ACDelco's `17D2173CB` is $41.99; Mevotech's `TXBSM2173` is $130.99. Both are cer-met-family pads for the same shape. The number in the middle of both part numbers is the only thing that says so."
 category: Brakes
 vehicle: truck
-vehicle_also: [suv]
+vehicle_also: [suv, compact, any]
 status: published
 published: 2026-11-25
 last_updated: 2026-11-25

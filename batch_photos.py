@@ -58,7 +58,7 @@ QUEUE = {
     'hitch-rattle-which-fix-silverado':
         ['trailer hitch', 'tow hitch receiver', 'pickup truck towing'],
     'intake-fitment-coverage-2019-2026':
-        ['cold air intake', 'car air intake', 'engine air filter'],
+        ['car air filter', 'engine air filter housing', 'auto parts catalog'],
     'loudness-filter-covers-838-six-have-none':
         ['exhaust system car', 'performance exhaust', 'muffler car'],
     'manual-vs-auto-zero60-identical-cars':
@@ -76,7 +76,7 @@ QUEUE = {
     'silverado-headers-finish-price-guide':
         ['exhaust headers', 'car exhaust manifold', 'engine bay exhaust'],
     'silverado-intake-500-plus-ceiling':
-        ['cold air intake', 'air intake system', 'engine bay truck'],
+        ['air filter car', 'pickup truck engine bay', 'engine air intake pipe'],
     'silverado-shock-review-count-shared':
         ['shock absorber', 'car shock absorber suspension', 'off road shock'],
     'silverado-shock-spec-field-wrong':

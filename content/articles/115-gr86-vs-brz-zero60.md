@@ -11,8 +11,8 @@ key_fact:
 fun_fact:
   en: "**Same badge, same year, same trim, different gearbox: the 2017 Toyota 86 is listed at 7.7 with an automatic and 6.3 without one.** That 1.4-second split is larger than the biggest same-year gap between the two different cars, and it is the only thing on the page that reliably separates any two entries."
 category: Tuning
-vehicle: sports-car
-vehicle_also: [sedan]
+vehicle: coupe
+vehicle_also: [mid-size, compact]
 status: published
 published: 2026-12-08
 last_updated: 2026-12-08

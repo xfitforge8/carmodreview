@@ -45,7 +45,7 @@ MUTATIONS = [
     ('status reverted to draft', A, 'status: published', 0, 'status: draft'),
     ('slug changed', A, 'slug: loudness-filter-covers-838-six-have-none', 0,
      'slug: loudness-filter'),
-    ('vehicle moved off truck', A, 'vehicle: truck', 0, 'vehicle: sedan'),
+    ('vehicle moved off truck', A, 'vehicle: truck', 0, 'vehicle: mid-size'),
     ('category changed', A, 'category: Exhaust', 0, 'category: Engine'),
     ('published date drifts', A, 'published: 2026-12-06', 0, 'published: 2026-12-05'),
     ('the capture date drifts', A, '**6 December 2026**', 0, '**5 December 2026**'),

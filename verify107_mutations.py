@@ -37,7 +37,7 @@ MUTATIONS = [
     # ---- metadata ----------------------------------------------------------
     ('status reverted to draft', A, 'status: published', 0, 'status: draft'),
     ('slug changed', A, 'slug: era-note-advertises-the-hybrid', 0, 'slug: era-note'),
-    ('vehicle moved off truck', A, 'vehicle: truck', 0, 'vehicle: sedan'),
+    ('vehicle moved off truck', A, 'vehicle: truck', 0, 'vehicle: mid-size'),
     ('category changed', A, 'category: Engine', 0, 'category: Exterior'),
     ('published date drifts', A, 'published: 2026-12-06', 0, 'published: 2026-12-05'),
     ('the capture date drifts', A, '**6 December 2026**', 1, '**5 December 2026**'),

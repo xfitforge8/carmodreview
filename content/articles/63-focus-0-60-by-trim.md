@@ -11,7 +11,7 @@ key_fact:
 fun_fact:
   en: "**The Focus RS ran 4.5 seconds in 2016, 2017 and 2018 and never came back.** It is quicker than every Mustang in this index that was built before 2011, and quicker than a 2004 F-150 SVT Lightning by 0.6 seconds. The fastest car Ford stopped making is a hatchback."
 category: Engine
-vehicle: sports-car
+vehicle: compact
 vehicle_also: [sedan, truck]
 status: published
 published: 2026-11-21

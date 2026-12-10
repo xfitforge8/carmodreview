@@ -11,7 +11,7 @@ key_fact:
 fun_fact:
   en: "The most-reviewed part in the entire Miata catalog is not a turbo, an ECU or a clutch. It is the **$299.95 Mishimoto radiator, with 86 reviews** — against 0 to 2 for every ECU and every forced-induction kit on the same site."
 category: Tuning
-vehicle: sports-car
+vehicle: coupe
 status: published
 published: 2026-11-18
 last_updated: 2026-11-18

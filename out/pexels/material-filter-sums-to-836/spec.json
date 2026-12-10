@@ -1,0 +1,32 @@
+{
+ "frames": [
+  [
+   "01",
+   "19825178"
+  ],
+  [
+   "02",
+   "15059763"
+  ],
+  [
+   "03",
+   "7790106"
+  ],
+  [
+   "04",
+   "34133277"
+  ]
+ ],
+ "viewed": [
+  "19825178",
+  "15059763",
+  "7790106",
+  "34133277"
+ ],
+ "captions": {
+  "01": "Racked lengths of steel bar and tube in a stockholder's warehouse, sorted by section on horizontal racks. Three material values are being counted here — stainless, aluminized and plain steel — and on the listing they add to 836 against a subcategory of 832.",
+  "02": "A rusted steel panel, the corrosion running in vertical streaks across the grain of the sheet. Rust is the visible difference between a coated material and an uncoated one, and it is not a distinction either of the listing's three material chips makes.",
+  "03": "A sheet of galvanised steel, its spangle pattern visible across the whole surface. The coating is what separates an aluminised part from a stainless one, and only 62 of the 830 cards in this category use a material word at all.",
+  "04": "Exhaust tips and mufflers racked on a grid wall, tagged by hand. Two products in this category show a loudness chip and no material chip at all, which is how 830 becomes 832."
+ }
+}

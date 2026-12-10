@@ -11,7 +11,7 @@ key_fact:
 fun_fact:
   en: "COBB charges the same **$770** for the Accessport on the 2015–2021 WRX and the 2022–2026 WRX, and discounts both to **$654.50**. The newer part carries **seven** CARB Executive Order numbers; the older one carries **two**."
 category: Exhaust
-vehicle: sedan
+vehicle: compact
 status: published
 published: 2026-11-17
 last_updated: 2026-11-17

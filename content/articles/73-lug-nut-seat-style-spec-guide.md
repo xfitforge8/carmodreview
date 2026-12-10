@@ -12,7 +12,7 @@ fun_fact:
   en: "**A $15.99 set of four is $4.00 a nut. A $20.99 set of twenty is $1.05 a nut.** Paying $5.00 more at the till buys sixteen more nuts — the set price and the unit price rank these two nearly opposite ways."
 category: Wheels & Tires
 vehicle: truck
-vehicle_also: [suv, sports-car, sedan]
+vehicle_also: [suv, coupe, mid-size, any]
 status: published
 published: 2026-11-22
 last_updated: 2026-11-22

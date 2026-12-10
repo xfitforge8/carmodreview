@@ -12,7 +12,7 @@ fun_fact:
   en: "**Injector Dynamics names its injectors after a flow rate it then publishes differently.** The ID1050x is advertised at 1,065.0cc/min and the ID1300x at 1,335.0cc/min, so both are named below the number in their own spec block. Neither listing publishes the lb/hr figure that would round them back to the model name."
 category: Engine
 vehicle: truck
-vehicle_also: [suv]
+vehicle_also: [suv, any]
 status: published
 published: 2026-11-20
 last_updated: 2026-11-20

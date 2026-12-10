@@ -47,7 +47,7 @@ check(meta.get('slug') == 'corvette-afm-dfm-disabler-verdict',
 check(str(meta.get('published')) == CAPTURED, 'published date is the capture date')
 check(str(meta.get('last_updated')) == CAPTURED, 'last_updated is the capture date')
 check(meta.get('category') == 'Engine', f'category Engine, got {meta.get("category")!r}')
-check(meta.get('vehicle') == 'sports-car', f'vehicle sports-car, got {meta.get("vehicle")!r}')
+check(meta.get('vehicle') == 'coupe', f'vehicle coupe, got {meta.get("vehicle")!r}')
 check('truck' in (meta.get('vehicle_also') or []), 'vehicle_also includes truck')
 check('suv' in (meta.get('vehicle_also') or []), 'vehicle_also includes suv')
 

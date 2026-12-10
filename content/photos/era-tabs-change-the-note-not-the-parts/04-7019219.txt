@@ -1,0 +1,1 @@
+Shrink-wrapped bales on a pallet rack beside a full aisle. The rack does not restock itself when you walk to a different aisle, and neither does the grid when you click a different era tab.

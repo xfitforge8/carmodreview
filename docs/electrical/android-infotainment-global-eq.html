@@ -14,13 +14,13 @@
 <meta property="og:title" content="Android Automotive EQ: How a Third-Party App Reaches the Global Audio Mix">
 <meta property="og:description" content="A session-0 audio effect needs one normal permission and reaches every app&#x27;s sound. Why it works, why it is deprecated-but-alive, and what the driving-restriction rules actually allow.">
 <meta property="og:url" content="https://carmodreview.com/electrical/android-infotainment-global-eq.html">
-<meta property="og:image" content="https://carmodreview.com/og.png">
+<meta property="og:image" content="https://carmodreview.com/img/photos/android-infotainment-global-eq/01-5260114.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Android Automotive EQ: How a Third-Party App Reaches the Global Audio Mix">
 <meta name="twitter:description" content="A session-0 audio effect needs one normal permission and reaches every app&#x27;s sound. Why it works, why it is deprecated-but-alive, and what the driving-restriction rules actually allow.">
-<meta name="twitter:image" content="https://carmodreview.com/og.png">
+<meta name="twitter:image" content="https://carmodreview.com/img/photos/android-infotainment-global-eq/01-5260114.jpg">
 <link rel="alternate" type="application/rss+xml" title="Car Mod Review" href="https://carmodreview.com/feed.xml">
 <!-- Icons are absolute paths on purpose. The retired /es/ and /kr/ stubs sit
      two directories down, so a relative href there would resolve to
@@ -45,7 +45,7 @@
   "inLanguage": "en",
   "articleSection": "Electrical",
   "image": [
-    "https://carmodreview.com/og.png"
+    "https://carmodreview.com/img/photos/android-infotainment-global-eq/01-5260114.jpg"
   ],
   "author": {
     "@type": "Person",
@@ -180,6 +180,11 @@
     </div>
   </div>
 
+
+  <figure class="fig fig--photo fig--hero">
+    <picture><source type="image/webp" srcset="../img/photos/android-infotainment-global-eq/01-5260114.webp"><img src="../img/photos/android-infotainment-global-eq/01-5260114.jpg" alt="A climate control panel between two vents, with a small display. Controls like these sit in the dash beside the audio head unit and are a reminder that the cabin&#x27;s settings are split across modules, not held in one place." fetchpriority="high" width="1200" height="800" style="aspect-ratio:1200/800" decoding="async"></picture>
+    <figcaption>A climate control panel between two vents, with a small display. Controls like these sit in the dash beside the audio head unit and are a reminder that the cabin&#x27;s settings are split across modules, not held in one place.</figcaption>
+  </figure>
 <p><strong>Modern cars ship with audio hardware that outclasses the software controlling it.</strong> A
 current pickup or SUV with a branded speaker package has more drivers, more amplifier
 channels and more DSP headroom than the head unit&rsquo;s tone screen exposes, and the reason
@@ -203,7 +208,12 @@ output mix. Whatever the source — Spotify, a podcast, satellite radio over IP,
 Bluetooth stream — its samples pass through that mix before reaching the amplifier.</p>
 <p>So you attach a <code>DynamicsProcessing</code> effect to session 0, shape the curve, and every
 app is equalized at once. No per-app hooks, no audio routing interception, no capture.</p>
-<h3>The permission is one line, and it is actually enforced</h3>
+<figure class="fig fig--photo">
+    <picture><source type="image/webp" srcset="../img/photos/android-infotainment-global-eq/02-8305346.webp"><img src="../img/photos/android-infotainment-global-eq/02-8305346.jpg" alt="An infotainment display showing its audio screen. The settings on this screen belong to the head unit; an effect attached at the session level does not appear here." loading="lazy" width="1200" height="800" style="aspect-ratio:1200/800" decoding="async"></picture>
+    <figcaption>An infotainment display showing its audio screen. The settings on this screen belong to the head unit; an effect attached at the session level does not appear here.</figcaption>
+  </figure>
+
+  <h3>The permission is one line, and it is actually enforced</h3>
 <p>This is the part that makes people skeptical, reasonably. A &ldquo;modify global audio&rdquo; power
 sounds like something that should require root.</p>
 <p>It requires <code>MODIFY_AUDIO_SETTINGS</code> — a <strong>normal</strong> permission, granted at install time
@@ -214,7 +224,12 @@ the declaration from the manifest and the effect does not silently do nothing �
 fails to attach.</p>
 <p>That check is also the reason the approach survives Play review: you are asking for a
 power Android grants, gated by a check Android performs.</p>
-<h3>&ldquo;Deprecated&rdquo; is the honest caveat, and it is a real one</h3>
+<figure class="fig fig--photo">
+    <picture><source type="image/webp" srcset="../img/photos/android-infotainment-global-eq/03-8315428.webp"><img src="../img/photos/android-infotainment-global-eq/03-8315428.jpg" alt="A close-up of a single chrome volume knob, the only control in frame. Volume is one of the few settings that acts on the whole output rather than on a frequency band." loading="lazy" width="1600" height="1067" style="aspect-ratio:1600/1067" decoding="async"></picture>
+    <figcaption>A close-up of a single chrome volume knob, the only control in frame. Volume is one of the few settings that acts on the whole output rather than on a frequency band.</figcaption>
+  </figure>
+
+  <h3>&ldquo;Deprecated&rdquo; is the honest caveat, and it is a real one</h3>
 <p>Google&rsquo;s own documentation for <code>AudioEffect</code> — the parent class of both
 <code>DynamicsProcessing</code> and <code>Equalizer</code> — says:</p>
 <blockquote>
@@ -236,6 +251,10 @@ assume it: read the effect&rsquo;s actual attachment, state and enabled flag fro
 framework and put that on screen. If the car&rsquo;s audio HAL is ignoring the request, the
 user should learn that from the app in the first minute, not from a month of thinking
 their hearing is failing.</p>
+<figure class="fig fig--photo">
+    <picture><source type="image/webp" srcset="../img/photos/android-infotainment-global-eq/04-28984412.webp"><img src="../img/photos/android-infotainment-global-eq/04-28984412.jpg" alt="An audio system display lit in a dark cabin. What any of this sounds like depends on the speakers and the cabin, and none of that is visible on a screen." loading="lazy" width="1600" height="1069" style="aspect-ratio:1600/1069" decoding="async"></picture>
+    <figcaption>An audio system display lit in a dark cabin. What any of this sounds like depends on the speakers and the cabin, and none of that is visible on a screen.</figcaption>
+  </figure>
 <h3>Why a graphic EQ alone would not have been enough</h3>
 <p>Here is the part that separates a useful car equalizer from a slider panel, and it is
 audio engineering rather than Android.</p>
@@ -443,9 +462,12 @@ behind a locked menu in your dashboard for years.</p>
       <ul class="side-list">
         <li><a href="../truck/">Pickup Trucks</a></li>
         <li><a href="../suv/">SUVs</a></li>
-        <li><a href="../sports-car/">Sports Cars</a></li>
-        <li><a href="../sedan/">Sedans</a></li>
+        <li><a href="../full-size/">Full-Size Cars</a></li>
+        <li><a href="../mid-size/">Mid-Size Cars</a></li>
+        <li><a href="../compact/">Compact Cars</a></li>
+        <li><a href="../coupe/">Coupes and Sports Cars</a></li>
         <li><a href="../luxury/">Luxury Vehicles</a></li>
+        <li><a href="../any/">Any Vehicle</a></li>
       </ul>
     </div>
 

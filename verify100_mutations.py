@@ -84,7 +84,7 @@ MUTS = [
     ('status reverted to draft', 'status: published', 'status: draft'),
     ('capture date drifted', 'published: 2026-12-02', 'published: 2026-12-01'),
     ('category changed', 'category: Engine', 'category: Tuning'),
-    ('vehicle changed', 'vehicle: sports-car', 'vehicle: truck'),
+    ('vehicle changed', 'vehicle: coupe', 'vehicle: truck'),
 ]
 
 bad = 0

@@ -12,7 +12,7 @@ fun_fact:
   en: "**Monroe's own Quick-Strut line is split down the middle.** The $104.99 171347L and the $128.99 172248 both publish extended and collapsed length. The $155.99 172949 and the $132.99 272729 publish neither. Paying $27 more than the 172248 buys a listing with two fewer measurements on it."
 category: Suspension
 vehicle: truck
-vehicle_also: [suv, sedan, sports-car]
+vehicle_also: [suv, compact, mid-size, any]
 status: published
 published: 2026-11-22
 last_updated: 2026-11-22

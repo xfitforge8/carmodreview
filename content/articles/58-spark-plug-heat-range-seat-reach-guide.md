@@ -12,7 +12,7 @@ fun_fact:
   en: "**Ford's M-12405-35T leaves the Manufacturer Heat Range field blank, then says \"one heat range colder than stock\" in its Notes.** The number the whole article is about is published as prose in a field nobody filters on, on a $64.99 set of six."
 category: Engine
 vehicle: truck
-vehicle_also: [suv]
+vehicle_also: [suv, any]
 status: published
 published: 2026-11-20
 last_updated: 2026-11-20
