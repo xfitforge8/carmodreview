@@ -35,6 +35,9 @@ QUEUE = {
         ['auto parts store shelf', 'car parts warehouse', 'shopping online laptop'],
     'charger-intake-reviews-pooled':
         ['car engine bay', 'air intake filter', 'performance car engine'],
+    'civic-exhaust-dyno-comparison':
+        ['car exhaust system', 'stainless steel exhaust', 'car exhaust tip',
+         'honda civic rear'],
     'civic-si-zero60-every-generation':
         ['honda civic', 'honda civic si', 'sport compact car'],
     'coilovers-vs-leveling-kit-silverado':

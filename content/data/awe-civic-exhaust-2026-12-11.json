@@ -1,0 +1,398 @@
+{
+ "captured": "2026-12-11",
+ "source": "awe-tuning.com Shopify products/<handle>.js",
+ "suites": {
+  "FC1/FC3": {
+   "compare_at_price": 23684,
+   "compare_at_price_max": 173158,
+   "compare_at_price_min": 23684,
+   "description": "<p>\u00a0</p>\n<p><strong>Sin for the Civic. Presenting the AWE Exhaust Suite for the Honda FC1/FC3 Civic Si.<meta charset=\"utf-8\"> </strong></p>\n<p>\u00a0</p>\n<ul>\n<li>Integrated front pipe included in all editions</li>\n<li>Proudly designed, engineered, and manufactured at AWE in the USA</li>\n<li>Max gains of 6 hp and 1 ft-lb of torque at the wheels</li>\n<li>Touring Editions feature patented drone-canceling 180 Technology\u00ae, tuned specifically for the L15</li>\n<li>Handcrafted from 3\u201d CNC mandrel-bent, U.S.-sourced .065\u201d wall T304L stainless steel</li>\n<li>Bespoke stamped stainless steel trident tip MERGE</li>\n<li>Modular tip designs allow easy interchangeability between dual and tri tip configurations</li>\n<li>Less is more: clean, straight-through design maximizes performance</li>\n<li>Direct bolt-on for factory-like simplicity</li>\n<li>Triple or dual 4.5\" double-walled slash-cut tips available in Chrome Silver, Diamond Black, or Vapor Blue</li>\n<li>Perfect fitment guaranteed</li>\n<li>AWE No CEL guarantee</li>\n<li>Lifetime warranty (one year on tip finishes)</li>\n</ul>\n<p><strong>Fitment Notes:</strong></p>\n<ul>\n<li>\n<strong>Looking for replacement tips, or AWE's Vapor Blue tips for your existing exhaust? <a class=\"ql-link\" href=\"https://www.awe-tuning.com/products/individual-tip-kits\" rel=\"noopener noreferrer\" target=\"_blank\">Right this way!</a></strong>\n</li>\n<li><strong>AWE's Vapor Blue tips do not carry a warranty. Be careful when washing those babies (nothing harsh!), and don't use AWE's Tip Tonic on them!</strong></li>\n</ul>",
+   "handle": "honda-fc1-fc3-civic-si-exhaust-suite",
+   "price": 22500,
+   "price_max": 164500,
+   "price_min": 22500,
+   "price_varies": true,
+   "tags": [
+    "15% off during promo",
+    "Civic",
+    "Exhaust System Kit",
+    "Honda"
+   ],
+   "title": "AWE Exhaust Suite for the FC1/FC3 Civic Si",
+   "variants": [
+    {
+     "available": true,
+     "compare_at_price": 128947,
+     "price": 122500,
+     "sku": "3020-32052",
+     "title": "Cat-back / Track Edition (includes Front Pipe) / 2 - Chrome Silver"
+    },
+    {
+     "available": true,
+     "compare_at_price": 128947,
+     "price": 122500,
+     "sku": "3020-33066",
+     "title": "Cat-back / Track Edition (includes Front Pipe) / 2 - Diamond Black"
+    },
+    {
+     "available": true,
+     "compare_at_price": 128947,
+     "price": 122500,
+     "sku": "3020-39066",
+     "title": "Cat-back / Track Edition (includes Front Pipe) / 2 - Vapor Blue"
+    },
+    {
+     "available": true,
+     "compare_at_price": 128947,
+     "price": 122500,
+     "sku": "3020-52008",
+     "title": "Cat-back / Track Edition (includes Front Pipe) / 3 - Chrome Silver"
+    },
+    {
+     "available": true,
+     "compare_at_price": 139474,
+     "price": 132500,
+     "sku": "3020-53010",
+     "title": "Cat-back / Track Edition (includes Front Pipe) / 3 - Diamond Black"
+    },
+    {
+     "available": true,
+     "compare_at_price": 139474,
+     "price": 132500,
+     "sku": "3020-39012",
+     "title": "Cat-back / Track Edition (includes Front Pipe) / 3 - Vapor Blue"
+    },
+    {
+     "available": true,
+     "compare_at_price": 156316,
+     "price": 148500,
+     "sku": "3015-32108",
+     "title": "Cat-back / Touring Edition (includes Front Pipe) / 2 - Chrome Silver"
+    },
+    {
+     "available": true,
+     "compare_at_price": 156316,
+     "price": 148500,
+     "sku": "3015-33122",
+     "title": "Cat-back / Touring Edition (includes Front Pipe) / 2 - Diamond Black"
+    },
+    {
+     "available": true,
+     "compare_at_price": 156316,
+     "price": 148500,
+     "sku": "3015-39122",
+     "title": "Cat-back / Touring Edition (includes Front Pipe) / 2 - Vapor Blue"
+    },
+    {
+     "available": true,
+     "compare_at_price": 167895,
+     "price": 159500,
+     "sku": "3015-52012",
+     "title": "Cat-back / Touring Edition (includes Front Pipe) / 3 - Chrome Silver"
+    },
+    {
+     "available": true,
+     "compare_at_price": 173158,
+     "price": 164500,
+     "sku": "3015-53014",
+     "title": "Cat-back / Touring Edition (includes Front Pipe) / 3 - Diamond Black"
+    },
+    {
+     "available": true,
+     "compare_at_price": 173158,
+     "price": 164500,
+     "sku": "3015-59016",
+     "title": "Cat-back / Touring Edition (includes Front Pipe) / 3 - Vapor Blue"
+    },
+    {
+     "available": true,
+     "compare_at_price": 23684,
+     "price": 22500,
+     "sku": "3820-11040",
+     "title": "Conversion Kit / Touring-to-Track / N/A"
+    },
+    {
+     "available": true,
+     "compare_at_price": 25789,
+     "price": 24500,
+     "sku": "3815-11048",
+     "title": "Conversion Kit / Track-to-Touring / N/A"
+    },
+    {
+     "available": true,
+     "compare_at_price": 23684,
+     "price": 22500,
+     "sku": "3810-31016",
+     "title": "Conversion Kit / Triple-to-Dual Tip Conversion Kit / N/A"
+    },
+    {
+     "available": true,
+     "compare_at_price": 35263,
+     "price": 33500,
+     "sku": "3810-52018",
+     "title": "Conversion Kit / Dual-to-Triple Tip Conversion Kit / 1 - Chrome Silver"
+    },
+    {
+     "available": true,
+     "compare_at_price": 45789,
+     "price": 43500,
+     "sku": "3810-53020",
+     "title": "Conversion Kit / Dual-to-Triple Tip Conversion Kit / 1 - Diamond Black"
+    },
+    {
+     "available": true,
+     "compare_at_price": 45789,
+     "price": 43500,
+     "sku": "3810-59020",
+     "title": "Conversion Kit / Dual-to-Triple Tip Conversion Kit / 1 - Vapor Blue"
+    }
+   ]
+  },
+  "FE1": {
+   "compare_at_price": 35263,
+   "compare_at_price_max": 167895,
+   "compare_at_price_min": 35263,
+   "description": "<div>\n<strong>Presenting the AWE Exhaust Suite for the FE1 Civic Si / DE4 Acura Integra:<br></strong><br>\n</div>\n<ul>\n<li>Unique single 3\u201d to dual 3\u201d catback design for the FE1 Si\u00a0</li>\n<li>Includes frontpipe designed to respect the factory downpipe connection</li>\n<li>Midpipe features a bullet-style resonator</li>\n<li>Available as sophisticated Touring Edition and unleashed Track Edition</li>\n<li>Touring Edition features AWE\u2019s patented drone-canceling 180 Technology\u00ae</li>\n<li>Dyno-proven max gains of +10 hp and +7 lb-ft of torque at the wheels</li>\n<li>Dual 5\u201d slash-cut, double-walled tips in Chrome Silver, Diamond Black, or Vapor Blue</li>\n<li>Handcrafted from 3\u201d CNC mandrel-bent, U.S.-sourced .065\u201d wall T304L stainless steel</li>\n<li>Straight-forward install: no motor mount removal and generous clearances</li>\n<li>Less is more: clean, straight-through design maximizes performance</li>\n<li>Direct bolt-on for factory-like simplicity</li>\n<li>Perfect fitment guaranteed</li>\n<li>AWE No CEL Guarantee</li>\n<li>Lifetime warranty</li>\n</ul>\n<p><strong>Fitment Notes:</strong></p>\n<ul>\n<li>\n<strong>Looking for replacement tips, or AWE's Vapor Blue tips for your existing exhaust? <a class=\"ql-link\" href=\"https://www.awe-tuning.com/products/individual-tip-kits\" rel=\"noopener noreferrer\" target=\"_blank\">Right this way!</a></strong>\n</li>\n<li><strong>AWE's Vapor Blue tips do not carry a warranty. Be careful when washing those babies (nothing harsh!), and don't use AWE's Tip Tonic on them!</strong></li>\n</ul>",
+   "handle": "awe-exhaust-suite-for-fe1-civic-si-5th-gen-acura-integra",
+   "price": 33500,
+   "price_max": 159500,
+   "price_min": 33500,
+   "price_varies": true,
+   "tags": [
+    "15% off during promo",
+    "Acura",
+    "Civic",
+    "Civic Si",
+    "DE4",
+    "Exhaust System Kit",
+    "FE1",
+    "Honda",
+    "Integra",
+    "Si"
+   ],
+   "title": "AWE Exhaust Suite for FE1 Honda Civic Si",
+   "variants": [
+    {
+     "available": true,
+     "compare_at_price": 139474,
+     "price": 132500,
+     "sku": "3020-32331",
+     "title": "Track / Chrome Silver"
+    },
+    {
+     "available": true,
+     "compare_at_price": 139474,
+     "price": 132500,
+     "sku": "3020-33331",
+     "title": "Track / Diamond Black"
+    },
+    {
+     "available": true,
+     "compare_at_price": 139474,
+     "price": 132500,
+     "sku": "3020-39331",
+     "title": "Track / Vapor Blue"
+    },
+    {
+     "available": true,
+     "compare_at_price": 167895,
+     "price": 159500,
+     "sku": "3015-32331",
+     "title": "Touring / Chrome Silver"
+    },
+    {
+     "available": true,
+     "compare_at_price": 162632,
+     "price": 154500,
+     "sku": "3015-33331",
+     "title": "Touring / Diamond Black"
+    },
+    {
+     "available": true,
+     "compare_at_price": 162632,
+     "price": 154500,
+     "sku": "3015-39331",
+     "title": "Touring / Vapor Blue"
+    },
+    {
+     "available": true,
+     "compare_at_price": 35263,
+     "price": 33500,
+     "sku": "3820-11331",
+     "title": "Touring-to-Track / N/A"
+    },
+    {
+     "available": true,
+     "compare_at_price": 56316,
+     "price": 53500,
+     "sku": "3815-11331",
+     "title": "Track-to-Touring / N/A"
+    }
+   ]
+  },
+  "FK8": {
+   "compare_at_price": 23684,
+   "compare_at_price_max": 184737,
+   "compare_at_price_min": 23684,
+   "description": "<p>\u00a0</p>\n<p><strong>VTEC. Turbo. AWE. Presenting the AWE Exhaust Suite for the Honda FK8 Civic Type R:<br></strong><br></p>\n<ul>\n<li>Integrated frontpipe included in all editions</li>\n<li>Proudly designed, engineered, and manufactured at AWE in the USA</li>\n<li>Max gains of 5 hp and 9 ft-lbs of torque at the wheels</li>\n<li>Touring Editions feature patented drone-canceling 180 Technology\u00ae, tuned specifically for the K20</li>\n<li>Handcrafted from 3\u201d CNC mandrel-bent, U.S.-sourced .065\u201d wall T304L stainless steel</li>\n<li>Touring Edition with DualPhase mid pipe engineered for additional sound tuning with aftermarket DPs</li>\n<li>Bespoke stamped stainless steel trident tip MERGE</li>\n<li>Less is more: clean, straight-through design maximizes performance</li>\n<li>Direct bolt-on for factory-like simplicity</li>\n<li>Triple 4.5\" double-walled slash-cut tips available in Chrome Silver, Diamond Black, or Vapor Blue</li>\n<li>Perfect fitment guaranteed</li>\n<li>AWE No CEL guarantee</li>\n<li>Lifetime warranty</li>\n</ul>\n<p><strong>Fitment Notes:</strong></p>\n<ul>\n<li>\n<strong>Looking for replacement tips, or AWE's Vapor Blue tips for your existing exhaust? <a class=\"ql-link\" href=\"https://www.awe-tuning.com/products/individual-tip-kits\" rel=\"noopener noreferrer\" target=\"_blank\">Right this way!</a></strong>\n</li>\n<li><strong>AWE's Vapor Blue tips do not carry a warranty. Be careful when washing those babies (nothing harsh!), and don't use AWE's Tip Tonic on them!</strong></li>\n</ul>",
+   "handle": "honda-fk8-civic-type-r-exhaust-suite",
+   "price": 22500,
+   "price_max": 175500,
+   "price_min": 22500,
+   "price_varies": true,
+   "tags": [
+    "15% off during promo",
+    "Civic",
+    "CTR",
+    "Exhaust Pipe",
+    "Exhaust System Kit",
+    "Honda"
+   ],
+   "title": "AWE Exhaust Suite for FK8 Civic Type R",
+   "variants": [
+    {
+     "available": true,
+     "compare_at_price": 145789,
+     "price": 138500,
+     "sku": "3020-52000",
+     "title": "Cat-back / Track Edition (includes Front Pipe) / 3 - Chrome Silver"
+    },
+    {
+     "available": true,
+     "compare_at_price": 145789,
+     "price": 138500,
+     "sku": "3020-53002",
+     "title": "Cat-back / Track Edition (includes Front Pipe) / 3 - Diamond Black"
+    },
+    {
+     "available": true,
+     "compare_at_price": 145789,
+     "price": 138500,
+     "sku": "3020-59004",
+     "title": "Cat-back / Track Edition (includes Front Pipe) / 3 - Vapor Blue"
+    },
+    {
+     "available": true,
+     "compare_at_price": 184737,
+     "price": 175500,
+     "sku": "3015-42666",
+     "title": "Cat-back / Touring Edition (includes Front Pipes and DualPhase Mid Pipe) / 3 - Chrome Silver"
+    },
+    {
+     "available": true,
+     "compare_at_price": 184737,
+     "price": 175500,
+     "sku": "3015-43000",
+     "title": "Cat-back / Touring Edition (includes Front Pipes and DualPhase Mid Pipe) / 3 - Diamond Black"
+    },
+    {
+     "available": true,
+     "compare_at_price": 184737,
+     "price": 175500,
+     "sku": "3015-49333",
+     "title": "Cat-back / Touring Edition (includes Front Pipes and DualPhase Mid Pipe) / 3 - Vapor Blue"
+    },
+    {
+     "available": true,
+     "compare_at_price": 35263,
+     "price": 33500,
+     "sku": "3820-11038",
+     "title": "Conversion Kit / Touring-to-Track / N/A"
+    },
+    {
+     "available": true,
+     "compare_at_price": 59474,
+     "price": 56500,
+     "sku": "3815-11046",
+     "title": "Conversion Kit / Track-to-Touring / N/A"
+    },
+    {
+     "available": true,
+     "compare_at_price": 23684,
+     "price": 22500,
+     "sku": "3810-31016",
+     "title": "Conversion Kit / Triple-to-Dual Tip Conversion Kit / N/A"
+    }
+   ]
+  },
+  "FL5": {
+   "compare_at_price": 43684,
+   "compare_at_price_max": 194211,
+   "compare_at_price_min": 43684,
+   "description": "<p><strong>Full boost ahead. Presenting the AWE Exhaust Suite for the Honda FL5 Civic Type R:</strong></p>\n<ul>\n<li>Full 3\u201d catbacks for the FL5 Civic Type R</li>\n<li>Integrated 3\u201d frontpipe includes a unique flange and gasket to accommodate a true 3\u201d diameter from inlet to outlet while successfully mating to the factory interface</li>\n<li>Dyno-proven max gains of 14 hp and 13 ft-lbs of torque at the wheels (stock downpipe)</li>\n<li>Options include Touring and Track Edition configurations</li>\n<li>Touring Editions feature patented drone-canceling 180 Technology\u00ae, bespoke for the FL5, developed with and without aftermarket catted DPs</li>\n<li>Track Edition: 36.5 lbs, Touring Edition: 46 lbs, Stock: 50.5 lbs</li>\n<li>Handcrafted from 3\u201d CNC mandrel-bent, U.S.-sourced .065\u201d wall T304L stainless steel</li>\n<li>Straight-forward install: no motor mount removal, and generous clearances</li>\n<li>Direct bolt-on for factory-like simplicity</li>\n<li>Stamped stainless steel trident tip merge with triple 4.5\" double-walled slash-cut tips available in Diamond Black, Chrome Silver, or Vapor Blue</li>\n<li>Proudly designed, engineered, and manufactured at AWE in the USA</li>\n<li>Perfect fitment guaranteed</li>\n<li>AWE No CEL Guarantee</li>\n<li>Lifetime warranty</li>\n</ul>\n<p><strong>Fitment Notes:</strong></p>\n<ul>\n<li>\n<strong>Looking for replacement tips, or AWE's Vapor Blue tips for your existing exhaust? <a class=\"ql-link\" href=\"https://www.awe-tuning.com/products/individual-tip-kits\" rel=\"noopener noreferrer\" target=\"_blank\">Right this way!</a></strong>\n</li>\n<li><strong>AWE's Vapor Blue tips do not carry a warranty. Be careful when washing those babies (nothing harsh!), and don't use AWE's Tip Tonic on them!</strong></li>\n</ul>",
+   "handle": "awe-exhaust-suite-for-fl5-honda-civic-type-r",
+   "price": 41500,
+   "price_max": 184500,
+   "price_min": 41500,
+   "price_varies": true,
+   "tags": [
+    "15% off during promo",
+    "Civic",
+    "CTR",
+    "Exhaust System Kit",
+    "FL5",
+    "Honda",
+    "Type-R"
+   ],
+   "title": "AWE Exhaust Suite for the FL5 Honda Civic Type-R",
+   "variants": [
+    {
+     "available": true,
+     "compare_at_price": 141579,
+     "price": 134500,
+     "sku": "3020-52287",
+     "title": "Track / Chrome Silver"
+    },
+    {
+     "available": true,
+     "compare_at_price": 141579,
+     "price": 134500,
+     "sku": "3020-53287",
+     "title": "Track / Diamond Black"
+    },
+    {
+     "available": true,
+     "compare_at_price": 141579,
+     "price": 134500,
+     "sku": "3020-59287",
+     "title": "Track / Vapor Blue"
+    },
+    {
+     "available": true,
+     "compare_at_price": 194211,
+     "price": 184500,
+     "sku": "3015-52287",
+     "title": "Touring / Chrome Silver"
+    },
+    {
+     "available": true,
+     "compare_at_price": 194211,
+     "price": 184500,
+     "sku": "3015-53287",
+     "title": "Touring / Diamond Black"
+    },
+    {
+     "available": true,
+     "compare_at_price": 194211,
+     "price": 184500,
+     "sku": "3015-59287",
+     "title": "Touring / Vapor Blue"
+    },
+    {
+     "available": true,
+     "compare_at_price": 83684,
+     "price": 79500,
+     "sku": "3815-11287",
+     "title": "Track-to-Touring / N/A"
+    },
+    {
+     "available": true,
+     "compare_at_price": 43684,
+     "price": 41500,
+     "sku": "3820-11287",
+     "title": "Touring-to-Track / N/A"
+    }
+   ]
+  }
+ }
+}
