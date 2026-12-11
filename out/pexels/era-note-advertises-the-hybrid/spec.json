@@ -1,0 +1,17 @@
+{
+  "frames": [
+    ["01", "35503906"],
+    ["02", "7019223"],
+    ["03", "40662088"],
+    ["04", "34718928"],
+    ["05", "34337558"]
+  ],
+  "viewed": ["35503906", "7019223", "40662088", "34718928", "34337558"],
+  "captions": {
+    "01": "Car doors in different colours arranged in a junkyard setting. Each door belongs to one car, and nothing on it identifies which — the same problem a trim name listed in an era note has.",
+    "02": "A man pushing a cart through a busy warehouse aisle. The parts he is collecting are found by a catalog entry, and the entry is only as good as the field that identifies the car.",
+    "03": "A close-up of a vintage car engine, with its mechanical components and castings visible. An engine code can be read off a casting; the trim name the catalog lists for it cannot be confirmed that way.",
+    "04": "Metal moulds arranged on industrial shelving, stored in order. The order is what makes them retrievable, and a year-and-trim filter is the same idea — a retrieval key, not a fitment guarantee.",
+    "05": "An empty rustic car workshop with tools, machinery and car lifts. Nothing here is being worked on, which is the state of any part you have matched to your truck from a listing alone."
+  }
+}

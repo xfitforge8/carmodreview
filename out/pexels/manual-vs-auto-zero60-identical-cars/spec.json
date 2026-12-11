@@ -1,0 +1,17 @@
+{
+  "frames": [
+    ["01", "38056721"],
+    ["02", "14408750"],
+    ["03", "28926633"],
+    ["04", "5215655"],
+    ["05", "20221001"]
+  ],
+  "viewed": ["38056721", "14408750", "28926633", "5215655", "20221001"],
+  "captions": {
+    "01": "A car's manual transmission shift knob with its gear pattern visible. The pattern on the knob is the only thing that tells you which gearbox this car has; the 0-60 index often does not say.",
+    "02": "An automatic car gear shifter in a sleek interior. No clutch pedal anywhere is the arrangement that overtook the manual on most cars in this guide's data.",
+    "03": "A modern automatic car gear shifter displaying P, R, N and D settings. The gate gives the lever a manual side; the car is an automatic either way.",
+    "04": "A manual gear shifter inside a vehicle, with the knob in focus. The knob is what marks the car as a manual in a photograph, and it is exactly the detail a spec table leaves out.",
+    "05": "An automatic gearstick lever in a modern car interior. Nothing in the frame distinguishes it from a manual without reading the markings, and that is the honest state of most of the source rows."
+  }
+}

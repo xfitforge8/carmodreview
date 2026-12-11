@@ -1,0 +1,1 @@
+A warehouse worker sorting items on shelves in an organised storage space. What the shelf label says about a part is a claim; whether the part matches it is the thing worth checking.

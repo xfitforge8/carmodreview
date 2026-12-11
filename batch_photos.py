@@ -88,8 +88,12 @@ QUEUE = {
         ['tonneau cover truck bed', 'pickup truck bed cover', 'truck bed'],
     'towing-listings-two-spec-fields':
         ['towing trailer hitch', 'pickup towing trailer', 'trailer coupler'],
+    # "dynamometer engine test" and "dynamometer" returned aircraft rigs, a
+    # turboprop factory and lab benches: Pexels has almost no real dyno-cell
+    # photography and its keyword index fills the gap with anything instrumented.
+    # The part still has to be a truck in a workshop, so the queries name one.
     'truck-youtube-channels-what-they-measure':
-        ['truck on dyno', 'dynamometer engine test', 'car workshop engine'],
+        ['pickup truck workshop', 'mechanic truck engine', 'truck repair garage'],
     'year-is-half-the-question':
         ['auto parts store', 'car parts shelves', 'engine parts store'],
 }

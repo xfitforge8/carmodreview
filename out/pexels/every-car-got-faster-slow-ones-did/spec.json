@@ -1,0 +1,17 @@
+{
+  "frames": [
+    ["01", "12505996"],
+    ["02", "33610551"],
+    ["03", "38175765"],
+    ["04", "14277540"],
+    ["05", "35101711"]
+  ],
+  "viewed": ["12505996", "33610551", "38175765", "14277540", "35101711", "18059861", "3752194"],
+  "captions": {
+    "01": "A yellow convertible sports car speeding on a racetrack, the wheels and background blurred. The blur is the picture's whole subject: speed, with no instrument and no number attached to it.",
+    "02": "A white sports car driving fast on a city street at night. The car is moving hard and the frame records nothing measurable about it.",
+    "03": "A car racing on a European circuit with the track and greenery behind. It is the fastest-looking car in this set and it is also outside the data entirely — the index this guide works from covers road cars.",
+    "04": "A red coupe driving fast on a highway with the trees blurred past it. It shows the kind of car the index does cover, moving, with no time attached.",
+    "05": "A silver sports car in motion on an urban road, photographed from the side. The car is what is moving; the frame carries no figure to quote against it."
+  }
+}

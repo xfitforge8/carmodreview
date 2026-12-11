@@ -1,0 +1,17 @@
+{
+  "frames": [
+    ["01", "9783487"],
+    ["02", "13329676"],
+    ["03", "15604156"],
+    ["04", "12992872"],
+    ["05", "32447521"]
+  ],
+  "viewed": ["9783487", "13329676", "15604156", "12992872", "32447521"],
+  "captions": {
+    "01": "Two Volkswagen cars parked on a city street during twilight. Both carry the same badge and they are not the same car, which is the whole of this guide's argument.",
+    "02": "A classic Volkswagen Golf hatchback parked outdoors in an urban setting. The generation is legible from the shape rather than from a plate.",
+    "03": "A vintage red Volkswagen car parked on a quiet autumn street with trees and cobblestones. The frame dates it only by its shape.",
+    "04": "A black Volkswagen Golf R parked on a road. This is the fast end of the badge's range — the opposite end from the early cars in the frames above.",
+    "05": "A stanced blue VW Golf parked on a race track in Brazil, carrying aftermarket modifications. This one is modified, which is exactly the kind of car a factory 0-60 index does not list."
+  }
+}

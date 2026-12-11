@@ -1,0 +1,1 @@
+A hardware storage system with numbered bins containing nuts, seen from the side. Each bin is labelled with the size it holds, and a parts counter works from the label rather than from the part.

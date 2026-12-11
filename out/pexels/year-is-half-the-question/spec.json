@@ -1,0 +1,17 @@
+{
+  "frames": [
+    ["01", "8985969"],
+    ["02", "7018662"],
+    ["03", "7019213"],
+    ["04", "39584965"],
+    ["05", "4116192"]
+  ],
+  "viewed": ["8985969", "7018662", "7019213", "39584965", "4116192"],
+  "captions": {
+    "01": "A car engine under an open hood in a well-lit indoor garage. The engine is the part whose identity is stamped into the casting; the trim name on the car around it is not, and that gap is what this guide is about.",
+    "02": "A warehouse shelving unit with numbered bins for storage and inventory. The numbering is what makes the stock findable, and a catalog's year and engine fields are the same idea applied to a car.",
+    "03": "A warehouse worker sorting items on shelves in an organised storage space. What the shelf label says about a part is a claim; whether the part matches it is the thing worth checking.",
+    "04": "A hardware storage system with numbered bins containing nuts, seen from the side. Each bin is labelled with the size it holds, and a parts counter works from the label rather than from the part.",
+    "05": "An auto workshop displaying a collection of engine parts and repair equipment. These are the components a year-and-engine lookup is supposed to identify before anything is bought."
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "frames": [
+    ["01", "34133277"],
+    ["02", "19963425"],
+    ["03", "28641471"],
+    ["04", "36103860"],
+    ["05", "19512692"]
+  ],
+  "viewed": ["34133277", "19963425", "28641471", "36103860", "19512692"],
+  "captions": {
+    "01": "Automotive exhaust parts displayed on a grid wall in an industrial garage. Nothing on the wall states a fitment, and a finish grade cannot be judged from a photograph of it either.",
+    "02": "A modified car engine with its components visible. The manifold is where a header starts, and the finish on it is a decision about how long the part survives rather than how it performs.",
+    "03": "Rows of used catalytic converters in an automotive workshop. The converter is downstream of the header, and what bolts ahead of it sets what the rest of the system can be.",
+    "04": "A close-up of a high-performance engine in a modified car. The parts bolted to it are the ones whose finish this guide is pricing, and the finish is most of what the extra money buys.",
+    "05": "Shiny chrome exhaust pipes on a classic hot rod, photographed in Nelson, Wisconsin. Chrome is the finish people picture when they say headers; the price difference between it and a coated steel part is the article's subject."
+  }
+}

@@ -1,0 +1,1 @@
+A warehouse shelving unit with numbered bins for storage and inventory. The numbering is what makes the stock findable, and a catalog's year and engine fields are the same idea applied to a car.

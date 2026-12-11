@@ -1,0 +1,17 @@
+{
+  "frames": [
+    ["01", "13065692"],
+    ["02", "3862611"],
+    ["03", "38291710"],
+    ["04", "12203702"],
+    ["05", "7019607"]
+  ],
+  "viewed": ["13065692", "3862611", "38291710", "12203702", "7019607"],
+  "captions": {
+    "01": "A mechanic diagnosing a car engine with a diagnostic tool. The tool gives a reading; whether the video you are watching shows the tool or only the conclusion is the distinction this guide draws.",
+    "02": "A female engineer standing in an anechoic chamber with a car for sound testing. This is what an actual controlled sound measurement looks like; a phone recording in a driveway is not this.",
+    "03": "A Mitutoyo dial indicator measuring tool, photographed in black and white. The gauge gives a number to a hundredth of a millimetre, and the number means nothing without knowing what surface it was zeroed on.",
+    "04": "A man in a blue uniform using advanced diagnostic equipment inside a workshop. The equipment is in frame, which is the thing worth checking for: a video that shows only the screen has shown you the reading and not the method.",
+    "05": "A close-up of a dirty truck chassis and tyres, showing the running gear underneath. Nothing here is a measurement, and this is the view most install videos actually give you."
+  }
+}

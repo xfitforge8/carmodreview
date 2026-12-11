@@ -1,0 +1,17 @@
+{
+  "frames": [
+    ["01", "25526032"],
+    ["02", "15020828"],
+    ["03", "32726158"],
+    ["04", "4116170"],
+    ["05", "24013016"]
+  ],
+  "viewed": ["25526032", "15020828", "32726158", "4116170", "24013016"],
+  "captions": {
+    "01": "A red Chevrolet Silverado 1500 parked in a rustic driveway surrounded by forest and cottage. The truck is the vehicle this article's fitment question is about; which of its two modules you own is not visible from outside.",
+    "02": "A close-up of a Chevrolet engine with performance parts visible. The engine is where the two control modules are wired in, and where a fitment check has to reach before it means anything.",
+    "03": "A classic black muscle car with the hood open, engine on show in a parking area. It is older than the truck in this article, which is the point of the frame: the same physical engine bay carries very different electronics by year.",
+    "04": "A white Chevrolet car lifted for maintenance in an automotive repair shop. Being under the vehicle is what a real fitment check needs, and it is what a listing page cannot do for you.",
+    "05": "A close-up of a polished high-performance car engine with its components and pipes visible. Nothing in the frame tells you which module controls it, which is exactly the ambiguity this article works through."
+  }
+}

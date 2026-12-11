@@ -1,0 +1,1 @@
+A modern automatic car gear shifter displaying P, R, N and D settings. The gate gives the lever a manual side; the car is an automatic either way.
