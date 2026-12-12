@@ -222,6 +222,7 @@ from photos import (inject_photos, find_photos, photo_html, category_photo,
                     CATEGORY_SOURCE)
 import product_photos
 import vehicles
+import hub_bodies
 import videos
 
 # ───────────────────────────────────────────────────── analytics (Cloudflare)
@@ -2491,7 +2492,7 @@ def build_legacy_pages(sidebar_entries=None):
     tracked = os.path.join(ROOT, 'content', 'legacy')
     legacy = [('cold-air-intakes/best-cold-air-intake-f150-50l.html',
                'f150-50l-intake.src.html'),
-              ('cold-air-intakes/index.html', None)]
+              ('cold-air-intakes/index.html', 'cold-air-intakes-hub.src.html')]
     n = 0
     for relp, tracked_name in legacy:
         candidates = [os.path.join(tracked, tracked_name)] if tracked_name else []
@@ -3502,7 +3503,12 @@ def build_category_pages(arts, sidebar_entries=None):
                      f'  <h1>{html.escape(name)}</h1>\n'
                      + hub_fig
                      + hub_intro(cs, len(items))
-                     + f'  <ul class="post-list">\n{"".join(rows)}  </ul>\n')
+                     + f'  <ul class="post-list">\n{"".join(rows)}  </ul>\n'
+                     # The category's own prose, below the full index -- the
+                     # same position the hand-written intake hub has always put
+                     # "what we check" in, and above the point where a reader
+                     # who found what they wanted has already left.
+                     + resolve_links(hub_bodies.body_for(cs), rel))
             # English only; see the note on the about page above.
             # "/engine/" not "/engine/index.html". GitHub Pages serves identical
             # bytes from both, and two URLs for one hub is the duplicate the
@@ -3689,7 +3695,9 @@ def build_vehicle_pages(arts, sidebar_entries=None):
                  + fig
                  + f'  <p class="dek">{html.escape(vehicles.VEHICLE_INTRO.get(vslug, blurb))} '
                  f'{n_items} {plural}.</p>\n'
-                 + ''.join(sections_html) + more)
+                 + ''.join(sections_html)
+                 + resolve_links(hub_bodies.vehicle_body_for(vslug), rel)
+                 + more)
 
         url = f'{DOMAIN}/{vslug}/'
         title = f'{label} Guides and Fitment | Car Mod Review'
@@ -4214,9 +4222,50 @@ def build_sitemap(arts):
     for v in vehicles.live(vehicles.group(arts)):
         urls.append((f'{DOMAIN}/{v}/', v_newest.get(v)))
 
-    # hand-written pages carried forward from the pre-generator site
-    urls.append((f'{DOMAIN}/cold-air-intakes/', '2026-10-30'))
-    urls.append((f'{DOMAIN}/cold-air-intakes/best-cold-air-intake-f150-50l.html', '2026-10-30'))
+    # A hub's lastmod used to be its newest guide and nothing else, which was
+    # true while the page was a heading plus a list: the only thing that could
+    # change its bytes was a new guide. It is not true now. Each hub carries its
+    # own prose, from CATEGORY_BODY / VEHICLE_BODY in hub_bodies.py, so editing
+    # that one file changes eighteen pages without touching a single article --
+    # and the sitemap would go on reporting the old date, which is the
+    # "not-newer lastmod tells the crawler not to bother" failure the comment on
+    # `d` above already describes for articles. Take the later of the two
+    # inputs. git_date() returns None for an untracked or uncommitted file, so
+    # this degrades to the guide date rather than inventing one.
+    _bodies_src = git_date(os.path.join(ROOT, 'hub_bodies.py'))
+    if _bodies_src:
+        _with_body = (set(f'{DOMAIN}/{c}/' for c in hub_bodies.CATEGORY_BODY)
+                      | set(f'{DOMAIN}/{v}/' for v in hub_bodies.VEHICLE_BODY))
+        urls = [(u, max(d or '', _bodies_src) if u in _with_body else d)
+                for u, d in urls]
+
+    # hand-written pages carried forward from the pre-generator site. Their
+    # lastmod is the date of the tracked source they are built from, for the
+    # same reason every static page above uses _source_date: these are not
+    # articles, so there is no frontmatter to read, and the two were pinned to
+    # 2026-10-30 forever even after both were edited.
+    for _relp, _src in (('cold-air-intakes/', 'content/legacy/cold-air-intakes-hub.src.html'),
+                        ('cold-air-intakes/best-cold-air-intake-f150-50l.html',
+                         'content/legacy/f150-50l-intake.src.html')):
+        urls.append((f'{DOMAIN}/{_relp}',
+                     git_date(os.path.join(ROOT, _src)) or '2026-10-30'))
+    # A hub's lastmod used to be its newest guide and nothing else, which was
+    # true while the page was a heading plus a list: the only thing that could
+    # change its bytes was a new guide. It is not true now. Each hub carries its
+    # own prose from hub_bodies.py, and /luxury/'s comes from VEHICLE_BODY, so
+    # editing that file changes eighteen pages without touching a single
+    # article -- and the sitemap would go on reporting the old date, which is
+    # the "not-newer lastmod tells the crawler not to bother" failure the
+    # comment above already describes for articles. Take the later of the two
+    # inputs. git_date() returns None for an uncommitted file, so this degrades
+    # to the guide date rather than inventing one.
+    _hub_src = git_date(os.path.join(ROOT, 'hub_bodies.py'))
+    if _hub_src:
+        urls = [(u, max(d or '', _hub_src) if u.rstrip('/').rsplit('/', 1)[-1]
+                 in ('brakes', 'wheels-tires', 'electrical', 'tonneau', 'tuning',
+                     'suspension', 'exhaust', 'luxury', 'cold-air-intakes')
+                 else d) for u, d in urls]
+
 
     sm = ['<?xml version="1.0" encoding="UTF-8"?>',
           '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">']
