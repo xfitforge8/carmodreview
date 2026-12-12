@@ -421,7 +421,7 @@ CATEGORY_BODY = {
 """,
 
     'exhaust': """
-  <h2>Where money leaks in this category</h2>
+  <h2>Where the money leaks in this category</h2>
   <p>Not one of thirty-five exhaust tips publishes a decibel figure, a sound
   level or a measured tone change. Thirty-three describe appearance; two make a
   sound claim in a feature bullet and neither gives a number. The category sells

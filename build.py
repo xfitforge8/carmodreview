@@ -681,8 +681,7 @@ HUB_META = {
     'tuning': (
         'ECU Tuning: Boost, Timing and the CARB Question',
         'Tuning guides: what a flash or piggyback actually changes, which truck '
-        'programmers carry a CARB EO number, and the order to buy bolt-ons so '
-        'the calibration matches the parts.'),
+        'programmers carry a CARB EO number, and the order to buy bolt-ons in.'),
 }
 
 
