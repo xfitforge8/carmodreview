@@ -544,6 +544,31 @@ h1 {
   margin: 0 0 26px;
 }
 
+/* Inline spec values: `Remanufactured: Yes`, `D-660-121`, `Shock Type =
+   Non-Adjustable`. The site quotes a listing's own field names and values
+   constantly -- 837 of them across the guides -- and until now they rendered in
+   the body font with no distinction at all, so a sentence like "the structured
+   row reads Shock Type = Non-Adjustable" read as one stream of prose. The
+   value is the evidence in those sentences, and it is the thing a reader
+   scans for.
+
+   Monospace is deliberately NOT the browser default stack: at 18px body size
+   `ui-monospace` renders noticeably smaller and wider than PT Sans next to it,
+   so it is nudged down in size to sit on the same optical weight. */
+code, .spec-val {
+  font-family: ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas,
+    "Liberation Mono", monospace;
+  font-size: 0.88em;
+  background: var(--paper-2);
+  border: 1px solid var(--rule);
+  border-radius: 3px;
+  padding: 0.1em 0.32em;
+  color: var(--ink);
+  /* A long part number has no spaces to break on and would otherwise push the
+     whole column wider than the viewport on a phone. */
+  overflow-wrap: anywhere;
+}
+
 .byline {
   font-family: var(--sans);
   font-size: 13px;

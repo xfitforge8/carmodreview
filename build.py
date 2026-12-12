@@ -3502,12 +3502,19 @@ def build_category_pages(arts, sidebar_entries=None):
                      f'  <h1>{html.escape(name)}</h1>\n'
                      + hub_fig
                      + hub_intro(cs, len(items))
-                     + f'  <ul class="post-list">\n{"".join(rows)}  </ul>\n'
-                     # The category's own prose, below the full index -- the
-                     # same position the hand-written intake hub has always put
-                     # "what we check" in, and above the point where a reader
-                     # who found what they wanted has already left.
-                     + resolve_links(hub_bodies.body_for(cs), rel))
+                     # The category's own prose, between the standfirst and the
+                     # index. It used to sit *after* the post list, and on the
+                     # busiest hubs that meant a reader scrolled past forty guide
+                     # links to reach the writing that explains what the
+                     # category is and which three guides to open. The prose is
+                     # the orientation; the index is the reference. Orientation
+                     # first. The one thing this breaks is that "three guides to
+                     # start with" now precedes a list that repeats those three
+                     # titles -- which reads as a summary rather than a
+                     # contradiction, and is worth the trade.
+                     + resolve_links(hub_bodies.body_for(cs), rel)
+                     + f'  <h2 class="veh-cat">All {len(items)} guides</h2>\n'
+                     + f'  <ul class="post-list">\n{"".join(rows)}  </ul>\n')
             # English only; see the note on the about page above.
             # "/engine/" not "/engine/index.html". GitHub Pages serves identical
             # bytes from both, and two URLs for one hub is the duplicate the
