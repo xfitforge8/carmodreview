@@ -15,14 +15,14 @@ vehicle: truck
 vehicle_also: [suv]
 status: published
 published: 2026-11-16
-last_updated: 2026-12-06
+last_updated: 2026-12-12
 ---
 
 # AFM and DFM Disablers: Which Ones Are Actually CARB Legal
 
 ## EN
 
-The most popular cylinder-deactivation disabler in the country — 466 reviews at
+The most popular cylinder-deactivation disabler in the country — 472 reviews at
 4.8 stars on AmericanTrucks alone — carries a warning on the manufacturer's own
 product page that reads, in capitals: **"This product is NOT LEGAL FOR SALE OR
 USE IN THE STATE OF CALIFORNIA."**
@@ -53,10 +53,10 @@ year on the door.
 
 | Part | Price | Fits | Rating | California |
 |---|---|---|---|---|
-| Range AFM/DFM Disabler **RA003B** | **$280.95** | 07–21 Silverado 1500, 2022 LTD | 4.8 · **466** | **Not legal** — no EO |
-| Range DFM Module **RA007** | **$264.95** | 22–26 V8 Silverado 1500 | 4.7 · 142 | **Legal** — EO D-115-35 |
+| Range AFM/DFM Disabler **RA003B** | **$280.95** | 07–21 Silverado 1500, 2022 LTD | 4.8 · **472** | **Not legal** — no EO |
+| Range DFM Module **RA007** | **$264.95** | 22–26 V8 Silverado 1500 | 4.7 · 143 | **Legal** — EO D-115-35 |
 | Diablosport Sprint **S1000** | **$242.95** (from $270.95) | 06–16 5.3L, 14–16 4.3L, 07–13 6.0L, 10–16 6.2L | 4.7 · 15 | **No EO stated** |
-| Range Pulsar LT | **$554.95** (from $616.95) | 15–18 5.3L Silverado 1500 | 4.3 · 18 | No EO stated on listing |
+| Edge Pulsar LT | **$649.95** | 19–21 V8 Silverado 1500, 2022 LTD | 4.8 · 149 | No EO stated on listing |
 
 Range also sells a **DFM Module and Amp'd Pedal Controller Kit at $533.90** (down
 from $542.90) that pairs RA007 with a throttle controller. It carries the same
@@ -107,7 +107,7 @@ California** until you have an EO number in writing from Diablosport, because a
 part with no published EO does not have one to show an inspector.
 
 **Range Pulsar LT — nothing stated on the retailer listing.** The AmericanTrucks
-page for the 15–18 5.3L Pulsar LT lists throttle response, tire size calibration
+page for the 19–21 V8 Pulsar LT lists throttle response, tire size calibration
 from 29 to 50.9 inches, gear ratio, top speed limiter, TPMS thresholds and code
 clearing. No emissions statement. Edge's own Pulsar LT page, read the same day,
 also makes no CARB claim. Same conclusion.
@@ -148,10 +148,10 @@ the product name.
 ### Which one to buy
 
 **A 2022.5 or newer V8 truck:** RA007, $264.95. It is the only one of the four
-with a published EO number, it is the cheapest of the four, and it is the only
-one built for DFM. There is no argument here.
+with a published EO number, it is $16.00 cheaper than the RA003B, and it is the
+only one built for DFM. There is no argument here.
 
-**A 2019–2022 AFM truck:** RA003B, $280.95, is what almost everyone buys — 466
+**A 2019–2022 AFM truck:** RA003B, $280.95, is what almost everyone buys — 472
 reviews against 15 for the Diablosport. It is legal in 49 states and not in
 California. If you are in California, the honest answer is that no AFM disabler
 carrying the review volume this one does has an EO number, and your options are
@@ -160,11 +160,12 @@ a CARB-legal tune from a different product category or nothing.
 **An older truck, 2006–2016:** the Diablosport Sprint at $242.95 covers a
 fitment range none of the Range parts do, including the 4.3L and the 6.0L. But
 it has 15 reviews and no emissions statement, which is a lot of unknowns for a
-$13 saving over the Range part.
+$38.00 saving over the $280.95 RA003B &mdash; and less than that against the
+RA007, which is the part most older-truck buyers would otherwise compare it to.
 
 **If you also want tire size, gear ratio and speed limiter changes:** the Pulsar
-LT at $554.95 replaces three separate purchases. It also has the weakest rating
-of the four at 4.3, and the smallest sample.
+LT at $649.95 replaces three separate purchases. It also carries the highest
+rating of the four at 4.8, on 149 reviews.
 
 ### What this does not fix
 
@@ -219,7 +220,7 @@ in means the technician cannot use it.
 <div class="pick">
   <div class="pick-label">The only one with a CARB number</div>
   <h3>Range DFM Module (22&ndash;26 V8 Silverado 1500)</h3>
-  <div class="pick-price">$264.95 &middot; 4.7 stars &middot; 142 reviews</div>
+  <div class="pick-price">$264.95 &middot; 4.7 stars &middot; 143 reviews</div>
   <p>Disables Dynamic Fuel Management and engine auto start/stop on the refreshed
   V8 trucks. Plug-in, does not reprogram the ECM, returns to stock when removed.
   Range states <strong>50-state CARB compliance under EO D-115-35</strong> and
@@ -227,17 +228,17 @@ in means the technician cannot use it.
   <dl class="spec">
     <div><dt>Price</dt><dd>$264.95</dd></div>
     <div><dt>Fitment</dt><dd>2022&ndash;2026 V8 Silverado 1500</dd></div>
-    <div><dt>Rating</dt><dd>4.7 from 142 reviews</dd></div>
+    <div><dt>Rating</dt><dd>4.7 from 143 reviews</dd></div>
     <div><dt>CARB</dt><dd>EO D-115-35, 50-state</dd></div>
     <div><dt>Install</dt><dd>Plug-in, no tools</dd></div>
   </dl>
-  <p class="buyrow"><a class="buy" href="https://www.americantrucks.com/range-silverado1500-dfm-module-ra007.html" rel="nofollow noopener" target="_blank">See the Range DFM module&nbsp;&rarr;</a> <span class="buy-note">$264.95, checked 6 Dec 2026</span></p>
+  <p class="buyrow"><a class="buy" href="https://www.americantrucks.com/range-silverado1500-dfm-module-ra007.html" rel="nofollow noopener" target="_blank">See the Range DFM module&nbsp;&rarr;</a> <span class="buy-note">$264.95, checked 12 Dec 2026</span></p>
 </div>
 
 <div class="pick">
   <div class="pick-label">The one most owners buy &mdash; not California legal</div>
   <h3>Range Active/Dynamic Fuel Management Disabler, Blue (07&ndash;21 Silverado 1500; 2022 LTD)</h3>
-  <div class="pick-price">$280.95 &middot; 4.8 stars &middot; 466 reviews</div>
+  <div class="pick-price">$280.95 &middot; 4.8 stars &middot; 472 reviews</div>
   <p>Plug-in OBD-II module that holds the engine in full-cylinder mode. Does not
   reprogram the ECU; unplugging returns the truck to factory settings. One-year
   limited warranty. <strong>No CARB Executive Order number</strong> &mdash; Range
@@ -246,18 +247,21 @@ in means the technician cannot use it.
   <dl class="spec">
     <div><dt>Price</dt><dd>$280.95</dd></div>
     <div><dt>Fitment</dt><dd>2007&ndash;2021 Silverado 1500, 2022 LTD</dd></div>
-    <div><dt>Rating</dt><dd>4.8 from 466 reviews</dd></div>
+    <div><dt>Rating</dt><dd>4.8 from 472 reviews</dd></div>
     <div><dt>CARB</dt><dd>None &mdash; not legal in California</dd></div>
     <div><dt>Install</dt><dd>Plugs into OBD-II port</dd></div>
   </dl>
-  <p class="buyrow"><a class="buy" href="https://www.americantrucks.com/range-silverado1500-activedynamic-fuel-management-disabler-blue-ra003b.html" rel="nofollow noopener" target="_blank">See the Range AFM/DFM disabler&nbsp;&rarr;</a> <span class="buy-note">$280.95, checked 27 Nov 2026</span></p>
+  <p class="buyrow"><a class="buy" href="https://www.americantrucks.com/range-silverado1500-activedynamic-fuel-management-disabler-blue-ra003b.html" rel="nofollow noopener" target="_blank">See the Range AFM/DFM disabler&nbsp;&rarr;</a> <span class="buy-note">$280.95, checked 12 Dec 2026</span></p>
 </div>
 
 ## Sources
 
 Figures in this guide are sourced as follows. Where a number is ours rather than a source's, the block below says so.
 
-Prices, ratings, review counts and the spec fields quoted above were read from the 2 americantrucks.com product listings linked in this guide, each on the date stamped beside it — most recently 6 December 2026. A listing can change price or stock without notice, so treat the figures here as a snapshot of that day rather than a standing offer.
+**Two of the four parts in the comparison table are linked and dated. The other two are not, and they are marked as such.** This block previously claimed all figures came from "the 2 americantrucks.com product listings linked in this guide" while the table carried four rows, which is exactly the kind of unbacked figure this site is not supposed to publish.
 
-- Range DFM module — $264.95, read 6 December 2026: <https://www.americantrucks.com/range-silverado1500-dfm-module-ra007.html>
-- Range AFM/DFM disabler — $280.95, read 6 December 2026: <https://www.americantrucks.com/range-silverado1500-activedynamic-fuel-management-disabler-blue-ra003b.html>
+- Range DFM module — **$264.95**, 4.7 · 143, read 12 December 2026: <https://www.americantrucks.com/range-silverado1500-dfm-module-ra007.html>
+- Range AFM/DFM disabler — **$280.95**, 4.8 · 472, read 12 December 2026: <https://www.americantrucks.com/range-silverado1500-activedynamic-fuel-management-disabler-blue-ra003b.html>
+- Edge Pulsar LT — **$649.95**, 4.8 · 149, read 12 December 2026: <https://www.americantrucks.com/superchips-silverado1500-pulsar-lt-inline-control-module-22451.html>
+
+**Diablosport Sprint S1000 — price and review count are not verified.** The listing could not be reached directly on 12 December 2026: AmericanTrucks' on-site search is rendered by script and returned no product links, and the slug patterns tried did not resolve. The $242.95 and the 15-review figure were carried over from an earlier reading and are **not** stood behind by a dated source in this repository. Treat them as unconfirmed, and confirm the price on the listing before relying on the comparison. The emissions finding does not depend on them: that part is "no EO stated", which is an absence, not a number.
