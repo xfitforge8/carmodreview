@@ -47,7 +47,7 @@ DOMAIN = 'https://carmodreview.com'
 STATIC_SOURCES = {
     'index.html': ['content/homepage.md'],
     'about.html': ['content/about-us.md'],
-    'methodology.html': ['_prev_docs/methodology.html'],
+    'methodology.html': ['content/legacy/methodology.src.html'],
     'data.html': ['content/reviews'],
     # The archive is generated from the article frontmatter, so its honest
     # lastmod is the newest guide it lists -- build_sitemap overrides this below
@@ -2477,14 +2477,27 @@ def build_legacy_pages(sidebar_entries=None):
     These are real published articles, not generated output; rmtree at the top
     of build() would otherwise delete them. The F-150 guide also gets the intake
     diagram spliced in, since it predates the figure pipeline.
+
+    The F-150 page used to be read from `_prev_docs/`, which is gitignored and
+    has never been committed. A fresh clone therefore had no copy of it, this
+    function silently skipped (`continue` below), and the page simply vanished
+    -- along with the methodology page, which is read from the same directory.
+    So the file a reader sees could not be rebuilt from the repo at all, and an
+    edit to it could not be committed either: docs/ is wiped by rmtree before
+    every build. It now lives in `content/legacy/`, which IS tracked, and
+    `_prev_docs/` is only a fallback for a checkout that predates the move.
     """
     prev = os.path.join(ROOT, '_prev_docs')
-    legacy = ['cold-air-intakes/best-cold-air-intake-f150-50l.html',
-              'cold-air-intakes/index.html']
+    tracked = os.path.join(ROOT, 'content', 'legacy')
+    legacy = [('cold-air-intakes/best-cold-air-intake-f150-50l.html',
+               'f150-50l-intake.src.html'),
+              ('cold-air-intakes/index.html', None)]
     n = 0
-    for relp in legacy:
-        src = os.path.join(prev, relp)
-        if not os.path.exists(src):
+    for relp, tracked_name in legacy:
+        candidates = [os.path.join(tracked, tracked_name)] if tracked_name else []
+        candidates.append(os.path.join(prev, relp))
+        src = next((c for c in candidates if c and os.path.exists(c)), None)
+        if not src:
             continue
         dst = os.path.join(OUT, relp)
         os.makedirs(os.path.dirname(dst), exist_ok=True)
@@ -2580,7 +2593,7 @@ def build_legacy_pages(sidebar_entries=None):
             legacy_faq = [
                 ('What is the best cold air intake for a 5.0L F-150?',
                  'Best all-round is the Roush, around $430: CARB-legal, 4.7 '
-                 'stars over 500+ ratings, and the longest track record on '
+                 'stars over 770 ratings, and the longest track record on '
                  'this platform. Best value is the SR Performance at around '
                  '$150, a third of the price and rated slightly higher, though '
                  'you give up brand resale and some fit-and-finish polish.'),
@@ -2743,7 +2756,12 @@ def build_static_pages(index_entries, sidebar_entries=None, arts=None):
             open(os.path.join(d, 'about.html'), 'w', encoding='utf-8').write(page)
 
     # methodology (existing hand-written page, re-emitted with new nav)
-    old = os.path.join(ROOT, '_prev_docs', 'methodology.html')
+    # Tracked source first, _prev_docs as fallback -- same reason as
+    # build_legacy_pages(): the gitignored copy does not exist in a fresh clone,
+    # and this page was silently skipped there too.
+    old = os.path.join(ROOT, 'content', 'legacy', 'methodology.src.html')
+    if not os.path.exists(old):
+        old = os.path.join(ROOT, '_prev_docs', 'methodology.html')
     if os.path.exists(old):
         txt = open(old, encoding='utf-8').read()
         m = re.search(r'<article>(.*?)</article>', txt, re.S)
