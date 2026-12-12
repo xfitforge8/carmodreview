@@ -1,0 +1,76 @@
+{
+ "captured": "2026-12-11",
+ "source": "AmericanTrucks 2021-2027 F-150 tuners category + 5 product pages",
+ "category_url": "https://www.americantrucks.com/f150-tuners-2021.html",
+ "reported_total": 133,
+ "captured_unique": 134,
+ "pdps": [
+  {
+   "url": "https://www.americantrucks.com/cobb-f150-accessport-v3-ap3-for-011-group.html",
+   "item": "T579221",
+   "price": "770.00",
+   "reviews": "3",
+   "rating": "",
+   "carb_lines": [
+    "CARB EO Number: D-660-121&lt;/li&gt;    &lt;li&gt;Requires Shipping Factory PCM to Cobb to be Unlocked via Included Voucher&",
+    "CARB EO Number: D-660-121",
+    "carbon-red-stripe-t619843\" data-variation-code=\"\" data-products=\":mmd-f150-gtc-steering-wheel-carbon-red-stripe-t619843\" dat",
+    "carbon-red-stripe-t619843.html\" data-tracking-url=\"https://recs.richrelevance.com/rrserver/apiclick?a=d91bb52bc3978433&amp;c",
+    "carbon-red-stripe-t619843.html&amp;vg=150b9414-0ea6-48a1-d68e-97689ab69a94&amp;stid=272684&amp;pti=1&amp;pa=46440&amp;pos=5&",
+    "Carbon with Red Stripe (21-27 F-150 w/ Heated Steering Wheel &amp; w/o Adaptive Cruise Control, Excluding Raptor)\" data-prod",
+    "carbon-red-stripe-t619843.T619843.jpg?wid=250&amp;hei=187&amp;op_usm=0.8,1,10,0\" data-render-src=\"\" alt=\"MMD GTC Steering Wh",
+    "Carbon with Red Stripe (21-27 F-150 w/ Heated Steering Wheel &amp; w/o Adaptive Cruise Control, Excluding Raptor)\""
+   ],
+   "eo_codes": [
+    "D-660-121"
+   ]
+  },
+  {
+   "url": "https://www.americantrucks.com/bully-dog-21f150-50-bdx-tuner-40470.html",
+   "item": "T641706",
+   "price": "419.00",
+   "reviews": "7",
+   "rating": "",
+   "carb_lines": [
+    "Carbonized Gray &quot;,&quot;ColorGroup&quot;:null,&quot;TireSetup&quot;:null,&quot;TireBrand&quot;:null,&quot;TireType&quot"
+   ],
+   "eo_codes": []
+  },
+  {
+   "url": "https://www.americantrucks.com/hp-tuners-50f150-mpvi4-tuner-4-universal-credits-m04-000-04.html",
+   "item": "T646792",
+   "price": "599.95",
+   "reviews": "1",
+   "rating": "",
+   "carb_lines": [],
+   "eo_codes": []
+  },
+  {
+   "url": "https://www.americantrucks.com/livernois-motorsports-f150-mycalibrator-touch-tuner-lpp631169.html",
+   "item": "T578514-35",
+   "price": "779.99",
+   "reviews": "14",
+   "rating": "",
+   "carb_lines": [
+    "carbon-red-stripe-t619843\" data-variation-code=\"\" data-products=\":mmd-f150-gtc-steering-wheel-carbon-red-stripe-t619843\" dat",
+    "carbon-red-stripe-t619843.html\" data-tracking-url=\"https://recs.richrelevance.com/rrserver/apiclick?a=d91bb52bc3978433&amp;c",
+    "carbon-red-stripe-t619843.html&amp;vg=0da25fa1-2b86-437e-0e93-a8689ab69b90&amp;stid=272684&amp;pti=1&amp;pa=46440&amp;pos=5&",
+    "Carbon with Red Stripe (21-27 F-150 w/ Heated Steering Wheel &amp; w/o Adaptive Cruise Control, Excluding Raptor)\" data-prod",
+    "carbon-red-stripe-t619843.T619843.jpg?wid=250&amp;hei=187&amp;op_usm=0.8,1,10,0\" data-render-src=\"\" alt=\"MMD GTC Steering Wh",
+    "Carbon with Red Stripe (21-27 F-150 w/ Heated Steering Wheel &amp; w/o Adaptive Cruise Control, Excluding Raptor)\"",
+    "Carbon with Red Stripe ",
+    "carbon-fiber-57-10030kr\" data-variation-code=\"\" data-products=\":afe-f150-track-series-cold-air-intake-with-pro-5r-oiled-filt"
+   ],
+   "eo_codes": []
+  },
+  {
+   "url": "https://www.americantrucks.com/sct-sf4-pre-loaded-programer-9714-raptor.html",
+   "item": "T525952",
+   "price": "",
+   "reviews": "6",
+   "rating": "",
+   "carb_lines": [],
+   "eo_codes": []
+  }
+ ]
+}
