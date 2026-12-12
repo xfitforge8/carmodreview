@@ -14,7 +14,7 @@ category: Engine
 vehicle: truck
 status: published
 published: 2026-11-04
-last_updated: 2026-11-05
+last_updated: 2026-12-12
 ---
 
 # Cold Air Intake on a Turbo Four: Worth It or Just Noise?
@@ -74,7 +74,7 @@ is sealed, which is what this article has been about.
 <div class="pick">
   <div class="pick-label">Best all-round</div>
   <h3>aFe Momentum GT, Pro DRY S (19&ndash;26 2.7L Silverado 1500)</h3>
-  <div class="pick-price">$435.00 &middot; 451 reviews</div>
+  <div class="pick-price">$435.00 &middot; 458 reviews</div>
   <p>This is the pick because it does the two things the rest of this article says
   matter, and it does them together: a sealed housing rather than an open cone,
   and a dry filter rather than an oiled one. That combination removes the
@@ -83,7 +83,7 @@ is sealed, which is what this article has been about.
   <p>The Pro 5R oiled version of the same intake is $15 cheaper. Take the dry one
   anyway. Fifteen dollars is not worth reintroducing the one failure this article
   spends a section on.</p>
-  <p>Keep the 451 in proportion: those ratings are pooled across every truck this
+  <p>Keep the 458 in proportion: those ratings are pooled across every truck this
   housing is listed for, so they are evidence about the housing and the filter
   rather than about this engine specifically. The 2.7L Silverado fitment has
   twenty reviews of its own &mdash; nineteen five-star and one three-star &mdash;
@@ -100,7 +100,7 @@ is sealed, which is what this article has been about.
     <div><dt>Fitment</dt><dd>2019&ndash;2026, 2.7L TurboMax</dd></div>
     <div><dt>Filter</dt><dd>Pro DRY S &mdash; dry, no oiling</dd></div>
     <div><dt>Housing</dt><dd>Sealed box</dd></div>
-    <div><dt>Owner reviews</dt><dd>451</dd></div>
+    <div><dt>Owner reviews</dt><dd>458</dd></div>
   </dl>
   <p class="buyrow"><a class="buy" href="https://www.americantrucks.com/afe-silverado1500-momentum-gt-cold-air-intake-pro-dry-s-filter-black-50-70042d.html" rel="nofollow noopener" target="_blank">See the aFe Momentum GT&nbsp;&rarr;</a> <span class="buy-note">list $435.00, on sale at $391.50, checked 27 Nov 2026</span></p>
 </div>
@@ -112,8 +112,8 @@ is sealed, which is what this article has been about.
   <p>Cheapest of the group, and it is also a dry filter, which puts it ahead of
   several pricier options on the point that actually causes trouble. AIRAID's
   SynthaMax media is a synthetic dry element &mdash; same no-oiling argument as the
-  aFe, $67 less.</p>
-  <p>The catch is the review base: 36 against the aFe's 451. You are buying with
+  aFe, $73.50 less on sale ($67 less at list).</p>
+  <p>The catch is the review base: 36 against the aFe's 458. You are buying with
   less evidence behind the fitment than the aFe has. On a part that is a
   Saturday-morning bolt-on rather than a safety item, that is a reasonable trade
   to make. Just make it knowingly.</p>
@@ -131,7 +131,7 @@ is sealed, which is what this article has been about.
   that is not in the box &mdash; a note about his engine, not this one. Inspect
   the pipe before you start, and check whether your truck needs that pigtail.</p>
   <dl class="spec">
-    <div><dt>Price</dt><dd>$368.00</dd></div>
+    <div><dt>Price</dt><dd>$368.00 list, $318.00 on sale</dd></div>
     <div><dt>Fitment</dt><dd>2019&ndash;2026, 2.7L TurboMax</dd></div>
     <div><dt>Filter</dt><dd>SynthaMax &mdash; dry, no oiling</dd></div>
     <div><dt>Owner reviews</dt><dd>36</dd></div>
@@ -186,8 +186,8 @@ is sealed, which is what this article has been about.
   cheaper; pay the $15 and do not reintroduce the failure this page has a section
   about.</p>
   <p><strong>If price decides it: the AIRAID at $368.00 list, $318.00 on sale.</strong>
-  It is a dry SynthaMax element, so it clears the oil hurdle too, and it is $67
-  less than the aFe. Accept the smaller evidence base and inspect the pipe before
+  It is a dry SynthaMax element, so it clears the oil hurdle too, and it is $73.50
+  less than the aFe on sale. Accept the smaller evidence base and inspect the pipe before
   you fit it — the one-star review on that listing describes pinholes in the intake
   pipe on two separate units.</p>
   <p><strong>What not to buy: an oiled open-cone intake.</strong> Not a brand
@@ -209,7 +209,7 @@ is sealed, which is what this article has been about.
   <p><strong>No before-and-after test was run and no intake was fitted for this
   article.</strong> Everything said about spool, tip-in and induction noise is the
   mechanism plus what owners report, not a measurement taken here. Two of the three
-  review counts are pooled across other trucks: the aFe's 451 and the S&amp;B's
+  review counts are pooled across other trucks: the aFe's 458 and the S&amp;B's
   2,814 are families, and the S&amp;B listing has no review at all written against
   the 2.7L Silverado fitment. The aFe's twenty 2.7L-specific reviews are the only
   per-fitment sample in the set, and twenty is enough to see a pattern, not to rank

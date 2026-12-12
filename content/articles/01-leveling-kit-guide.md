@@ -14,7 +14,7 @@ category: Suspension
 vehicle: truck
 status: published
 published: 2026-11-04
-last_updated: 2026-12-07
+last_updated: 2026-12-12
 ---
 
 # Leveling Kits: What They Change, What They Cost, What You Give Up
@@ -147,9 +147,9 @@ ranges are the listing's own, and they are not interchangeable &mdash; the
   control arms exist to correct the geometry a spacer alone leaves wrong &mdash;
   which is the honest answer to the CV angle and alignment concerns raised
   above.</p>
-  <p>It costs three times the Supreme spacer, and it is the only pick here that
-  addresses the actual engineering problem rather than just the ride height. If
-  you are keeping the truck, this is where the money goes.</p>
+  <p>At $529.95 it costs about ten times the Supreme spacer, and it is the only pick
+  here that addresses the actual engineering problem rather than just the ride height.
+  If you are keeping the truck, this is where the money goes.</p>
   <p>The reviews support that judgement with the cleanest sample in this guide:
   50 ratings at 4.9. When we last read the distribution, 88% were five stars
   and 12% four, with nothing below; the listing now reports only the average. On a
