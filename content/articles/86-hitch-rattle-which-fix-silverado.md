@@ -154,3 +154,23 @@ BulletProof clamp.
 
 **We did not install or test any of these parts and we are not ranking them.** The
 prices, sizes and review counts are what the listings state, read on 27 November 2026.
+
+## Sources
+
+Every price, receiver size and review count in this guide comes from **sixteen part
+listings read on the live AmericanTrucks catalog on 27 November 2026**. The prices run
+$24.99 to $180.00, and the saved capture of that pass — part name, price, review count,
+part type, receiver size and whether it addresses the rattle — is
+`content/data/hitch-anti-rattle-2026-11-27.tsv` in this repository, which is what the
+counts and the "five that cannot do it" list were derived from rather than hand-typed.
+
+**What is missing is the per-listing URL.** The capture records what each listing said,
+not the address it was read at, so this block names the retailer and the date but cannot
+link to the individual product pages. The parts are identifiable by name and price in
+the capture, and the catalog's own search will find each one.
+
+The structural point needs no link at all: a receiver is a deliberately loose fit,
+because the shank has to slide in and come out, so the play is by design and a clamp that
+squeezes it is the fix. That is true of every receiver hitch on every vehicle, and the
+nine listings carrying no review count at all — including both Rhino combos and the
+BulletProof clamp — is a fact about the page, checkable on any pass over it.

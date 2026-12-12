@@ -55,6 +55,13 @@ def quotes(path):
     if m:
         nxt = re.search(r'^##\s*(KR|ES)\b', body, re.M)
         body = body[m.end():nxt.start()] if nxt else body[m.end():]
+    # Drop the buy-note lines first. A <em> there quotes the retailer's listing
+    # ("Not CARB Certified... not legal for use in California") rather than an
+    # owner review, so by construction it can never appear in the review corpus
+    # and would be reported as an invented quote. Only the buy-note lines are
+    # removed, not the whole product cards: owner quotes are never written on
+    # them, so nothing real is skipped.
+    body = re.sub(r'^.*class="buy-note".*$', '', body, flags=re.M)
     return re.findall(r'<em>(.*?)</em>', body, re.S)
 
 

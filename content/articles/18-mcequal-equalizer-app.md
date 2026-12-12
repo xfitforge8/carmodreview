@@ -225,3 +225,24 @@ errors. Uninstall Infiniti Sound first.
 EQ inside Android Auto for nearly any app, synced lyrics, 24 visualizers, live
 wallpaper and widgets, a separate preset per device, headphone correction, 10
 new presets, and auto-start when music plays. It landed 8 November 2026.
+
+## Sources
+
+- **The app's own Google Play listing**, [MCEqual — EQ for Android](https://play.google.com/store/apps/details?id=com.nerdykidapps21.carequalizermc),
+  read live on **16 November 2026**. Price, rating, download count and update date are
+  transcribed from that page, not from a press summary. The description's list of
+  supported sources — Spotify, Amazon Music, Apple Music, Tidal, iHeartRadio, Bluetooth
+  and streamed SiriusXM — and the developer's statement that Android Auto's menu
+  restrictions are outside the app's control both come from the same listing.
+- **The 2.0 release content** and its 8 November 2026 date are the developer's, stated on
+  the listing. We did not beta-test version 2.0.
+- **The $3.99 launch price** is per GM Authority, 1 June 2026, as noted at the point the
+  price appears above.
+
+**What this block cannot support.** We have not run this app. Every claim about what it
+sounds like in a specific vehicle, and every compatibility answer in the FAQ above, is
+the developer's or a user's rather than a measurement we made — including the Silverado
+owner who found it did nothing over Android Auto before the October fix. The
+session-0 effect mechanism underneath it is described in
+[the Android global-mix guide](article:android-infotainment-global-eq), where it is
+checked against `dumpsys` output rather than against the app's own text.

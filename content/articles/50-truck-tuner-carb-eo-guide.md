@@ -166,3 +166,22 @@ one to buy — but it is not an upgrade path most buyers think they are on.
   separately and were not read. Confirm by year, make, model and engine.
 - **Warranty effect.** Not covered here; see the separate tuning guide for how
   Magnuson-Moss works in practice.
+
+## Sources
+
+**Five handheld programmer listings were read from their product spec blocks on 19
+November 2026.** Every price, rating and emissions field in the tables above is the
+listing's own text rather than a manufacturer claim repeated second-hand. The five are
+named in the table with their prices, from the Superchips GM Flashcal 2545 at $268.95
+upward.
+
+**What this block cannot do is name the retailer.** The spec blocks were captured without
+their URLs being saved alongside them, so the page carries the figures and the date but
+not a link a reader can follow to check them. That is a gap in provenance and it is
+recorded rather than filled in with a plausible-looking domain.
+
+The finding does not depend on the missing links. It is a claim about **absence**: of five
+listings, exactly one publishes a CARB Executive Order number, and the other four publish
+no EO field, no emissions row and no California statement anywhere in the block. An
+absence is verifiable by searching any copy of the listing, and it stays true whichever
+retailer printed it.

@@ -232,3 +232,24 @@ tuners. Worth not confusing the two.
   were not read. Confirm by year, make, model and trim.
 - **Lifespan in hours.** Descriptions mention longer service life without
   publishing a number.
+
+## Sources
+
+**Three headlight listings were read from their product spec blocks on 19 November
+2026**: the PIAA LEH172E bulb kit, the Oracle 5769-123 7-inch sealed unit and the J.W.
+Speaker 8700 Evo 2. Every field quoted above — price, colour temperature, the `Street
+Legal` row, the DOT marking, the certification fields, whether a quantity is sold singly
+or as a pair — is transcribed from those blocks, and the section on halos, DRLs and colour
+temperature was read the same day and not re-read since.
+
+**The retailer is not named, because the spec blocks were captured without their URLs.**
+The figures and the date are here; a link a reader can follow back to each source is not,
+and this block records that rather than pointing at a domain the capture never recorded.
+Each product is named above with its price, so all three are findable again in a minute.
+
+**The finding is an absence, and an absence does not need a link.** The PIAA kit publishes
+`Street Legal: Yes` while its DOT field says *not stated*, and it names no standard; the
+J.W. Speaker unit states DOT-approved and publishes all three answers — DOT yes, CAPA No,
+NSF No. That contrast is checkable on any copy of either listing, whichever shop printed
+it, and it is the whole point: on lighting, the honest signal is whether the listing can
+name a standard at all.

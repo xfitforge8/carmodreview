@@ -223,3 +223,23 @@ checks — which apply to intakes, exhausts and tuners — do not reach it.
 - **Whether any of these is the correct tire for your vehicle.** Load index needs
   to meet or exceed the vehicle's requirement, which comes off the door jamb,
   not off a comparison table.
+
+## Sources
+
+**Five 285/70-17 tire listings were read from their product spec blocks on 19 November
+2026**, all five the same size and read the same day, so the comparison is like for like.
+Load range, tread-ply and sidewall-ply counts, max load at pressure, UTQG figures and
+warranty text are all transcribed from those blocks rather than from a manufacturer
+summary.
+
+**The listings are not linked, because the spec blocks were captured without their URLs.**
+The article carries the figures and the reading date; it does not carry a citation to the
+exact page each row came from, and this block says so instead of naming a retailer the
+capture does not record. The tire line and size identify each one well enough to find
+again.
+
+The finding rests on published fields rather than a recommendation: the Load Range E tire
+lists 10 tread plies and 3 sidewall plies, and the Load Range C lists 6 and 6. Anyone can
+check that on any listing for the same two tires. Ply rating was retired as a standard
+decades ago, and the point of the comparison is that the two fields on a modern listing
+are not measuring the same thing.

@@ -213,3 +213,22 @@ the rest of this section is why each part of it matters:
   manufacturer's own documentation.
 - **Prices.** I read them but am not quoting them here, because this article is
   about specification and the prices move. The spec rows are the durable part.
+
+## Sources
+
+The five wheels in the verification table are real listings and the arithmetic is shown
+in full, so every figure can be checked against the row above it. What this block cannot
+do is point you at the exact page each was read from: **the URLs were not saved with the
+capture.** The widths, offsets and listed backspace figures were read from the product
+spec blocks on **18 November 2026**, and the names in the table (Vision SW60, Method
+MR305, Black Rhino Tembo, Moto Metal MO970, Fuel Vapor D560) are enough to find any of
+them again, but they are not a citation and this page will not present them as one.
+
+That is a real gap, and it is recorded rather than papered over. What it does not affect
+is the thing the article is actually for: the formula is arithmetic, it was checked
+against five published pairs, and the worst error across them is 0.04 in. Anyone can
+repeat that check on any listing in a minute — which is the point of publishing the
+formula instead of a table of answers.
+
+- **Our own arithmetic**, shown row by row in the table above: (width + 1) ÷ 2 +
+  offset ÷ 25.4, run against each wheel's published width and offset.

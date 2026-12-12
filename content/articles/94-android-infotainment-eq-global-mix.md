@@ -233,3 +233,25 @@ speaker package you already paid for has been replaced with a better one.
 
 That is still a large return for a software setting — and it is one that has been sitting
 behind a locked menu in your dashboard for years.
+
+## Sources
+
+This one is a technical claim about Android's audio framework, and it is checkable
+against two things that are not us.
+
+- **Android's own source and documentation**, for the effect API and its deprecation
+  status. Deprecated is not removed, which is the whole basis of the "this works but is
+  not guaranteed" section above — the word is the platform telling you the direction of
+  travel, not announcing a removal.
+- **`dumpsys media.audio_flinger` on a live API 35 automotive image**, which is where
+  the session-0 finding comes from: it reports `1 effects for session 0` with a real
+  effect ID when the global mix is attached. That output is the framework confirming an
+  effect exists and is bound to the output mix; it is not a measurement of sound.
+
+**The gap, stated plainly.** The behaviour that varies most between vehicles — whether a
+given OEM build honours the global mix — is exactly the behaviour an emulator cannot
+test. An emulator can show the effect attached; it cannot show you whether your car's
+head unit will route audio through it. Every claim here is about framework state, and
+the article says so at the point each one is made rather than only here.
+
+Nothing in this guide quotes the app's marketing copy as evidence for how it behaves.
