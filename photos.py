@@ -365,6 +365,11 @@ CATEGORY_SOURCE = {
     # shot of the first one, in build.py.
     'electrical': ['auto-up-windows'],
     'tonneau': ['tonneau-covers-explained'],
+    # The towing guides had no photo at all until they got a hub, so the hub
+    # existed with nothing to represent it. The brake-controller guide leads
+    # because the hitch is the one component a reader already recognises.
+    'towing': ['f150-trailer-brake-controller-which-one',
+               'hitch-rattle-which-fix-silverado'],
 }
 
 

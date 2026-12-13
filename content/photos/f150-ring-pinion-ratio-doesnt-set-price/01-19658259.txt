@@ -1,0 +1,1 @@
+Metal gears in an engine. The ring and pinion is a matched pair of gears; the ratio is how many turns of the pinion it takes to turn the ring once.
