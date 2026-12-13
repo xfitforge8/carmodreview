@@ -204,6 +204,12 @@
 "c": "Exhaust"
 },
 {
+"u": "/towing/tow-strap-load-rating-two-fields.html",
+"t": "Two Load Fields, One Strap: The 3× That Splits Every Tow Strap Rating",
+"d": "Sixty-five tow straps read live. Six publish both working load and rating, and five of the six differ by exactly 3.0x — the same strap, two numbers.",
+"c": "Towing"
+},
+{
 "u": "/electrical/auto-up-windows.html",
 "t": "Why Only One Window Goes Up By Itself, and What You Can Do",
 "d": "All four windows drop with one press, but only the driver's goes back up. Not a setting, not a lock. What decides it, and how to add auto-up to the rest.",
