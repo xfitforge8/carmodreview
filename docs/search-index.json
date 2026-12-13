@@ -210,6 +210,12 @@
 "c": "Towing"
 },
 {
+"u": "/engine/torque-converter-stall-doesnt-set-price.html",
+"t": "Twenty-Five Torque Converters: The Stall Sorts Nothing",
+"d": "Twenty-five torque converters read live. Ten state a 3,000 rpm stall and span $299.99 to $1,429.99 — the whole shelf's 4.77x range, from one filter.",
+"c": "Drivetrain"
+},
+{
 "u": "/electrical/auto-up-windows.html",
 "t": "Why Only One Window Goes Up By Itself, and What You Can Do",
 "d": "All four windows drop with one press, but only the driver's goes back up. Not a setting, not a lock. What decides it, and how to add auto-up to the rest.",
