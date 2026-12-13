@@ -439,6 +439,15 @@ CATEGORIES = {
     # overwrites it -- which is exactly what happened while it was missing from
     # this table entirely.
     'Drivetrain':      ('engine',          'Drivetrain',      '구동계',        'Transmisión'),
+    # Towing had no entry here at all, so CATEGORIES.get() fell through to its
+    # 'engine' default: three guides were published at /engine/, labelled
+    # "Towing" in their own kicker and listed under an "Engine & Intake" hub.
+    # That is the same label-versus-URL mismatch the Drivetrain note above
+    # accepts only because moving those URLs would cost redirects and buy
+    # nothing. Here it buys something: the two older towing guides were
+    # published at /engine/ and indexed there, so both get a stub (REDIRECTS,
+    # below) and the topic stops being filed under an engine hub.
+    'Towing':          ('towing',          'Towing',          '견인',          'Remolque'),
 }
 
 # English only. The site published machine-translated Korean and Spanish
@@ -2323,6 +2332,23 @@ REDIRECTS = {
         '4x4-tire-buying-guide.html',
 }
 
+# Moves that change directory as well as filename. Kept separate from REDIRECTS
+# because every value in that table is a bare filename joined onto the old
+# path's own directory ("the category path is unchanged"), and a 'towing/...'
+# value there would be joined into engine/towing/... and 404. Values here are
+# site-root-relative, which is what the stub's canonical needs anyway.
+CROSS_REDIRECTS = {
+    # Towing gained its own hub (see CATEGORIES). These two were published and
+    # indexed at /engine/ because the category had no table entry, so each needs
+    # a stub from its old path. The third towing guide was written after the fix
+    # and was never published at /engine/, so it correctly has no stub here --
+    # listing one would create a redirect for a URL that never existed.
+    'engine/towing-listings-two-spec-fields.html':
+        'towing/towing-listings-two-spec-fields.html',
+    'engine/hitch-rattle-which-fix-silverado.html':
+        'towing/hitch-rattle-which-fix-silverado.html',
+}
+
 
 def retired_vehicle_redirects():
     """Stubs for vehicle hubs whose slug no longer exists.
@@ -2348,6 +2374,8 @@ def build_redirects():
     anything is written:
 
       * REDIRECTS            -- slugs that were renamed, same directory
+      * CROSS_REDIRECTS      -- moves that change directory too, values
+                                 site-root-relative
       * retired_vehicle_redirects -- vehicle hubs from the old taxonomy, one
                                  stub each, to whichever size class absorbed them
       * retired_lang_redirects -- every URL the previous build published under a
@@ -2366,6 +2394,7 @@ def build_redirects():
     # old site path -> new site path, both relative to the output root
     moves = {old: os.path.join(os.path.dirname(old), new)
              for old, new in REDIRECTS.items()}
+    moves.update(CROSS_REDIRECTS)
     moves.update(retired_vehicle_redirects())
     moves.update(retired_lang_redirects)
 
