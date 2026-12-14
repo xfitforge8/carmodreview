@@ -40,6 +40,7 @@ PERF = re.compile(
 # headline wrong in the direction the article is arguing against.
 POWER = re.compile(
     r'cold air intake|air intake kit|intake kit|typhoon'
+    r'|air induction|induction kit|induction system|inductions'
     r'|cat-back|axle-back|header|downpipe|y-pipe'
     r'|tuner|programmer|handheld|supercharg|turbocharg|procharger|camshaft'
     r'|throttle body|injector|nitrous', re.I)
@@ -57,15 +58,23 @@ def kind(r):
     # the performance shelf by a fifth.
     if re.search(r'air intake (hose|tube)', t):
         return 'intake-repair'
-    if re.search(r'cold air intake|air intake kit|intake kit|typhoon', t):
+    if re.search(r'cold air intake|air intake kit|intake kit|typhoon'
+                 r'|air induction|induction kit|induction system'
+                 r'|inductions', t):
         return 'intake'
     if re.search(r'air filter', t):
         return 'filter'
     # An "Engine Exhaust Valve" is an engine part whose NAME contains "exhaust",
     # so the exhaust test below would swallow it and inflate the pipework count.
-    # Valves are a rebuild item; there are 7 in the family-sedan capture (4
-    # intake, 3 exhaust) and all 7 belong in engine-repair.
-    if re.search(r'\bvalve\b', t):
+    # Valves are a rebuild item.
+    #
+    # But a bare \bvalve\b is far too greedy in the other direction: Borla sells
+    # cat-backs "With Active Valve Exhaust", and Dorman sells an "Intake Manifold
+    # Runner Control Valve". Both are exhaust or intake parts, and testing for
+    # the word alone reclassified six Borla systems as engine rebuilds. Match the
+    # engine-valve phrasing instead.
+    if re.search(r'\b(?:engine|intake|exhaust) valve\b'
+                 r'|rebuilders valves', t):
         return 'engine-repair'
     if re.search(r'cat-back|axle-back|exhaust|muffler|header|downpipe|y-pipe', t):
         return 'exhaust'
