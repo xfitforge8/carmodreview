@@ -5,8 +5,16 @@
     <link>https://carmodreview.com/</link>
     <description>Car and truck parts guides built from published specifications, with every source named.</description>
     <language>en</language>
-    <lastBuildDate>Sat, 12 Dec 2026 00:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 00:00:00 +0000</lastBuildDate>
     <atom:link href="https://carmodreview.com/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Minivan Performance Parts: What the Eleven Actually Do</title>
+      <link>https://carmodreview.com/tuning/minivan-performance-parts-explained.html</link>
+      <guid isPermaLink="true">https://carmodreview.com/tuning/minivan-performance-parts-explained.html</guid>
+      <category>Tuning</category>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <description>All eleven minivan performance parts, one at a time: what a toe shim, a camber kit, a panel filter, rotors, calipers and sport springs each actually do.</description>
+    </item>
     <item>
       <title>Two Load Fields, One Strap: The 3× That Splits Every Tow Strap Rating</title>
       <link>https://carmodreview.com/towing/tow-strap-load-rating-two-fields.html</link>
