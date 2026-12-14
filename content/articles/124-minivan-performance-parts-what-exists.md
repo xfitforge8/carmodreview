@@ -221,9 +221,11 @@ a question these listing lines cannot answer.
   capture is `content/data/minivan-2026-12-12.tsv` in this repository — one row per product
   with URL, product line, description, SKU, price, list price, rating, review count, stock,
   and the van model the listing names.
-- **The eight performance parts at the top** are the rows whose own description says
-  "performance," "sport," "track day," "washable," or is a lowering spring, plus two
-  alignment products sold under a "Performance" brand name.
+- **The eleven performance parts** are counted two ways, and both are named here because
+  neither test alone finds the set. **Seven** are rows whose own description says
+  "performance," "sport," "track day," "washable," or is a lowering spring. **Four more** sit
+  under a brand name containing the word: Hawk **Performance**, PowerStop **Performance**,
+  and two SPC **Performance** alignment products. Seven plus four is eleven.
 - **The zero-result vehicle searches** were each read as the grid rendered, with the result
   cards' own name and description text checked against the model name. "Honda Odyssey"
   returned 25 cards; none named the Odyssey as a vehicle. Two Odyssey-brand battery SKUs
@@ -232,7 +234,7 @@ a question these listing lines cannot answer.
   empty document body on repeated attempts on 12 December 2026, so every figure here is from
   the result card. Where this article says a listing does not state a figure, it means the
   description line does not — the product page may publish more.
-- **`verify123.py`** re-derives every figure on this page from the capture rather than
+- **`verify124.py`** re-derives every figure on this page from the capture rather than
   trusting the prose.
 
 **What is missing.** No install, no test, no dyno, no lap time, and no photograph. The

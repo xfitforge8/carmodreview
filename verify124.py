@@ -77,6 +77,20 @@ PERF = re.compile(r'sport (spring|rotor)|lowering|track day|washable|\bperforman
 perf = [r for r in rows if PERF.search(r['line'] + ' ' + r['desc'])]
 check(len(perf) == 11, f'11 self-described performance parts, found {len(perf)}')
 
+# The Sources block says how those eleven were found: seven on descriptor words in
+# the description, four more only because the brand name carries the word. The
+# split has to re-derive, or the sourcing note is just a claim.
+DESCRIPTOR = re.compile(r'sport (spring|rotor)|lowering|track day|washable', re.I)
+on_descriptor = [r for r in perf if DESCRIPTOR.search(r['line'] + ' ' + r['desc'])]
+on_brand = [r for r in perf if r not in on_descriptor]
+check(len(on_descriptor) == 7,
+      f'seven of the eleven match on descriptor words, found {len(on_descriptor)}')
+check(len(on_brand) == 4,
+      f'four match only via a brand name, found {len(on_brand)}')
+for r in on_brand:
+    check(re.search(r'performance', r['line'], re.I),
+          f'{r["sku"]} reaches the eleven through a "Performance" brand name')
+
 TABLE = [
     ('SPS-71621', 6.99, 'Toe shims for the Sienna'),
     ('SPS-67576', 46.99, 'Rear camber and toe kit for the Odyssey'),
