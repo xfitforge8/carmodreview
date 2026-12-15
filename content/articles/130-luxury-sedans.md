@@ -119,7 +119,7 @@ you are looking at, which is why this article reports both.
 | "mercedes c class cat-back exhaust" | 25 | **0** |
 | "mercedes c class cold air intake" | 25 | **0** |
 
-**Six of the fifteen queries returned nothing that names the car**, and four of those are a
+**Six of the fifteen queries returned nothing that names the car**, and five of those are a
 full 25 cards. **Pooled, a name plus a part returns 14% fitted cards and a bare name returns
 38%** — the only class in this survey where the bare name beats the qualified query, and only
 because the C-Class search happens to hit a single hose catalogue.
