@@ -4,7 +4,7 @@ title:
 seo_title:
   en: "Hot Hatch Parts: GTI vs WRX vs Fiesta ST Compared"
 seo_desc:
-  en: "18 searches across six hot hatches found 145 genuine parts. The Veloster's whole shelf is one intake at one price, and a Civic Si search returns engine bearings."
+  en: "18 searches across six hot hatches found 145 genuine parts. The Veloster's whole shelf is one intake at one price, and a Civic Si search returns bearings."
 slug: hot-hatches
 key_fact:
   en: "**Six hot hatches, eighteen searches, 145 products that genuinely name one of them, read live from Summit Racing on 14 December 2026. Exhaust is 59 of the 145 and 64% of the money. The GTI gets 46 parts and the Veloster four — and all four are the same $369.99 intake.**"
