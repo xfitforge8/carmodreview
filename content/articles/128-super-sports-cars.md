@@ -67,7 +67,7 @@ four-figure pipework.
 ### The sway bar problem
 
 Sway bars are the largest single category at **40 of 140 products**, ahead of exhaust at 36 and
-springs at 30. That headline is misleading, and the listings themselves show why:
+springs at 28. That headline is misleading, and the listings themselves show why:
 
 | What the card actually is | Count | Price range | Median |
 |---|---|---|---|

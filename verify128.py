@@ -108,9 +108,13 @@ def main():
     cats = {}
     for r in fitted:
         cats[A.kind(r)] = cats.get(A.kind(r), 0) + 1
-    for name, want in [('swaybars', 40), ('exhaust', 36), ('springs', 30),
-                       ('intake', 20), ('coilovers', 4), ('engine-repair', 4),
-                       ('intake-repair', 3)]:
+    # These moved once the classifier was corrected: a `spring` test ran before
+    # `coilover`, so H&R "Spring - Coilover Kits" and two QA1 coilover systems
+    # were being counted as springs; and three intake kit phrasings ("Cold Air
+    # Kits", "Performance Air Intakes", "Air Intake Systems") were not matched.
+    for name, want in [('swaybars', 40), ('exhaust', 36), ('springs', 28),
+                       ('intake', 21), ('coilovers', 6), ('engine-repair', 4),
+                       ('intake-repair', 3), ('other', 2)]:
         check(cats.get(name, 0) == want, '%s category' % name,
               cats.get(name, 0))
     check(sum(cats.values()) == 140, 'categories sum to 140',
@@ -230,6 +234,20 @@ def main():
     allyrs = [last_year(r) for r in fitted if last_year(r)]
     check(max(allyrs) <= 2027, 'no listing claims a year past 2027',
           max(allyrs))
+
+    # Coilovers must be tested before springs, or a kit named "Spring -
+    # Coilover" lands in the wrong column.
+    co = [r for r in fitted if A.kind(r) == 'coilovers']
+    check(all(re.search(r'coilover', r['line'] + ' ' + r['desc'], re.I)
+              for r in co), 'every coilover row says coilover',
+          [r['sku'] for r in co
+           if not re.search(r'coilover', r['line'] + ' ' + r['desc'], re.I)])
+    check(not any(A.kind(r) == 'springs'
+                  and re.search(r'coilover', r['line'] + ' ' + r['desc'], re.I)
+                  for r in fitted),
+          'no coilover is filed as a spring',
+          [r['sku'] for r in fitted if A.kind(r) == 'springs'
+           and re.search(r'coilover', r['line'] + ' ' + r['desc'], re.I)])
 
     # --- lowering springs --------------------------------------------------
     LOW = re.compile(r'lowering|sport (spring|suspension)|pro-kit|sportline',

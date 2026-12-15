@@ -58,7 +58,13 @@ def kind(r):
     # the performance shelf by a fifth.
     if re.search(r'air intake (hose|tube)', t):
         return 'intake-repair'
-    if re.search(r'cold air intake|air intake kit|intake kit|typhoon'
+    # Summit names the same product family several ways: "Cold Air Intake
+    # Kits", "Cold Air Kits", "Performance Air Intakes", "Air Intake Systems".
+    # The first of three phrasings was the only one matched, so a VaraRam Cold
+    # Air Kit and a Mishimoto Performance Air Intake fell through to `other`
+    # while an identical aFe kit next to them did not.
+    if re.search(r'cold air intake|cold air kit|air intake kit|intake kit|typhoon'
+                 r'|air intake system|performance air intake'
                  r'|air induction|induction kit|induction system'
                  r'|inductions', t):
         return 'intake'
@@ -78,12 +84,23 @@ def kind(r):
         return 'engine-repair'
     if re.search(r'cat-back|axle-back|exhaust|muffler|header|downpipe|y-pipe', t):
         return 'exhaust'
-    if re.search(r'tuner|programmer|handheld|ecu|flash', t):
+    # H&R sells a coilover kit described as "(Tuner Fitment)", and a bare
+    # `tuner` test filed it as an ECU product -- the only tune row in all five
+    # captures was that coilover. A tune has to name a device or an ECU; the
+    # word "tuner" on its own is marketing for "for people who modify cars".
+    if re.search(r'programmer|handheld|flash tuner|\becu\b'
+                 r'|\btuner\b(?!\s*fitment)|\btune\b', t):
         return 'tune'
-    if re.search(r'spring', t):
-        return 'springs'
+    # Coilovers BEFORE springs. H&R sells its coilover kits as "H&R Spring -
+    # Coilover Kits", so a `spring` test first files them under springs while a
+    # card that says only "Coilovers" lands in the coilover bucket -- the split
+    # then depends on how the retailer phrased the name rather than on what the
+    # part is. Six rows across the five captures say "coilover" and were being
+    # counted as springs.
     if re.search(r'coilover', t):
         return 'coilovers'
+    if re.search(r'spring', t):
+        return 'springs'
     if re.search(r'sway bar|swaybar|stabilizer', t):
         return 'swaybars'
     if re.search(r'strut|shock|damper', t):
