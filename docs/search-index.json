@@ -270,6 +270,12 @@
 "c": "Towing"
 },
 {
+"u": "/tuning/truck-tuner-fits-no-truck.html",
+"t": "81 Truck Tuners, and 72 Do Not Name a Single Truck",
+"d": "20 searches covering nine half-ton trucks returned 202 tuner cards. Only 81 are real tune devices, 72 name no truck at all, and one card of 81 mentions CARB.",
+"c": "Tuning"
+},
+{
 "u": "/engine/listing-install-time-vs-owner-reports.html",
 "t": "The Install Time on the Listing Is Not the Install Time",
 "d": "We compared install times on 24 truck part listings against what owners reported in 490 reviews. Of the parts listed under an hour, 4 of 22 owners named 2+ hrs.",

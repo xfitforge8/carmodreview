@@ -5,8 +5,16 @@
     <link>https://carmodreview.com/</link>
     <description>Car and truck parts guides built from published specifications, with every source named.</description>
     <language>en</language>
-    <lastBuildDate>Tue, 15 Dec 2026 00:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 00:00:00 +0000</lastBuildDate>
     <atom:link href="https://carmodreview.com/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>81 Truck Tuners, and 72 Do Not Name a Single Truck</title>
+      <link>https://carmodreview.com/tuning/truck-tuner-fits-no-truck.html</link>
+      <guid isPermaLink="true">https://carmodreview.com/tuning/truck-tuner-fits-no-truck.html</guid>
+      <category>Tuning</category>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate>
+      <description>20 searches covering nine half-ton trucks returned 202 tuner cards. Only 81 are real tune devices, 72 name no truck at all, and one card of 81 mentions CARB.</description>
+    </item>
     <item>
       <title>154 Ball Mounts, and 93 Publish No Weight Figure At All</title>
       <link>https://carmodreview.com/towing/ball-mount-load-ratings.html</link>
